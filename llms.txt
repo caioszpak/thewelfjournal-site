@@ -16,17 +16,19 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 27 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 26 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 4 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 16 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 17 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 2 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 8 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 15 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 19 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 20 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 3 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 3 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 1 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 1 artigo(s)
 
 ## Artigos recentes
+- [Efeitos colaterais de remédios psiquiátricos: o que passa, o que pede médico](https://thewelfjournal.com.br/artigos/2026-11-29-dm64-efeitos-remedios/): Todo remédio que age no cérebro pode ter efeito colateral. Náusea e tontura costumam aparecer nas primeiras semanas e diminuir. Queda da libido, ganho de peso e sono demais têm ajuste de dose, horário ou remédio. No lítio, tremor forte, diarreia ou confusão pedem atendimento. Não pare por conta própria: há sintomas de retirada.
+- [Fumaça e calor em Manaus: Fiocruz pede atenção a quem tem doença no pulmão ou coração](https://thewelfjournal.com.br/artigos/2026-11-29-s05-manaus-fumaca-calor/): A fumaça das queimadas na Amazônia, somada ao tempo seco, cobre Manaus há meses, e a previsão de calor intenso piora o quadro. A Fiocruz Amazônia pediu atenção redobrada a quem tem doença no pulmão ou no coração, em nota técnica de 10/10/2026. A partícula fina chega aos alvéolos; pano e máscara cirúrgica deixam passar boa parte.
 - [Em óvulos de camundongos, sistema mantém cópias de cromossomos unidas](https://thewelfjournal.com.br/artigos/2026-11-28-talhesin-ovulos-camundongos-cromossomos-laboratorio/): Experimentos em óvulos de camundongos envelhecidos testaram uma ligação artificial entre cópias de cromossomos. A proporção de óvulos sem separação prematura passou de 46,7% para 74,1%. O estudo também fez testes iniciais em óvulos humanos doados, sem demonstrar fertilização, gravidez ou nascimento de filhotes.
 - [Atlas cerebral identifica diferenças em transtorno do sono REM](https://thewelfjournal.com.br/artigos/2026-11-29-atlas-tronco-cerebral-transtorno-sono-rem/): Um estudo transversal comparou 98 pessoas com transtorno comportamental do sono REM e 114 controles. Menor volume em uma região do tronco cerebral foi associado à perda do relaxamento muscular durante o sono. O atlas ajuda a localizar alterações, mas não valida diagnóstico nem previsão individual de doença futura.
 - [Estudo de imagem encontra maior diversidade de padrões cerebrais no autismo](https://thewelfjournal.com.br/artigos/2026-11-29-autismo-diversidade-padroes-cerebrais-videos/): Um estudo de imagem com 48 adultos autistas e 90 não autistas analisou respostas cerebrais durante vídeos. As médias dos grupos foram semelhantes no desempenho do modelo, mas os padrões entre indivíduos autistas foram mais variados. O resultado não valida exame diagnóstico nem uma forma de escolher tratamento individual.
@@ -55,8 +57,6 @@
 - [Snacks salgados proteicos: 5 marcas brasileiras para conhecer](https://thewelfjournal.com.br/artigos/snacks-proteicos-5-marcas-brasileiras/): Lista de cinco marcas brasileiras de snacks salgados proteicos, de beef jerky a pão de queijo proteico, em ordem de proteína na porção indicada. Os números vêm dos sites oficiais das marcas e, em um caso, de tabela de varejista, consultados em novembro de 2026.
 - [Bruno Lagoeiro: dos 25 apps do Whitebook ao investidor-anjo que quer ser usado](https://thewelfjournal.com.br/artigos/2026-11-27-bruno-lagoeiro-whitebook-investidor-anjo-dicas/): Bruno Lagoeiro é médico, cofundou a PEBMED e o Whitebook e vendeu a empresa à Afya em 2020 por R$ 132,9 milhões. Hoje é investidor-anjo em mais de 15 startups e fundos, está perto da Alma, da Caveo e da Beba e divide dicas para médicos que querem empreender.
 - [FDA aprova giredestrant após cirurgia para um subtipo de câncer de mama inicial](https://thewelfjournal.com.br/artigos/2026-11-24-fda-giredestrant-cancer-mama-inicial/): A FDA aprovou giredestrant nos Estados Unidos para adultos com um subtipo de câncer de mama inicial, após cirurgia. A decisão se apoia em ensaio com 4.170 participantes. Em 3 anos, 92,4% estavam vivos e sem câncer invasivo, ante 89,6% com tratamento hormonal padrão. O ganho de sobrevida geral segue em avaliação.
-- [Uso antigo de remédios é associado a diferenças nas bactérias do intestino](https://thewelfjournal.com.br/artigos/2026-11-24-medicamentos-passados-microbioma-intestinal/): Em estudo observacional com 2.509 participantes da Estônia, o uso passado de medicamentos foi associado a diferenças nas bactérias intestinais. Outra coleta em 328 pessoas reforçou a relação com o histórico de tratamento. A pesquisa não demonstra dano clínico individual nem justifica interromper remédios prescritos.
-- [Racionamento de açúcar no início da vida é associado a menor idade biológica](https://thewelfjournal.com.br/artigos/2026-11-24-racionamento-acucar-inicio-vida-idade-biologica/): Uma coorte histórica com 54.201 participantes encontrou associação entre racionamento de açúcar no início da vida e menor idade biológica estimada por exames na vida adulta. O trabalho também acompanhou doenças por registros de saúde. Não mediu o consumo individual nem demonstra que uma dieta atual reproduza o resultado.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
