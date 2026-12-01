@@ -17,7 +17,7 @@
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 28 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 4 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 19 artigo(s)
-- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 2 artigo(s)
+- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 3 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 8 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 17 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 27 artigo(s)
@@ -27,6 +27,7 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 1 artigo(s)
 
 ## Artigos recentes
+- [Folha relata transplante em que paciente viveu com dois corações](https://thewelfjournal.com.br/artigos/r17-dois-coracoes/): A Folha de S.Paulo relatou em 27/11/2026 a técnica do cirurgião Fábio Gaiotto, que usa o coração doado como bomba de apoio por um tempo. O primeiro paciente, em 2021, ficou 45 dias com os dois corações. Marcelo ficou 35 dias. O método foi descrito em 2020 no Brazilian Journal of Cardiovascular Surgery.
 - [Anvisa registra Moduclick, semaglutida sintética, por comparação com Ozempic e Wegovy](https://thewelfjournal.com.br/artigos/2026-12-01-u01-moduclick-semaglutida-sintetica/): A Anvisa registrou o Moduclick, semaglutida sintética, segundo o Diário Oficial da União de 30/11/2026, por comparação com dois remédios da Novo Nordisk: Ozempic, para diabetes, e Wegovy, para obesidade. Antes de chegar às farmácias, o remédio ainda precisa de preço definido pela câmara que regula o mercado de medicamentos. A fabricante não divulgou valor nem data.
 - [Xpanceo e Grapheal falam de lente e curativo inteligentes em Dubai](https://thewelfjournal.com.br/artigos/2026-11-30-t29-lente-curativo-inteligente/): Segundo o TechCrunch, a Xpanceo e a Grapheal falaram em Dubai de uma lente de contato e de um curativo com eletrônica. A Xpanceo diz ter mais de 28 protótipos funcionando e prever produção em escala no fim de 2027. Segundo a Grapheal, o curativo mede pH e temperatura da ferida. Não há estudo clínico no texto.
 - [Uso da pílula cai mais de um terço entre jovens britânicas](https://thewelfjournal.com.br/artigos/s20-pilula-jovens-britanicas/): Segundo a BBC News, com dados da pesquisa Natsal, que ouviu 6.700 pessoas de 2022 a 2024, a queda da pílula entre mulheres britânicas de 16 a 24 anos passou de um terço. Seguindo as regras à risca, a pílula chega a 99% e o app de ciclo passa de 90%. No dia a dia, caem para 91% e 76%.
@@ -56,7 +57,6 @@
 - [Fumaça e calor em Manaus: Fiocruz pede atenção a quem tem doença no pulmão ou coração](https://thewelfjournal.com.br/artigos/2026-11-29-s05-manaus-fumaca-calor/): A fumaça das queimadas na Amazônia, somada ao tempo seco, cobre Manaus há meses, e a previsão de calor intenso piora o quadro. A Fiocruz Amazônia pediu atenção redobrada a quem tem doença no pulmão ou no coração, em nota técnica de 10/10/2026. A partícula fina chega aos alvéolos; pano e máscara cirúrgica deixam passar boa parte.
 - [Em óvulos de camundongos, sistema mantém cópias de cromossomos unidas](https://thewelfjournal.com.br/artigos/2026-11-28-talhesin-ovulos-camundongos-cromossomos-laboratorio/): Experimentos em óvulos de camundongos envelhecidos testaram uma ligação artificial entre cópias de cromossomos. A proporção de óvulos sem separação prematura passou de 46,7% para 74,1%. O estudo também fez testes iniciais em óvulos humanos doados, sem demonstrar fertilização, gravidez ou nascimento de filhotes.
 - [Atlas cerebral identifica diferenças em transtorno do sono REM](https://thewelfjournal.com.br/artigos/2026-11-29-atlas-tronco-cerebral-transtorno-sono-rem/): Um estudo transversal comparou 98 pessoas com transtorno comportamental do sono REM e 114 controles. Menor volume em uma região do tronco cerebral foi associado à perda do relaxamento muscular durante o sono. O atlas ajuda a localizar alterações, mas não valida diagnóstico nem previsão individual de doença futura.
-- [Estudo de imagem encontra maior diversidade de padrões cerebrais no autismo](https://thewelfjournal.com.br/artigos/2026-11-29-autismo-diversidade-padroes-cerebrais-videos/): Um estudo de imagem com 48 adultos autistas e 90 não autistas analisou respostas cerebrais durante vídeos. As médias dos grupos foram semelhantes no desempenho do modelo, mas os padrões entre indivíduos autistas foram mais variados. O resultado não valida exame diagnóstico nem uma forma de escolher tratamento individual.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
