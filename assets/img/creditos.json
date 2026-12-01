@@ -1263,5 +1263,184 @@
     "fonte": "Friends (Warner Bros.)",
     "pagina": "",
     "tipo": "post"
+  },
+  "especialidades/geral-3.jpg": {
+    "fotografo": "World Sikh Organization of Canada",
+    "pagina": "https://www.pexels.com/photo/pharmacist-at-counter-14797864/",
+    "fonte": "Pexels",
+    "alt": "Pharmacist wearing a turban working at a computer in a pharmacy store with shelves filled with medicine."
+  },
+  "especialidades/geral-4.jpg": {
+    "fotografo": "RDNE Stock project",
+    "pagina": "https://www.pexels.com/photo/nurse-pushing-a-wheelchair-on-hospital-hallway-6129141/",
+    "fonte": "Pexels",
+    "alt": "A nurse in scrubs pushes a wheelchair through a well-lit hospital corridor, attending to patient care."
+  },
+  "especialidades/geral-5.jpg": {
+    "fotografo": "Thirdman",
+    "pagina": "https://www.pexels.com/photo/close-up-of-a-lab-worker-distributing-medication-into-capsules-8940471/",
+    "fonte": "Pexels",
+    "alt": "Close-up of a scientist using a pipette in a lab with a focus on sterile procedures."
+  },
+  "especialidades/geral-6.jpg": {
+    "fotografo": "kaboompics",
+    "pagina": "https://www.pexels.com/photo/woman-looking-at-the-laptop-screen-7195087/",
+    "fonte": "Pexels",
+    "alt": "Woman having an online medical consultation on a laptop from her cozy sofa."
+  },
+  "especialidades/endocrinologia-3.jpg": {
+    "fotografo": "Pavel Danilyuk",
+    "pagina": "https://www.pexels.com/photo/a-woman-holding-an-insulin-injection-pen-7653692/",
+    "fonte": "Pexels",
+    "alt": "Woman holding an insulin pen, showcasing healthcare and diabetes management in a modern setting."
+  },
+  "especialidades/endocrinologia-4.jpg": {
+    "fotografo": "Andres  Ayrton",
+    "pagina": "https://www.pexels.com/photo/crop-person-on-weight-scales-6550832/",
+    "fonte": "Pexels",
+    "alt": "From above of unrecognizable person in socks standing on electronic weighing scales while checking weight on parquet during weight loss"
+  },
+  "especialidades/oncologia-3.jpg": {
+    "fotografo": "Thirdman",
+    "pagina": "https://www.pexels.com/photo/a-doctor-taking-the-woman-s-blood-pressure-7659566/",
+    "fonte": "Pexels",
+    "alt": "A medical professional checks a patient's blood pressure, depicting a caring healthcare environment."
+  },
+  "especialidades/oncologia-4.jpg": {
+    "fotografo": "Anna Shvets",
+    "pagina": "https://www.pexels.com/photo/doctor-looking-at-x-ray-photo-4225925/",
+    "fonte": "Pexels",
+    "alt": "A doctor examines a chest X-ray in a clinical setting, highlighting medical diagnostics."
+  },
+  "especialidades/nutrologia-3.jpg": {
+    "fotografo": "Mike Jones",
+    "pagina": "https://www.pexels.com/photo/woman-wearing-a-white-top-choosing-watermelons-in-a-fruit-stand-8805129/",
+    "fonte": "Pexels",
+    "alt": "A woman in a white top choosing fresh watermelons at an outdoor market stall."
+  },
+  "especialidades/nutrologia-4.jpg": {
+    "fotografo": "RDNE Stock project",
+    "pagina": "https://www.pexels.com/photo/close-up-view-of-chef-cutting-vegetable-10432860/",
+    "fonte": "Pexels",
+    "alt": "Close-up of a chef slicing cucumbers on a wooden board with precision."
+  },
+  "especialidades/cardiologia-3.jpg": {
+    "fotografo": "Yaroslav Shuraev",
+    "pagina": "https://www.pexels.com/photo/person-using-a-digital-blood-pressure-monitor-8088852/",
+    "fonte": "Pexels",
+    "alt": "A senior adult checking their blood pressure with a digital monitor at home."
+  },
+  "especialidades/cardiologia-4.jpg": {
+    "fotografo": "Muhammed Hanefi",
+    "pagina": "https://www.pexels.com/photo/elderly-man-walking-in-peaceful-park-pathway-35445595/",
+    "fonte": "Pexels",
+    "alt": "An elderly man with a cane strolls down a serene park path lined with benches and trees."
+  },
+  "especialidades/infectologia-3.jpg": {
+    "fotografo": "SHVETS production",
+    "pagina": "https://www.pexels.com/photo/close-up-of-doctor-applying-syringe-8413214/",
+    "fonte": "Pexels",
+    "alt": "Close-up of a healthcare professional administering a vaccine to a patient in a clinical setting."
+  },
+  "especialidades/infectologia-4.jpg": {
+    "fotografo": "Jenny K.",
+    "pagina": "https://www.pexels.com/photo/a-person-washing-her-hands-3872806/",
+    "fonte": "Pexels",
+    "alt": "Close-up image of hands washing with soap in a bathroom sink promotes hygiene and cleanliness."
+  },
+  "especialidades/dermatologia-3.jpg": {
+    "fotografo": "kaboompics",
+    "pagina": "https://www.pexels.com/photo/woman-applying-sunblock-on-her-back-8363663/",
+    "fonte": "Pexels",
+    "alt": "Close-up of a woman applying sunblock on her shoulder on a sunny beach day in summer."
+  },
+  "especialidades/neurologia-3.jpg": {
+    "fotografo": "SHVETS production",
+    "pagina": "https://www.pexels.com/photo/person-holding-rubik-s-cube-8899994/",
+    "fonte": "Pexels",
+    "alt": "A senior adult man solving a Rubik's Cube, focusing on the puzzle with determination."
+  },
+  "especialidades/psiquiatria-3.jpg": {
+    "fotografo": "kaboompics",
+    "pagina": "https://www.pexels.com/photo/troubled-woman-talking-to-therapist-6255882/",
+    "fonte": "Pexels",
+    "alt": "A therapist and client in a counseling session, capturing feelings and support."
+  },
+  "especialidades/medicina-do-esporte-3.jpg": {
+    "fotografo": "Anastasia  Shuraeva",
+    "pagina": "https://www.pexels.com/photo/a-woman-about-to-carry-a-barbell-4944006/",
+    "fonte": "Pexels",
+    "alt": "Focused woman lifting barbell in gym, showcasing strength and fitness."
+  },
+  "especialidades/ortopedia-3.jpg": {
+    "fotografo": "Towfiqu barbhuiya",
+    "pagina": "https://www.pexels.com/photo/person-in-black-and-white-stripe-shirt-pinching-skin-on-knee-11716938/",
+    "fonte": "Pexels",
+    "alt": "Close-up of a person holding their knee, highlighting skin texture and striped clothing."
+  },
+  "especialidades/medicina-do-sono-3.jpg": {
+    "fotografo": "PNW Production",
+    "pagina": "https://www.pexels.com/photo/woman-turning-off-alarm-clock-8090988/",
+    "fonte": "Pexels",
+    "alt": "A woman in a cozy white robe turns off her alarm clock for a slow morning."
+  },
+  "especialidades/gastroenterologia-3.jpg": {
+    "fotografo": "Sora Shimazaki",
+    "pagina": "https://www.pexels.com/photo/woman-suffering-from-a-stomach-pain-lying-down-on-couch-5938365/",
+    "fonte": "Pexels",
+    "alt": "Young African American female lying on sofa in agony while having acute stomach ache"
+  },
+  "editorias/noticias.jpg": {
+    "fotografo": "Werner Pfennig",
+    "pagina": "https://www.pexels.com/photo/a-man-in-black-suit-talking-to-a-man-and-a-woman-6950237/",
+    "fonte": "Pexels",
+    "alt": "African American businessman in formal attire being interviewed by journalists with microphones in a conference room."
+  },
+  "editorias/noticias-2.jpg": {
+    "fotografo": "MART  PRODUCTION",
+    "pagina": "https://www.pexels.com/photo/a-person-holding-a-newspaper-7256305/",
+    "fonte": "Pexels",
+    "alt": "An adult male enjoying his coffee while reading a newspaper at a cafe with his smartphone nearby."
+  },
+  "editorias/mercado-de-saude-2.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/filling-cans-with-freshly-brewed-beers-5532674/",
+    "fonte": "Pexels",
+    "alt": "Close-up of automated canning equipment in a brewery, highlighting the manufacturing process."
+  },
+  "editorias/mercado-de-saude-3.jpg": {
+    "fotografo": "Yan Krukau",
+    "pagina": "https://www.pexels.com/photo/colleagues-working-in-an-office-7792836/",
+    "fonte": "Pexels",
+    "alt": "Diverse team collaborating in a modern office with laptops and documents."
+  },
+  "editorias/pesquisa.jpg": {
+    "fotografo": "Edward Jenner",
+    "pagina": "https://www.pexels.com/photo/a-woman-using-microscope-4033304/",
+    "fonte": "Pexels",
+    "alt": "A female scientist in protective gear examines samples through a microscope in a laboratory setting."
+  },
+  "editorias/pesquisa-2.jpg": {
+    "fotografo": "Tahir Xəlfəquliyev",
+    "pagina": "https://www.pexels.com/photo/healthcare-professional-conducting-blood-donation-37553398/",
+    "fonte": "Pexels",
+    "alt": "A healthcare professional drawing blood from a donor’s arm using a syringe."
+  },
+  "editorias/saude-3.jpg": {
+    "fotografo": "Liliana Drew",
+    "pagina": "https://www.pexels.com/photo/elderly-woman-and-man-walking-together-8498153/",
+    "fonte": "Pexels",
+    "alt": "An elderly woman and young man walk arm in arm, smiling in a park. Active lifestyle."
+  },
+  "editorias/saude-4.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/woman-in-white-suit-with-stethoscope-talking-to-a-person-7579823/",
+    "fonte": "Pexels",
+    "alt": "A female doctor consulting a patient in a modern medical office setting."
+  },
+  "artigos/2026-11-29-dm64-efeitos-remedios-post.jpg": {
+    "fonte": "cottonbro studio / Pexels",
+    "pagina": "",
+    "tipo": "post"
   }
 }
