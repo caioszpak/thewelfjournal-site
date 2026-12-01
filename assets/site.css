@@ -165,6 +165,53 @@ th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--suav
 .faca-parte{padding:6px 0}
 .faca-parte .participe-grade{margin-top:12px}
 @media (max-width:900px){.participe-grade{grid-template-columns:1fr}}
+/* Páginas de participação (participe, sugerir, anunciar, colunista), 01/12/2026: abertura escura com o W, passos numerados, formulário em blocos */
+.cartao.tem-abre{padding:0;overflow:hidden}
+.pp-abre{background:var(--grafite);color:var(--creme);padding:42px 40px 36px;position:relative;overflow:hidden}
+.pp-abre::after{content:"";position:absolute;right:-70px;bottom:-90px;width:340px;height:340px;background:url(/assets/twj_marca_branco.svg) center/contain no-repeat;opacity:.05;pointer-events:none}
+.pp-abre .pp-w{width:46px;height:46px;display:block;margin:0 0 24px}
+.pp-olho{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--marca);margin:0 0 10px}
+.pp-abre h1{color:var(--creme);font-size:54px;line-height:1.03;letter-spacing:-.01em;margin:0 0 16px;max-width:15ch}
+.pp-lead{font-size:19px;line-height:1.5;margin:0;max-width:58ch;color:#E9E1DA}
+.pp-lead strong{color:var(--branco)}
+.pp-fatos{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;position:relative;z-index:1}
+.pp-fatos li{border:1px solid #5a514a;border-radius:999px;padding:6px 14px;font-size:14px;line-height:1.4;color:#E9E1DA;margin:0}
+.pp-fatos b{color:var(--branco);font-weight:600}
+.pp-corpo{padding:6px 40px 34px}
+.pp-corpo .pp-sec{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border-top:2px solid var(--grafite);padding-top:14px;margin:30px 0 16px}
+.pp-passos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0;padding:0;list-style:none;counter-reset:pp}
+.pp-passos li{background:var(--creme);border-radius:6px;padding:18px 18px 20px;font-size:16px;line-height:1.5;margin:0;counter-increment:pp}
+.pp-passos li::before{content:"0" counter(pp);display:block;font-family:var(--serif);font-size:32px;color:var(--laranja);line-height:1;margin-bottom:10px}
+.pp-passos b{display:block;font-size:17px;margin-bottom:4px}
+.pp-regras{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;margin:0;padding:0}
+.pp-regras li{border:1px solid var(--linha);border-radius:6px;padding:16px 16px 16px 46px;position:relative;font-size:16px;line-height:1.5;margin:0}
+.pp-regras li::before{content:"";position:absolute;left:16px;top:19px;width:18px;height:18px;border-radius:50%;background:var(--verde)}
+.pp-regras li::after{content:"";position:absolute;left:22.5px;top:22.5px;width:5px;height:9px;border:solid var(--branco);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.pp-numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pp-numeros div{background:var(--grafite);color:#E9E1DA;border-radius:6px;padding:20px 18px;font-size:15px;line-height:1.4}
+.pp-numeros b{display:block;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;color:var(--marca);margin-bottom:8px}
+.pp-nota{font-size:14px;color:var(--suave);margin:12px 0 0;line-height:1.5}
+.pp-form{background:var(--creme);border-radius:8px;padding:6px 26px 26px}
+.pp-form .form-twj{gap:16px;margin:0}
+.pp-form .form-twj input,.pp-form .form-twj select,.pp-form .form-twj textarea{background-color:var(--branco);border-radius:8px}
+.pp-form .form-twj>fieldset{border-top:1px solid var(--linha);padding-top:20px;margin-top:6px}
+.pp-form .form-twj>fieldset:first-of-type{border-top:0;margin-top:0}
+.pp-form .form-twj>fieldset>legend{font-size:26px;line-height:1.15}
+.pp-form .form-twj>fieldset>legend span{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--laranja);margin-right:10px;vertical-align:middle}
+.pp-form .form-twj>fieldset>legend em{font-family:var(--sans);font-style:normal;font-size:14px;color:var(--suave);margin-left:6px}
+.pp-duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end}
+.form-twj select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' fill='none' stroke='%232E2A27' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>");background-repeat:no-repeat;background-position:right 16px center;padding-right:42px}
+.form-twj input[type=file]::file-selector-button{font:inherit;font-weight:600;font-size:14px;border:0;border-radius:999px;background:var(--grafite);color:var(--creme);padding:8px 16px;margin-right:12px;cursor:pointer}
+.form-twj input[type=checkbox],.form-twj input[type=radio]{accent-color:var(--laranja);width:18px;height:18px}
+.pp-form .form-twj .check{font-size:16px;align-items:center}
+.pp-form .form-twj .check input{margin-top:0}
+.pp-envio{display:grid;gap:14px;border-top:1px solid var(--linha);padding-top:20px;margin-top:6px}
+.pp-envio .botao{font-size:17px;padding:14px 28px}
+.pp-depois{background:#D7E9DF;border-radius:6px;padding:16px 18px;font-size:15px;line-height:1.5;margin:18px 0 0}
+.pp-depois b{display:block;margin-bottom:2px}
+.pp-corpo .participe-grade{margin-top:24px}
+@media (max-width:900px){.pp-passos,.pp-numeros{grid-template-columns:1fr}.pp-regras{grid-template-columns:1fr}}
+@media (max-width:720px){.pp-abre{padding:30px 22px 28px}.pp-abre h1{font-size:40px}.pp-lead{font-size:17px}.pp-corpo{padding:2px 22px 26px}.pp-duas{grid-template-columns:1fr}.pp-form{padding:4px 16px 20px;margin:0 -6px}}
 @media (max-width:600px){body{font-size:17px}.feed{grid-template-columns:1fr}.cartao{padding:26px 20px 20px;border-radius:20px}.artigo h1{font-size:34px}.titulo-pagina h1{font-size:38px}h2{font-size:26px}.lista a{font-size:22px}.marca img{width:160px}}
 /* camada editorial (20/11/2026): revista em creme, mesma identidade do Instagram (W grafite sobre creme, marca-texto amarelo) */
 .faixa-confianca{background:transparent;border-bottom:1px solid var(--linha);font-family:var(--serif);font-style:italic;font-size:16px;color:var(--suave);padding:10px 16px}

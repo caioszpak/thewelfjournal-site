@@ -76,47 +76,93 @@
 <p class="faixa-confianca"><span class="so-largo">Cada artigo parte de um estudo ou documento oficial, com a fonte primária e o tipo de evidência.</span><span class="so-celular">Todo artigo com fonte primária.</span> <a href="/como-apuramos/">Como apuramos</a></p>
 <main>
 <div class="wrap estreito">
-<article class="cartao artigo">
+<article class="cartao artigo tem-abre">
+  <header class="pp-abre">
+  <img class="pp-w" src="/assets/twj_marca_branco.svg" alt="The Welf Journal" width="46" height="46">
+  <p class="pp-olho">Participe · Publicidade</p>
   <h1>Anuncie no The Welf Journal</h1>
-  <p class="lead">Quer apresentar sua empresa ou produto ao público do The Welf Journal? Conte o que você faz. A gente avalia caso a caso e responde se houver encaixe.</p>
+  <p class="pp-lead">Quer apresentar sua empresa ou produto a quem lê o The Welf Journal? Conte o que você faz. A gente avalia caso a caso e responde se houver encaixe.</p>
+  <ul class="pp-fatos">
+    <li>Selo <b>"publi"</b> em todo conteúdo pago</li>
+    <li>Resposta por e-mail</li>
+    <li>A decisão editorial é <b>da redação</b></li>
+  </ul>
+</header>
+<div class="pp-corpo">
 
-<h2>Regras do jogo</h2>
-<ul>
+<h2 class="pp-sec">Quem lê</h2>
+<div class="pp-numeros">
+<div><b>34 mil</b>seguidores no Instagram em 01/12/2026</div>  <div><b>59,5%</b>têm de 25 a 44 anos</div>
+  <div><b>46,9%</b>são mulheres</div>
+</div>
+<p class="pp-nota">A maior parte do público é de médicos e profissionais da saúde. Idade e gênero: dados do Instagram, outubro de 2026. A marca pode aparecer no Instagram (carrossel e Reels) e no blog; a newsletter está em formação.</p>
+
+<h2 class="pp-sec">Regras do jogo</h2>
+<ul class="pp-regras">
   <li>Todo conteúdo pago leva a identificação <strong>"publi"</strong>, de forma clara.</li>
   <li>Anunciante não compra opinião nem resultado: a gente não afirma que o produto funciona se a evidência não mostrar.</li>
   <li>Alegação de saúde precisa de respaldo: estudo, registro ou aprovação do órgão competente. Sem isso, não publicamos.</li>
   <li>A redação pode recusar qualquer proposta, e a decisão editorial é sempre nossa.</li>
 </ul>
 
-<h2>Fale com a gente</h2>
+<h2 class="pp-sec">Fale com a gente</h2>
+<div class="pp-form">
 <form class="form-twj" data-form="anunciar" data-endpoint="https://script.google.com/macros/s/AKfycbwcYAdsWR_HD2hcpuhtIzo8Ai5SCq0Csgg44lbRrZWN-kB7Ookh2KABpxJt0OnSeD3wcQ/exec" novalidate>
-  <label>Empresa ou marca *<input name="empresa" required maxlength="140"></label>
-  <label>Nome do responsável *<input name="responsavel" required maxlength="120" autocomplete="name"></label>
-  <label>E-mail *<input type="email" name="email" required maxlength="160" autocomplete="email"></label>
-  <label>Telefone ou WhatsApp<input type="tel" name="telefone" maxlength="40" autocomplete="tel"></label>
-  <label>Site ou Instagram *<input name="site" required maxlength="200"></label>
-  <label>Produto ou serviço *<span class="dica">O que é, para quem é e quanto custa, em poucas linhas.</span><textarea name="produto" required rows="4" maxlength="2000"></textarea></label>
-  <label>Objetivo
-    <select name="objetivo"><option value="">Escolha</option><option>Divulgar a marca</option><option>Lançar produto</option><option>Gerar vendas</option><option>Captar leads</option><option>Parceria de conteúdo</option><option>Outro</option></select>
-  </label>
-  <label>Formato de interesse
-    <select name="formato"><option value="">Escolha</option><option>Post patrocinado no Instagram</option><option>Reels</option><option>Artigo no blog</option><option>Newsletter</option><option>Pacote combinado</option><option>Ainda não sei</option></select>
-  </label>
-  <label>Faixa de investimento
-    <select name="orcamento"><option value="">Prefiro conversar</option><option>Até R$ 1.000</option><option>R$ 1.000 a R$ 5.000</option><option>R$ 5.000 a R$ 15.000</option><option>Acima de R$ 15.000</option></select>
-  </label>
-  <label>O produto faz alguma alegação de saúde? *
-    <select name="alegacao_saude" required><option value="">Escolha</option><option>Não</option><option>Sim</option></select>
-  </label>
-  <label>Se sim, qual alegação e qual a base?<span class="dica">Estudo, registro na Anvisa ou outro órgão, bula, laudo.</span><textarea name="alegacao_detalhe" rows="3" maxlength="2000"></textarea></label>
-  <label>Registros regulatórios<span class="dica">Ex.: Anvisa, MAPA, CNPJ.</span><input name="registros" maxlength="200"></label>
-  <label>Mensagem<textarea name="mensagem" rows="3" maxlength="2000"></textarea></label>
-  <label>Anexos <span class="dica">Mídia kit, estudo ou laudo. PDF ou imagem, até 3 arquivos de 5 MB.</span><input type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple></label>
+  <fieldset>
+    <legend><span>01</span>A empresa</legend>
+    <div class="pp-duas">
+      <label>Empresa ou marca *<input name="empresa" required maxlength="140"></label>
+      <label>Nome do responsável *<input name="responsavel" required maxlength="120" autocomplete="name"></label>
+    </div>
+    <div class="pp-duas">
+      <label>E-mail *<input type="email" name="email" required maxlength="160" autocomplete="email"></label>
+      <label>Telefone ou WhatsApp<input type="tel" name="telefone" maxlength="40" autocomplete="tel"></label>
+    </div>
+    <label>Site ou Instagram *<input name="site" required maxlength="200"></label>
+  </fieldset>
+
+  <fieldset>
+    <legend><span>02</span>O que você quer divulgar</legend>
+    <label>Produto ou serviço *<span class="dica">O que é, para quem é e quanto custa, em poucas linhas.</span><textarea name="produto" required rows="4" maxlength="2000"></textarea></label>
+    <div class="pp-duas">
+      <label>Objetivo
+        <select name="objetivo"><option value="">Escolha</option><option>Divulgar a marca</option><option>Lançar produto</option><option>Gerar vendas</option><option>Captar leads</option><option>Parceria de conteúdo</option><option>Outro</option></select>
+      </label>
+      <label>Formato de interesse
+        <select name="formato"><option value="">Escolha</option><option>Post patrocinado no Instagram</option><option>Reels</option><option>Artigo no blog</option><option>Newsletter</option><option>Pacote combinado</option><option>Ainda não sei</option></select>
+      </label>
+    </div>
+    <label>Faixa de investimento
+      <select name="orcamento"><option value="">Prefiro conversar</option><option>Até R$ 1.000</option><option>R$ 1.000 a R$ 5.000</option><option>R$ 5.000 a R$ 15.000</option><option>Acima de R$ 15.000</option></select>
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend><span>03</span>Saúde e regulação</legend>
+    <label>O produto faz alguma alegação de saúde? *
+      <select name="alegacao_saude" required><option value="">Escolha</option><option>Não</option><option>Sim</option></select>
+    </label>
+    <label>Se sim, qual alegação e qual a base?<span class="dica">Estudo, registro na Anvisa ou outro órgão, bula, laudo.</span><textarea name="alegacao_detalhe" rows="3" maxlength="2000"></textarea></label>
+    <label>Registros regulatórios<span class="dica">Ex.: Anvisa, MAPA, CNPJ.</span><input name="registros" maxlength="200"></label>
+  </fieldset>
+
+  <fieldset>
+    <legend><span>04</span>Para fechar <em>opcional</em></legend>
+    <label>Mensagem<textarea name="mensagem" rows="3" maxlength="2000"></textarea></label>
+    <label>Anexos <span class="dica">Mídia kit, estudo ou laudo. PDF ou imagem, até 3 arquivos de 5 MB.</span><input type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple></label>
+  </fieldset>
+
   <input class="armadilha" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <label class="check"><input type="checkbox" name="aceite" value="sim" required> Autorizo o The Welf Journal a usar esses dados só para avaliar a proposta e responder a mim. *</label>
-  <button class="botao" type="submit">Enviar proposta</button>
-  <p class="form-status" role="status" aria-live="polite" hidden></p>
+  <div class="pp-envio">
+    <label class="check"><input type="checkbox" name="aceite" value="sim" required> Autorizo o The Welf Journal a usar esses dados só para avaliar a proposta e responder a mim. *</label>
+    <button class="botao" type="submit">Enviar proposta</button>
+    <p class="form-status" role="status" aria-live="polite" hidden></p>
+  </div>
 </form>
+</div>
+<p class="pp-depois"><b>O que acontece depois</b>A redação lê toda proposta. Quando há encaixe com o jornal e com as regras acima, a gente escreve para o e-mail informado para conversar.</p>
+
+</div>
 <script src="/assets/forms.js" defer></script>
 </article>
 </div>

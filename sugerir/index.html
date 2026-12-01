@@ -76,37 +76,65 @@
 <p class="faixa-confianca"><span class="so-largo">Cada artigo parte de um estudo ou documento oficial, com a fonte primária e o tipo de evidência.</span><span class="so-celular">Todo artigo com fonte primária.</span> <a href="/como-apuramos/">Como apuramos</a></p>
 <main>
 <div class="wrap estreito">
-<article class="cartao artigo">
+<article class="cartao artigo tem-abre">
+  <header class="pp-abre">
+  <img class="pp-w" src="/assets/twj_marca_branco.svg" alt="The Welf Journal" width="46" height="46">
+  <p class="pp-olho">Participe · Sugestão de pauta</p>
   <h1>Sugira uma pauta</h1>
-  <p class="lead">Viu um estudo, uma notícia ou uma dúvida de saúde que merece virar conteúdo? Mande para a gente. Pode ser um link, um tema solto ou uma pauta pronta.</p>
+  <p class="pp-lead">Viu um estudo, uma notícia ou uma dúvida de saúde que merece virar conteúdo? Mande para a gente. Pode ser um link, um tema solto ou uma pauta pronta.</p>
+  <ul class="pp-fatos">
+    <li><b>2 minutos</b> para enviar</li>
+    <li>Link, tema, PDF ou imagem</li>
+    <li>Seu nome só aparece <b>se você quiser</b></li>
+  </ul>
+</header>
+<div class="pp-corpo">
 
-<h2>Como funciona</h2>
-<ul>
-  <li>A gente lê o que chega. O que tem <strong>fonte primária</strong> (estudo publicado, órgão oficial ou texto de lei) entra na fila de pautas.</li>
-  <li>Sem fonte primária confiável, o assunto não vira artigo. É a nossa regra, e ela vale para todo mundo.</li>
-  <li>Se virar conteúdo e você deixar, citamos seu nome como colaborador.</li>
-</ul>
+<h2 class="pp-sec">Como funciona</h2>
+<ol class="pp-passos">
+  <li><b>Você manda</b>Um link, uma pergunta ou um documento. Não precisa estar pronto.</li>
+  <li><b>A gente confere a fonte</b>O que tem <strong>fonte primária</strong> (estudo publicado, órgão oficial ou texto de lei) entra na fila de pautas.</li>
+  <li><b>Vira conteúdo</b>Post, artigo ou os dois. Se você deixar, citamos seu nome como colaborador.</li>
+</ol>
+<p class="pp-nota">Sem fonte primária confiável, o assunto não vira artigo. É a nossa regra, e ela vale para todo mundo.</p>
 
-<h2>Envie sua sugestão</h2>
+<h2 class="pp-sec">Envie sua sugestão</h2>
+<div class="pp-form">
 <form class="form-twj" data-form="sugerir" data-endpoint="https://script.google.com/macros/s/AKfycbwcYAdsWR_HD2hcpuhtIzo8Ai5SCq0Csgg44lbRrZWN-kB7Ookh2KABpxJt0OnSeD3wcQ/exec" novalidate>
-  <label>O que você quer enviar? *
-    <select name="tipo" required><option value="">Escolha</option><option>Link de estudo ou notícia</option><option>Tema ou pergunta</option><option>Pauta completa</option><option>Documento (PDF ou imagem)</option></select>
-  </label>
-  <label>Link<input type="url" name="link" maxlength="500" placeholder="https://"></label>
-  <label>Tema ou pauta *<span class="dica">Conte em poucas linhas o assunto ou a ideia.</span><textarea name="tema" required rows="5" maxlength="3000"></textarea></label>
-  <label>Por que isso importa?<textarea name="porque" rows="3" maxlength="1500"></textarea></label>
-  <label>Anexos <span class="dica">PDF ou imagem (print, gráfico, laudo). Até 3 arquivos de 5 MB.</span><input type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple></label>
-  <label>Seu nome <span class="dica">Opcional.</span><input name="nome" maxlength="120" autocomplete="name"></label>
-  <label>Seu e-mail <span class="dica">Opcional. Só para o caso de a gente precisar de mais detalhe.</span><input type="email" name="email" maxlength="160" autocomplete="email"></label>
-  <fieldset><legend>Podemos citar seu nome se virar conteúdo?</legend>
-    <label class="check"><input type="radio" name="pode_citar" value="sim"> Sim</label>
-    <label class="check"><input type="radio" name="pode_citar" value="nao" checked> Não, prefiro anonimato</label>
+  <fieldset>
+    <legend><span>01</span>A sugestão</legend>
+    <label>O que você quer enviar? *
+      <select name="tipo" required><option value="">Escolha</option><option>Link de estudo ou notícia</option><option>Tema ou pergunta</option><option>Pauta completa</option><option>Documento (PDF ou imagem)</option></select>
+    </label>
+    <label>Link<input type="url" name="link" maxlength="500" placeholder="https://"></label>
+    <label>Tema ou pauta *<span class="dica">Conte em poucas linhas o assunto ou a ideia.</span><textarea name="tema" required rows="5" maxlength="3000"></textarea></label>
+    <label>Por que isso importa?<textarea name="porque" rows="3" maxlength="1500"></textarea></label>
+    <label>Anexos <span class="dica">PDF ou imagem (print, gráfico, laudo). Até 3 arquivos de 5 MB.</span><input type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple></label>
   </fieldset>
+
+  <fieldset>
+    <legend><span>02</span>Você <em>opcional</em></legend>
+    <div class="pp-duas">
+      <label>Seu nome<input name="nome" maxlength="120" autocomplete="name"></label>
+      <label>Seu e-mail<input type="email" name="email" maxlength="160" autocomplete="email"></label>
+    </div>
+    <span class="dica">O e-mail é só para o caso de a gente precisar de mais detalhe.</span>
+    <fieldset class="opcoes"><legend>Podemos citar seu nome se virar conteúdo?</legend>
+      <label class="check"><input type="radio" name="pode_citar" value="sim"> Sim</label>
+      <label class="check"><input type="radio" name="pode_citar" value="nao" checked> Não, prefiro anonimato</label>
+    </fieldset>
+  </fieldset>
+
   <input class="armadilha" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <label class="check"><input type="checkbox" name="aceite" value="sim" required> Autorizo o The Welf Journal a usar esses dados só para avaliar a sugestão. *</label>
-  <button class="botao" type="submit">Enviar sugestão</button>
-  <p class="form-status" role="status" aria-live="polite" hidden></p>
+  <div class="pp-envio">
+    <label class="check"><input type="checkbox" name="aceite" value="sim" required> Autorizo o The Welf Journal a usar esses dados só para avaliar a sugestão. *</label>
+    <button class="botao" type="submit">Enviar sugestão</button>
+    <p class="form-status" role="status" aria-live="polite" hidden></p>
+  </div>
 </form>
+</div>
+
+</div>
 <script src="/assets/forms.js" defer></script>
 </article>
 </div>
