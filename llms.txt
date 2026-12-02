@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 35 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 30 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 6 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 21 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 22 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 3 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 8 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 22 artigo(s)
@@ -27,6 +27,7 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
 
 ## Artigos recentes
+- [Meta-análise aponta sertralina e venlafaxina como antidepressivos de maior impacto sexual](https://thewelfjournal.com.br/artigos/rank-antidepressivos-libido-2026-10-29/): Uma meta-análise publicada em 2009 no Journal of Clinical Psychopharmacology comparou antidepressivos com placebo e achou mais disfunção sexual com sertralina, venlafaxina, citalopram, paroxetina e fluoxetina, entre outros. A disfunção atingiu de 25,8% a 80,3% dos pacientes, conforme o remédio. Bupropiona, mirtazapina e agomelatina não diferiram do placebo. O resumo não informa o número de estudos.
 - [Médicos alertam para produtos de limpeza e pilhas ao alcance de crianças](https://thewelfjournal.com.br/artigos/s22-limpeza-bateria-criancas/): A campanha Fora Cáusticos, da Sociedade Brasileira de Endoscopia Digestiva e da Sociedade Brasileira de Pediatria, alerta para o risco de produtos de limpeza, maior em crianças menores de 5 anos. Nos casos graves, o esôfago pode ficar estreito, e a criança pode precisar de internação. Pilha usada, moeda e ímã também devem ficar fora do alcance.
 - [Tabela do SUS paga R$ 10 por consulta com médico especialista](https://thewelfjournal.com.br/artigos/d04m-ministro-em-consultas-medicas/): A Tabela SUS paga R$ 10 por consulta com médico especialista, o mesmo valor desde 2008. O subsídio mensal de um ministro do Supremo Tribunal Federal é de R$ 46.366,19. A tabela não é o salário do médico, e sim o que o SUS paga ao hospital ou à clínica por atendimento.
 - [Paciente pode registrar no prontuário o cuidado desejado no fim da vida](https://thewelfjournal.com.br/artigos/ana-claudia-dav-paliativos/): Desde 2012, a Resolução 1.995 do Conselho Federal de Medicina permite que adultos lúcidos registrem no prontuário, junto com o médico, quais tratamentos aceitam ou recusam quando não puderem decidir. É a diretiva antecipada de vontade, conhecida como testamento vital. Não exige testemunha nem cartório, pode ser mudada a qualquer momento e prevalece sobre a vontade da família.
@@ -56,7 +57,6 @@
 - [Pesquisa associa uso de caneta emagrecedora a relato de menos álcool](https://thewelfjournal.com.br/artigos/2026-11-30-t02-caneta-menos-alcool/): Adultos americanos que começaram a usar caneta emagrecedora foram perguntados, em pesquisa por questionário na JAMA Psychiatry em 2026, se beberam mais, menos ou igual nos três primeiros meses. O início do remédio foi associado a relatos de menos álcool. Sem grupo de comparação, o dado mostra associação, não efeito comprovado.
 - [Covid-19 no Rio: 20.196 casos em 2026, 81 óbitos e pedidos de leito estáveis](https://thewelfjournal.com.br/artigos/2026-12-01-covid-rio-casos-leitos-estaveis/): O Rio de Janeiro registrou 20.196 casos confirmados de covid-19 em 2026, com 656 internações e 81 óbitos, segundo boletim oficial da secretaria estadual de saúde. Os pedidos de leito não acompanharam o ritmo dos registros. A vacinação no estado já soma 721.950 doses no ano.
 - [HIV depois dos 50: SUS prioriza antirretroviral mais seguro para rins e ossos](https://thewelfjournal.com.br/artigos/2026-12-01-hiv-50-anos-sus-biktarvy-rins-ossos/): O Ministério da Saúde mudou em agosto a diretriz de tratamento do HIV no SUS: o Biktarvy virou prioridade para quem tem sensibilidade renal ou óssea ao tenofovir. A medida acompanha o envelhecimento das 373 mil pessoas com 50 anos ou mais que vivem com o vírus no país.
-- [Vídeos curtos e saúde mental: coorte segue 10.048 adolescentes por 3 anos](https://thewelfjournal.com.br/artigos/2026-12-01-videos-curtos-adolescentes-saude-mental-coorte/): Uma coorte prospectiva acompanhou 10.048 adolescentes no sul da China por 3 anos e observou que tempo alto de vídeos curtos somado a sinais de uso com dependência foi associado a risco maior de ideação suicida, tentativa de suicídio, autolesão e problemas emocionais e comportamentais. Cada ano a mais nesse padrão foi associado a risco maior nos 5 desfechos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
