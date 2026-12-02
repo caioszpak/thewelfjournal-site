@@ -1474,5 +1474,15 @@
     "pagina": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
     "tipo": "fonte",
     "imagem_original": "https://www.sciencedaily.com/images/1920/scientist-with-blue-glove-holding-white-pill-tablet.webp"
+  },
+  "artigos/2026-11-28-dm94-intestino-cerebro-post.jpg": {
+    "fonte": "BBC News Brasil",
+    "pagina": "",
+    "tipo": "post"
+  },
+  "artigos/2026-11-28-dm95-casa-substancias-post.jpg": {
+    "fonte": "@julianyouhana",
+    "pagina": "",
+    "tipo": "post"
   }
 }
