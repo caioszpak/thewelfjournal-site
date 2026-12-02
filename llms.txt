@@ -14,12 +14,12 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 43 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 35 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 36 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 30 artigo(s)
-- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 5 artigo(s)
+- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 13 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 24 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 25 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 34 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 8 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Sildenafila aparece em estudo sobre colesterol e metástase do câncer](https://thewelfjournal.com.br/artigos/ap-viagra-e-metastase-2026-12-02/): Estudo publicado na Cancer Research em 2026 viu que a sildenafila, remédio conhecido contra disfunção erétil, interfere na entrada de colesterol em células de tumor. Os dados vêm de células, camundongos e prontuários. Não houve ensaio clínico em pessoas, então o achado não autoriza usar o remédio contra câncer.
+- [Teste em células humanas encontra dano ao DNA com composto da sucralose](https://thewelfjournal.com.br/artigos/ap-sucralose-e-dna-2026-12-02/): Em laboratório, o composto sucralose-6-acetato, produto de quebra da sucralose, foi associado a dano ao DNA em células humanas e em tecido de intestino cultivado, além de mudar a atividade de genes ligados a inflamação. É um sinal, não um risco medido em gente, e a dose do experimento não é a de quem toma refrigerante zero.
+- [Menina indiana com cútis laxa tem pele que estica e não volta](https://thewelfjournal.com.br/artigos/ap-aiza-e-a-cutis-laxa-2026-12-02/): A cútis laxa ocorre quando falha a elastina, proteína que funciona como elástico da pele e de órgãos como pulmão, vasos e intestino. Sem ela, a pele estica e não volta. Aiza, do sul da Índia, recebeu o diagnóstico por teste genético e já passou por cirurgia aos dois anos e meio, segundo a BBC News Brasil.
 - [SUS incorpora Keytruda só para câncer de pele](https://thewelfjournal.com.br/artigos/ap-mounjaro-contra-keytruda-2026-12-02/): O Keytruda é uma imunoterapia contra o câncer, hoje fabricada só nos Estados Unidos e na Irlanda. No SUS, está incorporado apenas para câncer de pele. A ampliação depende de aprovação para colo do útero, pulmão, mama e esôfago. Na rede privada, a dose sai por volta de R$ 20 mil, e o plano é obrigado a cobrir.
 - [Ensaio australiano não apoia injeção de rotina no tendão de Aquiles](https://thewelfjournal.com.br/artigos/ap-injecao-no-tendao-de-aquiles-2026-12-02/): Um ensaio feito na Austrália, publicado no The BMJ em 2026, sorteou pessoas com dor no tendão de Aquiles para três grupos: injeção com corticoide, injeção sem corticoide ou injeção falsa. O corticoide aliviou rápido e depois cobrou a conta. Para os autores, os dados não apoiam o uso de rotina da injeção.
 - [Especialistas apontam gargalo duplo no tratamento do câncer no Brasil](https://thewelfjournal.com.br/artigos/ap-o-gargalo-do-cancer-no-brasil-2026-12-02/): Quatro especialistas ouvidos pela BBC News Brasil veem avanço no tratamento do câncer, mas apontam um gargalo duplo, o de diagnosticar cedo e o de começar o tratamento a tempo. A lei fixa 60 dias, prazo nem sempre cumprido. A saída discutida são redes regionais, com exame perto de casa e tratamento em centro de referência.
@@ -57,9 +60,6 @@
 - [Revisão de 2018 encontra ganhos em corrida com treino de força](https://thewelfjournal.com.br/artigos/2026-12-01-u30-corredor-musculacao/): Post da redação, com base em matéria da Boa Forma de 2026 e numa revisão de estudos de 2018, explica por que corredor pode se beneficiar de musculação. Economia de corrida é o oxigênio gasto num ritmo. A revisão encontrou ganhos com vários tipos de treino de força. A parte do core ainda precisa de mais estudo.
 - [Ranking de hábitos põe o cigarro como maior perda de anos](https://thewelfjournal.com.br/artigos/2026-11-30-dm2-02-habitos-anos/): Post da redação reúne cinco hábitos num ranking de anos de vida, com base em estudos de desenhos diferentes. A ordem importa menos que a mensagem: o básico rende. Quem para de fumar entre os 50 e os 59 anos ainda corta mais da metade do risco extra de morrer. O cigarro vem primeiro.
 - [Post explica de onde vêm os nomes de doenças da coluna](https://thewelfjournal.com.br/artigos/2026-11-28-lote20-coluna-literal/): Post da redação explica que nomes populares de doenças da coluna vêm do que se vê no raio-x ou se sente. Bico-de-papagaio é um crescimento de osso na borda da vértebra, comum com a idade e, na maioria das vezes, sem sintoma. Hérnia de disco pode apertar um nervo. Coluna em bambu é a espondilite anquilosante avançada.
-- [Estudo de Harvard compara tablet e livro impresso antes de dormir](https://thewelfjournal.com.br/artigos/2026-11-28-lote18-ler-antes-dormir/): Post da redação resume estudo de Harvard publicado na PNAS em 2015. Doze adultos jovens leram em tablet por cinco noites e em livro impresso por cinco noites. Com o tablet, demoraram mais para dormir, produziram menos melatonina e acordaram mais sonolentos. O leitor digital sem luz própria não foi testado.
-- [Reportagem orienta deixar treino pesado para o dia seguinte à doação de sangue](https://thewelfjournal.com.br/artigos/2026-12-01-u24-treinar-depois-doar-sangue/): Segundo reportagem da Boa Forma, em 2026, depois de doar sangue convém ficar uns 15 minutos em repouso, beber líquido e comer. No mesmo dia, sem álcool por 12 horas e sem cigarro por pelo menos uma hora. Corrida, musculação pesada e treino intervalado ficam para o dia seguinte.
-- [Vieses mentais aparecem nas decisões de saúde, lentas e cheias de incerteza](https://thewelfjournal.com.br/artigos/2026-11-28-lote13-vieses-saude/): Segundo o post, vieses são atalhos que o cérebro usa para decidir rápido, e na maior parte do tempo funcionam bem. Nas decisões de saúde, lentas e com resultado que demora meses, aparecem problemas. O texto cita o viés de confirmação e o de sobrevivência.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
