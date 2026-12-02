@@ -11,7 +11,7 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 99 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 32 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 47 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 40 artigo(s)
@@ -26,10 +26,12 @@
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 5 artigo(s)
-- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 2 artigo(s)
+- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 3 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Semaglutida do Ozempic dura cerca de sete dias no sangue](https://thewelfjournal.com.br/artigos/ap-reel-ozempic-no-corpo-2026-11-29/): A semaglutida, princípio ativo do Ozempic, dura cerca de sete dias no sangue, e por isso a injeção é semanal. O GLP-1 natural do intestino dura uns dois minutos. A versão do remédio se liga à albumina, a proteína mais comum do sangue, e fica longe dos rins e da enzima que destrói o hormônio natural.
+- [Cirurgia das pálpebras passa a do nariz nos Estados Unidos](https://thewelfjournal.com.br/artigos/r13-cirurgia-palpebras/): Desde 2022, a cirurgia das pálpebras passou a do nariz e virou a plástica de rosto mais feita nos Estados Unidos, segundo reportagem do The New York Times publicada na Folha. A maioria dos pacientes tem mais de 55 anos, mas o grupo que mais cresce é o de até 35. Médicos citam as canetas emagrecedoras como explicação.
 - [Miopia já atinge de 2 a 3 bilhões de pessoas, aponta estimativa](https://thewelfjournal.com.br/artigos/r26-miopia-2050/): Entre 2 e 3 bilhões de pessoas já têm miopia, segundo estimativa de Holden e colegas, de 2016, citada pela OMS e reportada pela Folha. A preocupação dos oftalmologistas é a miopia acima de 6 graus, ligada a mais risco de descolamento de retina, glaucoma e catarata precoce. Não há estudo único por trás do texto.
 - [Homens ignoram mais a conversa durante multitarefa, aponta estudo com 78 pessoas](https://thewelfjournal.com.br/artigos/r24-multitarefa-homens-mulheres/): Em teste com 78 participantes, homens e mulheres tiveram desempenho parecido em quatro das cinco tarefas simultâneas. Os homens ignoraram a conversa que surgia no meio mais de duas vezes mais que as mulheres. Observadores que viram os vídeos avaliaram as mulheres como mais no controle. É um experimento pequeno, que não testou as causas.
 - [Conitec rejeita PrEP injetável com preço de R$ 1.110 por dose](https://thewelfjournal.com.br/artigos/ap-conitec-rejeita-prep-injetavel-2026-12-02/): A Conitec rejeitou a PrEP injetável com cabotegravir, aplicada a cada dois meses, segundo o relatório de novembro de 2026. A conta da comissão usou o preço proposto pela fabricante, R$ 1.110 por dose. Para todo o público que hoje pode usar PrEP, o gasto chegaria a R$ 4,2 bilhões em cinco anos. O comprimido diário segue disponível.
@@ -58,8 +60,6 @@
 - [Ensaio australiano não apoia injeção de rotina no tendão de Aquiles](https://thewelfjournal.com.br/artigos/ap-injecao-no-tendao-de-aquiles-2026-12-02/): Um ensaio feito na Austrália, publicado no The BMJ em 2026, sorteou pessoas com dor no tendão de Aquiles para três grupos: injeção com corticoide, injeção sem corticoide ou injeção falsa. O corticoide aliviou rápido e depois cobrou a conta. Para os autores, os dados não apoiam o uso de rotina da injeção.
 - [Especialistas apontam gargalo duplo no tratamento do câncer no Brasil](https://thewelfjournal.com.br/artigos/ap-o-gargalo-do-cancer-no-brasil-2026-12-02/): Quatro especialistas ouvidos pela BBC News Brasil veem avanço no tratamento do câncer, mas apontam um gargalo duplo, o de diagnosticar cedo e o de começar o tratamento a tempo. A lei fixa 60 dias, prazo nem sempre cumprido. A saída discutida são redes regionais, com exame perto de casa e tratamento em centro de referência.
 - [Câncer colorretal em jovens chega tarde ao diagnóstico, diz gastroenterologista](https://thewelfjournal.com.br/artigos/ap-cancer-colorretal-em-jovens-2026-12-02/): O câncer colorretal reúne dois tumores, o do cólon e o do reto, com tratamentos diferentes e os mesmos sinais de alerta. Em jovens, sangue nas fezes e cansaço costumam ser atribuídos a hemorroida e estresse, e o diagnóstico atrasa. Segundo o texto da MedicalXpress, a colonoscopia acha o tumor cedo e remove pólipos.
-- [Variedade de vocabulário na fala acompanha resultado em testes de memória](https://thewelfjournal.com.br/artigos/ap-palavras-vagas-e-memoria-2026-11-30/): Um estudo analisou gravações de fala espontânea e mediu velocidade, pausas e escolha das palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o resultado nos testes de memória e raciocínio. Os pesquisadores avisam que mudança na fala, sozinha, não confirma demência. Ainda não há padrão de fala que sirva de diagnóstico.
-- [David Feffer e Julie Lamac apostam no bem-estar com a Humana](https://thewelfjournal.com.br/artigos/ap-david-feffer-e-julie-lamac-apostam-no-bem-estar-humana-2026-11-30/): David Feffer e Julie Lamac criaram a Humana, plataforma de bem-estar que junta ciência, filosofia, tecnologia e comportamento. A ideia partiu de Julie, que há duas décadas organiza eventos de esporte e bem-estar. Os preços da plataforma digital ainda não foram definidos. No corporativo, a aposta é em saúde mental, segundo o NeoFeed de 29/11/2026.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
