@@ -1,1466 +1,1472 @@
 {
- "especialidades/cardiologia.jpg": {
-  "fotografo": "Puwadon Sang-ngern",
-  "pagina": "https://www.pexels.com/photo/crop-woman-with-stethoscope-and-heart-5340274/",
-  "fonte": "Pexels"
- },
- "especialidades/cardiologia-2.jpg": {
-  "fotografo": "https://kaboompics.com/",
-  "pagina": "https://www.pexels.com/photo/part-of-a-person-with-a-stethoscope-5207102/",
-  "fonte": "Pexels"
- },
- "especialidades/dermatologia.jpg": {
-  "fotografo": "KATRIN  BOLOVTSOVA",
-  "pagina": "https://www.pexels.com/photo/woman-in-white-robe-massaging-her-face-4672661/",
-  "fonte": "Pexels"
- },
- "especialidades/dermatologia-2.jpg": {
-  "fotografo": "Sora Shimazaki",
-  "pagina": "https://www.pexels.com/photo/crop-ethnic-woman-touching-cheek-against-mirror-at-home-5938260/",
-  "fonte": "Pexels"
- },
- "especialidades/endocrinologia.jpg": {
-  "fotografo": "Arunangshu Banerjee",
-  "pagina": "https://www.pexels.com/photo/digital-glucometer-and-lancing-device-on-wooden-surface-33200680/",
-  "fonte": "Pexels"
- },
- "especialidades/endocrinologia-2.jpg": {
-  "fotografo": "Towfiqu barbhuiya",
-  "pagina": "https://www.pexels.com/photo/close-up-of-person-using-a-blood-glucose-monitor-11391942/",
-  "fonte": "Pexels"
- },
- "especialidades/gastroenterologia.jpg": {
-  "fotografo": "Valeria Boltneva",
-  "pagina": "https://www.pexels.com/photo/bowl-of-salad-1484522/",
-  "fonte": "Pexels"
- },
- "especialidades/gastroenterologia-2.jpg": {
-  "fotografo": "Kampus Production",
-  "pagina": "https://www.pexels.com/photo/assorted-vegetables-in-brown-wooden-bowl-6670133/",
-  "fonte": "Pexels"
- },
- "especialidades/geriatria.jpg": {
-  "fotografo": "Vlada Karpovich",
-  "pagina": "https://www.pexels.com/photo/an-elderly-man-and-woman-carrying-yoga-mats-while-walking-8939885/",
-  "fonte": "Pexels"
- },
- "especialidades/geriatria-2.jpg": {
-  "fotografo": "Yan Krukau",
-  "pagina": "https://www.pexels.com/photo/an-elderly-couple-swaying-their-hips-6815692/",
-  "fonte": "Pexels"
- },
- "especialidades/ginecologia-e-obstetricia.jpg": {
-  "fotografo": "RDNE Stock project",
-  "pagina": "https://www.pexels.com/photo/a-pregnant-woman-wearing-cap-9214910/",
-  "fonte": "Pexels"
- },
- "especialidades/ginecologia-e-obstetricia-2.jpg": {
-  "fotografo": "Ivan S",
-  "pagina": "https://www.pexels.com/photo/a-pregnant-woman-holding-an-apple-7990372/",
-  "fonte": "Pexels"
- },
- "especialidades/hepatologia.jpg": {
-  "fotografo": "https://kaboompics.com/",
-  "pagina": "https://www.pexels.com/photo/glass-tubes-with-colorful-liquids-on-table-4226902/",
-  "fonte": "Pexels"
- },
- "especialidades/hepatologia-2.jpg": {
-  "fotografo": "Gustavo Fring",
-  "pagina": "https://www.pexels.com/photo/person-holding-test-tube-rack-4149031/",
-  "fonte": "Pexels"
- },
- "especialidades/infectologia.jpg": {
-  "fotografo": "Tima Miroshnichenko",
-  "pagina": "https://www.pexels.com/photo/a-scientist-using-microscope-9574403/",
-  "fonte": "Pexels"
- },
- "especialidades/infectologia-2.jpg": {
-  "fotografo": "Tima Miroshnichenko",
-  "pagina": "https://www.pexels.com/photo/a-white-microscope-9574397/",
-  "fonte": "Pexels"
- },
- "especialidades/medicina-de-familia.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/a-doctor-talking-the-patient-7579831/",
-  "fonte": "Pexels"
- },
- "especialidades/medicina-de-familia-2.jpg": {
-  "fotografo": "Cedric Fauntleroy",
-  "pagina": "https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266931/",
-  "fonte": "Pexels"
- },
- "especialidades/medicina-do-esporte.jpg": {
-  "fotografo": "Gustavo Fring",
-  "pagina": "https://www.pexels.com/photo/a-man-getting-ready-for-a-run-4920437/",
-  "fonte": "Pexels"
- },
- "especialidades/medicina-do-esporte-2.jpg": {
-  "fotografo": "Yaroslav Shuraev",
-  "pagina": "https://www.pexels.com/photo/woman-in-activewear-tying-her-shoe-8692132/",
-  "fonte": "Pexels"
- },
- "especialidades/medicina-do-sono.jpg": {
-  "fotografo": "Nitin Khajotia",
-  "pagina": "https://www.pexels.com/photo/man-in-black-t-shirt-sleeping-10665319/",
-  "fonte": "Pexels"
- },
- "especialidades/medicina-do-sono-2.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/warm-light-shining-on-the-man-lying-on-the-bed-6943421/",
-  "fonte": "Pexels"
- },
- "especialidades/neurologia.jpg": {
-  "fotografo": "Anna Shvets",
-  "pagina": "https://www.pexels.com/photo/a-doctor-holding-an-mri-result-of-the-brain-4226219/",
-  "fonte": "Pexels"
- },
- "especialidades/neurologia-2.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/mri-images-of-the-brain-5723883/",
-  "fonte": "Pexels"
- },
- "especialidades/nutrologia.jpg": {
-  "fotografo": "Valeria Boltneva",
-  "pagina": "https://www.pexels.com/photo/round-stainless-steel-bowl-with-cooked-meat-and-vegetables-842545/",
-  "fonte": "Pexels"
- },
- "especialidades/nutrologia-2.jpg": {
-  "fotografo": "Nataliya Vaitkevich",
-  "pagina": "https://www.pexels.com/photo/a-person-slicing-a-potato-5377340/",
-  "fonte": "Pexels"
- },
- "especialidades/oncologia.jpg": {
-  "fotografo": "Mikhail Nilov",
-  "pagina": "https://www.pexels.com/photo/scientist-looking-through-microscope-8851548/",
-  "fonte": "Pexels"
- },
- "especialidades/oncologia-2.jpg": {
-  "fotografo": "Zakir Rushanly",
-  "pagina": "https://www.pexels.com/photo/a-woman-wearing-a-lab-coat-in-a-laboratory-11811080/",
-  "fonte": "Pexels"
- },
- "especialidades/ortopedia.jpg": {
-  "fotografo": "Yan Krukau",
-  "pagina": "https://www.pexels.com/photo/physiotherapist-holding-womans-leg-5793895/",
-  "fonte": "Pexels"
- },
- "especialidades/ortopedia-2.jpg": {
-  "fotografo": "Kampus Production",
-  "pagina": "https://www.pexels.com/photo/a-woman-in-gray-tank-top-working-out-in-the-gym-6111610/",
-  "fonte": "Pexels"
- },
- "especialidades/pediatria.jpg": {
-  "fotografo": "Pavel Danilyuk",
-  "pagina": "https://www.pexels.com/photo/doctor-in-white-lab-coat-examining-girl-s-breath-5998445/",
-  "fonte": "Pexels"
- },
- "especialidades/pediatria-2.jpg": {
-  "fotografo": "Tahir Xəlfəquliyev",
-  "pagina": "https://www.pexels.com/photo/optometrist-performing-eye-exam-on-child-33029347/",
-  "fonte": "Pexels"
- },
- "especialidades/psiquiatria.jpg": {
-  "fotografo": "Alena Darmel",
-  "pagina": "https://www.pexels.com/photo/a-woman-meditating-while-her-hands-are-together-6643230/",
-  "fonte": "Pexels"
- },
- "especialidades/psiquiatria-2.jpg": {
-  "fotografo": "Andrea Piacquadio",
-  "pagina": "https://www.pexels.com/photo/calm-woman-in-sleepwear-on-bed-at-home-3791605/",
-  "fonte": "Pexels"
- },
- "especialidades/urologia.jpg": {
-  "fotografo": "MART  PRODUCTION",
-  "pagina": "https://www.pexels.com/photo/hands-doctor-health-anonymous-7088834/",
-  "fonte": "Pexels"
- },
- "especialidades/urologia-2.jpg": {
-  "fotografo": "Los Muertos Crew",
-  "pagina": "https://www.pexels.com/photo/a-patient-at-a-doctor-s-office-8460095/",
-  "fonte": "Pexels"
- },
- "especialidades/geral.jpg": {
-  "fotografo": "Edward Jenner",
-  "pagina": "https://www.pexels.com/photo/female-laboratory-scientist-looking-at-a-microscope-4031525/",
-  "fonte": "Pexels"
- },
- "especialidades/geral-2.jpg": {
-  "fotografo": "https://kaboompics.com/",
-  "pagina": "https://www.pexels.com/photo/glassware-with-colorful-liquid-substances-on-a-lab-desk-8540819/",
-  "fonte": "Pexels"
- },
- "artigos/anabolizante-coracao-oslo.jpg": {
-  "fotografo": "Tima Miroshnichenko",
-  "pagina": "https://www.pexels.com/photo/a-man-working-out-using-dumbbells-5327471/",
-  "fonte": "Pexels"
- },
- "artigos/cafe-de-manha-risco-de-morte.jpg": {
-  "fotografo": "Duygu  M",
-  "pagina": "https://www.pexels.com/photo/a-close-up-shot-of-a-cup-of-coffee-12125694/",
-  "fonte": "Pexels"
- },
- "artigos/creatina-12-semanas.jpg": {
-  "fotografo": "Vlada Karpovich",
-  "pagina": "https://www.pexels.com/photo/a-person-scooping-powder-from-a-jar-6944061/",
-  "fonte": "Pexels"
- },
- "artigos/musculacao-memoria-idosos.jpg": {
-  "fotografo": "Kampus Production",
-  "pagina": "https://www.pexels.com/photo/elderly-man-in-red-shirt-working-out-in-the-gym-6922172/",
-  "fonte": "Pexels"
- },
- "artigos/cafe-trombose.jpg": {
-  "fotografo": "Nur Boyacı",
-  "pagina": "https://www.pexels.com/photo/foamy-coffee-in-a-ceramic-cup-from-above-35061739/",
-  "fonte": "Pexels"
- },
- "artigos/luz-no-sono.jpg": {
-  "fotografo": "SHVETS production",
-  "pagina": "https://www.pexels.com/photo/woman-lying-on-bed-while-using-a-cellphone-8036688/",
-  "fonte": "Pexels"
- },
- "artigos/antipsicotico-90-dias.jpg": {
-  "fotografo": "MART  PRODUCTION",
-  "pagina": "https://www.pexels.com/photo/close-up-shot-of-softgel-capsules-7277984/",
-  "fonte": "Pexels"
- },
- "artigos/dor-depressao-refrataria.jpg": {
-  "fotografo": "Nam Phong Bùi",
-  "pagina": "https://www.pexels.com/photo/photo-of-woman-wearing-eyeglasses-2498128/",
-  "fonte": "Pexels"
- },
- "artigos/dor-musculo-nervo.jpg": {
-  "fotografo": "https://kaboompics.com/",
-  "pagina": "https://www.pexels.com/photo/woman-touching-her-back-4506105/",
-  "fonte": "Pexels"
- },
- "artigos/forma-fisica-35-anos.jpg": {
-  "fotografo": "Liliana Drew",
-  "pagina": "https://www.pexels.com/photo/man-in-orange-crew-neck-t-shirt-running-8498120/",
-  "fonte": "Pexels"
- },
- "artigos/horas-acordado.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/pretty-woman-covering-her-eyes-9063388/",
-  "fonte": "Pexels"
- },
- "artigos/osso-sting.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/x-ray-of-the-hands-5723885/",
-  "fonte": "Pexels"
- },
- "editorias/saude-tech.jpg": {
-  "fotografo": "MART  PRODUCTION",
-  "pagina": "https://www.pexels.com/photo/close-up-shot-of-a-person-using-a-smartwatch-8032913/",
-  "fonte": "Pexels"
- },
- "editorias/canetas-emagrecedoras.jpg": {
-  "fotografo": "Haberdoedas Photography",
-  "pagina": "https://www.pexels.com/photo/close-up-of-semaglutide-injection-pen-on-surface-32532049/",
-  "fonte": "Pexels"
- },
- "editorias/mercado-de-saude.jpg": {
-  "fotografo": "World Sikh Organization of Canada",
-  "pagina": "https://www.pexels.com/photo/pharmacist-in-front-of-shelves-with-medicines-14797855/",
-  "fonte": "Pexels"
- },
- "artigos/canetas-sem-registro.jpg": {
-  "fotografo": "Pavel Danilyuk",
-  "pagina": "https://www.pexels.com/photo/a-woman-holding-an-insulin-injection-pen-7653692/",
-  "fonte": "Pexels"
- },
- "artigos/potassio-por-tipo.jpg": {
-  "fotografo": "Engin Akyurt",
-  "pagina": "https://www.pexels.com/photo/close-up-shot-of-yellow-banana-10112720/",
-  "fonte": "Pexels"
- },
- "editorias/saude.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/a-doctor-talking-the-patient-7579831/",
-  "fonte": "Pexels"
- },
- "editorias/saude-2.jpg": {
-  "fotografo": "Cedric Fauntleroy",
-  "pagina": "https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266931/",
-  "fonte": "Pexels"
- },
- "editorias/sono.jpg": {
-  "fotografo": "Nitin Khajotia",
-  "pagina": "https://www.pexels.com/photo/man-in-black-t-shirt-sleeping-10665319/",
-  "fonte": "Pexels"
- },
- "editorias/sono-2.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/warm-light-shining-on-the-man-lying-on-the-bed-6943421/",
-  "fonte": "Pexels"
- },
- "editorias/longevidade.jpg": {
-  "fotografo": "Vlada Karpovich",
-  "pagina": "https://www.pexels.com/photo/an-elderly-man-and-woman-carrying-yoga-mats-while-walking-8939885/",
-  "fonte": "Pexels"
- },
- "editorias/longevidade-2.jpg": {
-  "fotografo": "Yan Krukau",
-  "pagina": "https://www.pexels.com/photo/an-elderly-couple-swaying-their-hips-6815692/",
-  "fonte": "Pexels"
- },
- "editorias/nutricao.jpg": {
-  "fotografo": "Valeria Boltneva",
-  "pagina": "https://www.pexels.com/photo/round-stainless-steel-bowl-with-cooked-meat-and-vegetables-842545/",
-  "fonte": "Pexels"
- },
- "editorias/nutricao-2.jpg": {
-  "fotografo": "Nataliya Vaitkevich",
-  "pagina": "https://www.pexels.com/photo/a-person-slicing-a-potato-5377340/",
-  "fonte": "Pexels"
- },
- "editorias/performance.jpg": {
-  "fotografo": "Gustavo Fring",
-  "pagina": "https://www.pexels.com/photo/a-man-getting-ready-for-a-run-4920437/",
-  "fonte": "Pexels"
- },
- "editorias/performance-2.jpg": {
-  "fotografo": "Yaroslav Shuraev",
-  "pagina": "https://www.pexels.com/photo/woman-in-activewear-tying-her-shoe-8692132/",
-  "fonte": "Pexels"
- },
- "editorias/saude-mental.jpg": {
-  "fotografo": "Alena Darmel",
-  "pagina": "https://www.pexels.com/photo/a-woman-meditating-while-her-hands-are-together-6643230/",
-  "fonte": "Pexels"
- },
- "editorias/saude-mental-2.jpg": {
-  "fotografo": "Andrea Piacquadio",
-  "pagina": "https://www.pexels.com/photo/calm-woman-in-sleepwear-on-bed-at-home-3791605/",
-  "fonte": "Pexels"
- },
- "artigos/cafe-trombose-fonte.jpg": {
-  "fonte": "News-Medical",
-  "pagina": "https://www.news-medical.net/news/20261014/Coffee-drinkers-had-fewer-repeat-blood-clots-in-a-Norwegian-study.aspx",
-  "tipo": "fonte",
-  "imagem_original": "https://www.news-medical.net/images/news/ImageForNews_848895_17920349279453297.jpg"
- },
- "artigos/duas-doses-de-alcool-por-dia-ja-elevam-o-risco-de-morte-por-causas-lig-fonte.jpg": {
-  "fonte": "The Health Brief",
-  "pagina": "https://thehealthbrief.com.br/estudo-aponta-riscos-severos-do-consumo-moderado-de-alcool",
-  "tipo": "fonte",
-  "imagem_original": "https://thehealthbrief.com.br/storage/blog-feature-images/JmaevoQvrrWfmKMttLXp7lylTINvXBTSzGReL5MS.jpg"
- },
- "artigos/estatina-pode-abrir-um-canal-de-calcio-no-musculo-o-que-explica-a-dor-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261019093447.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/human-muscle-fibers-pain-healing.webp"
- },
- "artigos/flo-google-health-fonte.jpg": {
-  "fonte": "Google",
-  "pagina": "https://blog.google/products-and-platforms/products/google-health/commitment-womens-health-flo-health-partnership/",
-  "tipo": "fonte",
-  "imagem_original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Redefining_Reproductive_Wellness_hero.width-1300.png"
- },
- "artigos/forma-fisica-35-anos-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261014000912.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/tired-asian-man-fitness-running-exercise-looking-at-watch.webp"
- },
- "artigos/goma-de-cannabis-para-dormir-cbn-causou-tolerancia-e-abstinencia-em-ca-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261024221952.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/cannabis-sleep-research.webp"
- },
- "artigos/sacituzumabe-tirumotecano-reduz-risco-de-morte-em-um-terco-no-cancer-d-fonte.jpg": {
-  "fonte": "STAT",
-  "pagina": "https://www.statnews.com/2026/10/26/merck-kelun-sac-tmt-endometrial-cancer-study-esmo-2026/?utm_campaign=rss",
-  "tipo": "fonte",
-  "imagem_original": "https://www.statnews.com/wp-content/uploads/2024/03/AdobeStock_421143532_Editorial_Use_Only-1024x576.jpeg"
- },
- "artigos/sono-do-alzheimer-em-camundongos-celulas-de-defesa-do-cerebro-tiram-ma-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261018084421.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/sleep-man-brain-spine-nervous-system.webp"
- },
- "artigos/subtipo-circadiano-de-depressao-23-dos-pacientes-e-pior-resposta-a-ant-fonte.jpg": {
-  "fonte": "News-Medical",
-  "pagina": "https://www.news-medical.net/news/20261022/Depression-profile-linked-to-disrupted-sleep-and-poorer-treatment-responses.aspx",
-  "tipo": "fonte",
-  "imagem_original": "https://www.news-medical.net/images/news/ImageForNews_849340_17926601133276861.jpg"
- },
- "artigos/taurina-sobe-com-a-idade-e-em-camundongos-idosos-mais-taurina-melhorou-fonte.jpg": {
-  "fonte": "News-Medical",
-  "pagina": "https://www.news-medical.net/news/20261023/Taurine-helps-regulate-inflammation-linked-to-aging-Yale-study-finds.aspx",
-  "tipo": "fonte",
-  "imagem_original": "https://www.news-medical.net/image-handler/picture/2014/7/Pathology-620x480.jpg"
- },
- "artigos/canetas-sem-registro-fonte.jpg": {
-  "fonte": "Agência Brasil",
-  "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/anvisa-proibe-canetas-emagrecedoras-sem-registro-vendidas-na-internet",
-  "tipo": "fonte",
-  "imagem_original": "https://imagens.ebc.com.br/-ACkQi3vTrCa-zfbTAiEcWFFYm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/insulina_teste_05082110263.jpg?itok=QN4khn2s"
- },
- "artigos/anticorpos-que-desligam-a-defesa-natural-explicam-parte-da-doenca-infl-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261025073053.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp"
- },
- "artigos/bacterias-do-intestino-explicam-cerca-de-15-da-velocidade-do-envelheci-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261026225620.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/bacteria-intestinal-microbiome-in-digestive-tract.webp"
- },
- "artigos/fibra-inulina-reduziu-dor-no-joelho-de-quem-tem-artrose-em-ensaio-de-6-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261027230715.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/knee-joint-pain-woman.webp"
- },
- "artigos/mayo-clinic-apresenta-sete-estudos-sobre-as-celulas-zumbis-do-envelhec-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261025073049.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/aptamers-zombie-cells.webp"
- },
- "artigos/spray-nasal-de-veneno-de-sapo-reduziu-depressao-que-nao-respondia-a-re-fonte.jpg": {
-  "fonte": "Metrópoles",
-  "pagina": "https://www.metropoles.com/saude/spray-nasal-a-base-de-veneno-de-sapo-pode-aliviar-depressao-por-semanas",
-  "tipo": "fonte",
-  "imagem_original": "https://i.metroimg.com/dsmXKC6laE0gDWeND6F3hppPgOcl5BSIWQLnLrS6PsE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/02/nasal-foto.jpg"
- },
- "artigos/em-10-de-12-vegetais-e-frutas-o-que-a-gente-joga-fora-tem-mais-fibra-fonte.jpg": {
-  "fonte": "News-Medical",
-  "pagina": "https://www.news-medical.net/news/20261029/Discarded-fruit-and-vegetable-parts-offer-overlooked-fiber-benefits.aspx",
-  "tipo": "fonte",
-  "imagem_original": "https://www.news-medical.net/image-handler/picture/2019/5/Assortment_of_fresh_fruits_and_vegetables_-_Image_-_Alexander_Raths_A1_3c4a26f865c44eea80b0017c2dc1c858-620x480.jpg"
- },
- "artigos/em-camundongos-musculo-velho-sacrifica-forca-para-proteger-as-celulas-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261027063704.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/senior-woman-flexing-muscles.webp"
- },
- "artigos/menos-de-42-minutos-de-luz-forte-por-dia-foi-associado-a-mais-demencia-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261028232707.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/senior-woman-outside-in-bright-sunlight.webp"
- },
- "artigos/suco-de-cranberry-sem-acucar-pode-ajudar-contra-carie-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261028232701.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/pouring-fresh-cranberry-juice.webp"
- },
- "artigos/uma-em-cada-quatro-avaliacoes-do-remedio-para-insonia-lemborexanto-rel-fonte.jpg": {
-  "fonte": "News-Medical",
-  "pagina": "https://www.news-medical.net/news/20261029/Online-reviews-reveal-troubling-side-effects-of-insomnia-drug-lemborexant.aspx",
-  "tipo": "fonte",
-  "imagem_original": "https://www.news-medical.net/image-handler/picture/2014/7/Insomnia-620x480.jpg"
- },
- "artigos/20261027-ia-pancreas-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261024222031.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/pancreatic-cancer-male-anatomy.webp"
- },
- "artigos/bloquear-uma-enzima-derrubou-o-ldl-em-camundongos-e-o-remedio-ja-passo-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261030003003.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/cholesterol-plaque-buildup-narrowed-blood-vessel.webp"
- },
- "artigos/cientistas-acham-onde-a-toxina-de-uma-bacteria-comum-do-intestino-se-p-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261031012912.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/colon-cancer-bacteria-viruses.webp"
- },
- "artigos/exame-de-sangue-que-mede-p-tau217-previu-declinio-cognitivo-em-idosos-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261029072142.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/alzheimers-disease-blood-test-tube.webp"
- },
- "artigos/20261027-melatonina-coracao-fonte.jpg": {
-  "fonte": "Metrópoles",
-  "pagina": "https://www.metropoles.com/saude/estudo-liga-melatonina-a-risco-89-maior-de-insuficiencia-cardiaca",
-  "tipo": "fonte",
-  "imagem_original": "https://i.metroimg.com/YpP51KGEvgaqvzInkqvwPGNU0uvzbqYuivXskCnKTO4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/melatonina-suplemento-insuficiencia-cardiaca.jpg"
- },
- "artigos/20261027-aspirina-demencia-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261024222026.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/aspirin-pills-close.webp"
- },
- "artigos/implante-eletrico-baixou-o-acucar-no-sangue-de-camundongos-diabeticos-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/10/261031221151.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/blood-sugar-illustration.webp"
- },
- "artigos/peso-a-mais-foi-associado-a-queda-mais-rapida-de-memoria-e-atencao-em-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261101010559.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/male-brain-scan-obesity.webp"
- },
- "artigos/em-46-criancas-mais-ultraprocessados-foi-associado-a-mais-resposta-do-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261101010549.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/cute-boy-donut-eyes.webp"
- },
- "artigos/20261027-variar-exercicios-fonte.jpg": {
-  "fonte": "Veja Saúde",
-  "pagina": "https://saude.abril.com.br/fitness/variar-os-exercicios-praticados-ajuda-a-prolongar-a-vida-diz-estudo/",
-  "tipo": "fonte",
-  "imagem_original": "https://saude.abril.com.br/wp-content/uploads/2026/10/532-atividade-fisica-variar-exercicio.png?quality=85&strip=info&resize=1200,630&crop=1"
- },
- "artigos/horario-de-verao-permanente-poderia-levar-mais-de-1-bilhao-de-criancas-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261103003157.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/school-bus-driving-on-highway-at-dawn.webp"
- },
- "artigos/tau-se-acumula-mais-de-duas-vezes-mais-rapido-no-alzheimer-que-comeca-fonte.jpg": {
-  "fonte": "News-Medical",
-  "pagina": "https://www.news-medical.net/news/20261105/Tau-spreads-more-rapidly-in-early-onset-Alzheimers-disease.aspx",
-  "tipo": "fonte",
-  "imagem_original": "https://www.news-medical.net/image-handler/picture/2016/2/Alzheimers_amyloid_plaque_-_Juan_Gaertner_9638f1223d534b518a192c8478871d65-620x480.jpg"
- },
- "artigos/mpox-rio-2026-11-04-fonte.jpg": {
-  "fonte": "Governo Federal",
-  "pagina": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-reforca-vacinacao-e-vigilancia-da-mpox-no-rio-de-janeiro",
-  "tipo": "fonte",
-  "imagem_original": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-reforca-vacinacao-e-vigilancia-da-mpox-no-rio-de-janeiro/vacina-mpox.jpg/@@images/caa8329d-0071-4e0a-809c-cfabdb958373.jpeg"
- },
- "artigos/comer-tarde-da-noite-e-dormir-fora-de-hora-ligados-a-mais-inflamacao-e-fonte.jpg": {
-  "fonte": "News-Medical",
-  "pagina": "https://www.news-medical.net/news/20261109/Late-night-eating-and-sleep-habits-damage-gut-health-increase-metabolic-disease-risk.aspx",
-  "tipo": "fonte",
-  "imagem_original": "https://www.news-medical.net/image-handler/picture/2014/7/Gastroenterology-620x480.jpg"
- },
- "artigos/hiv-generico-40-2026-11-04-fonte.jpg": {
-  "fonte": "Exame",
-  "pagina": "https://exame.com/ciencia/eua-aprovam-generico-de-medicamento-que-previne-hiv-e-custa-us-40-por-ano/",
-  "tipo": "fonte",
-  "imagem_original": "https://classic.exame.com/wp-content/uploads/2026/11/AFP__20261102__D67E9G3__v1__HighRes__FilesSafricaHealthHivLenacapavir.jpg"
- },
- "artigos/pantetina-derivado-da-vitamina-b5-evitou-psoriase-em-camundongos-e-aju-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261108233057.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/woman-pouring-vitamin-d-omega-3-vitamin-supplements-into-hand.webp"
- },
- "artigos/remedios-de-osteoporose-foram-associados-a-ate-24-menos-risco-de-demen-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261108233037.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/brain-shield-dementia-protection.webp"
- },
- "artigos/suplemento-oxaloacetato-e-nevoa-mental-depois-do-cancer-de-mama-estudo-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261104084013.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/brain-fog-woman-head-in-clouds.webp"
- },
- "artigos/terapia-de-celulas-de-defesa-que-so-liga-dentro-do-cerebro-eliminou-tu-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261104084009.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/brain-cancer-tumor-blood-vessels.webp"
- },
- "artigos/20261110-alcool-carcinogeno-fonte.jpg": {
-  "fonte": "OMS",
-  "pagina": "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health",
-  "tipo": "fonte",
-  "imagem_original": "https://cdn.who.int/media/images/librariesprovider2/default-album/health-topic-images/alcohol/no-level-of-alcohol-consumption-is-safe-for-our-health.tmb-1200v.jpg?sfvrsn=3a117263_4"
- },
- "artigos/escitalopram-entre-os-antidepressivos-que-mais-evitam-recaida-melhor-q-fonte.jpg": {
-  "fonte": "BBC News",
-  "pagina": "https://www.bbc.co.uk/news/articles/cv62yyng00jyo?at_medium=RSS&at_campaign=rss",
-  "tipo": "fonte",
-  "imagem_original": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea69/live/913e2170-dda0-11f1-93e1-3b657b665bcf.jpg"
- },
- "artigos/sarampo-ny-2026-11-04-fonte.jpg": {
-  "fonte": "STAT",
-  "pagina": "https://www.statnews.com/2026/11/03/child-dies-measles-new-york-first-death-30-years/",
-  "tipo": "fonte",
-  "imagem_original": "https://www.statnews.com/wp-content/uploads/2026/11/AP26281819303780-1024x576.jpg"
- },
- "artigos/jejum-intermitente-gordura-figado-dieta-mediterranea-instinct.jpg": {
-  "fonte": "Alesia Kozik / Pexels (https://www.pexels.com/photo/x-6065181/)",
-  "pagina": "https://images.pexels.com/photos/6065181/pexels-photo-6065181.jpeg",
-  "tipo": "banco",
-  "alt": "Dois bowls coloridos de comida saudável sobre a mesa"
- },
- "artigos/postar-madrugada-instagram-associa-solidao-emocional-instinct.jpg": {
-  "fonte": "O Globo (https://oglobo.globo.com/saude/noticia/2026/11/10/postagens-noturnas-estudo-mostra-como-seu-comportamento-no-instagram-revela-o-quanto-voce-se-sente-solitario.ghtml)",
-  "pagina": "https://s2-oglobo.glbimg.com/TWXIN2d0-vJtEXy0kEIP-p5fTLU=/1472x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/P/i/8j5nBATSG1QalTsTXUIQ/cute-teenage-girl-is-taking-pictures-phone-girl-headphones.jpg",
-  "tipo": "fonte",
-  "alt": "Jovem de fones de ouvido olha o celular sentada ao ar livre"
- },
- "artigos/diabetes-tipo-2-risco-53-maior-alzheimer-meta-analise-instinct.jpg": {
-  "fonte": "i-SENS, USA / Pexels (https://www.pexels.com/photo/a-person-holding-a-blood-glucose-meter-on-a-table-17072086/)",
-  "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
-  "tipo": "banco",
-  "alt": "Mão segura um medidor de glicose sobre uma mesa de madeira"
- },
- "artigos/treino-de-forca-reduz-perda-de-musculo-com-tirzepatida-instinct.jpg": {
-  "fonte": "University of Western Australia (https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss)",
-  "pagina": "http://www.uwa.edu.au/news/-/media/project/uwa/uwa/newsroom/card-image/2026/weight-train-card.jpg",
-  "tipo": "fonte",
-  "alt": "Pessoa pegando halteres em um suporte de academia, em treino de força"
- },
- "artigos/luminoah-capta-us-25-milhoes-bomba-enteral-instinct.jpg": {
-  "fonte": "Luminoah (https://www.luminoah.com)",
-  "pagina": "https://luminoah.com/wp-content/uploads/2026/11/Luminoah-System-mobile.lum.webp",
-  "tipo": "fonte",
-  "alt": "Bomba de alimentação enteral Luminoah Flow com aplicativo no celular e bolsa de nutrição"
- },
- "artigos/comer-menos-proteina-desacelerar-envelhecimento-instinct.jpg": {
-  "fonte": "ScienceDaily (http://www.sciencedaily.com/releases/2026/11/261108203714.htm)",
-  "pagina": "http://www.sciencedaily.com/images/1920/body-rejuvenation-longevity-strength-boost.webp",
-  "tipo": "fonte",
-  "alt": "Ilustração de um corpo humano digital com gráficos ao redor, simbolizando longevidade"
- },
- "artigos/zus-health-capta-us-33-milhoes-prontuario-conectado-instinct.jpg": {
-  "fonte": "Zus Health (https://www.zushealth.com)",
-  "pagina": "https://cdn.prod.website-files.com/69ebb86c9c3cd78bac500783/6abd04067021ca4945babb64_dc9fa26c7b17f4a36a4b39aac46f9f43_opengraph%20%282%29.jpg",
-  "tipo": "fonte",
-  "alt": "Logotipo da Zus Health em fundo verde"
- },
- "artigos/anvisa-aprova-generico-semaglutida-22-canetas-2026-instinct.jpg": {
-  "fonte": "O Globo (https://oglobo.globo.com/saude/noticia/2026/11/10/anvisa-aprova-generico-de-semaglutida-e-novo-medicamento-similar-ao-ozempic.ghtml)",
-  "pagina": "https://s2-oglobo.glbimg.com/ebVuNmGihKWQFJE6RjHhFKnWDfQ=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/H/E/cMzPbBQxS3xLhHemdx5Q/semaglutida-pode-ter-novo-beneficio-para-o-coracao-aponta-estudo.jpg",
-  "tipo": "fonte",
-  "alt": "Pessoa aplica caneta injetável de semaglutida na região abdominal"
- },
- "artigos/fda-exige-aviso-doenca-rara-visao-canetas-emagrecedoras-instinct.jpg": {
-  "fonte": "Haberdoedas Photography / Pexels (https://www.pexels.com/photo/close-up-of-semaglutide-injection-pen-on-surface-32532049/)",
-  "pagina": "https://images.pexels.com/photos/32532049/pexels-photo-32532049/free-photo-of-close-up-of-semaglutide-injection-pen-on-surface.jpeg",
-  "tipo": "banco",
-  "alt": "Caneta injetável de semaglutida sobre superfície clara"
- },
- "artigos/novo-anticoagulante-reduz-26-risco-segundo-avc-instinct.jpg": {
-  "fonte": "Thirdman / Pexels (https://www.pexels.com/photo/a-healthcare-worker-measuring-a-patient-s-blood-pressure-using-a-sphygmomanometer-7659573/)",
-  "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
-  "tipo": "banco",
-  "alt": "Profissional de saúde mede a pressão arterial de uma paciente"
- },
- "artigos/dieta-exercicio-54-remissao-diabetes-tipo-2-jovens-instinct.jpg": {
-  "fonte": "i-SENS, USA / Pexels (https://www.pexels.com/photo/a-person-holding-a-blood-glucose-meter-on-a-table-17072086/)",
-  "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
-  "tipo": "banco",
-  "alt": "Mão segura um medidor de glicose sobre uma mesa de madeira ao ar livre"
- },
- "artigos/sono-rem-profundo-menor-risco-90-doencas-instinct.jpg": {
-  "fonte": "Folha de S.Paulo (https://www1.folha.uol.com.br/equilibrio/2026/11/dormir-bem-pode-reduzir-o-risco-de-desenvolver-90-doencas-diz-estudo.shtml)",
-  "pagina": "https://f.i.uol.com.br/fotografia/2023/09/12/16945404666500a2b22d91f_1694540466_3x2_rt.jpg",
-  "tipo": "fonte",
-  "alt": "Mulher dorme abraçada a um travesseiro em cama com lençóis brancos"
- },
- "artigos/cerebro-criancas-tdah-ansiedade-tres-biotipos-instinct.jpg": {
-  "fonte": "Dziana Hasanbekava / Pexels (https://www.pexels.com/photo/photograph-of-a-family-playing-a-card-game-8213255/)",
-  "pagina": "https://images.pexels.com/photos/8213255/pexels-photo-8213255.jpeg",
-  "tipo": "banco",
-  "alt": "Dois adultos e uma criança jogam cartas à mesa de casa"
- },
- "artigos/imune-ativo-menor-risco-cancer-prostata-instinct.jpg": {
-  "fonte": "SHVETS production / Pexels (https://www.pexels.com/photo/elderly-man-wearing-eyeglasses-looking-at-a-woman-8413389/)",
-  "pagina": "https://images.pexels.com/photos/8413389/pexels-photo-8413389.jpeg",
-  "tipo": "banco",
-  "alt": "Homem mais velho conversa com uma profissional diante do computador no consultório"
- },
- "artigos/parar-glp1-dobro-risco-infarto-avc-morte-instinct.jpg": {
-  "fonte": "Euronews (https://pt.euronews.com/2026/11/11/suspender-farmacos-glp-1-em-diabeticos-associa-se-a-risco-duplicado-de-enfarte-avc-e-morte)",
-  "pagina": "https://images.euronews.com/articles/stories/09/98/73/78/1200x675_cmsv2_e4e930f5-4891-5a3a-ad1d-a869b98648e4-9987378.jpg",
-  "tipo": "fonte",
-  "alt": "Pessoa aplica caneta injetável de medicamento na região abdominal"
- },
- "artigos/proteina-ip6k-alvo-novos-remedios-doenca-chagas-instinct.jpg": {
-  "fonte": "Thaise Lara Teixeira/IQ-USP, via Agência FAPESP (https://agencia.fapesp.br/little-known-protein-is-a-potential-target-for-treating-chagas-disease-study-shows/59583)",
-  "pagina": "https://agencia.fapesp.br/files/post/59583.jpg",
-  "tipo": "fonte",
-  "alt": "Células cardíacas infectadas pelo Trypanosoma cruzi vistas em microscópio, com núcleos em azul, citoesqueleto em vermelho e parasitas em verde"
- },
- "artigos/exame-sangue-lesao-antecede-cancer-ovario-instinct.jpg": {
-  "fonte": "Kaboompics / Pexels (https://www.pexels.com/photo/6629390/)",
-  "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
-  "tipo": "banco",
-  "alt": "Detalhe de agulha e tubo durante coleta de sangue no braço"
- },
- "artigos/vape-prolongado-queda-funcao-pulmonar-jovens-instinct.jpg": {
-  "fonte": "Anastasia Shuraeva / Pexels (https://www.pexels.com/photo/person-s-hands-on-his-chest-8795388/)",
-  "pagina": "https://images.pexels.com/photos/8795388/pexels-photo-8795388.jpeg",
-  "tipo": "banco",
-  "alt": "Homem sentado ao ar livre mantém uma mão no peito e outra no abdômen durante exercício de respiração"
- },
- "artigos/pressao-abaixo-120-apos-avc-reduz-eventos-optimal-stroke-instinct.jpg": {
-  "fonte": "Thirdman / Pexels (https://www.pexels.com/photo/a-healthcare-worker-measuring-a-patient-s-blood-pressure-using-a-sphygmomanometer-7659573/)",
-  "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
-  "tipo": "banco",
-  "alt": "Profissional de saúde mede a pressão no braço de uma pessoa sentada à mesa"
- },
- "artigos/11-minutos-sono-exercicio-vegetais-10-menos-risco-cardiaco-instinct.jpg": {
-  "fonte": "Futura (https://www.futura-sciences.com/en/11-more-minutes-of-sleep-4-5-more-minutes-of-exercise-and-a-quarter-cup-of-vegetables-a-day-together-they-were-tied-to-10-fewer-major-heart-problems_902591/)",
-  "pagina": "https://www.futura-sciences.com/en/wp-content/uploads/2026/11/telechargement-38.webp",
-  "tipo": "fonte",
-  "alt": "Mulher sorri esticada em uma cama com lençóis lilases ao acordar"
- },
- "artigos/estudo-horizon-pelacarsen-lpa-nao-reduziu-eventos-instinct.jpg": {
-  "fonte": "Kaboompics / Pexels (https://www.pexels.com/photo/close-up-view-of-injection-in-arm-6629390/)",
-  "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
-  "tipo": "banco",
-  "alt": "Detalhe de agulha e tubo durante coleta de sangue no braço"
- },
- "artigos/bisfosfonatos-osteoporose-associados-menos-demencia-instinct.jpg": {
-  "fonte": "ScienceDaily (http://www.sciencedaily.com/releases/2026/11/261108233037.htm)",
-  "pagina": "https://www.sciencedaily.com/images/1920/brain-shield-dementia-protection.webp",
-  "tipo": "fonte",
-  "alt": "Ilustração de um cérebro dentro de um escudo azul, simbolizando proteção contra demência"
- },
- "artigos/particulas-gordura-sangue-infarto-colesterol-controlado-instinct.jpg": {
-  "fonte": "ScienceDaily (http://www.sciencedaily.com/releases/2026/11/261109205415.htm)",
-  "pagina": "http://www.sciencedaily.com/images/1920/male-anatomy-heart-attack-ecg-graph-cardiology.webp",
-  "tipo": "fonte",
-  "alt": "Ilustração de um coração em destaque no peito com traçado de eletrocardiograma"
- },
- "artigos/chiclete-experimental-reduziu-o-hpv-em-ate-93-em-amostras-de-saliva-de-fonte.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/releases/2026/11/261108203832.htm",
-  "tipo": "fonte",
-  "imagem_original": "https://www.sciencedaily.com/images/1920/young-woman-biting-chewing-gum.webp"
- },
- "artigos/fda-canetas-olho-2026-11-11-fonte.jpg": {
-  "fonte": "STAT",
-  "pagina": "https://www.statnews.com/2026/11/09/glp-1-drugs-potential-risk-rare-eye-condition-naion-fda/",
-  "tipo": "fonte",
-  "imagem_original": "https://www.statnews.com/wp-content/uploads/2026/11/AdobeStock_6400491-1024x576.jpeg"
- },
- "artigos/prostata-tudo-saber-2026-11-11-fonte.jpg": {
-  "fonte": "Agência Brasil",
-  "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/nivel-de-conhecimento-e-prevencao-ao-cancer-de-prostata-cai-no-brasil",
-  "tipo": "fonte",
-  "imagem_original": "https://imagens.ebc.com.br/yJsWKa0Pa4N-iiKSz6PfstXUcY8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/27/_int8619.jpg?itok=R0iFZ1Y_"
- },
- "artigos/ai-pathology-ia-celular-triagem-cancer-pele-instinct.jpg": {
-  "fonte": "Divulgação / AI Pathology (via Revista PEGN)",
-  "pagina": "https://s2-pegn.glbimg.com/9c5dPKTQetIvSoD2JUJ0srXF9a0=/0x0:2000x3000/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_ba41d7b1ff5f48b28d3c5f84f30a06af/internal_photos/bs/2026/g/7/KCsF1QT7AO9zCth5D7fw/39a06dc02626bcfaca7dabf5-img-9708.jpg",
-  "tipo": "instinct",
-  "alt": "Willian Boelcke, fundador e CEO da AI Pathology"
- },
- "artigos/treino-de-forca-reduz-perda-de-musculo-com-tirzepatida-planilha.jpg": {
-  "fonte": "University of Western Australia",
-  "pagina": "http://www.uwa.edu.au/news/-/media/project/uwa/uwa/newsroom/card-image/2026/weight-train-card.jpg",
-  "tipo": "fonte"
- },
- "artigos/bisfosfonatos-osteoporose-associados-menos-demencia-planilha.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "https://www.sciencedaily.com/images/1920/brain-shield-dementia-protection.webp",
-  "tipo": "fonte"
- },
- "artigos/luminoah-capta-us-25-milhoes-bomba-enteral-planilha.jpg": {
-  "fonte": "Luminoah",
-  "pagina": "https://luminoah.com/wp-content/uploads/2026/11/Luminoah-System-mobile.lum.webp",
-  "tipo": "fonte"
- },
- "artigos/particulas-gordura-sangue-infarto-colesterol-controlado-planilha.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "http://www.sciencedaily.com/images/1920/male-anatomy-heart-attack-ecg-graph-cardiology.webp",
-  "tipo": "fonte"
- },
- "artigos/comer-menos-proteina-desacelerar-envelhecimento-planilha.jpg": {
-  "fonte": "ScienceDaily",
-  "pagina": "http://www.sciencedaily.com/images/1920/body-rejuvenation-longevity-strength-boost.webp",
-  "tipo": "fonte"
- },
- "artigos/zus-health-capta-us-33-milhoes-prontuario-conectado-planilha.jpg": {
-  "fonte": "Zus Health",
-  "pagina": "https://cdn.prod.website-files.com/69ebb86c9c3cd78bac500783/6abd04067021ca4945babb64_dc9fa26c7b17f4a36a4b39aac46f9f43_opengraph%20%282%29.jpg",
-  "tipo": "fonte"
- },
- "artigos/anvisa-aprova-generico-semaglutida-22-canetas-2026-planilha.jpg": {
-  "fonte": "O Globo",
-  "pagina": "https://s2-oglobo.glbimg.com/ebVuNmGihKWQFJE6RjHhFKnWDfQ=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/H/E/cMzPbBQxS3xLhHemdx5Q/semaglutida-pode-ter-novo-beneficio-para-o-coracao-aponta-estudo.jpg",
-  "tipo": "fonte"
- },
- "artigos/fda-exige-aviso-doenca-rara-visao-canetas-emagrecedoras-planilha.jpg": {
-  "fonte": "Haberdoedas Photography / Pexels",
-  "pagina": "https://images.pexels.com/photos/32532049/pexels-photo-32532049/free-photo-of-close-up-of-semaglutide-injection-pen-on-surface.jpeg",
-  "tipo": "banco"
- },
- "artigos/novo-anticoagulante-reduz-26-risco-segundo-avc-planilha.jpg": {
-  "fonte": "Thirdman / Pexels",
-  "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
-  "tipo": "banco"
- },
- "artigos/postar-madrugada-instagram-associa-solidao-emocional-planilha.jpg": {
-  "fonte": "O Globo",
-  "pagina": "https://s2-oglobo.glbimg.com/TWXIN2d0-vJtEXy0kEIP-p5fTLU=/1472x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/P/i/8j5nBATSG1QalTsTXUIQ/cute-teenage-girl-is-taking-pictures-phone-girl-headphones.jpg",
-  "tipo": "fonte"
- },
- "artigos/dieta-exercicio-54-remissao-diabetes-tipo-2-jovens-planilha.jpg": {
-  "fonte": "i-SENS, USA / Pexels",
-  "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
-  "tipo": "banco"
- },
- "artigos/sono-rem-profundo-menor-risco-90-doencas-planilha.jpg": {
-  "fonte": "Folha de S.Paulo",
-  "pagina": "https://f.i.uol.com.br/fotografia/2023/09/12/16945404666500a2b22d91f_1694540466_3x2_rt.jpg",
-  "tipo": "fonte"
- },
- "artigos/cerebro-criancas-tdah-ansiedade-tres-biotipos-planilha.jpg": {
-  "fonte": "Dziana Hasanbekava / Pexels",
-  "pagina": "https://images.pexels.com/photos/8213255/pexels-photo-8213255.jpeg",
-  "tipo": "banco"
- },
- "artigos/imune-ativo-menor-risco-cancer-prostata-planilha.jpg": {
-  "fonte": "SHVETS production / Pexels",
-  "pagina": "https://images.pexels.com/photos/8413389/pexels-photo-8413389.jpeg",
-  "tipo": "banco"
- },
- "artigos/parar-glp1-dobro-risco-infarto-avc-morte-planilha.jpg": {
-  "fonte": "Euronews",
-  "pagina": "https://images.euronews.com/articles/stories/09/98/73/78/1200x675_cmsv2_e4e930f5-4891-5a3a-ad1d-a869b98648e4-9987378.jpg",
-  "tipo": "fonte"
- },
- "artigos/proteina-ip6k-alvo-novos-remedios-doenca-chagas-planilha.jpg": {
-  "fonte": "Thaise Lara Teixeira/IQ-USP, via Agência FAPESP",
-  "pagina": "https://agencia.fapesp.br/files/post/59583.jpg",
-  "tipo": "fonte"
- },
- "artigos/exame-sangue-lesao-antecede-cancer-ovario-planilha.jpg": {
-  "fonte": "Kaboompics / Pexels",
-  "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
-  "tipo": "banco"
- },
- "artigos/jejum-intermitente-gordura-figado-dieta-mediterranea-planilha.jpg": {
-  "fonte": "Alesia Kozik / Pexels",
-  "pagina": "https://images.pexels.com/photos/6065181/pexels-photo-6065181.jpeg",
-  "tipo": "banco"
- },
- "artigos/vape-prolongado-queda-funcao-pulmonar-jovens-planilha.jpg": {
-  "fonte": "Anastasia Shuraeva / Pexels",
-  "pagina": "https://images.pexels.com/photos/8795388/pexels-photo-8795388.jpeg",
-  "tipo": "banco"
- },
- "artigos/pressao-abaixo-120-apos-avc-reduz-eventos-optimal-stroke-planilha.jpg": {
-  "fonte": "Thirdman / Pexels",
-  "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
-  "tipo": "banco"
- },
- "artigos/diabetes-tipo-2-risco-53-maior-alzheimer-meta-analise-planilha.jpg": {
-  "fonte": "i-SENS, USA / Pexels",
-  "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
-  "tipo": "banco"
- },
- "artigos/11-minutos-sono-exercicio-vegetais-10-menos-risco-cardiaco-planilha.jpg": {
-  "fonte": "Futura",
-  "pagina": "https://www.futura-sciences.com/en/wp-content/uploads/2026/11/telechargement-38.webp",
-  "tipo": "fonte"
- },
- "artigos/estudo-horizon-pelacarsen-lpa-nao-reduziu-eventos-planilha.jpg": {
-  "fonte": "Kaboompics / Pexels",
-  "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
-  "tipo": "banco"
- },
- "artigos/anvisa-aprova-wegovy-comprimido-obesidade-brasil-planilha.jpg": {
-  "fonte": "Nelson R. de Lima Filho / Wikimedia Commons",
-  "pagina": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Wegovy_-_Semaglutide.jpg",
-  "tipo": "fonte"
- },
- "artigos/ai-pathology-ia-celular-triagem-cancer-pele-planilha.jpg": {
-  "fonte": "Divulgação / AI Pathology (via Revista PEGN)",
-  "pagina": "https://s2-pegn.glbimg.com/9c5dPKTQetIvSoD2JUJ0srXF9a0=/0x0:2000x3000/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_ba41d7b1ff5f48b28d3c5f84f30a06af/internal_photos/bs/2026/g/7/KCsF1QT7AO9zCth5D7fw/39a06dc02626bcfaca7dabf5-img-9708.jpg",
-  "tipo": "fonte"
- },
- "artigos/anvisa-suspende-lote-mucarela-fatiada-italy-180926-planilha.jpg": {
-  "fonte": "Instagram / Laticínios Italy, via Rede98. Foto do produto em outro lote, não do lote recolhido.",
-  "pagina": "https://98site-assets.s3.amazonaws.com/wp-content/uploads/2026/11/12172448/queijo-mucarela.jpg",
-  "tipo": "fonte"
- },
- "artigos/anvisa-vinagre-detergente-nao-desinfetam-frutas-verduras-planilha.jpg": {
-  "fonte": "Pexels",
-  "pagina": "https://images.pexels.com/photos/33171847/pexels-photo-33171847.jpeg?auto=compress&cs=tinysrgb&w=1200",
-  "tipo": "fonte"
- },
- "artigos/2026-11-16-empatia-medicina-estudantes-comunicacao-estudos-planilha.jpg": {
-  "fonte": "Pavel Danilyuk / Pexels. https://www.pexels.com/photo/7653129/",
-  "pagina": "https://images.pexels.com/photos/7653129/pexels-photo-7653129.jpeg?auto=compress&w=2000",
-  "tipo": "post"
- },
- "artigos/2026-11-16-eua-gasto-remedios-expectativa-vida-comparacao-planilha.jpg": {
-  "fonte": "Anna Shvets / Pexels. https://www.pexels.com/photo/3683051/",
-  "pagina": "https://images.pexels.com/photos/3683051/pexels-photo-3683051.jpeg?auto=compress&w=2000",
-  "tipo": "post"
- },
- "artigos/2026-11-18-geracao-sanduiche-cuidado-filhos-pais-apoio-planilha.jpg": {
-  "fonte": "Jsme MILA / Pexels. https://www.pexels.com/photo/elderly-care-at-home-generational-connection-29373893/",
-  "pagina": "https://images.pexels.com/photos/29373893/pexels-photo-29373893/free-photo-of-elderly-care-at-home-generational-connection.jpeg?auto=compress&w=2000",
-  "tipo": "post"
- },
- "artigos/2026-11-18-cadeira-rodas-motorizada-importacao-china-planilha.jpg": {
-  "fonte": "Steve Nesius/REUTERS, via Folha de S.Paulo",
-  "pagina": "https://f.i.uol.com.br/fotografia/2026/11/16/17948623776afb6d294756a_1794862377_3x2_xl.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-sono-idosos-fluxo-liquido-cerebro-estudo-planilha.jpg": {
-  "fonte": "Imagem ilustrativa gerada por IA / ScienceDaily.com. https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
-  "pagina": "https://www.sciencedaily.com/images/1920/brain-disease-neuroscience-psychology.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-comissao-lancet-internet-desenho-plataformas-planilha.jpg": {
-  "fonte": "Towfiqu barbhuiya / Pexels. https://www.pexels.com/photo/11594551/",
-  "pagina": "https://images.pexels.com/photos/11594551/pexels-photo-11594551.jpeg?auto=compress&w=2000",
-  "tipo": "post"
- },
- "artigos/2026-11-19-pfizer-starna-terapias-celulares-doencas-autoimunes-planilha.jpg": {
-  "fonte": "Pfizer, biblioteca oficial de mídia. https://www.pfizer.com/newsroom/media-assets",
-  "pagina": "https://cdn.pfizer.com/pfizercom/2026-07/Logo_Outside.jpg?VersionId=NmsXFbI85Sj3fe5kYPvcuk2O2EAaKy6i",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-glp1-manipulado-telemedicina-alertas-fda-planilha.jpg": {
-  "fonte": "Getty Images / BioPharma Dive. https://www.biopharmadive.com/news/compounded-glp-1s-telehealth-debate-snake-oil-fda/875065/",
-  "pagina": "https://imgproxy.divecdn.com/yKCjGDWC51aQYUkjfFkvjMpXPQo6RuxYwFrpquhHAAo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUzOTI3ODE1LmpwZw==.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-hims-hers-peptides-lancamento-formulas-manipuladas-planilha.jpg": {
-  "fonte": "Hims & Hers, divulgação oficial. https://news.hims.com/newsroom/peptides-supporting-clinically-guided-care-from-the-inside-out",
-  "pagina": "https://cdn.prod.website-files.com/65b935c3bf525ca05436995b/6afcbf2e7a48417cbcd650d7_26Q4_Hers_peptides_newsroom_1920x1008.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-nice-capsula-esponja-esofago-proposta-planilha.jpg": {
-  "fonte": "Cyted, cedida ao Cancer Research UK. https://news.cancerresearchuk.org/2024/11/28/best4-capsule-sponge-oesophageal-cancer-screening-trial/",
-  "pagina": "https://news.cancerresearchuk.org/wp-content/uploads/2024/11/Cyted-capsule-sponge-enlarged.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-tirzepatida-interrupcao-sintomas-psiquiatricos-relatos-planilha.jpg": {
-  "fonte": "Haberdoedas Photography / Pexels, original da foto usada pela fonte Metrópoles. https://www.pexels.com/photo/close-up-of-semaglutide-injection-pen-on-surface-32532049/",
-  "pagina": "https://images.pexels.com/photos/32532049/pexels-photo-32532049/free-photo-of-close-up-of-semaglutide-injection-pen-on-surface.jpeg?auto=compress&w=2000",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-sao-paulo-mil-doses-vacina-mpox-grupos-prioritarios-planilha.jpg": {
-  "fonte": "Imagem ilustrativa: Jefferson Rudy / Agência Senado, via CNN Brasil. https://www.cnnbrasil.com.br/politica/integrantes-do-pp-cogitam-nomes-para-o-ministerio-da-saude-em-caso-de-troca/",
-  "pagina": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/ministerio_da_saude_fachada_brasilia_04-e1673880544239.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-teste-galleri-deteccao-cancer-limites-mortalidade-planilha.jpg": {
-  "fonte": "GRAIL, biblioteca oficial de mídia. https://grail.com/media-resources/",
-  "pagina": "https://grail.com/wp-content/uploads/2024/05/Single_Use_Mock_Up_10-21-scaled.png",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-adesivo-ultrassom-sono-rem-estudo-pequeno-planilha.jpg": {
-  "fonte": "Huiliang Evan Wang, via ScienceDaily / University of Texas at Austin. https://www.sciencedaily.com/releases/2026/08/260806050709.htm",
-  "pagina": "https://www.sciencedaily.com/images/1920/ultrasound-patch-boosts-rem-sleep.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-enxaqueca-cigarro-associacao-avc-precoce-planilha.jpg": {
-  "fonte": "Foto: Greta Hoffman / Pexels. Fundo de post, com recorte horizontal. https://www.pexels.com/photo/unrecognizable-man-with-coffee-and-cigarette-7674864/",
-  "pagina": "https://images.pexels.com/photos/7674864/pexels-photo-7674864.jpeg?auto=compress&fit=crop&w=2000&h=1200",
-  "tipo": "post"
- },
- "artigos/2026-11-19-dengue-reinfeccao-gravidade-sinais-alarme-planilha.jpg": {
-  "fonte": "Foto: Tima Miroshnichenko / Pexels. Fundo do post, recorte horizontal. https://www.pexels.com/photo/dextrose-inserted-to-a-patient-6010930/",
-  "pagina": "https://images.pexels.com/photos/6010930/pexels-photo-6010930.jpeg?auto=compress&fit=crop&w=2000&h=1200",
-  "tipo": "post"
- },
- "artigos/2026-11-19-resistencia-antimicrobiana-planos-verba-diagnostico-planilha.jpg": {
-  "fonte": "Foto: Polina Tankilevitch / Pexels, fundo de post com recorte horizontal. https://www.pexels.com/photo/3873192/",
-  "pagina": "https://images.pexels.com/photos/3873192/pexels-photo-3873192.jpeg?auto=compress&w=2000&fit=crop&h=1200",
-  "tipo": "post"
- },
- "artigos/2026-11-19-ufpr-creme-canabinoides-psoriase-pre-clinico-planilha.jpg": {
-  "fonte": "Miller Eszter / Pixabay, via UFPR. https://ufpr.br/ufpr-firma-parceria-para-estudar-tratamento-de-psoriase-por-meio-de-cannabis-medicinal/",
-  "pagina": "https://ufpr.br/wp-content/uploads/2026/11/miller_eszter-psoriasis-5996424-scaled.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-acelera-sus-projetos-medicamentos-diagnostico-planilha.jpg": {
-  "fonte": "Imagem ilustrativa: Jefferson Rudy / Agência Senado, via CNN Brasil. https://www.cnnbrasil.com.br/politica/integrantes-do-pp-cogitam-nomes-para-o-ministerio-da-saude-em-caso-de-troca/",
-  "pagina": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/ministerio_da_saude_fachada_brasilia_04-e1673880544239.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-19-vacinas-autismo-pesquisa-crencas-eua-planilha.jpg": {
-  "fonte": "Foto: SHVETS production / Pexels. Fundo de post com recorte horizontal. https://www.pexels.com/photo/white-pills-on-blister-pack-9742768/",
-  "pagina": "https://images.pexels.com/photos/9742768/pexels-photo-9742768.jpeg?auto=compress&w=2000&fit=crop&h=1200",
-  "tipo": "post"
- },
- "artigos/2026-11-20-exames-faixa-referencia-contexto-planilha.jpg": {
-  "fonte": "Foto: Pavel Danilyuk / Pexels. Fundo de post com recorte horizontal. https://www.pexels.com/photo/blood-sample-in-a-tube-for-test-8442440/",
-  "pagina": "https://images.pexels.com/photos/8442440/pexels-photo-8442440.jpeg?auto=compress&w=2000&fit=crop&h=1200",
-  "tipo": "post"
- },
- "artigos/2026-11-20-rj-registro-nascimento-biometria-maes-bebes-planilha.jpg": {
-  "fonte": "Foto: Gordon KY / Pexels. Fundo do post, recorte horizontal. https://www.pexels.com/photo/gentle-hands-cradling-newborn-baby-feet-35017924/",
-  "pagina": "https://images.pexels.com/photos/35017924/pexels-photo-35017924/free-photo-of-gentle-hands-cradling-newborn-baby-feet.jpeg?auto=compress&w=2000&h=1200&fit=crop&crop=top",
-  "tipo": "post"
- },
- "artigos/2026-11-19-curcuma-artrose-joelho-revisao-cochrane-planilha.jpg": {
-  "fonte": "iStock, via Cochrane. https://www.cochrane.org/about-us/news/new-evidence-questions-benefits-turmeric-knee-arthritis",
-  "pagina": "https://www.cochrane.org/sites/default/files/uploads/media/images/iStock-977451364.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-21-medicos-negros-historia-cuidado-racismo-planilha.jpg": {
-  "fonte": "Acervo Biblioteca Nacional, via Radis/Fiocruz. https://radis.ensp.fiocruz.br/reportagem/sanitaristas-reportagem/juliano-moreira-um-homem-a-frente-de-seu-tempo/",
-  "pagina": "https://radis.ensp.fiocruz.br/wp-content/uploads/2021/08/227_juliano-moreira_biblioteca-nacional-2.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-21-dieta-cetogenica-gordura-figado-ensaio-planilha.jpg": {
-  "fonte": "Shutterstock, via ScienceDaily. https://www.sciencedaily.com/releases/2026/11/261120070904.htm",
-  "pagina": "https://www.sciencedaily.com/images/1920/human-liver-organ-damage.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-21-queda-cabelo-bula-tirzepatida-planilha.jpg": {
-  "fonte": "Eli Lilly and Company, site oficial do Zepbound. https://zepbound.lilly.com/what-is-zepbound",
-  "pagina": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ca0f09ce-afa3-4ef6-bd76-215ea7f92aba/as/Zepbound_Web3.0_whatIsZepbound_desktop.avif?assetname=Zepbound_Web3.0_whatIsZepbound_desktop.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-21-vacina-gripe-variacao-protecao-18-temporadas-planilha.jpg": {
-  "fonte": "kaboompics/Pexels, fotografia usada pelo MedicalXpress. https://medicalxpress.com/news/2026-11-flu-vaccine-effectiveness-weaker-advertised.html | Original: https://www.pexels.com/photo/person-holding-an-injection-5207030/",
-  "pagina": "https://images.pexels.com/photos/5207030/pexels-photo-5207030.jpeg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-22-insonia-continuar-dormindo-qualidade-sono-planilha.jpg": {
-  "fonte": "Simeon Stoilov / Pexels, foto de fundo do slide 3 do post. Recorte horizontal. https://www.pexels.com/photo/19191287/",
-  "pagina": "https://images.pexels.com/photos/19191287/pexels-photo-19191287/free-photo-of-desk-lamp-illuminating-dark-bedroom.jpeg?auto=compress&w=2000&h=1200&fit=crop&crop=center",
-  "tipo": "post"
- },
- "artigos/2026-11-22-microplasticos-agua-moleculas-reativas-laboratorio-planilha.jpg": {
-  "fonte": "Shutterstock / ScienceDaily. https://www.sciencedaily.com/releases/2026/11/261120075549.htm",
-  "pagina": "https://www.sciencedaily.com/images/1920/microplastic-nanoplastic-fingertip.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-22-emenda-vapes-anvisa-proibicao-brasil-planilha.jpg": {
-  "fonte": "Roque de Sá / Agência Senado, via Nexo. https://www.nexojornal.com.br/externo/2026/11/21/cigarro-vape-pod-mp-jabutis-camara-dos-deputados-brasil",
-  "pagina": "https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/11/53137408214_6a9b8abac3_k.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-22-henry-ford-implante-artrite-reumatoide-setpoint-planilha.jpg": {
-  "fonte": "Imagem de produto: SetPoint Medical. https://setpointmedical.com/therapy/",
-  "pagina": "https://setpointmedical.com/wp-content/uploads/2025/06/banner-therapy-Hands2.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-22-fda-recusa-capricor-deramiocel-duchenne-planilha.jpg": {
-  "fonte": "Capricor Therapeutics, fundo institucional do site. Ilustração, não imagem de resultado clínico. https://www.capricor.com/",
-  "pagina": "https://d1io3yog0oux5.cloudfront.net/_a1c95df03b1895f9d1b5fdc017b15f11/capricor/files/theme/images/pagebanner-default.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-23-antocianinas-coracao-coortes-ensaios-planilha.jpg": {
-  "fonte": "Tony/Adobe Stock, na Folha de S.Paulo. https://www1.folha.uol.com.br/equilibrioesaude/2026/11/substancias-em-uva-jabuticaba-e-berinjela-podem-beneficiar-o-coracao.shtml",
-  "pagina": "https://f.i.uol.com.br/fotografia/2026/08/04/17858592776a720ccd622bd_1785859277_3x2_rt.jpg",
-  "tipo": "fonte"
- },
- "artigos/treino-forca-envelhecimento-beneficios-limites-planilha.jpg": {
-  "fonte": "TIME. Foto-ilustração de Chloe Dowling; imagem-base artpartner-images/Getty Images.",
-  "pagina": "https://static.time.com/v3/assets/bltea6093859af6183b/blta87f61fd2d1ef2c3/6998ca737323af527c2bceae/Why-Strength-Training-Is-Non-Negotiable-as-You-Age.png?branch=production&width=2000&quality=75&auto=webp&crop=16:9",
-  "tipo": "fonte"
- },
- "artigos/2026-11-22-ringconn-anel-senhor-dos-aneis-anuncio-planilha.jpg": {
-  "fonte": "Imagem de produto: RingConn. Material oficial. https://ringconn.com/products/the-one-ring",
-  "pagina": "https://ringconn.com/cdn/shop/files/The_One_Ring_1.webp?v=1794308333",
-  "tipo": "fonte"
- },
- "artigos/2026-11-23-nad-ribosideo-nicotinamida-parkinson-nopark-planilha.jpg": {
-  "fonte": "Colourbox, na Universidade de Bergen. Fotografia ilustrativa, sem atribuição de diagnóstico à pessoa retratada. https://www.uib.no/en/research/featured/major-trial-of-nad-boosting-treatment-finds-no-benefit-in-parkinsons-disease",
-  "pagina": "https://www.uib.no/sites/default/files/2026-10/COLOURBOX26712648.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-24-medicamentos-passados-microbioma-intestinal-planilha.jpg": {
-  "fonte": "Shutterstock, na ScienceDaily. Ilustração do ambiente intestinal, não imagem de amostra dos participantes. https://www.sciencedaily.com/releases/2026/11/261120071501.htm",
-  "pagina": "https://www.sciencedaily.com/images/1920/bacteria-intestinal-microbiome-in-digestive-tract.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-24-fda-giredestrant-cancer-mama-inicial-planilha.jpg": {
-  "fonte": "Roche. Ilustração institucional de oncologia, não imagem do medicamento. https://www.roche.com/",
-  "pagina": "https://assets.roche.com/f/176343/2020x1180/8cc3d3cdd4/oncology.png",
-  "tipo": "fonte"
- },
- "artigos/2026-11-24-sp-distribuicao-vacina-mpox-grupos-prioritarios-planilha.jpg": {
-  "fonte": "Dado Ruvic/Reuters, na Folha. Tubos para testes de mpox, fotografia ilustrativa de laboratório, não da vacina. https://www1.folha.uol.com.br/equilibrioesaude/2026/11/estado-de-sao-paulo-comeca-a-distribuir-vacina-contra-mpox-siaba-quem-pode-receber.shtml",
-  "pagina": "https://f.i.uol.com.br/fotografia/2024/11/18/1731946402673b67a277398_1731946402_3x2_rt.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-24-racionamento-acucar-inicio-vida-idade-biologica-planilha.jpg": {
-  "fonte": "ScienceAlert. https://www.sciencealert.com/people-exposed-to-sugar-rationing-in-early-life-appear-biologically-younger-in-their-50s",
-  "pagina": "https://www.sciencealert.com/images/2026/11/SugarFallingOffSpoonInGoldTones-2048x1152.png",
-  "tipo": "fonte"
- },
- "artigos/2026-11-25-luz-verde-relogio-pulso-fases-sono-planilha.jpg": {
-  "fonte": "Getty Images, na Live Science. Fotografia ilustrativa, não de um participante do estudo. https://www.livescience.com/health/heart-circulation/how-do-fitness-trackers-measure-your-heart-rate",
-  "pagina": "https://cdn.mos.cms.futurecdn.net/xc2Z2MmAPbAyLVbEAskBk3.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-25-glicemia-juventude-memoria-meia-idade-cardia-planilha.jpg": {
-  "fonte": "Reversing Your Diabetes Today/Wikimedia Commons, CC0 1.0. Fotografia ilustrativa de punção capilar, não de participante do estudo. https://commons.wikimedia.org/wiki/File:Testing_Blood_Sugar_Levels.jpg",
-  "pagina": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Testing_Blood_Sugar_Levels.jpg",
-  "tipo": "post"
- },
- "artigos/2026-11-25-perfil-circadiano-depressao-estudo-exploratorio-planilha.jpg": {
-  "fonte": "Shutterstock, na ScienceDaily. Ilustração do tema, não de participantes do estudo. https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
-  "pagina": "https://www.sciencedaily.com/images/1920/happy-and-sad-smiley-faces-depression.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-25-cannabis-idade-inicio-psicose-meta-analise-planilha.jpg": {
-  "fonte": "Shutterstock, na ScienceDaily. Ilustração conceitual, não imagem de um participante. https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
-  "pagina": "https://www.sciencedaily.com/images/1920/cannabis-mental-health-marijuana-psychiatry-anxiety.webp",
-  "tipo": "fonte"
- },
- "artigos/2026-11-26-resfriado-antibiotico-alivio-sintomas-limites-planilha.jpg": {
-  "fonte": "Captain MarcusL/Wikimedia Commons, CC BY-SA 4.0. Fotografia sem alterações, ilustrativa. https://commons.wikimedia.org/wiki/File:A_tissue_box.jpg Licença: https://creativecommons.org/licenses/by-sa/4.0/",
-  "pagina": "https://upload.wikimedia.org/wikipedia/commons/7/79/A_tissue_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-  "tipo": "banco"
- },
- "artigos/2026-11-26-cigarro-vape-saquinho-nicotina-riscos-diferentes-planilha.jpg": {
-  "fonte": "Kiwiev/Wikimedia Commons, CC0 1.0. Fotografia ilustrativa, sem endosso da marca. Cópia em Free-images. https://commons.wikimedia.org/wiki/File:Cigarette_in_ashtray_(option_2_of_2).JPG",
-  "pagina": "https://free-images.com/or/727d/cigarette_in_ashtray_option_0.jpg",
-  "tipo": "banco"
- },
- "artigos/2026-11-26-protese-joelho-robo-racer-knee-ensaio-planilha.jpg": {
-  "fonte": "آرمین / Wikimedia Commons, CC0 1.0. Fotografia ilustrativa de instrumentos genéricos, não do sistema Mako nem dos participantes. https://commons.wikimedia.org/wiki/File:Surgical_Instruments_01.jpg",
-  "pagina": "https://upload.wikimedia.org/wikipedia/commons/8/88/Surgical_Instruments_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-  "tipo": "banco"
- },
- "artigos/2026-11-26-mamografia-medico-condenacao-primeira-instancia-desinformacao-planilha.jpg": {
-  "fonte": "Sora Shimazaki / Pexels. Fotografia simbólica, não mostra o caso ou seus envolvidos. Licença Pexels: https://www.pexels.com/license/ . Fonte: https://www.pexels.com/photo/close-up-photo-of-a-wooden-gavel-5668481/",
-  "pagina": "https://images.pexels.com/photos/5668481/pexels-photo-5668481.jpeg",
-  "tipo": "banco"
- },
- "artigos/2026-11-26-finep-120-milhoes-pesquisas-sus-planilha.jpg": {
-  "fonte": "Tima Miroshnichenko / Pexels, licença Pexels. Fotografia ilustrativa, não mostra projeto selecionado ou instituição beneficiária. https://www.pexels.com/photo/close-up-photo-of-laboratory-apparatuses-5428263/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/5428263/pexels-photo-5428263.jpeg",
-  "tipo": "banco"
- },
- "artigos/bruno-lagoeiro-capa.jpg": {
-  "fonte": "Caveo",
-  "pagina": "https://www.instagram.com/caveotecnologia/",
-  "tipo": "fonte"
- },
- "artigos/2026-11-24-antidepressivos-resposta-sustentada-revisao-planilha.jpg": {
-  "fonte": "Magnific, na Veja Saúde. Imagem ilustrativa de medicamentos, não identifica os produtos avaliados na pesquisa. https://saude.abril.com.br/medicina/estudo-compara-21-antidepressivos-e-aponta-os-tres-que-mantem-melhor-resposta-ao-tratamento/",
-  "pagina": "https://saude.abril.com.br/wp-content/uploads/2026/11/medicines-drugs-pharmaceutical-treatment.jpg?quality=85&w=1920&h=1080&crop=1&strip=info",
-  "tipo": "fonte"
- },
- "artigos/2026-11-24-brasil-estudo-vacina-terapeutica-cancer-oxford-planilha.jpg": {
-  "fonte": "Pexels, na matéria do g1. Fotografia ilustrativa, não da vacina experimental. https://g1.globo.com/saude/noticia/2026/11/23/brasil-preve-iniciar-testes-de-vacina-terapeutica-contra-o-cancer-em-2027-anuncia-ministerio-da-saude.ghtml",
-  "pagina": "https://s2-g1.glbimg.com/toNmVC6erwmk1wAThhB8K_fWYNU=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/G/Sn06DeRROWIYUh73LRnQ/pexels-cottonbro-3952237.jpg",
-  "tipo": "fonte"
- },
- "artigos/2026-11-26-tdah-gravidez-coorte-neurodesenvolvimento-planilha.jpg": {
-  "fonte": "Nowforever / Wikimedia Commons, CC BY-SA 4.0. Fotografia sem alteração; ilustrativa, não representa participante ou uso de medicamentos. Licença: https://creativecommons.org/licenses/by-sa/4.0/ . Fonte: https://commons.wikimedia.org/wiki/File:Pregnant_woman_at_6th_month.jpg",
-  "pagina": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pregnant_woman_at_6th_month.jpg",
-  "tipo": "banco"
- },
- "artigos/2026-11-27-som-alto-volume-tempo-escuta-segura-oms-planilha.jpg": {
-  "fonte": "Ivan S / Pexels, licença Pexels. Fotografia ilustrativa, não de pessoa diagnosticada com perda auditiva. https://www.pexels.com/photo/4162581/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/4162581/pexels-photo-4162581.jpeg",
-  "tipo": "post"
- },
- "artigos/2026-11-27-antidepressivo-pai-preconcepcao-coorte-limites-planilha.jpg": {
-  "fonte": "Pavel Danilyuk / Pexels, licença Pexels. Fotografia ilustrativa, não mostra o estudo nem identifica seu objeto específico. Fonte: https://www.pexels.com/photo/glass-of-water-and-medication-on-white-surface-6753139/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/6753139/pexels-photo-6753139.jpeg",
-  "tipo": "banco"
- },
- "artigos/2026-11-27-genetica-psa-risco-cancer-prostata-coorte-planilha.jpg": {
-  "fonte": "Tima Miroshnichenko / Pexels, licença Pexels. Fotografia ilustrativa, não mostra o estudo nem identifica seu objeto específico. Fonte: https://www.pexels.com/photo/microscope-beside-a-computer-9574561/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/9574561/pexels-photo-9574561.jpeg",
-  "tipo": "banco"
- },
- "artigos/2026-11-27-urolitina-a-ensaio-obesidade-vasos-cerebro-planilha.jpg": {
-  "fonte": "Deise Elen / Pexels. Fotografia ilustrativa, não mostra os produtos do ensaio. Fonte: https://www.pexels.com/photo/pink-and-white-pills-spilled-from-open-bottle-31406894/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/31406894/pexels-photo-31406894/free-photo-of-pink-and-white-pills-spilled-from-open-bottle.jpeg?auto=compress&w=6000&dpr=1",
-  "tipo": "banco"
- },
- "artigos/2026-11-27-pao-integral-prediabetes-ensaio-glicose-planilha.jpg": {
-  "fonte": "Polina Tankilevitch / Pexels. Fotografia ilustrativa, não mostra os produtos do ensaio. Fonte: https://www.pexels.com/photo/brown-bread-on-white-surface-8599720/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/8599720/pexels-photo-8599720.jpeg?auto=compress&w=3000&dpr=1",
-  "tipo": "banco"
- },
- "artigos/2026-11-27-inca-atlas-tumoral-populacao-brasileira-planilha.jpg": {
-  "fonte": "Tara Winstead / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações do anúncio. Fonte: https://www.pexels.com/photo/a-collection-of-blue-cap-plastic-test-tubes-in-a-rack-7722535/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/7722535/pexels-photo-7722535.jpeg?auto=compress&w=6112&dpr=1",
-  "tipo": "banco"
- },
- "artigos/2026-11-27-unaids-cortes-recursos-acesso-prevencao-hiv-planilha.jpg": {
-  "fonte": "Klaus Nielsen / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações do anúncio. Recorte horizontal da fotografia original. Fonte: https://www.pexels.com/photo/pink-condoms-on-white-background-6303795/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/6303795/pexels-photo-6303795.jpeg?auto=compress&w=3713&dpr=1&h=2475&fit=crop",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-inatividade-sintomas-depressivos-risco-metabolico-planilha.jpg": {
-  "fonte": "teyi 徐 / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/empty-walkway-in-the-park-17498442/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/17498442/pexels-photo-17498442/free-photo-of-empty-walkway-in-the-park.jpeg?auto=compress&w=4080&dpr=1",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-postura-celular-dor-pescoco-ergonomia-limites-planilha.jpg": {
-  "fonte": "Jakub Zerdzicki / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/open-laptop-white-empty-screen-mockup-home-interior-concrete-wall-27413496/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/27413496/pexels-photo-27413496/free-photo-of-open-laptop-white-empty-screen-mockup-home-interior-concrete-wall.jpeg?auto=compress&w=3000&dpr=1",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-linfoma-sobrevida-sus-rede-privada-sp-coorte-planilha.jpg": {
-  "fonte": "Zakir Rushanly / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra hospital participante, óvulos ou equipamentos da pesquisa. Fonte: https://www.pexels.com/photo/an-empty-hospital-bed-11782003/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/11782003/pexels-photo-11782003.jpeg?auto=compress&w=6240&dpr=1&h=3000&fit=crop&crop=bottom",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-vacina-gripe-internacao-infarto-coorte-suecia-planilha.jpg": {
-  "fonte": "Marta Branco / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra vacina, participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/sterile-vaccine-vials-and-syringes-on-blue-background-39461627/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/39461627/pexels-photo-39461627/free-photo-of-sterile-vaccine-vials-and-syringes-on-blue-background.jpeg?auto=compress&w=4640&dpr=1&h=3093&fit=crop&crop=center",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-atividade-lazer-trabalho-demencia-revisao-observacional-planilha.jpg": {
-  "fonte": "Chris F / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra vacina, participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/empty-path-in-a-park-at-autumn-10449391/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/10449391/pexels-photo-10449391.jpeg?auto=compress&w=3750&dpr=1&h=2500&fit=crop&crop=center",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-leite-cru-pasteurizacao-risco-orientacao-cdc-planilha.jpg": {
-  "fonte": "Engin Akyurt / Pexels. Foto ilustrativa, não mostra produto ou material usado na pesquisa. Fonte: https://www.pexels.com/photo/a-glass-of-milk-on-a-white-surface-4324359/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/4324359/pexels-photo-4324359.jpeg?auto=compress&w=6154&dpr=1",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-imdatifan-cancer-rim-ensaio-inicial-limites-planilha.jpg": {
-  "fonte": "Kaboompics.com / Pexels. Foto ilustrativa, não mostra produto ou material usado na pesquisa. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
-  "tipo": "banco"
- },
- "artigos/2026-11-28-talhesin-ovulos-camundongos-cromossomos-laboratorio-planilha.jpg": {
-  "fonte": "Kaboompics.com / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra hospital participante, óvulos ou equipamentos da pesquisa. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
-  "tipo": "banco"
- },
- "artigos/2026-11-29-atlas-tronco-cerebral-transtorno-sono-rem-planilha.jpg": {
-  "fonte": "Anna Tarazevich / Pexels. Foto ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/white-pillow-and-bed-sheet-6412473/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/6412473/pexels-photo-6412473.jpeg?auto=compress&w=3024&h=2016&dpr=1&fit=crop&crop=center",
-  "tipo": "banco"
- },
- "artigos/2026-11-29-ultrassom-vasos-rim-estudo-viabilidade-planilha.jpg": {
-  "fonte": "Kaboompics.com / Pexels. Foto ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
-  "tipo": "banco"
- },
- "artigos/2026-11-29-pfas-quimicos-persistentes-cancer-figado-associacao-planilha.jpg": {
-  "fonte": "MART PRODUCTION / Pexels. Fotografia ilustrativa, não mostra amostras ou equipamento do estudo. Fonte: https://www.pexels.com/photo/dark-glass-addiction-emergency-7230835/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/7230835/pexels-photo-7230835.jpeg?auto=compress&w=6000&dpr=1",
-  "tipo": "banco"
- },
- "artigos/2026-11-29-psilocibina-depressao-ensaio-pequeno-limites-planilha.jpg": {
-  "fonte": "Kaboompics.com / Pexels. Fotografia ilustrativa, não mostra amostras ou equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
-  "tipo": "banco"
- },
- "artigos/2026-11-29-sono-longo-vida-profissional-coortes-finlandia-planilha.jpg": {
-  "fonte": "Anna Tarazevich / Pexels. Fotografia ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/white-pillow-and-bed-sheet-6412473/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/6412473/pexels-photo-6412473.jpeg?auto=compress&w=3024&h=2016&dpr=1&fit=crop&crop=center",
-  "tipo": "banco"
- },
- "artigos/2026-11-29-autismo-diversidade-padroes-cerebrais-videos-planilha.jpg": {
-  "fonte": "Kaboompics.com / Pexels. Fotografia ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
-  "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
-  "tipo": "banco"
- },
- "artigos/antidepressivos-sono-2026-11-29-post.jpg": {
-  "fonte": "Friends (Warner Bros.)",
-  "pagina": "",
-  "tipo": "post"
- },
- "especialidades/geral-3.jpg": {
-  "fotografo": "World Sikh Organization of Canada",
-  "pagina": "https://www.pexels.com/photo/pharmacist-at-counter-14797864/",
-  "fonte": "Pexels",
-  "alt": "Farmacêutico atende no balcão de uma farmácia"
- },
- "especialidades/geral-4.jpg": {
-  "fotografo": "RDNE Stock project",
-  "pagina": "https://www.pexels.com/photo/nurse-pushing-a-wheelchair-on-hospital-hallway-6129141/",
-  "fonte": "Pexels",
-  "alt": "Profissional de saúde empurra cadeira de rodas em corredor de hospital"
- },
- "especialidades/geral-5.jpg": {
-  "fotografo": "Thirdman",
-  "pagina": "https://www.pexels.com/photo/close-up-of-a-lab-worker-distributing-medication-into-capsules-8940471/",
-  "fonte": "Pexels",
-  "alt": "Mãos com luvas usam pipeta sobre placa de laboratório"
- },
- "especialidades/geral-6.jpg": {
-  "fotografo": "kaboompics",
-  "pagina": "https://www.pexels.com/photo/woman-looking-at-the-laptop-screen-7195087/",
-  "fonte": "Pexels",
-  "alt": "Paciente em casa conversa com médica por chamada de vídeo"
- },
- "especialidades/endocrinologia-3.jpg": {
-  "fotografo": "Pavel Danilyuk",
-  "pagina": "https://www.pexels.com/photo/a-woman-holding-an-insulin-injection-pen-7653692/",
-  "fonte": "Pexels",
-  "alt": "Mão segura uma caneta de aplicação de insulina"
- },
- "especialidades/endocrinologia-4.jpg": {
-  "fotografo": "Andres  Ayrton",
-  "pagina": "https://www.pexels.com/photo/crop-person-on-weight-scales-6550832/",
-  "fonte": "Pexels",
-  "alt": "Pés sobre uma balança de banheiro"
- },
- "especialidades/oncologia-3.jpg": {
-  "fotografo": "Thirdman",
-  "pagina": "https://www.pexels.com/photo/a-doctor-taking-the-woman-s-blood-pressure-7659566/",
-  "fonte": "Pexels",
-  "alt": "Médica conversa com paciente que usa lenço na cabeça"
- },
- "especialidades/oncologia-4.jpg": {
-  "fotografo": "Anna Shvets",
-  "pagina": "https://www.pexels.com/photo/doctor-looking-at-x-ray-photo-4225925/",
-  "fonte": "Pexels",
-  "alt": "Médica de máscara examina uma radiografia de tórax"
- },
- "especialidades/nutrologia-3.jpg": {
-  "fotografo": "Mike Jones",
-  "pagina": "https://www.pexels.com/photo/woman-wearing-a-white-top-choosing-watermelons-in-a-fruit-stand-8805129/",
-  "fonte": "Pexels",
-  "alt": "Mulher escolhe frutas em uma banca de feira"
- },
- "especialidades/nutrologia-4.jpg": {
-  "fotografo": "RDNE Stock project",
-  "pagina": "https://www.pexels.com/photo/close-up-view-of-chef-cutting-vegetable-10432860/",
-  "fonte": "Pexels",
-  "alt": "Mãos picam legumes sobre uma tábua de cozinha"
- },
- "especialidades/cardiologia-3.jpg": {
-  "fotografo": "Yaroslav Shuraev",
-  "pagina": "https://www.pexels.com/photo/person-using-a-digital-blood-pressure-monitor-8088852/",
-  "fonte": "Pexels",
-  "alt": "Pessoa mede a pressão no braço com aparelho digital em casa"
- },
- "especialidades/cardiologia-4.jpg": {
-  "fotografo": "Muhammed Hanefi",
-  "pagina": "https://www.pexels.com/photo/elderly-man-walking-in-peaceful-park-pathway-35445595/",
-  "fonte": "Pexels",
-  "alt": "Homem idoso caminha em uma pista de parque"
- },
- "especialidades/infectologia-3.jpg": {
-  "fotografo": "SHVETS production",
-  "pagina": "https://www.pexels.com/photo/close-up-of-doctor-applying-syringe-8413214/",
-  "fonte": "Pexels",
-  "alt": "Profissional de luvas aplica vacina no braço de uma pessoa"
- },
- "especialidades/infectologia-4.jpg": {
-  "fotografo": "Jenny K.",
-  "pagina": "https://www.pexels.com/photo/a-person-washing-her-hands-3872806/",
-  "fonte": "Pexels",
-  "alt": "Mãos ensaboadas sendo lavadas na pia"
- },
- "especialidades/dermatologia-3.jpg": {
-  "fotografo": "kaboompics",
-  "pagina": "https://www.pexels.com/photo/woman-applying-sunblock-on-her-back-8363663/",
-  "fonte": "Pexels",
-  "alt": "Mulher passa protetor solar no ombro na praia"
- },
- "especialidades/neurologia-3.jpg": {
-  "fotografo": "SHVETS production",
-  "pagina": "https://www.pexels.com/photo/person-holding-rubik-s-cube-8899994/",
-  "fonte": "Pexels",
-  "alt": "Homem idoso monta um cubo mágico"
- },
- "especialidades/psiquiatria-3.jpg": {
-  "fotografo": "kaboompics",
-  "pagina": "https://www.pexels.com/photo/troubled-woman-talking-to-therapist-6255882/",
-  "fonte": "Pexels",
-  "alt": "Duas mulheres conversam sentadas em um sofá durante uma sessão de terapia"
- },
- "especialidades/medicina-do-esporte-3.jpg": {
-  "fotografo": "Anastasia  Shuraeva",
-  "pagina": "https://www.pexels.com/photo/a-woman-about-to-carry-a-barbell-4944006/",
-  "fonte": "Pexels",
-  "alt": "Mulher levanta barra com pesos em uma academia"
- },
- "especialidades/ortopedia-3.jpg": {
-  "fotografo": "Towfiqu barbhuiya",
-  "pagina": "https://www.pexels.com/photo/person-in-black-and-white-stripe-shirt-pinching-skin-on-knee-11716938/",
-  "fonte": "Pexels",
-  "alt": "Pessoa sentada segura o joelho com as duas mãos"
- },
- "especialidades/medicina-do-sono-3.jpg": {
-  "fotografo": "PNW Production",
-  "pagina": "https://www.pexels.com/photo/woman-turning-off-alarm-clock-8090988/",
-  "fonte": "Pexels",
-  "alt": "Mulher cansada na cama estende a mão para o despertador"
- },
- "especialidades/gastroenterologia-3.jpg": {
-  "fotografo": "Sora Shimazaki",
-  "pagina": "https://www.pexels.com/photo/woman-suffering-from-a-stomach-pain-lying-down-on-couch-5938365/",
-  "fonte": "Pexels",
-  "alt": "Mulher deitada no sofá com as mãos na barriga, com dor"
- },
- "editorias/noticias.jpg": {
-  "fotografo": "Werner Pfennig",
-  "pagina": "https://www.pexels.com/photo/a-man-in-black-suit-talking-to-a-man-and-a-woman-6950237/",
-  "fonte": "Pexels",
-  "alt": "Repórteres entrevistam um homem com microfones"
- },
- "editorias/noticias-2.jpg": {
-  "fotografo": "MART  PRODUCTION",
-  "pagina": "https://www.pexels.com/photo/a-person-holding-a-newspaper-7256305/",
-  "fonte": "Pexels",
-  "alt": "Pessoa lê jornal em uma mesa com café e celular"
- },
- "editorias/mercado-de-saude-2.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/filling-cans-with-freshly-brewed-beers-5532674/",
-  "fonte": "Pexels",
-  "alt": "Linha de envase em uma fábrica"
- },
- "editorias/mercado-de-saude-3.jpg": {
-  "fotografo": "Yan Krukau",
-  "pagina": "https://www.pexels.com/photo/colleagues-working-in-an-office-7792836/",
-  "fonte": "Pexels",
-  "alt": "Equipe trabalha em volta de uma mesa com papéis e tablets"
- },
- "editorias/pesquisa.jpg": {
-  "fotografo": "Edward Jenner",
-  "pagina": "https://www.pexels.com/photo/a-woman-using-microscope-4033304/",
-  "fonte": "Pexels",
-  "alt": "Pesquisadora observa amostra em um microscópio no laboratório"
- },
- "editorias/pesquisa-2.jpg": {
-  "fotografo": "Tahir Xəlfəquliyev",
-  "pagina": "https://www.pexels.com/photo/healthcare-professional-conducting-blood-donation-37553398/",
-  "fonte": "Pexels",
-  "alt": "Profissional de saúde coleta sangue do braço de um homem"
- },
- "editorias/saude-3.jpg": {
-  "fotografo": "Liliana Drew",
-  "pagina": "https://www.pexels.com/photo/elderly-woman-and-man-walking-together-8498153/",
-  "fonte": "Pexels",
-  "alt": "Jovem e mulher mais velha caminham abraçados depois do exercício"
- },
- "editorias/saude-4.jpg": {
-  "fotografo": "cottonbro studio",
-  "pagina": "https://www.pexels.com/photo/woman-in-white-suit-with-stethoscope-talking-to-a-person-7579823/",
-  "fonte": "Pexels",
-  "alt": "Médica conversa com paciente em uma mesa de consultório"
- },
- "artigos/2026-11-29-dm64-efeitos-remedios-post.jpg": {
-  "fonte": "cottonbro studio / Pexels",
-  "pagina": "",
-  "tipo": "post"
- },
- "artigos/2026-12-01-h01-humana-anuncio-post.jpg": {
-  "fonte": "Marcelo Gleiser no Fronteiras do Pensamento / Wikimedia Commons (CC BY-SA 2.0)",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Marcelo_Gleiser_no_Fronteiras_do_Pensamento_Florian%C3%B3polis_2013_(10277898554).jpg",
-  "tipo": "post"
- },
- "artigos/2026-12-01-covid-rio-casos-leitos-estaveis-planilha.jpg": {
-  "fonte": "Tony Winston / Agência Brasília (EBC), republicação jornalística autorizada mediante crédito. Fotografia ilustrativa de testagem para covid-19; não mostra pacientes do boletim.",
-  "pagina": "https://imagens.ebc.com.br/NzxtCC5-t3sxGpQu7F4O_1Kfk40=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=cTq3UygP",
-  "tipo": "fonte"
- },
- "artigos/2026-12-01-hiv-50-anos-sus-biktarvy-rins-ossos-planilha.jpg": {
-  "fonte": "Fabio Rodrigues-Pozzebom / Agência Brasil (EBC), republicação jornalística autorizada mediante crédito. Fotografia ilustrativa de testagem rápida para HIV, não mostra pacientes da reportagem.",
-  "pagina": "https://imagens.ebc.com.br/uJJ3Eyb0E3Cu8stnJuMbpsbcB7I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/01/pzzb3458.jpg?itok=MQgMi7c3",
-  "tipo": "fonte"
- },
- "artigos/2026-12-01-videos-curtos-adolescentes-saude-mental-coorte-planilha.jpg": {
-  "fonte": "Fabio Rodrigues-Pozzebom / Agência Brasil (EBC), republicação jornalística autorizada mediante crédito. Fotografia ilustrativa de pessoa usando celular, não mostra participantes do estudo.",
-  "pagina": "https://imagens.ebc.com.br/SM_nZrhR6ZlZ526-c2oAyM10XQ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/14/pzzb9096.jpg?itok=2XO2A2iD",
-  "tipo": "fonte"
- }
+  "especialidades/cardiologia.jpg": {
+    "fotografo": "Puwadon Sang-ngern",
+    "pagina": "https://www.pexels.com/photo/crop-woman-with-stethoscope-and-heart-5340274/",
+    "fonte": "Pexels"
+  },
+  "especialidades/cardiologia-2.jpg": {
+    "fotografo": "https://kaboompics.com/",
+    "pagina": "https://www.pexels.com/photo/part-of-a-person-with-a-stethoscope-5207102/",
+    "fonte": "Pexels"
+  },
+  "especialidades/dermatologia.jpg": {
+    "fotografo": "KATRIN  BOLOVTSOVA",
+    "pagina": "https://www.pexels.com/photo/woman-in-white-robe-massaging-her-face-4672661/",
+    "fonte": "Pexels"
+  },
+  "especialidades/dermatologia-2.jpg": {
+    "fotografo": "Sora Shimazaki",
+    "pagina": "https://www.pexels.com/photo/crop-ethnic-woman-touching-cheek-against-mirror-at-home-5938260/",
+    "fonte": "Pexels"
+  },
+  "especialidades/endocrinologia.jpg": {
+    "fotografo": "Arunangshu Banerjee",
+    "pagina": "https://www.pexels.com/photo/digital-glucometer-and-lancing-device-on-wooden-surface-33200680/",
+    "fonte": "Pexels"
+  },
+  "especialidades/endocrinologia-2.jpg": {
+    "fotografo": "Towfiqu barbhuiya",
+    "pagina": "https://www.pexels.com/photo/close-up-of-person-using-a-blood-glucose-monitor-11391942/",
+    "fonte": "Pexels"
+  },
+  "especialidades/gastroenterologia.jpg": {
+    "fotografo": "Valeria Boltneva",
+    "pagina": "https://www.pexels.com/photo/bowl-of-salad-1484522/",
+    "fonte": "Pexels"
+  },
+  "especialidades/gastroenterologia-2.jpg": {
+    "fotografo": "Kampus Production",
+    "pagina": "https://www.pexels.com/photo/assorted-vegetables-in-brown-wooden-bowl-6670133/",
+    "fonte": "Pexels"
+  },
+  "especialidades/geriatria.jpg": {
+    "fotografo": "Vlada Karpovich",
+    "pagina": "https://www.pexels.com/photo/an-elderly-man-and-woman-carrying-yoga-mats-while-walking-8939885/",
+    "fonte": "Pexels"
+  },
+  "especialidades/geriatria-2.jpg": {
+    "fotografo": "Yan Krukau",
+    "pagina": "https://www.pexels.com/photo/an-elderly-couple-swaying-their-hips-6815692/",
+    "fonte": "Pexels"
+  },
+  "especialidades/ginecologia-e-obstetricia.jpg": {
+    "fotografo": "RDNE Stock project",
+    "pagina": "https://www.pexels.com/photo/a-pregnant-woman-wearing-cap-9214910/",
+    "fonte": "Pexels"
+  },
+  "especialidades/ginecologia-e-obstetricia-2.jpg": {
+    "fotografo": "Ivan S",
+    "pagina": "https://www.pexels.com/photo/a-pregnant-woman-holding-an-apple-7990372/",
+    "fonte": "Pexels"
+  },
+  "especialidades/hepatologia.jpg": {
+    "fotografo": "https://kaboompics.com/",
+    "pagina": "https://www.pexels.com/photo/glass-tubes-with-colorful-liquids-on-table-4226902/",
+    "fonte": "Pexels"
+  },
+  "especialidades/hepatologia-2.jpg": {
+    "fotografo": "Gustavo Fring",
+    "pagina": "https://www.pexels.com/photo/person-holding-test-tube-rack-4149031/",
+    "fonte": "Pexels"
+  },
+  "especialidades/infectologia.jpg": {
+    "fotografo": "Tima Miroshnichenko",
+    "pagina": "https://www.pexels.com/photo/a-scientist-using-microscope-9574403/",
+    "fonte": "Pexels"
+  },
+  "especialidades/infectologia-2.jpg": {
+    "fotografo": "Tima Miroshnichenko",
+    "pagina": "https://www.pexels.com/photo/a-white-microscope-9574397/",
+    "fonte": "Pexels"
+  },
+  "especialidades/medicina-de-familia.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/a-doctor-talking-the-patient-7579831/",
+    "fonte": "Pexels"
+  },
+  "especialidades/medicina-de-familia-2.jpg": {
+    "fotografo": "Cedric Fauntleroy",
+    "pagina": "https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266931/",
+    "fonte": "Pexels"
+  },
+  "especialidades/medicina-do-esporte.jpg": {
+    "fotografo": "Gustavo Fring",
+    "pagina": "https://www.pexels.com/photo/a-man-getting-ready-for-a-run-4920437/",
+    "fonte": "Pexels"
+  },
+  "especialidades/medicina-do-esporte-2.jpg": {
+    "fotografo": "Yaroslav Shuraev",
+    "pagina": "https://www.pexels.com/photo/woman-in-activewear-tying-her-shoe-8692132/",
+    "fonte": "Pexels"
+  },
+  "especialidades/medicina-do-sono.jpg": {
+    "fotografo": "Nitin Khajotia",
+    "pagina": "https://www.pexels.com/photo/man-in-black-t-shirt-sleeping-10665319/",
+    "fonte": "Pexels"
+  },
+  "especialidades/medicina-do-sono-2.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/warm-light-shining-on-the-man-lying-on-the-bed-6943421/",
+    "fonte": "Pexels"
+  },
+  "especialidades/neurologia.jpg": {
+    "fotografo": "Anna Shvets",
+    "pagina": "https://www.pexels.com/photo/a-doctor-holding-an-mri-result-of-the-brain-4226219/",
+    "fonte": "Pexels"
+  },
+  "especialidades/neurologia-2.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/mri-images-of-the-brain-5723883/",
+    "fonte": "Pexels"
+  },
+  "especialidades/nutrologia.jpg": {
+    "fotografo": "Valeria Boltneva",
+    "pagina": "https://www.pexels.com/photo/round-stainless-steel-bowl-with-cooked-meat-and-vegetables-842545/",
+    "fonte": "Pexels"
+  },
+  "especialidades/nutrologia-2.jpg": {
+    "fotografo": "Nataliya Vaitkevich",
+    "pagina": "https://www.pexels.com/photo/a-person-slicing-a-potato-5377340/",
+    "fonte": "Pexels"
+  },
+  "especialidades/oncologia.jpg": {
+    "fotografo": "Mikhail Nilov",
+    "pagina": "https://www.pexels.com/photo/scientist-looking-through-microscope-8851548/",
+    "fonte": "Pexels"
+  },
+  "especialidades/oncologia-2.jpg": {
+    "fotografo": "Zakir Rushanly",
+    "pagina": "https://www.pexels.com/photo/a-woman-wearing-a-lab-coat-in-a-laboratory-11811080/",
+    "fonte": "Pexels"
+  },
+  "especialidades/ortopedia.jpg": {
+    "fotografo": "Yan Krukau",
+    "pagina": "https://www.pexels.com/photo/physiotherapist-holding-womans-leg-5793895/",
+    "fonte": "Pexels"
+  },
+  "especialidades/ortopedia-2.jpg": {
+    "fotografo": "Kampus Production",
+    "pagina": "https://www.pexels.com/photo/a-woman-in-gray-tank-top-working-out-in-the-gym-6111610/",
+    "fonte": "Pexels"
+  },
+  "especialidades/pediatria.jpg": {
+    "fotografo": "Pavel Danilyuk",
+    "pagina": "https://www.pexels.com/photo/doctor-in-white-lab-coat-examining-girl-s-breath-5998445/",
+    "fonte": "Pexels"
+  },
+  "especialidades/pediatria-2.jpg": {
+    "fotografo": "Tahir Xəlfəquliyev",
+    "pagina": "https://www.pexels.com/photo/optometrist-performing-eye-exam-on-child-33029347/",
+    "fonte": "Pexels"
+  },
+  "especialidades/psiquiatria.jpg": {
+    "fotografo": "Alena Darmel",
+    "pagina": "https://www.pexels.com/photo/a-woman-meditating-while-her-hands-are-together-6643230/",
+    "fonte": "Pexels"
+  },
+  "especialidades/psiquiatria-2.jpg": {
+    "fotografo": "Andrea Piacquadio",
+    "pagina": "https://www.pexels.com/photo/calm-woman-in-sleepwear-on-bed-at-home-3791605/",
+    "fonte": "Pexels"
+  },
+  "especialidades/urologia.jpg": {
+    "fotografo": "MART  PRODUCTION",
+    "pagina": "https://www.pexels.com/photo/hands-doctor-health-anonymous-7088834/",
+    "fonte": "Pexels"
+  },
+  "especialidades/urologia-2.jpg": {
+    "fotografo": "Los Muertos Crew",
+    "pagina": "https://www.pexels.com/photo/a-patient-at-a-doctor-s-office-8460095/",
+    "fonte": "Pexels"
+  },
+  "especialidades/geral.jpg": {
+    "fotografo": "Edward Jenner",
+    "pagina": "https://www.pexels.com/photo/female-laboratory-scientist-looking-at-a-microscope-4031525/",
+    "fonte": "Pexels"
+  },
+  "especialidades/geral-2.jpg": {
+    "fotografo": "https://kaboompics.com/",
+    "pagina": "https://www.pexels.com/photo/glassware-with-colorful-liquid-substances-on-a-lab-desk-8540819/",
+    "fonte": "Pexels"
+  },
+  "artigos/anabolizante-coracao-oslo.jpg": {
+    "fotografo": "Tima Miroshnichenko",
+    "pagina": "https://www.pexels.com/photo/a-man-working-out-using-dumbbells-5327471/",
+    "fonte": "Pexels"
+  },
+  "artigos/cafe-de-manha-risco-de-morte.jpg": {
+    "fotografo": "Duygu  M",
+    "pagina": "https://www.pexels.com/photo/a-close-up-shot-of-a-cup-of-coffee-12125694/",
+    "fonte": "Pexels"
+  },
+  "artigos/creatina-12-semanas.jpg": {
+    "fotografo": "Vlada Karpovich",
+    "pagina": "https://www.pexels.com/photo/a-person-scooping-powder-from-a-jar-6944061/",
+    "fonte": "Pexels"
+  },
+  "artigos/musculacao-memoria-idosos.jpg": {
+    "fotografo": "Kampus Production",
+    "pagina": "https://www.pexels.com/photo/elderly-man-in-red-shirt-working-out-in-the-gym-6922172/",
+    "fonte": "Pexels"
+  },
+  "artigos/cafe-trombose.jpg": {
+    "fotografo": "Nur Boyacı",
+    "pagina": "https://www.pexels.com/photo/foamy-coffee-in-a-ceramic-cup-from-above-35061739/",
+    "fonte": "Pexels"
+  },
+  "artigos/luz-no-sono.jpg": {
+    "fotografo": "SHVETS production",
+    "pagina": "https://www.pexels.com/photo/woman-lying-on-bed-while-using-a-cellphone-8036688/",
+    "fonte": "Pexels"
+  },
+  "artigos/antipsicotico-90-dias.jpg": {
+    "fotografo": "MART  PRODUCTION",
+    "pagina": "https://www.pexels.com/photo/close-up-shot-of-softgel-capsules-7277984/",
+    "fonte": "Pexels"
+  },
+  "artigos/dor-depressao-refrataria.jpg": {
+    "fotografo": "Nam Phong Bùi",
+    "pagina": "https://www.pexels.com/photo/photo-of-woman-wearing-eyeglasses-2498128/",
+    "fonte": "Pexels"
+  },
+  "artigos/dor-musculo-nervo.jpg": {
+    "fotografo": "https://kaboompics.com/",
+    "pagina": "https://www.pexels.com/photo/woman-touching-her-back-4506105/",
+    "fonte": "Pexels"
+  },
+  "artigos/forma-fisica-35-anos.jpg": {
+    "fotografo": "Liliana Drew",
+    "pagina": "https://www.pexels.com/photo/man-in-orange-crew-neck-t-shirt-running-8498120/",
+    "fonte": "Pexels"
+  },
+  "artigos/horas-acordado.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/pretty-woman-covering-her-eyes-9063388/",
+    "fonte": "Pexels"
+  },
+  "artigos/osso-sting.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/x-ray-of-the-hands-5723885/",
+    "fonte": "Pexels"
+  },
+  "editorias/saude-tech.jpg": {
+    "fotografo": "MART  PRODUCTION",
+    "pagina": "https://www.pexels.com/photo/close-up-shot-of-a-person-using-a-smartwatch-8032913/",
+    "fonte": "Pexels"
+  },
+  "editorias/canetas-emagrecedoras.jpg": {
+    "fotografo": "Haberdoedas Photography",
+    "pagina": "https://www.pexels.com/photo/close-up-of-semaglutide-injection-pen-on-surface-32532049/",
+    "fonte": "Pexels"
+  },
+  "editorias/mercado-de-saude.jpg": {
+    "fotografo": "World Sikh Organization of Canada",
+    "pagina": "https://www.pexels.com/photo/pharmacist-in-front-of-shelves-with-medicines-14797855/",
+    "fonte": "Pexels"
+  },
+  "artigos/canetas-sem-registro.jpg": {
+    "fotografo": "Pavel Danilyuk",
+    "pagina": "https://www.pexels.com/photo/a-woman-holding-an-insulin-injection-pen-7653692/",
+    "fonte": "Pexels"
+  },
+  "artigos/potassio-por-tipo.jpg": {
+    "fotografo": "Engin Akyurt",
+    "pagina": "https://www.pexels.com/photo/close-up-shot-of-yellow-banana-10112720/",
+    "fonte": "Pexels"
+  },
+  "editorias/saude.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/a-doctor-talking-the-patient-7579831/",
+    "fonte": "Pexels"
+  },
+  "editorias/saude-2.jpg": {
+    "fotografo": "Cedric Fauntleroy",
+    "pagina": "https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266931/",
+    "fonte": "Pexels"
+  },
+  "editorias/sono.jpg": {
+    "fotografo": "Nitin Khajotia",
+    "pagina": "https://www.pexels.com/photo/man-in-black-t-shirt-sleeping-10665319/",
+    "fonte": "Pexels"
+  },
+  "editorias/sono-2.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/warm-light-shining-on-the-man-lying-on-the-bed-6943421/",
+    "fonte": "Pexels"
+  },
+  "editorias/longevidade.jpg": {
+    "fotografo": "Vlada Karpovich",
+    "pagina": "https://www.pexels.com/photo/an-elderly-man-and-woman-carrying-yoga-mats-while-walking-8939885/",
+    "fonte": "Pexels"
+  },
+  "editorias/longevidade-2.jpg": {
+    "fotografo": "Yan Krukau",
+    "pagina": "https://www.pexels.com/photo/an-elderly-couple-swaying-their-hips-6815692/",
+    "fonte": "Pexels"
+  },
+  "editorias/nutricao.jpg": {
+    "fotografo": "Valeria Boltneva",
+    "pagina": "https://www.pexels.com/photo/round-stainless-steel-bowl-with-cooked-meat-and-vegetables-842545/",
+    "fonte": "Pexels"
+  },
+  "editorias/nutricao-2.jpg": {
+    "fotografo": "Nataliya Vaitkevich",
+    "pagina": "https://www.pexels.com/photo/a-person-slicing-a-potato-5377340/",
+    "fonte": "Pexels"
+  },
+  "editorias/performance.jpg": {
+    "fotografo": "Gustavo Fring",
+    "pagina": "https://www.pexels.com/photo/a-man-getting-ready-for-a-run-4920437/",
+    "fonte": "Pexels"
+  },
+  "editorias/performance-2.jpg": {
+    "fotografo": "Yaroslav Shuraev",
+    "pagina": "https://www.pexels.com/photo/woman-in-activewear-tying-her-shoe-8692132/",
+    "fonte": "Pexels"
+  },
+  "editorias/saude-mental.jpg": {
+    "fotografo": "Alena Darmel",
+    "pagina": "https://www.pexels.com/photo/a-woman-meditating-while-her-hands-are-together-6643230/",
+    "fonte": "Pexels"
+  },
+  "editorias/saude-mental-2.jpg": {
+    "fotografo": "Andrea Piacquadio",
+    "pagina": "https://www.pexels.com/photo/calm-woman-in-sleepwear-on-bed-at-home-3791605/",
+    "fonte": "Pexels"
+  },
+  "artigos/cafe-trombose-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261014/Coffee-drinkers-had-fewer-repeat-blood-clots-in-a-Norwegian-study.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/images/news/ImageForNews_848895_17920349279453297.jpg"
+  },
+  "artigos/duas-doses-de-alcool-por-dia-ja-elevam-o-risco-de-morte-por-causas-lig-fonte.jpg": {
+    "fonte": "The Health Brief",
+    "pagina": "https://thehealthbrief.com.br/estudo-aponta-riscos-severos-do-consumo-moderado-de-alcool",
+    "tipo": "fonte",
+    "imagem_original": "https://thehealthbrief.com.br/storage/blog-feature-images/JmaevoQvrrWfmKMttLXp7lylTINvXBTSzGReL5MS.jpg"
+  },
+  "artigos/estatina-pode-abrir-um-canal-de-calcio-no-musculo-o-que-explica-a-dor-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261019093447.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/human-muscle-fibers-pain-healing.webp"
+  },
+  "artigos/flo-google-health-fonte.jpg": {
+    "fonte": "Google",
+    "pagina": "https://blog.google/products-and-platforms/products/google-health/commitment-womens-health-flo-health-partnership/",
+    "tipo": "fonte",
+    "imagem_original": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Redefining_Reproductive_Wellness_hero.width-1300.png"
+  },
+  "artigos/forma-fisica-35-anos-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261014000912.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/tired-asian-man-fitness-running-exercise-looking-at-watch.webp"
+  },
+  "artigos/goma-de-cannabis-para-dormir-cbn-causou-tolerancia-e-abstinencia-em-ca-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261024221952.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/cannabis-sleep-research.webp"
+  },
+  "artigos/sacituzumabe-tirumotecano-reduz-risco-de-morte-em-um-terco-no-cancer-d-fonte.jpg": {
+    "fonte": "STAT",
+    "pagina": "https://www.statnews.com/2026/10/26/merck-kelun-sac-tmt-endometrial-cancer-study-esmo-2026/?utm_campaign=rss",
+    "tipo": "fonte",
+    "imagem_original": "https://www.statnews.com/wp-content/uploads/2024/03/AdobeStock_421143532_Editorial_Use_Only-1024x576.jpeg"
+  },
+  "artigos/sono-do-alzheimer-em-camundongos-celulas-de-defesa-do-cerebro-tiram-ma-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261018084421.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/sleep-man-brain-spine-nervous-system.webp"
+  },
+  "artigos/subtipo-circadiano-de-depressao-23-dos-pacientes-e-pior-resposta-a-ant-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261022/Depression-profile-linked-to-disrupted-sleep-and-poorer-treatment-responses.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/images/news/ImageForNews_849340_17926601133276861.jpg"
+  },
+  "artigos/taurina-sobe-com-a-idade-e-em-camundongos-idosos-mais-taurina-melhorou-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261023/Taurine-helps-regulate-inflammation-linked-to-aging-Yale-study-finds.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/image-handler/picture/2014/7/Pathology-620x480.jpg"
+  },
+  "artigos/canetas-sem-registro-fonte.jpg": {
+    "fonte": "Agência Brasil",
+    "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-10/anvisa-proibe-canetas-emagrecedoras-sem-registro-vendidas-na-internet",
+    "tipo": "fonte",
+    "imagem_original": "https://imagens.ebc.com.br/-ACkQi3vTrCa-zfbTAiEcWFFYm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/insulina_teste_05082110263.jpg?itok=QN4khn2s"
+  },
+  "artigos/anticorpos-que-desligam-a-defesa-natural-explicam-parte-da-doenca-infl-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261025073053.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp"
+  },
+  "artigos/bacterias-do-intestino-explicam-cerca-de-15-da-velocidade-do-envelheci-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261026225620.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/bacteria-intestinal-microbiome-in-digestive-tract.webp"
+  },
+  "artigos/fibra-inulina-reduziu-dor-no-joelho-de-quem-tem-artrose-em-ensaio-de-6-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261027230715.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/knee-joint-pain-woman.webp"
+  },
+  "artigos/mayo-clinic-apresenta-sete-estudos-sobre-as-celulas-zumbis-do-envelhec-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261025073049.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/aptamers-zombie-cells.webp"
+  },
+  "artigos/spray-nasal-de-veneno-de-sapo-reduziu-depressao-que-nao-respondia-a-re-fonte.jpg": {
+    "fonte": "Metrópoles",
+    "pagina": "https://www.metropoles.com/saude/spray-nasal-a-base-de-veneno-de-sapo-pode-aliviar-depressao-por-semanas",
+    "tipo": "fonte",
+    "imagem_original": "https://i.metroimg.com/dsmXKC6laE0gDWeND6F3hppPgOcl5BSIWQLnLrS6PsE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/02/nasal-foto.jpg"
+  },
+  "artigos/em-10-de-12-vegetais-e-frutas-o-que-a-gente-joga-fora-tem-mais-fibra-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261029/Discarded-fruit-and-vegetable-parts-offer-overlooked-fiber-benefits.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/image-handler/picture/2019/5/Assortment_of_fresh_fruits_and_vegetables_-_Image_-_Alexander_Raths_A1_3c4a26f865c44eea80b0017c2dc1c858-620x480.jpg"
+  },
+  "artigos/em-camundongos-musculo-velho-sacrifica-forca-para-proteger-as-celulas-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261027063704.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/senior-woman-flexing-muscles.webp"
+  },
+  "artigos/menos-de-42-minutos-de-luz-forte-por-dia-foi-associado-a-mais-demencia-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261028232707.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/senior-woman-outside-in-bright-sunlight.webp"
+  },
+  "artigos/suco-de-cranberry-sem-acucar-pode-ajudar-contra-carie-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261028232701.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/pouring-fresh-cranberry-juice.webp"
+  },
+  "artigos/uma-em-cada-quatro-avaliacoes-do-remedio-para-insonia-lemborexanto-rel-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261029/Online-reviews-reveal-troubling-side-effects-of-insomnia-drug-lemborexant.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/image-handler/picture/2014/7/Insomnia-620x480.jpg"
+  },
+  "artigos/20261027-ia-pancreas-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261024222031.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/pancreatic-cancer-male-anatomy.webp"
+  },
+  "artigos/bloquear-uma-enzima-derrubou-o-ldl-em-camundongos-e-o-remedio-ja-passo-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261030003003.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/cholesterol-plaque-buildup-narrowed-blood-vessel.webp"
+  },
+  "artigos/cientistas-acham-onde-a-toxina-de-uma-bacteria-comum-do-intestino-se-p-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261031012912.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/colon-cancer-bacteria-viruses.webp"
+  },
+  "artigos/exame-de-sangue-que-mede-p-tau217-previu-declinio-cognitivo-em-idosos-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261029072142.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/alzheimers-disease-blood-test-tube.webp"
+  },
+  "artigos/20261027-melatonina-coracao-fonte.jpg": {
+    "fonte": "Metrópoles",
+    "pagina": "https://www.metropoles.com/saude/estudo-liga-melatonina-a-risco-89-maior-de-insuficiencia-cardiaca",
+    "tipo": "fonte",
+    "imagem_original": "https://i.metroimg.com/YpP51KGEvgaqvzInkqvwPGNU0uvzbqYuivXskCnKTO4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/melatonina-suplemento-insuficiencia-cardiaca.jpg"
+  },
+  "artigos/20261027-aspirina-demencia-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261024222026.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/aspirin-pills-close.webp"
+  },
+  "artigos/implante-eletrico-baixou-o-acucar-no-sangue-de-camundongos-diabeticos-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/10/261031221151.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/blood-sugar-illustration.webp"
+  },
+  "artigos/peso-a-mais-foi-associado-a-queda-mais-rapida-de-memoria-e-atencao-em-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261101010559.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/male-brain-scan-obesity.webp"
+  },
+  "artigos/em-46-criancas-mais-ultraprocessados-foi-associado-a-mais-resposta-do-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261101010549.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/cute-boy-donut-eyes.webp"
+  },
+  "artigos/20261027-variar-exercicios-fonte.jpg": {
+    "fonte": "Veja Saúde",
+    "pagina": "https://saude.abril.com.br/fitness/variar-os-exercicios-praticados-ajuda-a-prolongar-a-vida-diz-estudo/",
+    "tipo": "fonte",
+    "imagem_original": "https://saude.abril.com.br/wp-content/uploads/2026/10/532-atividade-fisica-variar-exercicio.png?quality=85&strip=info&resize=1200,630&crop=1"
+  },
+  "artigos/horario-de-verao-permanente-poderia-levar-mais-de-1-bilhao-de-criancas-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261103003157.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/school-bus-driving-on-highway-at-dawn.webp"
+  },
+  "artigos/tau-se-acumula-mais-de-duas-vezes-mais-rapido-no-alzheimer-que-comeca-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261105/Tau-spreads-more-rapidly-in-early-onset-Alzheimers-disease.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/image-handler/picture/2016/2/Alzheimers_amyloid_plaque_-_Juan_Gaertner_9638f1223d534b518a192c8478871d65-620x480.jpg"
+  },
+  "artigos/mpox-rio-2026-11-04-fonte.jpg": {
+    "fonte": "Governo Federal",
+    "pagina": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-reforca-vacinacao-e-vigilancia-da-mpox-no-rio-de-janeiro",
+    "tipo": "fonte",
+    "imagem_original": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-reforca-vacinacao-e-vigilancia-da-mpox-no-rio-de-janeiro/vacina-mpox.jpg/@@images/caa8329d-0071-4e0a-809c-cfabdb958373.jpeg"
+  },
+  "artigos/comer-tarde-da-noite-e-dormir-fora-de-hora-ligados-a-mais-inflamacao-e-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261109/Late-night-eating-and-sleep-habits-damage-gut-health-increase-metabolic-disease-risk.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/image-handler/picture/2014/7/Gastroenterology-620x480.jpg"
+  },
+  "artigos/hiv-generico-40-2026-11-04-fonte.jpg": {
+    "fonte": "Exame",
+    "pagina": "https://exame.com/ciencia/eua-aprovam-generico-de-medicamento-que-previne-hiv-e-custa-us-40-por-ano/",
+    "tipo": "fonte",
+    "imagem_original": "https://classic.exame.com/wp-content/uploads/2026/11/AFP__20261102__D67E9G3__v1__HighRes__FilesSafricaHealthHivLenacapavir.jpg"
+  },
+  "artigos/pantetina-derivado-da-vitamina-b5-evitou-psoriase-em-camundongos-e-aju-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261108233057.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/woman-pouring-vitamin-d-omega-3-vitamin-supplements-into-hand.webp"
+  },
+  "artigos/remedios-de-osteoporose-foram-associados-a-ate-24-menos-risco-de-demen-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261108233037.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/brain-shield-dementia-protection.webp"
+  },
+  "artigos/suplemento-oxaloacetato-e-nevoa-mental-depois-do-cancer-de-mama-estudo-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261104084013.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/brain-fog-woman-head-in-clouds.webp"
+  },
+  "artigos/terapia-de-celulas-de-defesa-que-so-liga-dentro-do-cerebro-eliminou-tu-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261104084009.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/brain-cancer-tumor-blood-vessels.webp"
+  },
+  "artigos/20261110-alcool-carcinogeno-fonte.jpg": {
+    "fonte": "OMS",
+    "pagina": "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health",
+    "tipo": "fonte",
+    "imagem_original": "https://cdn.who.int/media/images/librariesprovider2/default-album/health-topic-images/alcohol/no-level-of-alcohol-consumption-is-safe-for-our-health.tmb-1200v.jpg?sfvrsn=3a117263_4"
+  },
+  "artigos/escitalopram-entre-os-antidepressivos-que-mais-evitam-recaida-melhor-q-fonte.jpg": {
+    "fonte": "BBC News",
+    "pagina": "https://www.bbc.co.uk/news/articles/cv62yyng00jyo?at_medium=RSS&at_campaign=rss",
+    "tipo": "fonte",
+    "imagem_original": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea69/live/913e2170-dda0-11f1-93e1-3b657b665bcf.jpg"
+  },
+  "artigos/sarampo-ny-2026-11-04-fonte.jpg": {
+    "fonte": "STAT",
+    "pagina": "https://www.statnews.com/2026/11/03/child-dies-measles-new-york-first-death-30-years/",
+    "tipo": "fonte",
+    "imagem_original": "https://www.statnews.com/wp-content/uploads/2026/11/AP26281819303780-1024x576.jpg"
+  },
+  "artigos/jejum-intermitente-gordura-figado-dieta-mediterranea-instinct.jpg": {
+    "fonte": "Alesia Kozik / Pexels (https://www.pexels.com/photo/x-6065181/)",
+    "pagina": "https://images.pexels.com/photos/6065181/pexels-photo-6065181.jpeg",
+    "tipo": "banco",
+    "alt": "Dois bowls coloridos de comida saudável sobre a mesa"
+  },
+  "artigos/postar-madrugada-instagram-associa-solidao-emocional-instinct.jpg": {
+    "fonte": "O Globo (https://oglobo.globo.com/saude/noticia/2026/11/10/postagens-noturnas-estudo-mostra-como-seu-comportamento-no-instagram-revela-o-quanto-voce-se-sente-solitario.ghtml)",
+    "pagina": "https://s2-oglobo.glbimg.com/TWXIN2d0-vJtEXy0kEIP-p5fTLU=/1472x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/P/i/8j5nBATSG1QalTsTXUIQ/cute-teenage-girl-is-taking-pictures-phone-girl-headphones.jpg",
+    "tipo": "fonte",
+    "alt": "Jovem de fones de ouvido olha o celular sentada ao ar livre"
+  },
+  "artigos/diabetes-tipo-2-risco-53-maior-alzheimer-meta-analise-instinct.jpg": {
+    "fonte": "i-SENS, USA / Pexels (https://www.pexels.com/photo/a-person-holding-a-blood-glucose-meter-on-a-table-17072086/)",
+    "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
+    "tipo": "banco",
+    "alt": "Mão segura um medidor de glicose sobre uma mesa de madeira"
+  },
+  "artigos/treino-de-forca-reduz-perda-de-musculo-com-tirzepatida-instinct.jpg": {
+    "fonte": "University of Western Australia (https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss)",
+    "pagina": "http://www.uwa.edu.au/news/-/media/project/uwa/uwa/newsroom/card-image/2026/weight-train-card.jpg",
+    "tipo": "fonte",
+    "alt": "Pessoa pegando halteres em um suporte de academia, em treino de força"
+  },
+  "artigos/luminoah-capta-us-25-milhoes-bomba-enteral-instinct.jpg": {
+    "fonte": "Luminoah (https://www.luminoah.com)",
+    "pagina": "https://luminoah.com/wp-content/uploads/2026/11/Luminoah-System-mobile.lum.webp",
+    "tipo": "fonte",
+    "alt": "Bomba de alimentação enteral Luminoah Flow com aplicativo no celular e bolsa de nutrição"
+  },
+  "artigos/comer-menos-proteina-desacelerar-envelhecimento-instinct.jpg": {
+    "fonte": "ScienceDaily (http://www.sciencedaily.com/releases/2026/11/261108203714.htm)",
+    "pagina": "http://www.sciencedaily.com/images/1920/body-rejuvenation-longevity-strength-boost.webp",
+    "tipo": "fonte",
+    "alt": "Ilustração de um corpo humano digital com gráficos ao redor, simbolizando longevidade"
+  },
+  "artigos/zus-health-capta-us-33-milhoes-prontuario-conectado-instinct.jpg": {
+    "fonte": "Zus Health (https://www.zushealth.com)",
+    "pagina": "https://cdn.prod.website-files.com/69ebb86c9c3cd78bac500783/6abd04067021ca4945babb64_dc9fa26c7b17f4a36a4b39aac46f9f43_opengraph%20%282%29.jpg",
+    "tipo": "fonte",
+    "alt": "Logotipo da Zus Health em fundo verde"
+  },
+  "artigos/anvisa-aprova-generico-semaglutida-22-canetas-2026-instinct.jpg": {
+    "fonte": "O Globo (https://oglobo.globo.com/saude/noticia/2026/11/10/anvisa-aprova-generico-de-semaglutida-e-novo-medicamento-similar-ao-ozempic.ghtml)",
+    "pagina": "https://s2-oglobo.glbimg.com/ebVuNmGihKWQFJE6RjHhFKnWDfQ=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/H/E/cMzPbBQxS3xLhHemdx5Q/semaglutida-pode-ter-novo-beneficio-para-o-coracao-aponta-estudo.jpg",
+    "tipo": "fonte",
+    "alt": "Pessoa aplica caneta injetável de semaglutida na região abdominal"
+  },
+  "artigos/fda-exige-aviso-doenca-rara-visao-canetas-emagrecedoras-instinct.jpg": {
+    "fonte": "Haberdoedas Photography / Pexels (https://www.pexels.com/photo/close-up-of-semaglutide-injection-pen-on-surface-32532049/)",
+    "pagina": "https://images.pexels.com/photos/32532049/pexels-photo-32532049/free-photo-of-close-up-of-semaglutide-injection-pen-on-surface.jpeg",
+    "tipo": "banco",
+    "alt": "Caneta injetável de semaglutida sobre superfície clara"
+  },
+  "artigos/novo-anticoagulante-reduz-26-risco-segundo-avc-instinct.jpg": {
+    "fonte": "Thirdman / Pexels (https://www.pexels.com/photo/a-healthcare-worker-measuring-a-patient-s-blood-pressure-using-a-sphygmomanometer-7659573/)",
+    "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
+    "tipo": "banco",
+    "alt": "Profissional de saúde mede a pressão arterial de uma paciente"
+  },
+  "artigos/dieta-exercicio-54-remissao-diabetes-tipo-2-jovens-instinct.jpg": {
+    "fonte": "i-SENS, USA / Pexels (https://www.pexels.com/photo/a-person-holding-a-blood-glucose-meter-on-a-table-17072086/)",
+    "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
+    "tipo": "banco",
+    "alt": "Mão segura um medidor de glicose sobre uma mesa de madeira ao ar livre"
+  },
+  "artigos/sono-rem-profundo-menor-risco-90-doencas-instinct.jpg": {
+    "fonte": "Folha de S.Paulo (https://www1.folha.uol.com.br/equilibrio/2026/11/dormir-bem-pode-reduzir-o-risco-de-desenvolver-90-doencas-diz-estudo.shtml)",
+    "pagina": "https://f.i.uol.com.br/fotografia/2023/09/12/16945404666500a2b22d91f_1694540466_3x2_rt.jpg",
+    "tipo": "fonte",
+    "alt": "Mulher dorme abraçada a um travesseiro em cama com lençóis brancos"
+  },
+  "artigos/cerebro-criancas-tdah-ansiedade-tres-biotipos-instinct.jpg": {
+    "fonte": "Dziana Hasanbekava / Pexels (https://www.pexels.com/photo/photograph-of-a-family-playing-a-card-game-8213255/)",
+    "pagina": "https://images.pexels.com/photos/8213255/pexels-photo-8213255.jpeg",
+    "tipo": "banco",
+    "alt": "Dois adultos e uma criança jogam cartas à mesa de casa"
+  },
+  "artigos/imune-ativo-menor-risco-cancer-prostata-instinct.jpg": {
+    "fonte": "SHVETS production / Pexels (https://www.pexels.com/photo/elderly-man-wearing-eyeglasses-looking-at-a-woman-8413389/)",
+    "pagina": "https://images.pexels.com/photos/8413389/pexels-photo-8413389.jpeg",
+    "tipo": "banco",
+    "alt": "Homem mais velho conversa com uma profissional diante do computador no consultório"
+  },
+  "artigos/parar-glp1-dobro-risco-infarto-avc-morte-instinct.jpg": {
+    "fonte": "Euronews (https://pt.euronews.com/2026/11/11/suspender-farmacos-glp-1-em-diabeticos-associa-se-a-risco-duplicado-de-enfarte-avc-e-morte)",
+    "pagina": "https://images.euronews.com/articles/stories/09/98/73/78/1200x675_cmsv2_e4e930f5-4891-5a3a-ad1d-a869b98648e4-9987378.jpg",
+    "tipo": "fonte",
+    "alt": "Pessoa aplica caneta injetável de medicamento na região abdominal"
+  },
+  "artigos/proteina-ip6k-alvo-novos-remedios-doenca-chagas-instinct.jpg": {
+    "fonte": "Thaise Lara Teixeira/IQ-USP, via Agência FAPESP (https://agencia.fapesp.br/little-known-protein-is-a-potential-target-for-treating-chagas-disease-study-shows/59583)",
+    "pagina": "https://agencia.fapesp.br/files/post/59583.jpg",
+    "tipo": "fonte",
+    "alt": "Células cardíacas infectadas pelo Trypanosoma cruzi vistas em microscópio, com núcleos em azul, citoesqueleto em vermelho e parasitas em verde"
+  },
+  "artigos/exame-sangue-lesao-antecede-cancer-ovario-instinct.jpg": {
+    "fonte": "Kaboompics / Pexels (https://www.pexels.com/photo/6629390/)",
+    "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
+    "tipo": "banco",
+    "alt": "Detalhe de agulha e tubo durante coleta de sangue no braço"
+  },
+  "artigos/vape-prolongado-queda-funcao-pulmonar-jovens-instinct.jpg": {
+    "fonte": "Anastasia Shuraeva / Pexels (https://www.pexels.com/photo/person-s-hands-on-his-chest-8795388/)",
+    "pagina": "https://images.pexels.com/photos/8795388/pexels-photo-8795388.jpeg",
+    "tipo": "banco",
+    "alt": "Homem sentado ao ar livre mantém uma mão no peito e outra no abdômen durante exercício de respiração"
+  },
+  "artigos/pressao-abaixo-120-apos-avc-reduz-eventos-optimal-stroke-instinct.jpg": {
+    "fonte": "Thirdman / Pexels (https://www.pexels.com/photo/a-healthcare-worker-measuring-a-patient-s-blood-pressure-using-a-sphygmomanometer-7659573/)",
+    "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
+    "tipo": "banco",
+    "alt": "Profissional de saúde mede a pressão no braço de uma pessoa sentada à mesa"
+  },
+  "artigos/11-minutos-sono-exercicio-vegetais-10-menos-risco-cardiaco-instinct.jpg": {
+    "fonte": "Futura (https://www.futura-sciences.com/en/11-more-minutes-of-sleep-4-5-more-minutes-of-exercise-and-a-quarter-cup-of-vegetables-a-day-together-they-were-tied-to-10-fewer-major-heart-problems_902591/)",
+    "pagina": "https://www.futura-sciences.com/en/wp-content/uploads/2026/11/telechargement-38.webp",
+    "tipo": "fonte",
+    "alt": "Mulher sorri esticada em uma cama com lençóis lilases ao acordar"
+  },
+  "artigos/estudo-horizon-pelacarsen-lpa-nao-reduziu-eventos-instinct.jpg": {
+    "fonte": "Kaboompics / Pexels (https://www.pexels.com/photo/close-up-view-of-injection-in-arm-6629390/)",
+    "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
+    "tipo": "banco",
+    "alt": "Detalhe de agulha e tubo durante coleta de sangue no braço"
+  },
+  "artigos/bisfosfonatos-osteoporose-associados-menos-demencia-instinct.jpg": {
+    "fonte": "ScienceDaily (http://www.sciencedaily.com/releases/2026/11/261108233037.htm)",
+    "pagina": "https://www.sciencedaily.com/images/1920/brain-shield-dementia-protection.webp",
+    "tipo": "fonte",
+    "alt": "Ilustração de um cérebro dentro de um escudo azul, simbolizando proteção contra demência"
+  },
+  "artigos/particulas-gordura-sangue-infarto-colesterol-controlado-instinct.jpg": {
+    "fonte": "ScienceDaily (http://www.sciencedaily.com/releases/2026/11/261109205415.htm)",
+    "pagina": "http://www.sciencedaily.com/images/1920/male-anatomy-heart-attack-ecg-graph-cardiology.webp",
+    "tipo": "fonte",
+    "alt": "Ilustração de um coração em destaque no peito com traçado de eletrocardiograma"
+  },
+  "artigos/chiclete-experimental-reduziu-o-hpv-em-ate-93-em-amostras-de-saliva-de-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261108203832.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/young-woman-biting-chewing-gum.webp"
+  },
+  "artigos/fda-canetas-olho-2026-11-11-fonte.jpg": {
+    "fonte": "STAT",
+    "pagina": "https://www.statnews.com/2026/11/09/glp-1-drugs-potential-risk-rare-eye-condition-naion-fda/",
+    "tipo": "fonte",
+    "imagem_original": "https://www.statnews.com/wp-content/uploads/2026/11/AdobeStock_6400491-1024x576.jpeg"
+  },
+  "artigos/prostata-tudo-saber-2026-11-11-fonte.jpg": {
+    "fonte": "Agência Brasil",
+    "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/nivel-de-conhecimento-e-prevencao-ao-cancer-de-prostata-cai-no-brasil",
+    "tipo": "fonte",
+    "imagem_original": "https://imagens.ebc.com.br/yJsWKa0Pa4N-iiKSz6PfstXUcY8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/27/_int8619.jpg?itok=R0iFZ1Y_"
+  },
+  "artigos/ai-pathology-ia-celular-triagem-cancer-pele-instinct.jpg": {
+    "fonte": "Divulgação / AI Pathology (via Revista PEGN)",
+    "pagina": "https://s2-pegn.glbimg.com/9c5dPKTQetIvSoD2JUJ0srXF9a0=/0x0:2000x3000/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_ba41d7b1ff5f48b28d3c5f84f30a06af/internal_photos/bs/2026/g/7/KCsF1QT7AO9zCth5D7fw/39a06dc02626bcfaca7dabf5-img-9708.jpg",
+    "tipo": "instinct",
+    "alt": "Willian Boelcke, fundador e CEO da AI Pathology"
+  },
+  "artigos/treino-de-forca-reduz-perda-de-musculo-com-tirzepatida-planilha.jpg": {
+    "fonte": "University of Western Australia",
+    "pagina": "http://www.uwa.edu.au/news/-/media/project/uwa/uwa/newsroom/card-image/2026/weight-train-card.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/bisfosfonatos-osteoporose-associados-menos-demencia-planilha.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/images/1920/brain-shield-dementia-protection.webp",
+    "tipo": "fonte"
+  },
+  "artigos/luminoah-capta-us-25-milhoes-bomba-enteral-planilha.jpg": {
+    "fonte": "Luminoah",
+    "pagina": "https://luminoah.com/wp-content/uploads/2026/11/Luminoah-System-mobile.lum.webp",
+    "tipo": "fonte"
+  },
+  "artigos/particulas-gordura-sangue-infarto-colesterol-controlado-planilha.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "http://www.sciencedaily.com/images/1920/male-anatomy-heart-attack-ecg-graph-cardiology.webp",
+    "tipo": "fonte"
+  },
+  "artigos/comer-menos-proteina-desacelerar-envelhecimento-planilha.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "http://www.sciencedaily.com/images/1920/body-rejuvenation-longevity-strength-boost.webp",
+    "tipo": "fonte"
+  },
+  "artigos/zus-health-capta-us-33-milhoes-prontuario-conectado-planilha.jpg": {
+    "fonte": "Zus Health",
+    "pagina": "https://cdn.prod.website-files.com/69ebb86c9c3cd78bac500783/6abd04067021ca4945babb64_dc9fa26c7b17f4a36a4b39aac46f9f43_opengraph%20%282%29.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/anvisa-aprova-generico-semaglutida-22-canetas-2026-planilha.jpg": {
+    "fonte": "O Globo",
+    "pagina": "https://s2-oglobo.glbimg.com/ebVuNmGihKWQFJE6RjHhFKnWDfQ=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/H/E/cMzPbBQxS3xLhHemdx5Q/semaglutida-pode-ter-novo-beneficio-para-o-coracao-aponta-estudo.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/fda-exige-aviso-doenca-rara-visao-canetas-emagrecedoras-planilha.jpg": {
+    "fonte": "Haberdoedas Photography / Pexels",
+    "pagina": "https://images.pexels.com/photos/32532049/pexels-photo-32532049/free-photo-of-close-up-of-semaglutide-injection-pen-on-surface.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/novo-anticoagulante-reduz-26-risco-segundo-avc-planilha.jpg": {
+    "fonte": "Thirdman / Pexels",
+    "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/postar-madrugada-instagram-associa-solidao-emocional-planilha.jpg": {
+    "fonte": "O Globo",
+    "pagina": "https://s2-oglobo.glbimg.com/TWXIN2d0-vJtEXy0kEIP-p5fTLU=/1472x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/P/i/8j5nBATSG1QalTsTXUIQ/cute-teenage-girl-is-taking-pictures-phone-girl-headphones.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/dieta-exercicio-54-remissao-diabetes-tipo-2-jovens-planilha.jpg": {
+    "fonte": "i-SENS, USA / Pexels",
+    "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/sono-rem-profundo-menor-risco-90-doencas-planilha.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://f.i.uol.com.br/fotografia/2023/09/12/16945404666500a2b22d91f_1694540466_3x2_rt.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/cerebro-criancas-tdah-ansiedade-tres-biotipos-planilha.jpg": {
+    "fonte": "Dziana Hasanbekava / Pexels",
+    "pagina": "https://images.pexels.com/photos/8213255/pexels-photo-8213255.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/imune-ativo-menor-risco-cancer-prostata-planilha.jpg": {
+    "fonte": "SHVETS production / Pexels",
+    "pagina": "https://images.pexels.com/photos/8413389/pexels-photo-8413389.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/parar-glp1-dobro-risco-infarto-avc-morte-planilha.jpg": {
+    "fonte": "Euronews",
+    "pagina": "https://images.euronews.com/articles/stories/09/98/73/78/1200x675_cmsv2_e4e930f5-4891-5a3a-ad1d-a869b98648e4-9987378.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/proteina-ip6k-alvo-novos-remedios-doenca-chagas-planilha.jpg": {
+    "fonte": "Thaise Lara Teixeira/IQ-USP, via Agência FAPESP",
+    "pagina": "https://agencia.fapesp.br/files/post/59583.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/exame-sangue-lesao-antecede-cancer-ovario-planilha.jpg": {
+    "fonte": "Kaboompics / Pexels",
+    "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/jejum-intermitente-gordura-figado-dieta-mediterranea-planilha.jpg": {
+    "fonte": "Alesia Kozik / Pexels",
+    "pagina": "https://images.pexels.com/photos/6065181/pexels-photo-6065181.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/vape-prolongado-queda-funcao-pulmonar-jovens-planilha.jpg": {
+    "fonte": "Anastasia Shuraeva / Pexels",
+    "pagina": "https://images.pexels.com/photos/8795388/pexels-photo-8795388.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/pressao-abaixo-120-apos-avc-reduz-eventos-optimal-stroke-planilha.jpg": {
+    "fonte": "Thirdman / Pexels",
+    "pagina": "https://images.pexels.com/photos/7659573/pexels-photo-7659573.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/diabetes-tipo-2-risco-53-maior-alzheimer-meta-analise-planilha.jpg": {
+    "fonte": "i-SENS, USA / Pexels",
+    "pagina": "https://images.pexels.com/photos/17072086/pexels-photo-17072086/free-photo-of-a-person-holding-a-blood-glucose-meter-on-a-table.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/11-minutos-sono-exercicio-vegetais-10-menos-risco-cardiaco-planilha.jpg": {
+    "fonte": "Futura",
+    "pagina": "https://www.futura-sciences.com/en/wp-content/uploads/2026/11/telechargement-38.webp",
+    "tipo": "fonte"
+  },
+  "artigos/estudo-horizon-pelacarsen-lpa-nao-reduziu-eventos-planilha.jpg": {
+    "fonte": "Kaboompics / Pexels",
+    "pagina": "https://images.pexels.com/photos/6629390/pexels-photo-6629390.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/anvisa-aprova-wegovy-comprimido-obesidade-brasil-planilha.jpg": {
+    "fonte": "Nelson R. de Lima Filho / Wikimedia Commons",
+    "pagina": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Wegovy_-_Semaglutide.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/ai-pathology-ia-celular-triagem-cancer-pele-planilha.jpg": {
+    "fonte": "Divulgação / AI Pathology (via Revista PEGN)",
+    "pagina": "https://s2-pegn.glbimg.com/9c5dPKTQetIvSoD2JUJ0srXF9a0=/0x0:2000x3000/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_ba41d7b1ff5f48b28d3c5f84f30a06af/internal_photos/bs/2026/g/7/KCsF1QT7AO9zCth5D7fw/39a06dc02626bcfaca7dabf5-img-9708.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/anvisa-suspende-lote-mucarela-fatiada-italy-180926-planilha.jpg": {
+    "fonte": "Instagram / Laticínios Italy, via Rede98. Foto do produto em outro lote, não do lote recolhido.",
+    "pagina": "https://98site-assets.s3.amazonaws.com/wp-content/uploads/2026/11/12172448/queijo-mucarela.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/anvisa-vinagre-detergente-nao-desinfetam-frutas-verduras-planilha.jpg": {
+    "fonte": "Pexels",
+    "pagina": "https://images.pexels.com/photos/33171847/pexels-photo-33171847.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-16-empatia-medicina-estudantes-comunicacao-estudos-planilha.jpg": {
+    "fonte": "Pavel Danilyuk / Pexels. https://www.pexels.com/photo/7653129/",
+    "pagina": "https://images.pexels.com/photos/7653129/pexels-photo-7653129.jpeg?auto=compress&w=2000",
+    "tipo": "post"
+  },
+  "artigos/2026-11-16-eua-gasto-remedios-expectativa-vida-comparacao-planilha.jpg": {
+    "fonte": "Anna Shvets / Pexels. https://www.pexels.com/photo/3683051/",
+    "pagina": "https://images.pexels.com/photos/3683051/pexels-photo-3683051.jpeg?auto=compress&w=2000",
+    "tipo": "post"
+  },
+  "artigos/2026-11-18-geracao-sanduiche-cuidado-filhos-pais-apoio-planilha.jpg": {
+    "fonte": "Jsme MILA / Pexels. https://www.pexels.com/photo/elderly-care-at-home-generational-connection-29373893/",
+    "pagina": "https://images.pexels.com/photos/29373893/pexels-photo-29373893/free-photo-of-elderly-care-at-home-generational-connection.jpeg?auto=compress&w=2000",
+    "tipo": "post"
+  },
+  "artigos/2026-11-18-cadeira-rodas-motorizada-importacao-china-planilha.jpg": {
+    "fonte": "Steve Nesius/REUTERS, via Folha de S.Paulo",
+    "pagina": "https://f.i.uol.com.br/fotografia/2026/11/16/17948623776afb6d294756a_1794862377_3x2_xl.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-sono-idosos-fluxo-liquido-cerebro-estudo-planilha.jpg": {
+    "fonte": "Imagem ilustrativa gerada por IA / ScienceDaily.com. https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
+    "pagina": "https://www.sciencedaily.com/images/1920/brain-disease-neuroscience-psychology.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-comissao-lancet-internet-desenho-plataformas-planilha.jpg": {
+    "fonte": "Towfiqu barbhuiya / Pexels. https://www.pexels.com/photo/11594551/",
+    "pagina": "https://images.pexels.com/photos/11594551/pexels-photo-11594551.jpeg?auto=compress&w=2000",
+    "tipo": "post"
+  },
+  "artigos/2026-11-19-pfizer-starna-terapias-celulares-doencas-autoimunes-planilha.jpg": {
+    "fonte": "Pfizer, biblioteca oficial de mídia. https://www.pfizer.com/newsroom/media-assets",
+    "pagina": "https://cdn.pfizer.com/pfizercom/2026-07/Logo_Outside.jpg?VersionId=NmsXFbI85Sj3fe5kYPvcuk2O2EAaKy6i",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-glp1-manipulado-telemedicina-alertas-fda-planilha.jpg": {
+    "fonte": "Getty Images / BioPharma Dive. https://www.biopharmadive.com/news/compounded-glp-1s-telehealth-debate-snake-oil-fda/875065/",
+    "pagina": "https://imgproxy.divecdn.com/yKCjGDWC51aQYUkjfFkvjMpXPQo6RuxYwFrpquhHAAo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUzOTI3ODE1LmpwZw==.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-hims-hers-peptides-lancamento-formulas-manipuladas-planilha.jpg": {
+    "fonte": "Hims & Hers, divulgação oficial. https://news.hims.com/newsroom/peptides-supporting-clinically-guided-care-from-the-inside-out",
+    "pagina": "https://cdn.prod.website-files.com/65b935c3bf525ca05436995b/6afcbf2e7a48417cbcd650d7_26Q4_Hers_peptides_newsroom_1920x1008.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-nice-capsula-esponja-esofago-proposta-planilha.jpg": {
+    "fonte": "Cyted, cedida ao Cancer Research UK. https://news.cancerresearchuk.org/2024/11/28/best4-capsule-sponge-oesophageal-cancer-screening-trial/",
+    "pagina": "https://news.cancerresearchuk.org/wp-content/uploads/2024/11/Cyted-capsule-sponge-enlarged.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-tirzepatida-interrupcao-sintomas-psiquiatricos-relatos-planilha.jpg": {
+    "fonte": "Haberdoedas Photography / Pexels, original da foto usada pela fonte Metrópoles. https://www.pexels.com/photo/close-up-of-semaglutide-injection-pen-on-surface-32532049/",
+    "pagina": "https://images.pexels.com/photos/32532049/pexels-photo-32532049/free-photo-of-close-up-of-semaglutide-injection-pen-on-surface.jpeg?auto=compress&w=2000",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-sao-paulo-mil-doses-vacina-mpox-grupos-prioritarios-planilha.jpg": {
+    "fonte": "Imagem ilustrativa: Jefferson Rudy / Agência Senado, via CNN Brasil. https://www.cnnbrasil.com.br/politica/integrantes-do-pp-cogitam-nomes-para-o-ministerio-da-saude-em-caso-de-troca/",
+    "pagina": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/ministerio_da_saude_fachada_brasilia_04-e1673880544239.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-teste-galleri-deteccao-cancer-limites-mortalidade-planilha.jpg": {
+    "fonte": "GRAIL, biblioteca oficial de mídia. https://grail.com/media-resources/",
+    "pagina": "https://grail.com/wp-content/uploads/2024/05/Single_Use_Mock_Up_10-21-scaled.png",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-adesivo-ultrassom-sono-rem-estudo-pequeno-planilha.jpg": {
+    "fonte": "Huiliang Evan Wang, via ScienceDaily / University of Texas at Austin. https://www.sciencedaily.com/releases/2026/08/260806050709.htm",
+    "pagina": "https://www.sciencedaily.com/images/1920/ultrasound-patch-boosts-rem-sleep.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-enxaqueca-cigarro-associacao-avc-precoce-planilha.jpg": {
+    "fonte": "Foto: Greta Hoffman / Pexels. Fundo de post, com recorte horizontal. https://www.pexels.com/photo/unrecognizable-man-with-coffee-and-cigarette-7674864/",
+    "pagina": "https://images.pexels.com/photos/7674864/pexels-photo-7674864.jpeg?auto=compress&fit=crop&w=2000&h=1200",
+    "tipo": "post"
+  },
+  "artigos/2026-11-19-dengue-reinfeccao-gravidade-sinais-alarme-planilha.jpg": {
+    "fonte": "Foto: Tima Miroshnichenko / Pexels. Fundo do post, recorte horizontal. https://www.pexels.com/photo/dextrose-inserted-to-a-patient-6010930/",
+    "pagina": "https://images.pexels.com/photos/6010930/pexels-photo-6010930.jpeg?auto=compress&fit=crop&w=2000&h=1200",
+    "tipo": "post"
+  },
+  "artigos/2026-11-19-resistencia-antimicrobiana-planos-verba-diagnostico-planilha.jpg": {
+    "fonte": "Foto: Polina Tankilevitch / Pexels, fundo de post com recorte horizontal. https://www.pexels.com/photo/3873192/",
+    "pagina": "https://images.pexels.com/photos/3873192/pexels-photo-3873192.jpeg?auto=compress&w=2000&fit=crop&h=1200",
+    "tipo": "post"
+  },
+  "artigos/2026-11-19-ufpr-creme-canabinoides-psoriase-pre-clinico-planilha.jpg": {
+    "fonte": "Miller Eszter / Pixabay, via UFPR. https://ufpr.br/ufpr-firma-parceria-para-estudar-tratamento-de-psoriase-por-meio-de-cannabis-medicinal/",
+    "pagina": "https://ufpr.br/wp-content/uploads/2026/11/miller_eszter-psoriasis-5996424-scaled.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-acelera-sus-projetos-medicamentos-diagnostico-planilha.jpg": {
+    "fonte": "Imagem ilustrativa: Jefferson Rudy / Agência Senado, via CNN Brasil. https://www.cnnbrasil.com.br/politica/integrantes-do-pp-cogitam-nomes-para-o-ministerio-da-saude-em-caso-de-troca/",
+    "pagina": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/10/ministerio_da_saude_fachada_brasilia_04-e1673880544239.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-19-vacinas-autismo-pesquisa-crencas-eua-planilha.jpg": {
+    "fonte": "Foto: SHVETS production / Pexels. Fundo de post com recorte horizontal. https://www.pexels.com/photo/white-pills-on-blister-pack-9742768/",
+    "pagina": "https://images.pexels.com/photos/9742768/pexels-photo-9742768.jpeg?auto=compress&w=2000&fit=crop&h=1200",
+    "tipo": "post"
+  },
+  "artigos/2026-11-20-exames-faixa-referencia-contexto-planilha.jpg": {
+    "fonte": "Foto: Pavel Danilyuk / Pexels. Fundo de post com recorte horizontal. https://www.pexels.com/photo/blood-sample-in-a-tube-for-test-8442440/",
+    "pagina": "https://images.pexels.com/photos/8442440/pexels-photo-8442440.jpeg?auto=compress&w=2000&fit=crop&h=1200",
+    "tipo": "post"
+  },
+  "artigos/2026-11-20-rj-registro-nascimento-biometria-maes-bebes-planilha.jpg": {
+    "fonte": "Foto: Gordon KY / Pexels. Fundo do post, recorte horizontal. https://www.pexels.com/photo/gentle-hands-cradling-newborn-baby-feet-35017924/",
+    "pagina": "https://images.pexels.com/photos/35017924/pexels-photo-35017924/free-photo-of-gentle-hands-cradling-newborn-baby-feet.jpeg?auto=compress&w=2000&h=1200&fit=crop&crop=top",
+    "tipo": "post"
+  },
+  "artigos/2026-11-19-curcuma-artrose-joelho-revisao-cochrane-planilha.jpg": {
+    "fonte": "iStock, via Cochrane. https://www.cochrane.org/about-us/news/new-evidence-questions-benefits-turmeric-knee-arthritis",
+    "pagina": "https://www.cochrane.org/sites/default/files/uploads/media/images/iStock-977451364.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-21-medicos-negros-historia-cuidado-racismo-planilha.jpg": {
+    "fonte": "Acervo Biblioteca Nacional, via Radis/Fiocruz. https://radis.ensp.fiocruz.br/reportagem/sanitaristas-reportagem/juliano-moreira-um-homem-a-frente-de-seu-tempo/",
+    "pagina": "https://radis.ensp.fiocruz.br/wp-content/uploads/2021/08/227_juliano-moreira_biblioteca-nacional-2.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-21-dieta-cetogenica-gordura-figado-ensaio-planilha.jpg": {
+    "fonte": "Shutterstock, via ScienceDaily. https://www.sciencedaily.com/releases/2026/11/261120070904.htm",
+    "pagina": "https://www.sciencedaily.com/images/1920/human-liver-organ-damage.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-21-queda-cabelo-bula-tirzepatida-planilha.jpg": {
+    "fonte": "Eli Lilly and Company, site oficial do Zepbound. https://zepbound.lilly.com/what-is-zepbound",
+    "pagina": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ca0f09ce-afa3-4ef6-bd76-215ea7f92aba/as/Zepbound_Web3.0_whatIsZepbound_desktop.avif?assetname=Zepbound_Web3.0_whatIsZepbound_desktop.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-21-vacina-gripe-variacao-protecao-18-temporadas-planilha.jpg": {
+    "fonte": "kaboompics/Pexels, fotografia usada pelo MedicalXpress. https://medicalxpress.com/news/2026-11-flu-vaccine-effectiveness-weaker-advertised.html | Original: https://www.pexels.com/photo/person-holding-an-injection-5207030/",
+    "pagina": "https://images.pexels.com/photos/5207030/pexels-photo-5207030.jpeg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-22-insonia-continuar-dormindo-qualidade-sono-planilha.jpg": {
+    "fonte": "Simeon Stoilov / Pexels, foto de fundo do slide 3 do post. Recorte horizontal. https://www.pexels.com/photo/19191287/",
+    "pagina": "https://images.pexels.com/photos/19191287/pexels-photo-19191287/free-photo-of-desk-lamp-illuminating-dark-bedroom.jpeg?auto=compress&w=2000&h=1200&fit=crop&crop=center",
+    "tipo": "post"
+  },
+  "artigos/2026-11-22-microplasticos-agua-moleculas-reativas-laboratorio-planilha.jpg": {
+    "fonte": "Shutterstock / ScienceDaily. https://www.sciencedaily.com/releases/2026/11/261120075549.htm",
+    "pagina": "https://www.sciencedaily.com/images/1920/microplastic-nanoplastic-fingertip.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-22-emenda-vapes-anvisa-proibicao-brasil-planilha.jpg": {
+    "fonte": "Roque de Sá / Agência Senado, via Nexo. https://www.nexojornal.com.br/externo/2026/11/21/cigarro-vape-pod-mp-jabutis-camara-dos-deputados-brasil",
+    "pagina": "https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/11/53137408214_6a9b8abac3_k.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-22-henry-ford-implante-artrite-reumatoide-setpoint-planilha.jpg": {
+    "fonte": "Imagem de produto: SetPoint Medical. https://setpointmedical.com/therapy/",
+    "pagina": "https://setpointmedical.com/wp-content/uploads/2025/06/banner-therapy-Hands2.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-22-fda-recusa-capricor-deramiocel-duchenne-planilha.jpg": {
+    "fonte": "Capricor Therapeutics, fundo institucional do site. Ilustração, não imagem de resultado clínico. https://www.capricor.com/",
+    "pagina": "https://d1io3yog0oux5.cloudfront.net/_a1c95df03b1895f9d1b5fdc017b15f11/capricor/files/theme/images/pagebanner-default.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-23-antocianinas-coracao-coortes-ensaios-planilha.jpg": {
+    "fonte": "Tony/Adobe Stock, na Folha de S.Paulo. https://www1.folha.uol.com.br/equilibrioesaude/2026/11/substancias-em-uva-jabuticaba-e-berinjela-podem-beneficiar-o-coracao.shtml",
+    "pagina": "https://f.i.uol.com.br/fotografia/2026/08/04/17858592776a720ccd622bd_1785859277_3x2_rt.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/treino-forca-envelhecimento-beneficios-limites-planilha.jpg": {
+    "fonte": "TIME. Foto-ilustração de Chloe Dowling; imagem-base artpartner-images/Getty Images.",
+    "pagina": "https://static.time.com/v3/assets/bltea6093859af6183b/blta87f61fd2d1ef2c3/6998ca737323af527c2bceae/Why-Strength-Training-Is-Non-Negotiable-as-You-Age.png?branch=production&width=2000&quality=75&auto=webp&crop=16:9",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-22-ringconn-anel-senhor-dos-aneis-anuncio-planilha.jpg": {
+    "fonte": "Imagem de produto: RingConn. Material oficial. https://ringconn.com/products/the-one-ring",
+    "pagina": "https://ringconn.com/cdn/shop/files/The_One_Ring_1.webp?v=1794308333",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-23-nad-ribosideo-nicotinamida-parkinson-nopark-planilha.jpg": {
+    "fonte": "Colourbox, na Universidade de Bergen. Fotografia ilustrativa, sem atribuição de diagnóstico à pessoa retratada. https://www.uib.no/en/research/featured/major-trial-of-nad-boosting-treatment-finds-no-benefit-in-parkinsons-disease",
+    "pagina": "https://www.uib.no/sites/default/files/2026-10/COLOURBOX26712648.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-24-medicamentos-passados-microbioma-intestinal-planilha.jpg": {
+    "fonte": "Shutterstock, na ScienceDaily. Ilustração do ambiente intestinal, não imagem de amostra dos participantes. https://www.sciencedaily.com/releases/2026/11/261120071501.htm",
+    "pagina": "https://www.sciencedaily.com/images/1920/bacteria-intestinal-microbiome-in-digestive-tract.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-24-fda-giredestrant-cancer-mama-inicial-planilha.jpg": {
+    "fonte": "Roche. Ilustração institucional de oncologia, não imagem do medicamento. https://www.roche.com/",
+    "pagina": "https://assets.roche.com/f/176343/2020x1180/8cc3d3cdd4/oncology.png",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-24-sp-distribuicao-vacina-mpox-grupos-prioritarios-planilha.jpg": {
+    "fonte": "Dado Ruvic/Reuters, na Folha. Tubos para testes de mpox, fotografia ilustrativa de laboratório, não da vacina. https://www1.folha.uol.com.br/equilibrioesaude/2026/11/estado-de-sao-paulo-comeca-a-distribuir-vacina-contra-mpox-siaba-quem-pode-receber.shtml",
+    "pagina": "https://f.i.uol.com.br/fotografia/2024/11/18/1731946402673b67a277398_1731946402_3x2_rt.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-24-racionamento-acucar-inicio-vida-idade-biologica-planilha.jpg": {
+    "fonte": "ScienceAlert. https://www.sciencealert.com/people-exposed-to-sugar-rationing-in-early-life-appear-biologically-younger-in-their-50s",
+    "pagina": "https://www.sciencealert.com/images/2026/11/SugarFallingOffSpoonInGoldTones-2048x1152.png",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-25-luz-verde-relogio-pulso-fases-sono-planilha.jpg": {
+    "fonte": "Getty Images, na Live Science. Fotografia ilustrativa, não de um participante do estudo. https://www.livescience.com/health/heart-circulation/how-do-fitness-trackers-measure-your-heart-rate",
+    "pagina": "https://cdn.mos.cms.futurecdn.net/xc2Z2MmAPbAyLVbEAskBk3.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-25-glicemia-juventude-memoria-meia-idade-cardia-planilha.jpg": {
+    "fonte": "Reversing Your Diabetes Today/Wikimedia Commons, CC0 1.0. Fotografia ilustrativa de punção capilar, não de participante do estudo. https://commons.wikimedia.org/wiki/File:Testing_Blood_Sugar_Levels.jpg",
+    "pagina": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Testing_Blood_Sugar_Levels.jpg",
+    "tipo": "post"
+  },
+  "artigos/2026-11-25-perfil-circadiano-depressao-estudo-exploratorio-planilha.jpg": {
+    "fonte": "Shutterstock, na ScienceDaily. Ilustração do tema, não de participantes do estudo. https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
+    "pagina": "https://www.sciencedaily.com/images/1920/happy-and-sad-smiley-faces-depression.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-25-cannabis-idade-inicio-psicose-meta-analise-planilha.jpg": {
+    "fonte": "Shutterstock, na ScienceDaily. Ilustração conceitual, não imagem de um participante. https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
+    "pagina": "https://www.sciencedaily.com/images/1920/cannabis-mental-health-marijuana-psychiatry-anxiety.webp",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-26-resfriado-antibiotico-alivio-sintomas-limites-planilha.jpg": {
+    "fonte": "Captain MarcusL/Wikimedia Commons, CC BY-SA 4.0. Fotografia sem alterações, ilustrativa. https://commons.wikimedia.org/wiki/File:A_tissue_box.jpg Licença: https://creativecommons.org/licenses/by-sa/4.0/",
+    "pagina": "https://upload.wikimedia.org/wikipedia/commons/7/79/A_tissue_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-26-cigarro-vape-saquinho-nicotina-riscos-diferentes-planilha.jpg": {
+    "fonte": "Kiwiev/Wikimedia Commons, CC0 1.0. Fotografia ilustrativa, sem endosso da marca. Cópia em Free-images. https://commons.wikimedia.org/wiki/File:Cigarette_in_ashtray_(option_2_of_2).JPG",
+    "pagina": "https://free-images.com/or/727d/cigarette_in_ashtray_option_0.jpg",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-26-protese-joelho-robo-racer-knee-ensaio-planilha.jpg": {
+    "fonte": "آرمین / Wikimedia Commons, CC0 1.0. Fotografia ilustrativa de instrumentos genéricos, não do sistema Mako nem dos participantes. https://commons.wikimedia.org/wiki/File:Surgical_Instruments_01.jpg",
+    "pagina": "https://upload.wikimedia.org/wikipedia/commons/8/88/Surgical_Instruments_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-26-mamografia-medico-condenacao-primeira-instancia-desinformacao-planilha.jpg": {
+    "fonte": "Sora Shimazaki / Pexels. Fotografia simbólica, não mostra o caso ou seus envolvidos. Licença Pexels: https://www.pexels.com/license/ . Fonte: https://www.pexels.com/photo/close-up-photo-of-a-wooden-gavel-5668481/",
+    "pagina": "https://images.pexels.com/photos/5668481/pexels-photo-5668481.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-26-finep-120-milhoes-pesquisas-sus-planilha.jpg": {
+    "fonte": "Tima Miroshnichenko / Pexels, licença Pexels. Fotografia ilustrativa, não mostra projeto selecionado ou instituição beneficiária. https://www.pexels.com/photo/close-up-photo-of-laboratory-apparatuses-5428263/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/5428263/pexels-photo-5428263.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/bruno-lagoeiro-capa.jpg": {
+    "fonte": "Caveo",
+    "pagina": "https://www.instagram.com/caveotecnologia/",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-24-antidepressivos-resposta-sustentada-revisao-planilha.jpg": {
+    "fonte": "Magnific, na Veja Saúde. Imagem ilustrativa de medicamentos, não identifica os produtos avaliados na pesquisa. https://saude.abril.com.br/medicina/estudo-compara-21-antidepressivos-e-aponta-os-tres-que-mantem-melhor-resposta-ao-tratamento/",
+    "pagina": "https://saude.abril.com.br/wp-content/uploads/2026/11/medicines-drugs-pharmaceutical-treatment.jpg?quality=85&w=1920&h=1080&crop=1&strip=info",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-24-brasil-estudo-vacina-terapeutica-cancer-oxford-planilha.jpg": {
+    "fonte": "Pexels, na matéria do g1. Fotografia ilustrativa, não da vacina experimental. https://g1.globo.com/saude/noticia/2026/11/23/brasil-preve-iniciar-testes-de-vacina-terapeutica-contra-o-cancer-em-2027-anuncia-ministerio-da-saude.ghtml",
+    "pagina": "https://s2-g1.glbimg.com/toNmVC6erwmk1wAThhB8K_fWYNU=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/G/Sn06DeRROWIYUh73LRnQ/pexels-cottonbro-3952237.jpg",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-26-tdah-gravidez-coorte-neurodesenvolvimento-planilha.jpg": {
+    "fonte": "Nowforever / Wikimedia Commons, CC BY-SA 4.0. Fotografia sem alteração; ilustrativa, não representa participante ou uso de medicamentos. Licença: https://creativecommons.org/licenses/by-sa/4.0/ . Fonte: https://commons.wikimedia.org/wiki/File:Pregnant_woman_at_6th_month.jpg",
+    "pagina": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pregnant_woman_at_6th_month.jpg",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-27-som-alto-volume-tempo-escuta-segura-oms-planilha.jpg": {
+    "fonte": "Ivan S / Pexels, licença Pexels. Fotografia ilustrativa, não de pessoa diagnosticada com perda auditiva. https://www.pexels.com/photo/4162581/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/4162581/pexels-photo-4162581.jpeg",
+    "tipo": "post"
+  },
+  "artigos/2026-11-27-antidepressivo-pai-preconcepcao-coorte-limites-planilha.jpg": {
+    "fonte": "Pavel Danilyuk / Pexels, licença Pexels. Fotografia ilustrativa, não mostra o estudo nem identifica seu objeto específico. Fonte: https://www.pexels.com/photo/glass-of-water-and-medication-on-white-surface-6753139/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/6753139/pexels-photo-6753139.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-27-genetica-psa-risco-cancer-prostata-coorte-planilha.jpg": {
+    "fonte": "Tima Miroshnichenko / Pexels, licença Pexels. Fotografia ilustrativa, não mostra o estudo nem identifica seu objeto específico. Fonte: https://www.pexels.com/photo/microscope-beside-a-computer-9574561/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/9574561/pexels-photo-9574561.jpeg",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-27-urolitina-a-ensaio-obesidade-vasos-cerebro-planilha.jpg": {
+    "fonte": "Deise Elen / Pexels. Fotografia ilustrativa, não mostra os produtos do ensaio. Fonte: https://www.pexels.com/photo/pink-and-white-pills-spilled-from-open-bottle-31406894/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/31406894/pexels-photo-31406894/free-photo-of-pink-and-white-pills-spilled-from-open-bottle.jpeg?auto=compress&w=6000&dpr=1",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-27-pao-integral-prediabetes-ensaio-glicose-planilha.jpg": {
+    "fonte": "Polina Tankilevitch / Pexels. Fotografia ilustrativa, não mostra os produtos do ensaio. Fonte: https://www.pexels.com/photo/brown-bread-on-white-surface-8599720/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/8599720/pexels-photo-8599720.jpeg?auto=compress&w=3000&dpr=1",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-27-inca-atlas-tumoral-populacao-brasileira-planilha.jpg": {
+    "fonte": "Tara Winstead / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações do anúncio. Fonte: https://www.pexels.com/photo/a-collection-of-blue-cap-plastic-test-tubes-in-a-rack-7722535/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/7722535/pexels-photo-7722535.jpeg?auto=compress&w=6112&dpr=1",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-27-unaids-cortes-recursos-acesso-prevencao-hiv-planilha.jpg": {
+    "fonte": "Klaus Nielsen / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações do anúncio. Recorte horizontal da fotografia original. Fonte: https://www.pexels.com/photo/pink-condoms-on-white-background-6303795/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/6303795/pexels-photo-6303795.jpeg?auto=compress&w=3713&dpr=1&h=2475&fit=crop",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-inatividade-sintomas-depressivos-risco-metabolico-planilha.jpg": {
+    "fonte": "teyi 徐 / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/empty-walkway-in-the-park-17498442/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/17498442/pexels-photo-17498442/free-photo-of-empty-walkway-in-the-park.jpeg?auto=compress&w=4080&dpr=1",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-postura-celular-dor-pescoco-ergonomia-limites-planilha.jpg": {
+    "fonte": "Jakub Zerdzicki / Pexels. Fotografia ilustrativa, não mostra participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/open-laptop-white-empty-screen-mockup-home-interior-concrete-wall-27413496/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/27413496/pexels-photo-27413496/free-photo-of-open-laptop-white-empty-screen-mockup-home-interior-concrete-wall.jpeg?auto=compress&w=3000&dpr=1",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-linfoma-sobrevida-sus-rede-privada-sp-coorte-planilha.jpg": {
+    "fonte": "Zakir Rushanly / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra hospital participante, óvulos ou equipamentos da pesquisa. Fonte: https://www.pexels.com/photo/an-empty-hospital-bed-11782003/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/11782003/pexels-photo-11782003.jpeg?auto=compress&w=6240&dpr=1&h=3000&fit=crop&crop=bottom",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-vacina-gripe-internacao-infarto-coorte-suecia-planilha.jpg": {
+    "fonte": "Marta Branco / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra vacina, participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/sterile-vaccine-vials-and-syringes-on-blue-background-39461627/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/39461627/pexels-photo-39461627/free-photo-of-sterile-vaccine-vials-and-syringes-on-blue-background.jpeg?auto=compress&w=4640&dpr=1&h=3093&fit=crop&crop=center",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-atividade-lazer-trabalho-demencia-revisao-observacional-planilha.jpg": {
+    "fonte": "Chris F / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra vacina, participantes ou instalações da pesquisa. Fonte: https://www.pexels.com/photo/empty-path-in-a-park-at-autumn-10449391/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/10449391/pexels-photo-10449391.jpeg?auto=compress&w=3750&dpr=1&h=2500&fit=crop&crop=center",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-leite-cru-pasteurizacao-risco-orientacao-cdc-planilha.jpg": {
+    "fonte": "Engin Akyurt / Pexels. Foto ilustrativa, não mostra produto ou material usado na pesquisa. Fonte: https://www.pexels.com/photo/a-glass-of-milk-on-a-white-surface-4324359/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/4324359/pexels-photo-4324359.jpeg?auto=compress&w=6154&dpr=1",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-imdatifan-cancer-rim-ensaio-inicial-limites-planilha.jpg": {
+    "fonte": "Kaboompics.com / Pexels. Foto ilustrativa, não mostra produto ou material usado na pesquisa. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-28-talhesin-ovulos-camundongos-cromossomos-laboratorio-planilha.jpg": {
+    "fonte": "Kaboompics.com / Pexels. Recorte horizontal sem ampliação. Foto ilustrativa, não mostra hospital participante, óvulos ou equipamentos da pesquisa. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-29-atlas-tronco-cerebral-transtorno-sono-rem-planilha.jpg": {
+    "fonte": "Anna Tarazevich / Pexels. Foto ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/white-pillow-and-bed-sheet-6412473/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/6412473/pexels-photo-6412473.jpeg?auto=compress&w=3024&h=2016&dpr=1&fit=crop&crop=center",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-29-ultrassom-vasos-rim-estudo-viabilidade-planilha.jpg": {
+    "fonte": "Kaboompics.com / Pexels. Foto ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-29-pfas-quimicos-persistentes-cancer-figado-associacao-planilha.jpg": {
+    "fonte": "MART PRODUCTION / Pexels. Fotografia ilustrativa, não mostra amostras ou equipamento do estudo. Fonte: https://www.pexels.com/photo/dark-glass-addiction-emergency-7230835/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/7230835/pexels-photo-7230835.jpeg?auto=compress&w=6000&dpr=1",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-29-psilocibina-depressao-ensaio-pequeno-limites-planilha.jpg": {
+    "fonte": "Kaboompics.com / Pexels. Fotografia ilustrativa, não mostra amostras ou equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-29-sono-longo-vida-profissional-coortes-finlandia-planilha.jpg": {
+    "fonte": "Anna Tarazevich / Pexels. Fotografia ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/white-pillow-and-bed-sheet-6412473/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/6412473/pexels-photo-6412473.jpeg?auto=compress&w=3024&h=2016&dpr=1&fit=crop&crop=center",
+    "tipo": "banco"
+  },
+  "artigos/2026-11-29-autismo-diversidade-padroes-cerebrais-videos-planilha.jpg": {
+    "fonte": "Kaboompics.com / Pexels. Fotografia ilustrativa, não mostra participante nem equipamento do estudo. Recorte horizontal sem ampliação. Fonte: https://www.pexels.com/photo/black-microscope-in-close-up-photography-8539726/ . Licença: https://www.pexels.com/license/",
+    "pagina": "https://images.pexels.com/photos/8539726/pexels-photo-8539726.jpeg?auto=compress&w=6519&dpr=1&h=3300&fit=crop&crop=top",
+    "tipo": "banco"
+  },
+  "artigos/antidepressivos-sono-2026-11-29-post.jpg": {
+    "fonte": "Friends (Warner Bros.)",
+    "pagina": "",
+    "tipo": "post"
+  },
+  "especialidades/geral-3.jpg": {
+    "fotografo": "World Sikh Organization of Canada",
+    "pagina": "https://www.pexels.com/photo/pharmacist-at-counter-14797864/",
+    "fonte": "Pexels",
+    "alt": "Farmacêutico atende no balcão de uma farmácia"
+  },
+  "especialidades/geral-4.jpg": {
+    "fotografo": "RDNE Stock project",
+    "pagina": "https://www.pexels.com/photo/nurse-pushing-a-wheelchair-on-hospital-hallway-6129141/",
+    "fonte": "Pexels",
+    "alt": "Profissional de saúde empurra cadeira de rodas em corredor de hospital"
+  },
+  "especialidades/geral-5.jpg": {
+    "fotografo": "Thirdman",
+    "pagina": "https://www.pexels.com/photo/close-up-of-a-lab-worker-distributing-medication-into-capsules-8940471/",
+    "fonte": "Pexels",
+    "alt": "Mãos com luvas usam pipeta sobre placa de laboratório"
+  },
+  "especialidades/geral-6.jpg": {
+    "fotografo": "kaboompics",
+    "pagina": "https://www.pexels.com/photo/woman-looking-at-the-laptop-screen-7195087/",
+    "fonte": "Pexels",
+    "alt": "Paciente em casa conversa com médica por chamada de vídeo"
+  },
+  "especialidades/endocrinologia-3.jpg": {
+    "fotografo": "Pavel Danilyuk",
+    "pagina": "https://www.pexels.com/photo/a-woman-holding-an-insulin-injection-pen-7653692/",
+    "fonte": "Pexels",
+    "alt": "Mão segura uma caneta de aplicação de insulina"
+  },
+  "especialidades/endocrinologia-4.jpg": {
+    "fotografo": "Andres  Ayrton",
+    "pagina": "https://www.pexels.com/photo/crop-person-on-weight-scales-6550832/",
+    "fonte": "Pexels",
+    "alt": "Pés sobre uma balança de banheiro"
+  },
+  "especialidades/oncologia-3.jpg": {
+    "fotografo": "Thirdman",
+    "pagina": "https://www.pexels.com/photo/a-doctor-taking-the-woman-s-blood-pressure-7659566/",
+    "fonte": "Pexels",
+    "alt": "Médica conversa com paciente que usa lenço na cabeça"
+  },
+  "especialidades/oncologia-4.jpg": {
+    "fotografo": "Anna Shvets",
+    "pagina": "https://www.pexels.com/photo/doctor-looking-at-x-ray-photo-4225925/",
+    "fonte": "Pexels",
+    "alt": "Médica de máscara examina uma radiografia de tórax"
+  },
+  "especialidades/nutrologia-3.jpg": {
+    "fotografo": "Mike Jones",
+    "pagina": "https://www.pexels.com/photo/woman-wearing-a-white-top-choosing-watermelons-in-a-fruit-stand-8805129/",
+    "fonte": "Pexels",
+    "alt": "Mulher escolhe frutas em uma banca de feira"
+  },
+  "especialidades/nutrologia-4.jpg": {
+    "fotografo": "RDNE Stock project",
+    "pagina": "https://www.pexels.com/photo/close-up-view-of-chef-cutting-vegetable-10432860/",
+    "fonte": "Pexels",
+    "alt": "Mãos picam legumes sobre uma tábua de cozinha"
+  },
+  "especialidades/cardiologia-3.jpg": {
+    "fotografo": "Yaroslav Shuraev",
+    "pagina": "https://www.pexels.com/photo/person-using-a-digital-blood-pressure-monitor-8088852/",
+    "fonte": "Pexels",
+    "alt": "Pessoa mede a pressão no braço com aparelho digital em casa"
+  },
+  "especialidades/cardiologia-4.jpg": {
+    "fotografo": "Muhammed Hanefi",
+    "pagina": "https://www.pexels.com/photo/elderly-man-walking-in-peaceful-park-pathway-35445595/",
+    "fonte": "Pexels",
+    "alt": "Homem idoso caminha em uma pista de parque"
+  },
+  "especialidades/infectologia-3.jpg": {
+    "fotografo": "SHVETS production",
+    "pagina": "https://www.pexels.com/photo/close-up-of-doctor-applying-syringe-8413214/",
+    "fonte": "Pexels",
+    "alt": "Profissional de luvas aplica vacina no braço de uma pessoa"
+  },
+  "especialidades/infectologia-4.jpg": {
+    "fotografo": "Jenny K.",
+    "pagina": "https://www.pexels.com/photo/a-person-washing-her-hands-3872806/",
+    "fonte": "Pexels",
+    "alt": "Mãos ensaboadas sendo lavadas na pia"
+  },
+  "especialidades/dermatologia-3.jpg": {
+    "fotografo": "kaboompics",
+    "pagina": "https://www.pexels.com/photo/woman-applying-sunblock-on-her-back-8363663/",
+    "fonte": "Pexels",
+    "alt": "Mulher passa protetor solar no ombro na praia"
+  },
+  "especialidades/neurologia-3.jpg": {
+    "fotografo": "SHVETS production",
+    "pagina": "https://www.pexels.com/photo/person-holding-rubik-s-cube-8899994/",
+    "fonte": "Pexels",
+    "alt": "Homem idoso monta um cubo mágico"
+  },
+  "especialidades/psiquiatria-3.jpg": {
+    "fotografo": "kaboompics",
+    "pagina": "https://www.pexels.com/photo/troubled-woman-talking-to-therapist-6255882/",
+    "fonte": "Pexels",
+    "alt": "Duas mulheres conversam sentadas em um sofá durante uma sessão de terapia"
+  },
+  "especialidades/medicina-do-esporte-3.jpg": {
+    "fotografo": "Anastasia  Shuraeva",
+    "pagina": "https://www.pexels.com/photo/a-woman-about-to-carry-a-barbell-4944006/",
+    "fonte": "Pexels",
+    "alt": "Mulher levanta barra com pesos em uma academia"
+  },
+  "especialidades/ortopedia-3.jpg": {
+    "fotografo": "Towfiqu barbhuiya",
+    "pagina": "https://www.pexels.com/photo/person-in-black-and-white-stripe-shirt-pinching-skin-on-knee-11716938/",
+    "fonte": "Pexels",
+    "alt": "Pessoa sentada segura o joelho com as duas mãos"
+  },
+  "especialidades/medicina-do-sono-3.jpg": {
+    "fotografo": "PNW Production",
+    "pagina": "https://www.pexels.com/photo/woman-turning-off-alarm-clock-8090988/",
+    "fonte": "Pexels",
+    "alt": "Mulher cansada na cama estende a mão para o despertador"
+  },
+  "especialidades/gastroenterologia-3.jpg": {
+    "fotografo": "Sora Shimazaki",
+    "pagina": "https://www.pexels.com/photo/woman-suffering-from-a-stomach-pain-lying-down-on-couch-5938365/",
+    "fonte": "Pexels",
+    "alt": "Mulher deitada no sofá com as mãos na barriga, com dor"
+  },
+  "editorias/noticias.jpg": {
+    "fotografo": "Werner Pfennig",
+    "pagina": "https://www.pexels.com/photo/a-man-in-black-suit-talking-to-a-man-and-a-woman-6950237/",
+    "fonte": "Pexels",
+    "alt": "Repórteres entrevistam um homem com microfones"
+  },
+  "editorias/noticias-2.jpg": {
+    "fotografo": "MART  PRODUCTION",
+    "pagina": "https://www.pexels.com/photo/a-person-holding-a-newspaper-7256305/",
+    "fonte": "Pexels",
+    "alt": "Pessoa lê jornal em uma mesa com café e celular"
+  },
+  "editorias/mercado-de-saude-2.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/filling-cans-with-freshly-brewed-beers-5532674/",
+    "fonte": "Pexels",
+    "alt": "Linha de envase em uma fábrica"
+  },
+  "editorias/mercado-de-saude-3.jpg": {
+    "fotografo": "Yan Krukau",
+    "pagina": "https://www.pexels.com/photo/colleagues-working-in-an-office-7792836/",
+    "fonte": "Pexels",
+    "alt": "Equipe trabalha em volta de uma mesa com papéis e tablets"
+  },
+  "editorias/pesquisa.jpg": {
+    "fotografo": "Edward Jenner",
+    "pagina": "https://www.pexels.com/photo/a-woman-using-microscope-4033304/",
+    "fonte": "Pexels",
+    "alt": "Pesquisadora observa amostra em um microscópio no laboratório"
+  },
+  "editorias/pesquisa-2.jpg": {
+    "fotografo": "Tahir Xəlfəquliyev",
+    "pagina": "https://www.pexels.com/photo/healthcare-professional-conducting-blood-donation-37553398/",
+    "fonte": "Pexels",
+    "alt": "Profissional de saúde coleta sangue do braço de um homem"
+  },
+  "editorias/saude-3.jpg": {
+    "fotografo": "Liliana Drew",
+    "pagina": "https://www.pexels.com/photo/elderly-woman-and-man-walking-together-8498153/",
+    "fonte": "Pexels",
+    "alt": "Jovem e mulher mais velha caminham abraçados depois do exercício"
+  },
+  "editorias/saude-4.jpg": {
+    "fotografo": "cottonbro studio",
+    "pagina": "https://www.pexels.com/photo/woman-in-white-suit-with-stethoscope-talking-to-a-person-7579823/",
+    "fonte": "Pexels",
+    "alt": "Médica conversa com paciente em uma mesa de consultório"
+  },
+  "artigos/2026-11-29-dm64-efeitos-remedios-post.jpg": {
+    "fonte": "cottonbro studio / Pexels",
+    "pagina": "",
+    "tipo": "post"
+  },
+  "artigos/2026-12-01-h01-humana-anuncio-post.jpg": {
+    "fonte": "Marcelo Gleiser no Fronteiras do Pensamento / Wikimedia Commons (CC BY-SA 2.0)",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Marcelo_Gleiser_no_Fronteiras_do_Pensamento_Florian%C3%B3polis_2013_(10277898554).jpg",
+    "tipo": "post"
+  },
+  "artigos/2026-12-01-covid-rio-casos-leitos-estaveis-planilha.jpg": {
+    "fonte": "Tony Winston / Agência Brasília (EBC), republicação jornalística autorizada mediante crédito. Fotografia ilustrativa de testagem para covid-19; não mostra pacientes do boletim.",
+    "pagina": "https://imagens.ebc.com.br/NzxtCC5-t3sxGpQu7F4O_1Kfk40=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=cTq3UygP",
+    "tipo": "fonte"
+  },
+  "artigos/2026-12-01-hiv-50-anos-sus-biktarvy-rins-ossos-planilha.jpg": {
+    "fonte": "Fabio Rodrigues-Pozzebom / Agência Brasil (EBC), republicação jornalística autorizada mediante crédito. Fotografia ilustrativa de testagem rápida para HIV, não mostra pacientes da reportagem.",
+    "pagina": "https://imagens.ebc.com.br/uJJ3Eyb0E3Cu8stnJuMbpsbcB7I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/01/pzzb3458.jpg?itok=MQgMi7c3",
+    "tipo": "fonte"
+  },
+  "artigos/2026-12-01-videos-curtos-adolescentes-saude-mental-coorte-planilha.jpg": {
+    "fonte": "Fabio Rodrigues-Pozzebom / Agência Brasil (EBC), republicação jornalística autorizada mediante crédito. Fotografia ilustrativa de pessoa usando celular, não mostra participantes do estudo.",
+    "pagina": "https://imagens.ebc.com.br/SM_nZrhR6ZlZ526-c2oAyM10XQ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/14/pzzb9096.jpg?itok=2XO2A2iD",
+    "tipo": "fonte"
+  },
+  "artigos/2026-11-30-t20-testosterona-nao-despencou-fonte.jpg": {
+    "fonte": "News-Medical",
+    "pagina": "https://www.news-medical.net/news/20261129/Mene28099s-testosterone-levels-may-not-be-falling-as-we-thought.aspx",
+    "tipo": "fonte",
+    "imagem_original": "https://www.news-medical.net/images/news/ImageForNews_852932_1796001287161400.jpg"
+  }
 }
