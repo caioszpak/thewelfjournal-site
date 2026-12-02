@@ -8,28 +8,34 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 93 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 94 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 23 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 20 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 37 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 21 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 38 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 34 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 9 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 30 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 5 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 13 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 23 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 33 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 7 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 8 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 4 artigo(s)
-- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 5 artigo(s)
+- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 3 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 2 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 4 artigo(s)
 
 ## Artigos recentes
+- [Subsídio de ministro do STF equivale a quase 10 pisos da enfermagem](https://thewelfjournal.com.br/artigos/d04e-ministro-em-horas-de-enfermeira/): O subsídio mensal de ministro do Supremo Tribunal Federal é de R$ 46.366,19, valor equivalente a 9,76 pisos nacionais da enfermagem, que é de R$ 4.750 por mês para 44 horas semanais. Na Tabela SUS, a consulta de enfermagem no ambulatório especializado vale R$ 6,30, valor repassado por atendimento, e não salário.
+- [Livro da geriatra Ana Claudia Arantes reúne casos reais de cuidado paliativo](https://thewelfjournal.com.br/artigos/ana-claudia-livro-historias-lindas/): Histórias lindas de morrer, livro da geriatra Ana Claudia Quintana Arantes, saiu em 2020 pela Sextante, quatro anos depois do best-seller da autora. A obra reúne casos reais de pacientes que ela acompanhou em mais de 20 anos de cuidados paliativos, com iniciais no lugar dos nomes. A Organização Mundial da Saúde recomenda que esse cuidado comece cedo.
+- [EVALI nos EUA foi ligada a refis de vape com THC](https://thewelfjournal.com.br/artigos/2026-11-30-dm2-03-vape-pulmao/): O post afirma que a EVALI, lesão pulmonar associada ao vape, explodiu nos Estados Unidos em 2019 e foi ligada principalmente a refis com THC vendidos fora do mercado oficial, com acetato de vitamina E. Os casos caíram depois que o aditivo foi identificado. No vape de nicotina, o dano a longo prazo segue em medição.
+- [Em macacos, neurônios de dopamina reagem à incerteza do prêmio](https://thewelfjournal.com.br/artigos/d10-quem-aposta-nao-quer-ganhar/): Em experimento com macacos publicado na Science em 2003, neurônios de dopamina, as células que sinalizam a diferença entre o prêmio esperado e o recebido, responderam ao prêmio conforme a chance de ele vir. Além disso, a atividade foi subindo durante a espera e acompanhou a incerteza, que é máxima quando a chance é meio a meio.
+- [Treino de força pesado aumenta densidade óssea de mulheres na pós-menopausa](https://thewelfjournal.com.br/artigos/d09-quatro-desculpas-corpo-desmente/): Em ensaio randomizado, com sorteio, 101 mulheres após a menopausa e com massa óssea baixa fizeram 8 meses de treino pesado supervisionado ou exercício leve em casa. O grupo do treino pesado aumentou a densidade da coluna em 2,9%, enquanto o grupo de exercício leve perdeu 1,2%. Houve um único efeito adverso, um espasmo leve nas costas.
+- [Avô fumante que chegou longe é exceção, e parar ainda devolve anos](https://thewelfjournal.com.br/artigos/2026-11-28-lote21-avo-curva/): O post afirma que a história do avô fumante que viveu muito existe, mas é exceção. Segundo o estudo de Doll e colegas no BMJ em 2004, que acompanhou médicos britânicos por 50 anos, metade dos fumantes de longa data morreu por conta do cigarro. Quem parou por volta dos 30 anos recuperou quase toda a expectativa de vida.
 - [Justiça suspende resolução do Conselho Federal de Medicina sobre plantões](https://thewelfjournal.com.br/artigos/d08-calote-plantao-quarteirizacao/): A Justiça suspendeu integralmente a Resolução 2.462/2026 do Conselho Federal de Medicina, publicada em junho, que buscava punir empresas que atrasam honorários de plantonistas. Sem lei específica, o post indica defesa prática: conferir o CNPJ, que é o registro da empresa, ter contrato e guardar prova de cada plantão.
 - [Revisão de 2018 encontra ganhos em corrida com treino de força](https://thewelfjournal.com.br/artigos/2026-12-01-u30-corredor-musculacao/): Post da redação, com base em matéria da Boa Forma de 2026 e numa revisão de estudos de 2018, explica por que corredor pode se beneficiar de musculação. Economia de corrida é o oxigênio gasto num ritmo. A revisão encontrou ganhos com vários tipos de treino de força. A parte do core ainda precisa de mais estudo.
 - [Ranking de hábitos põe o cigarro como maior perda de anos](https://thewelfjournal.com.br/artigos/2026-11-30-dm2-02-habitos-anos/): Post da redação reúne cinco hábitos num ranking de anos de vida, com base em estudos de desenhos diferentes. A ordem importa menos que a mensagem: o básico rende. Quem para de fumar entre os 50 e os 59 anos ainda corta mais da metade do risco extra de morrer. O cigarro vem primeiro.
@@ -54,12 +60,6 @@
 - [Pesquisa americana mostra queda do tempo com amigos depois dos 20 anos](https://thewelfjournal.com.br/artigos/2026-11-28-lote09-tempo-com-quem/): Gráficos do Our World in Data, com dados da American Time Use Survey de 2009 a 2019, mostram o tempo com amigos caindo depois dos 20 anos e quase sem voltar. O tempo sozinho sobe com a idade até virar a maior fatia do dia na velhice. É média dos Estados Unidos, não destino.
 - [Revisão de 13 estudos aponta empate entre máquina e peso livre](https://thewelfjournal.com.br/artigos/s21-maquina-peso-livre/): Uma revisão de 2023 com 13 estudos e 1.016 participantes comparou treino só com máquina e só com peso livre. No ganho de força e de músculo, deu empate, e cada grupo foi melhor no teste feito com o próprio aparelho, segundo post editorial da redação baseado também em reportagem da Women's Health.
 - [Estudo de Yale associa escoliose a mais problemas cardíacos na vida adulta](https://thewelfjournal.com.br/artigos/2026-12-01-u11-escoliose-coracao/): Um estudo retrospectivo de Yale, publicado em 2026 no Journal of the American Academy of Orthopaedic Surgeons, associou três tipos de escoliose a maior risco de problema no coração na vida adulta. Usou registros de planos de saúde, então mostra apenas associação. O post da redação não traz o tamanho da amostra.
-- [Post explica como terminações revelam o sentido de termos médicos](https://thewelfjournal.com.br/artigos/2026-11-28-lote15-latim-grego/): Termos médicos costumam juntar um órgão, em latim ou grego, a um final que diz o que acontece com ele, explica post editorial da redação com base na Terminologia Anatomica e em programa da BBC Radio 4. Terminações como ite, que indica inflamação, ose, condição ou desgaste, e algia, dor, ajudam a ler laudos.
-- [Vitamina D e ômega-3 pedem refeição com gordura; ferro tem outras regras](https://thewelfjournal.com.br/artigos/2026-11-28-dm93-horario-suplementos/): Vitamina D e ômega-3 são absorvidas junto com a gordura da comida, então tomar com refeição que tenha azeite, ovo ou peixe ajuda, diz post editorial da redação. Cálcio, leite, café e chá atrapalham a absorção do ferro, que pede intervalo de algumas horas. Na creatina, o horário quase não importa.
-- [Inchaço no rosto de manhã costuma ser água retida durante a noite](https://thewelfjournal.com.br/artigos/2026-11-28-dm92-inchaco-manha/): O inchaço da manhã quase sempre é água parada, diz post editorial da redação apoiado em fontes da Organização Mundial da Saúde e do NIH MedlinePlus. O sódio segura água no corpo, e uma noite deitado a espalha pelo rosto, em volta dos olhos. Falta de ar, pernas inchadas ou urina espumosa pedem avaliação médica.
-- [Uma semana sem redes sociais melhora bem-estar e ansiedade, indica ensaio](https://thewelfjournal.com.br/artigos/d06-post-para-largar-o-instagram/): Um ensaio de 2022 sorteou voluntários para passar uma semana longe das redes sociais e registrou melhora em bem-estar, ansiedade e depressão, que acompanhou o quanto cada pessoa cortou de tela. Um experimento de 2014 mostrou que muita gente preferiu um choque leve a ficar sozinha com os próprios pensamentos.
-- [Post da redação defende que cada adiamento também treina um hábito](https://thewelfjournal.com.br/artigos/2026-11-28-lote14-adiar/): Texto editorial da redação, sem estudo único por trás, afirma que cada repetição ensina algo ao cérebro, inclusive a de deixar para depois. Quem adia o treino três vezes na semana está treinando o adiamento. O mesmo vale ao contrário, cinco minutos de caminhada, uma página lida ou um copo de água já contam.
-- [Post sugere escolher a atividade da noite pela energia disponível](https://thewelfjournal.com.br/artigos/2026-11-28-lote10-depois-trabalho/): Post editorial diz que o celular parece descanso depois do trabalho, mas quase nunca é. A proposta é trocar a pergunta "o que eu faço agora?" por "quanta energia eu tenho agora?" e escolher a atividade pelo nível de energia. Não há estudo por trás: é um texto da redação.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
