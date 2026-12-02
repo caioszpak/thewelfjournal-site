@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 42 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 43 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 35 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 30 artigo(s)
@@ -25,11 +25,13 @@
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 3 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 4 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 2 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [SUS incorpora Keytruda só para câncer de pele](https://thewelfjournal.com.br/artigos/ap-mounjaro-contra-keytruda-2026-12-02/): O Keytruda é uma imunoterapia contra o câncer, hoje fabricada só nos Estados Unidos e na Irlanda. No SUS, está incorporado apenas para câncer de pele. A ampliação depende de aprovação para colo do útero, pulmão, mama e esôfago. Na rede privada, a dose sai por volta de R$ 20 mil, e o plano é obrigado a cobrir.
+- [Ensaio australiano não apoia injeção de rotina no tendão de Aquiles](https://thewelfjournal.com.br/artigos/ap-injecao-no-tendao-de-aquiles-2026-12-02/): Um ensaio feito na Austrália, publicado no The BMJ em 2026, sorteou pessoas com dor no tendão de Aquiles para três grupos: injeção com corticoide, injeção sem corticoide ou injeção falsa. O corticoide aliviou rápido e depois cobrou a conta. Para os autores, os dados não apoiam o uso de rotina da injeção.
 - [Especialistas apontam gargalo duplo no tratamento do câncer no Brasil](https://thewelfjournal.com.br/artigos/ap-o-gargalo-do-cancer-no-brasil-2026-12-02/): Quatro especialistas ouvidos pela BBC News Brasil veem avanço no tratamento do câncer, mas apontam um gargalo duplo, o de diagnosticar cedo e o de começar o tratamento a tempo. A lei fixa 60 dias, prazo nem sempre cumprido. A saída discutida são redes regionais, com exame perto de casa e tratamento em centro de referência.
 - [Câncer colorretal em jovens chega tarde ao diagnóstico, diz gastroenterologista](https://thewelfjournal.com.br/artigos/ap-cancer-colorretal-em-jovens-2026-12-02/): O câncer colorretal reúne dois tumores, o do cólon e o do reto, com tratamentos diferentes e os mesmos sinais de alerta. Em jovens, sangue nas fezes e cansaço costumam ser atribuídos a hemorroida e estresse, e o diagnóstico atrasa. Segundo o texto da MedicalXpress, a colonoscopia acha o tumor cedo e remove pólipos.
 - [Variedade de vocabulário na fala acompanha resultado em testes de memória](https://thewelfjournal.com.br/artigos/ap-palavras-vagas-e-memoria-2026-11-30/): Um estudo analisou gravações de fala espontânea e mediu velocidade, pausas e escolha das palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o resultado nos testes de memória e raciocínio. Os pesquisadores avisam que mudança na fala, sozinha, não confirma demência. Ainda não há padrão de fala que sirva de diagnóstico.
@@ -58,8 +60,6 @@
 - [Estudo de Harvard compara tablet e livro impresso antes de dormir](https://thewelfjournal.com.br/artigos/2026-11-28-lote18-ler-antes-dormir/): Post da redação resume estudo de Harvard publicado na PNAS em 2015. Doze adultos jovens leram em tablet por cinco noites e em livro impresso por cinco noites. Com o tablet, demoraram mais para dormir, produziram menos melatonina e acordaram mais sonolentos. O leitor digital sem luz própria não foi testado.
 - [Reportagem orienta deixar treino pesado para o dia seguinte à doação de sangue](https://thewelfjournal.com.br/artigos/2026-12-01-u24-treinar-depois-doar-sangue/): Segundo reportagem da Boa Forma, em 2026, depois de doar sangue convém ficar uns 15 minutos em repouso, beber líquido e comer. No mesmo dia, sem álcool por 12 horas e sem cigarro por pelo menos uma hora. Corrida, musculação pesada e treino intervalado ficam para o dia seguinte.
 - [Vieses mentais aparecem nas decisões de saúde, lentas e cheias de incerteza](https://thewelfjournal.com.br/artigos/2026-11-28-lote13-vieses-saude/): Segundo o post, vieses são atalhos que o cérebro usa para decidir rápido, e na maior parte do tempo funcionam bem. Nas decisões de saúde, lentas e com resultado que demora meses, aparecem problemas. O texto cita o viés de confirmação e o de sobrevivência.
-- [Terapeutas choram em sessão em momentos de vínculo, apontam dois estudos](https://thewelfjournal.com.br/artigos/2026-11-28-lote05-terapeuta-chora/): Dois estudos citados pelo post indicam que o choro de terapeutas na sessão veio em momentos de vínculo, como despedida, perda ou conquista do paciente. Quem tinha mais anos de consultório chorava mais. Os dados vêm do relato do terapeuta, não do paciente.
-- [Estudos medem microplástico solto por tábua, micro-ondas e garrafa de água](https://thewelfjournal.com.br/artigos/2026-11-28-dm90-microplastico-cozinha/): O post reúne medições: a tábua de plástico solta, por estimativa, dezenas de milhões de partículas por ano para cada pessoa; alguns potes soltaram milhões por centímetro quadrado em três minutos no micro-ondas; um litro de água engarrafada teve cerca de 240 mil. O efeito no corpo ainda é estudado.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
