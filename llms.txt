@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 98 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 99 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 32 artigo(s)
@@ -21,7 +21,7 @@
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 13 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 26 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 39 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 8 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 9 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Miopia já atinge de 2 a 3 bilhões de pessoas, aponta estimativa](https://thewelfjournal.com.br/artigos/r26-miopia-2050/): Entre 2 e 3 bilhões de pessoas já têm miopia, segundo estimativa de Holden e colegas, de 2016, citada pela OMS e reportada pela Folha. A preocupação dos oftalmologistas é a miopia acima de 6 graus, ligada a mais risco de descolamento de retina, glaucoma e catarata precoce. Não há estudo único por trás do texto.
+- [Homens ignoram mais a conversa durante multitarefa, aponta estudo com 78 pessoas](https://thewelfjournal.com.br/artigos/r24-multitarefa-homens-mulheres/): Em teste com 78 participantes, homens e mulheres tiveram desempenho parecido em quatro das cinco tarefas simultâneas. Os homens ignoraram a conversa que surgia no meio mais de duas vezes mais que as mulheres. Observadores que viram os vídeos avaliaram as mulheres como mais no controle. É um experimento pequeno, que não testou as causas.
 - [Conitec rejeita PrEP injetável com preço de R$ 1.110 por dose](https://thewelfjournal.com.br/artigos/ap-conitec-rejeita-prep-injetavel-2026-12-02/): A Conitec rejeitou a PrEP injetável com cabotegravir, aplicada a cada dois meses, segundo o relatório de novembro de 2026. A conta da comissão usou o preço proposto pela fabricante, R$ 1.110 por dose. Para todo o público que hoje pode usar PrEP, o gasto chegaria a R$ 4,2 bilhões em cinco anos. O comprimido diário segue disponível.
 - [Estudo associa café diário a diferenças no intestino](https://thewelfjournal.com.br/artigos/2026-11-29-s08-cafe-intestino/): Estudo observacional da Gut Microbiology, de 2026, associou o consumo habitual de café a diferenças nas bactérias e no funcionamento do intestino de adultos saudáveis da Dinamarca. Bebedores frequentes tomavam de 1 a 5 xícaras em mais de 3 de 8 dias. A amostra é pequena e ele não mostra que o café é o motivo das diferenças.
 - [Nature relata que vacina potente contra o HIV está ao alcance](https://thewelfjournal.com.br/artigos/2026-11-29-s04-vacina-hiv-nature/): Reportagem da Nature, publicada em 25 de novembro de 2026, afirma que uma vacina potente contra o HIV está ao alcance. A aposta são doses em sequência para levar o corpo a fabricar anticorpos amplamente neutralizantes. A fonte é uma reportagem, não um estudo novo: a vacina ainda não existe e a prevenção atual segue valendo.
@@ -58,8 +60,6 @@
 - [Câncer colorretal em jovens chega tarde ao diagnóstico, diz gastroenterologista](https://thewelfjournal.com.br/artigos/ap-cancer-colorretal-em-jovens-2026-12-02/): O câncer colorretal reúne dois tumores, o do cólon e o do reto, com tratamentos diferentes e os mesmos sinais de alerta. Em jovens, sangue nas fezes e cansaço costumam ser atribuídos a hemorroida e estresse, e o diagnóstico atrasa. Segundo o texto da MedicalXpress, a colonoscopia acha o tumor cedo e remove pólipos.
 - [Variedade de vocabulário na fala acompanha resultado em testes de memória](https://thewelfjournal.com.br/artigos/ap-palavras-vagas-e-memoria-2026-11-30/): Um estudo analisou gravações de fala espontânea e mediu velocidade, pausas e escolha das palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o resultado nos testes de memória e raciocínio. Os pesquisadores avisam que mudança na fala, sozinha, não confirma demência. Ainda não há padrão de fala que sirva de diagnóstico.
 - [David Feffer e Julie Lamac apostam no bem-estar com a Humana](https://thewelfjournal.com.br/artigos/ap-david-feffer-e-julie-lamac-apostam-no-bem-estar-humana-2026-11-30/): David Feffer e Julie Lamac criaram a Humana, plataforma de bem-estar que junta ciência, filosofia, tecnologia e comportamento. A ideia partiu de Julie, que há duas décadas organiza eventos de esporte e bem-estar. Os preços da plataforma digital ainda não foram definidos. No corporativo, a aposta é em saúde mental, segundo o NeoFeed de 29/11/2026.
-- [Estudo aponta proteína G-CSF na inflamação da asma após resfriado](https://thewelfjournal.com.br/artigos/2026-11-29-s09-resfriado-asma-proteina/): Pesquisadores do Imperial College infectaram voluntários com rinovírus, causador mais comum do resfriado, e colheram amostras das vias aéreas. Segundo o estudo publicado na Science Translational Medicine em 25/11/2026, a proteína G-CSF parece puxar dois tipos de inflamação da asma. Em camundongos, bloquear a proteína funcionou. O tamanho da amostra não consta no resumo.
-- [Imunidade do idoso depende muito de alimentação e movimento, diz texto](https://thewelfjournal.com.br/artigos/2026-11-28-lote11-imunidade-idoso/): O frio sozinho não derruba o idoso. O problema aparece quando vírus ou bactéria encontram uma defesa enfraquecida, que depende muito de alimentação e movimento. Depois dos 60, perder músculo sem perceber é comum, e esse músculo serve de reserva numa infecção. Vitamina D e zinco só com orientação médica, de preferência com exame.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
