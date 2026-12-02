@@ -11,16 +11,16 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 97 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 31 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 43 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 36 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 37 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 30 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 13 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 25 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 34 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 35 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 8 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Análise associa ultraprocessados a riscos e não acha nível seguro de consumo](https://thewelfjournal.com.br/artigos/ap-ultraprocessados-e-8-riscos-2026-12-02/): Análise de Liu X. e colaboradores, de 2026, não encontrou nível seguro de ultraprocessados. O risco sobe junto com a quantidade, sem ponto claro de início. Os estudos são observacionais, então mostram associação, não prova de efeito. O texto é editorial e não traz amostra.
+- [Sistema da Anvisa registra receitas de canetas emagrecedoras ligadas a veterinários](https://thewelfjournal.com.br/artigos/ap-canetas-receitadas-por-veterinarios-2026-12-02/): Receitas de canetas emagrecedoras aparecem no sistema da Anvisa ligadas a veterinários, que não são habilitados para tratar pessoas. Segundo pesquisadora da USP que ajudou no relatório, muitas farmácias não pedem, não guardam nem lançam a receita. O texto é editorial, sem estudo único, e não traz números de casos.
+- [Três indicadores da aids caem juntos pela primeira vez em 40 anos](https://thewelfjournal.com.br/artigos/ap-aids-tripla-reducao-2026-12-02/): Dados divulgados no Dia Mundial de Luta contra a Aids mostram queda ao mesmo tempo de quem se infecta, de quem adoece e de quem morre, algo que não acontecia em 40 anos. As quedas são pequenas. O tratamento deixa o vírus indetectável no sangue, e quem está indetectável não transmite. O teste rápido é gratuito no SUS.
 - [Sildenafila aparece em estudo sobre colesterol e metástase do câncer](https://thewelfjournal.com.br/artigos/ap-viagra-e-metastase-2026-12-02/): Estudo publicado na Cancer Research em 2026 viu que a sildenafila, remédio conhecido contra disfunção erétil, interfere na entrada de colesterol em células de tumor. Os dados vêm de células, camundongos e prontuários. Não houve ensaio clínico em pessoas, então o achado não autoriza usar o remédio contra câncer.
 - [Teste em células humanas encontra dano ao DNA com composto da sucralose](https://thewelfjournal.com.br/artigos/ap-sucralose-e-dna-2026-12-02/): Em laboratório, o composto sucralose-6-acetato, produto de quebra da sucralose, foi associado a dano ao DNA em células humanas e em tecido de intestino cultivado, além de mudar a atividade de genes ligados a inflamação. É um sinal, não um risco medido em gente, e a dose do experimento não é a de quem toma refrigerante zero.
 - [Menina indiana com cútis laxa tem pele que estica e não volta](https://thewelfjournal.com.br/artigos/ap-aiza-e-a-cutis-laxa-2026-12-02/): A cútis laxa ocorre quando falha a elastina, proteína que funciona como elástico da pele e de órgãos como pulmão, vasos e intestino. Sem ela, a pele estica e não volta. Aiza, do sul da Índia, recebeu o diagnóstico por teste genético e já passou por cirurgia aos dois anos e meio, segundo a BBC News Brasil.
@@ -57,9 +60,6 @@
 - [Treino de força pesado aumenta densidade óssea de mulheres na pós-menopausa](https://thewelfjournal.com.br/artigos/d09-quatro-desculpas-corpo-desmente/): Em ensaio randomizado, com sorteio, 101 mulheres após a menopausa e com massa óssea baixa fizeram 8 meses de treino pesado supervisionado ou exercício leve em casa. O grupo do treino pesado aumentou a densidade da coluna em 2,9%, enquanto o grupo de exercício leve perdeu 1,2%. Houve um único efeito adverso, um espasmo leve nas costas.
 - [Avô fumante que chegou longe é exceção, e parar ainda devolve anos](https://thewelfjournal.com.br/artigos/2026-11-28-lote21-avo-curva/): O post afirma que a história do avô fumante que viveu muito existe, mas é exceção. Segundo o estudo de Doll e colegas no BMJ em 2004, que acompanhou médicos britânicos por 50 anos, metade dos fumantes de longa data morreu por conta do cigarro. Quem parou por volta dos 30 anos recuperou quase toda a expectativa de vida.
 - [Justiça suspende resolução do Conselho Federal de Medicina sobre plantões](https://thewelfjournal.com.br/artigos/d08-calote-plantao-quarteirizacao/): A Justiça suspendeu integralmente a Resolução 2.462/2026 do Conselho Federal de Medicina, publicada em junho, que buscava punir empresas que atrasam honorários de plantonistas. Sem lei específica, o post indica defesa prática: conferir o CNPJ, que é o registro da empresa, ter contrato e guardar prova de cada plantão.
-- [Revisão de 2018 encontra ganhos em corrida com treino de força](https://thewelfjournal.com.br/artigos/2026-12-01-u30-corredor-musculacao/): Post da redação, com base em matéria da Boa Forma de 2026 e numa revisão de estudos de 2018, explica por que corredor pode se beneficiar de musculação. Economia de corrida é o oxigênio gasto num ritmo. A revisão encontrou ganhos com vários tipos de treino de força. A parte do core ainda precisa de mais estudo.
-- [Ranking de hábitos põe o cigarro como maior perda de anos](https://thewelfjournal.com.br/artigos/2026-11-30-dm2-02-habitos-anos/): Post da redação reúne cinco hábitos num ranking de anos de vida, com base em estudos de desenhos diferentes. A ordem importa menos que a mensagem: o básico rende. Quem para de fumar entre os 50 e os 59 anos ainda corta mais da metade do risco extra de morrer. O cigarro vem primeiro.
-- [Post explica de onde vêm os nomes de doenças da coluna](https://thewelfjournal.com.br/artigos/2026-11-28-lote20-coluna-literal/): Post da redação explica que nomes populares de doenças da coluna vêm do que se vê no raio-x ou se sente. Bico-de-papagaio é um crescimento de osso na borda da vértebra, comum com a idade e, na maioria das vezes, sem sintoma. Hérnia de disco pode apertar um nervo. Coluna em bambu é a espondilite anquilosante avançada.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
