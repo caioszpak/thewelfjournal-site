@@ -323,3 +323,5 @@ th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--suav
 .painel-rodape a:hover{color:var(--laranja)}
 @media (max-width:900px){.menu-ed>summary{padding:0 14px;font-size:11px}.menu-ed>summary .rot-menu{display:none}.painel-in{grid-template-columns:1fr 1fr;padding:20px 16px 22px;gap:20px 18px;max-height:72vh;overflow-y:auto}.painel-ed h3{font-size:20px}.painel-ed li a{font-size:14px;padding:5px 0}}
 @media (max-width:420px){.painel-in{grid-template-columns:1fr}}
+@media (max-width:900px){.topo-faixa{overflow:visible}.faixa-rolo{overflow:hidden}}
+@media (min-width:901px){.faixa-rolo .nav-trilho{gap:4px 22px;flex-wrap:nowrap;justify-content:flex-start}.faixa-rolo .topo-nav{padding:0 20px;justify-content:flex-start;letter-spacing:.1em}.faixa-rolo a{white-space:nowrap}.faixa-rolo:after{content:"";position:absolute;top:0;right:0;bottom:0;width:60px;background:linear-gradient(90deg,rgba(46,42,39,0),var(--grafite));pointer-events:none}}
