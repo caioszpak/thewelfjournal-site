@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-02T11:43:35",
+"atualizado": "2026-12-02T11:58:11",
 "por_codigo": {
 "Dee4ilIHGJq": "https://thewelfjournal.com.br/artigos/preventivo-eua-brasil/",
 "DefEjiMIGeP": "https://thewelfjournal.com.br/artigos/sono-treino-tarde/",
@@ -322,5 +322,25 @@
 "04b85bb25848edce": "https://thewelfjournal.com.br/artigos/prova-obrigatoria-medicina/",
 "64d70f6a5741de2d": "https://thewelfjournal.com.br/artigos/tarlatamabe-com-durvalumabe-como-manutencao-prolonga-a-vida-no-cancer/",
 "2636906817de9476": "https://thewelfjournal.com.br/artigos/lote-c5-antidepressivo-gravidez/"
+},
+"sem_materia_codigo": {
+"DegmfMtDh4v": 1,
+"DegtR-DHHS1": 1,
+"DeiHQPKjTwu": 1,
+"Dekkc4OFoQK": 1,
+"DesPpIaDRoq": 1,
+"DeutduHDg4o": 1,
+"De87Sw6HBM-": 1,
+"DfP3XpMDVg4": 1,
+"DfZy2Kixd3h": 1
+},
+"sem_materia_legenda": {
+"c654cca6d25b15fe": 1,
+"a55bce3137c1e4c2": 1,
+"b48f410c7ca56dd5": 1,
+"305c10e2cb7e24af": 1,
+"8f37346b588854a6": 1,
+"c547d5a6a8575db8": 1,
+"318f90de216cf160": 1
 }
 }
