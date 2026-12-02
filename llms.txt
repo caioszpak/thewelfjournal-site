@@ -12,14 +12,14 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 22 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 41 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 42 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 35 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 30 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 5 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 13 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 23 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 24 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 33 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 8 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Variedade de vocabulário na fala acompanha resultado em testes de memória](https://thewelfjournal.com.br/artigos/ap-palavras-vagas-e-memoria-2026-11-30/): Um estudo analisou gravações de fala espontânea e mediu velocidade, pausas e escolha das palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o resultado nos testes de memória e raciocínio. Os pesquisadores avisam que mudança na fala, sozinha, não confirma demência. Ainda não há padrão de fala que sirva de diagnóstico.
+- [David Feffer e Julie Lamac apostam no bem-estar com a Humana](https://thewelfjournal.com.br/artigos/ap-david-feffer-e-julie-lamac-apostam-no-bem-estar-humana-2026-11-30/): David Feffer e Julie Lamac criaram a Humana, plataforma de bem-estar que junta ciência, filosofia, tecnologia e comportamento. A ideia partiu de Julie, que há duas décadas organiza eventos de esporte e bem-estar. Os preços da plataforma digital ainda não foram definidos. No corporativo, a aposta é em saúde mental, segundo o NeoFeed de 29/11/2026.
+- [Estudo aponta proteína G-CSF na inflamação da asma após resfriado](https://thewelfjournal.com.br/artigos/2026-11-29-s09-resfriado-asma-proteina/): Pesquisadores do Imperial College infectaram voluntários com rinovírus, causador mais comum do resfriado, e colheram amostras das vias aéreas. Segundo o estudo publicado na Science Translational Medicine em 25/11/2026, a proteína G-CSF parece puxar dois tipos de inflamação da asma. Em camundongos, bloquear a proteína funcionou. O tamanho da amostra não consta no resumo.
 - [Imunidade do idoso depende muito de alimentação e movimento, diz texto](https://thewelfjournal.com.br/artigos/2026-11-28-lote11-imunidade-idoso/): O frio sozinho não derruba o idoso. O problema aparece quando vírus ou bactéria encontram uma defesa enfraquecida, que depende muito de alimentação e movimento. Depois dos 60, perder músculo sem perceber é comum, e esse músculo serve de reserva numa infecção. Vitamina D e zinco só com orientação médica, de preferência com exame.
 - [Guias de segurança alimentar limitam sobras na mesa a duas horas](https://thewelfjournal.com.br/artigos/ap-sobras-da-ceia-2026-11-30/): Intoxicação alimentar depois das festas costuma vir da comida que ficou horas na mesa, não da geladeira. A regra das duas horas cai para uma hora em dia acima de 32 °C. A geladeira deve ficar a 4 °C ou menos, e o recipiente raso esfria melhor o volume grande. No micro-ondas, mexa na metade do tempo.
 - [Resumo de congresso sobre melatonina e coração traz ressalvas importantes](https://thewelfjournal.com.br/artigos/ap-reel-melatonina-e-coracao-2026-12-01/): Um resumo apresentado em congresso da Associação Americana do Coração comparou, em prontuários, adultos com insônia que usaram melatonina por pelo menos um ano com adultos parecidos que não usaram. Não há artigo completo revisado. É associação, não causa, e o post pede que dúvidas vão para quem acompanha o sono.
@@ -57,9 +60,6 @@
 - [Estudos medem microplástico solto por tábua, micro-ondas e garrafa de água](https://thewelfjournal.com.br/artigos/2026-11-28-dm90-microplastico-cozinha/): O post reúne medições: a tábua de plástico solta, por estimativa, dezenas de milhões de partículas por ano para cada pessoa; alguns potes soltaram milhões por centímetro quadrado em três minutos no micro-ondas; um litro de água engarrafada teve cerca de 240 mil. O efeito no corpo ainda é estudado.
 - [Gordura pesa uns 900 g por litro e músculo, perto de 1,06 kg](https://thewelfjournal.com.br/artigos/2026-11-28-dm85-gordura-musculo/): Segundo o post da redação, um litro de gordura pesa uns 900 g e um litro de músculo, perto de 1,06 kg. A diferença real de densidade é de uns 18%. Por isso duas pessoas com o mesmo peso podem vestir números diferentes. O texto é editorial, sem estudo único por trás.
 - [Tabela do SUS paga R$ 4,67 por sessão de fisioterapia](https://thewelfjournal.com.br/artigos/d04f-ministro-em-sessoes-de-fisioterapia/): Na tabela de novembro de 2026 do SUS, a sessão de fisioterapia para quem perdeu movimento vale R$ 4,67, e alguns códigos pagam R$ 6,35. Em novembro, o STF suspendeu os 7.738 processos que pediam a correção da tabela até julgar o tema. O subsídio de um ministro do STF é de R$ 46.366,19.
-- [Informações no rótulo ajudam a identificar produtos sem registro na Anvisa](https://thewelfjournal.com.br/artigos/2026-12-01-u23-rotulo-registro-anvisa/): Reportagem do Metrópoles, de 2026, ouviu a Anvisa, a Sociedade Brasileira de Toxicologia e um dermatologista sobre produtos sem controle sanitário. Eles podem ter a substância em concentração diferente da escrita ou vir com contaminantes. Nos cosméticos, a reação mais comum é a dermatite de contato, com ardor, coceira e descamação.
-- [Dermatologista alerta que banho muito quente expõe a pele a irritação](https://thewelfjournal.com.br/artigos/2026-12-01-u21-banho-quente-pele/): Segundo dermatologista da Sociedade Brasileira de Dermatologia ouvido pelo Portal Drauzio Varella, a água muito quente dissolve parte da camada de gordura da pele, que fica mais exposta ao que irrita e dá alergia. A orientação é encurtar o banho, usar hidratante logo depois e preferir sabonete de pH perto de 5.
-- [Reportagem explica como parar de remoer pensamentos e quando buscar tratamento](https://thewelfjournal.com.br/artigos/2026-11-29-s24-parar-de-remoer/): Reportagem do The New York Times, publicada pela Folha em 27 de novembro de 2026, diferencia remoer de pensar: a pessoa volta ao mesmo assunto sem decidir nada. O hábito aparece associado a ansiedade, tristeza e sono ruim. Quando o problema persiste, existe tratamento, como a terapia cognitiva baseada em atenção plena.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
