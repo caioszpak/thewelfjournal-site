@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 88 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 89 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 21 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 35 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 31 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 6 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 23 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 24 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 4 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 10 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 22 artigo(s)
@@ -27,6 +27,8 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
 
 ## Artigos recentes
+- [Médicos afirmam que PSA alto nem sempre indica câncer de próstata](https://thewelfjournal.com.br/artigos/lote-u5-psa-alto/): Um PSA alto nem sempre indica câncer de próstata, afirmam o urologista Gustavo Caserta Lemos e o patologista Adagmar Andriolo, em reportagem da Agência Einstein de 19 de novembro de 2026. Infecções, inflamações, próstata maior com a idade, bicicleta e relações sexuais antes da coleta alteram o resultado. Um PSA normal também não exclui a doença.
+- [Estudo associa parar antidepressivo na gravidez a mais atendimentos de emergência](https://thewelfjournal.com.br/artigos/lote-c5-antidepressivo-gravidez/): Interromper o antidepressivo na gravidez foi associado a quase duas vezes mais atendimentos de emergência por saúde mental. No nono mês, foram 59 casos por mil entre quem parou e 29 por mil entre quem continuou. É um estudo observacional com 3.983 mulheres, publicado na Obstetrics & Gynecology, e não prova que a suspensão tenha sido o motivo.
 - [Post reúne 8 termos da cardiologia e explica o pré-condicionamento](https://thewelfjournal.com.br/artigos/d01-coracao-ja-sabia/): O post reúne 8 termos da cardiologia. A legenda destaca o pré-condicionamento, descrito em cães em 1986 e com tradução ainda limitada para o tratamento em gente, e a fração de ejeção, um dos números que o cardiologista mais olha. Texto editorial, sem estudo único.
 - [Entre itens da casa, só embutidos têm evidência forte de câncer](https://thewelfjournal.com.br/artigos/2026-11-28-dm95-casa-substancias/): Entre as substâncias de casa listadas no post, só os frios e embutidos têm evidência forte. A agência de câncer da OMS classifica carne processada como cancerígena, ligada ao câncer de intestino, e cada 50 g por dia está associada a risco cerca de 18% maior. Texto editorial, sem estudo único.
 - [Intestino tem rede de neurônios que conversa com o cérebro](https://thewelfjournal.com.br/artigos/2026-11-28-dm94-intestino-cerebro/): O chamado segundo cérebro é o sistema nervoso do intestino, uma rede de neurônios que funciona quase sozinha e conversa o tempo todo com o cérebro, principalmente pelo nervo vago. A serotonina do intestino não chega pronta ao cérebro. A relação da microbiota com depressão e obesidade ainda é, em boa parte, associação.
@@ -55,8 +57,6 @@
 - [Ortopedista vê alívio de sintomas, não cartilagem nova, com gordura no joelho](https://thewelfjournal.com.br/artigos/s17-gordura-joelho-artrose/): Segundo a Veja Saúde, uma metanálise da revista Knee Surgery, Sports Traumatology, Arthroscopy reuniu 6 ensaios randomizados com 551 pacientes sobre gordura injetada no joelho com artrose. A redação não localizou o artigo original. O ortopedista Pedro Debieux resume: alívio dos sintomas para pacientes bem escolhidos, sim. Cartilagem nova ainda é meta.
 - [DNA de mechas separa cabelo de Beethoven do de outras pessoas](https://thewelfjournal.com.br/artigos/s15-beethoven-cabelo/): Em 2023, o sequenciamento do DNA de mechas de cabelo de Beethoven separou os fios dele dos de outras pessoas, misturados às coleções com o tempo. Na autópsia de 1827, o fígado tinha nódulos do tamanho de um feijão. O chumbo achado em 2024 não basta para explicar a morte, mas pode ter contribuído.
 - [Substância da saliva do monstro-de-gila abriu caminho para remédios como o Ozempic](https://thewelfjournal.com.br/artigos/s12-monstro-gila-ozempic/): Em 1992, pesquisadores acharam na saliva do monstro-de-gila a exendina-4, substância parecida com o GLP-1, hormônio que o intestino solta depois de comer. Em camundongos com diabetes, ela baixou o açúcar do sangue. A molécula inspirada no lagarto deu origem à exenatida, vendida desde 2005, e depois vieram semaglutida e tirzepatida.
-- [Pedro Pascal relata luto pela mãe e marcas da separação na infância](https://thewelfjournal.com.br/artigos/2026-12-01-u27-pedro-pascal-luto-terapia/): Em entrevista ao New York Times, reportada pela BBC News em 2026, Pedro Pascal falou do luto pela mãe e das marcas da separação na infância, como dificuldade para dormir. O post explica que luto prolongado é reconhecido por médicos quando a dor fica intensa por mais de um ano e trava trabalho, sono e relações.
-- [Estudo não associa plantão noturno a mais câncer de mama em enfermeiras](https://thewelfjournal.com.br/artigos/2026-12-01-u17-plantao-noturno-cancer-mama/): Em uma coorte holandesa, que observou 55.250 enfermeiras por 13,3 anos em mediana, trabalhar à noite não foi associado ao risco geral de câncer de mama, com razão de risco de 1,05. Houve risco maior nos primeiros 5 anos, sem padrão de dose, e os autores pedem cautela.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

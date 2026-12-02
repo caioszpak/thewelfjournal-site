@@ -1484,5 +1484,17 @@
     "fonte": "@julianyouhana",
     "pagina": "",
     "tipo": "post"
+  },
+  "artigos/lote-c5-antidepressivo-gravidez-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrio/2026/11/interromper-antidepressivo-na-gravidez-pode-aumentar-riscos-a-saude-mental.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2025/11/13/17630463086915f3a4bc21b_1763046308_3x2_rt.jpg"
+  },
+  "artigos/lote-u5-psa-alto-fonte.jpg": {
+    "fonte": "Super",
+    "pagina": "https://super.abril.com.br/saude/psa-alto-nem-sempre-significa-cancer-de-prostata-entenda-o-que-pode-alterar-o-exame/",
+    "tipo": "fonte",
+    "imagem_original": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_PSA-alto-significa-cancer-de-prostata_site.jpg?quality=70&strip=info&resize=1200,630&crop=1"
   }
 }
