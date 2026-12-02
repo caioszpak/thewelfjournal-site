@@ -13,14 +13,14 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 47 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 48 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 40 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 31 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 13 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 26 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 39 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 40 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 9 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Brasil registra queda de infecções, casos e mortes por aids](https://thewelfjournal.com.br/artigos/2026-12-02-v03-aids-tripla-reducao/): O Ministério da Saúde divulgou, no Dia Mundial de Luta contra a Aids, que as infecções por HIV, os casos de aids e as mortes caíram ao mesmo tempo. As quedas são pequenas, mas é a primeira vez em 40 anos que as três caem juntas, segundo a Agência Brasil em 01/12/2026.
+- [Conitec rejeita PrEP injetável de cabotegravir, e comprimido segue no SUS](https://thewelfjournal.com.br/artigos/2026-12-02-v01-prep-injetavel-conitec/): A Conitec rejeitou a PrEP injetável de cabotegravir, informou a Folha de S.Paulo em 01/12/2026. A conta da comissão usou R$ 1.110 por dose; para todo o público que hoje pode usar PrEP, o gasto chegaria a R$ 4,2 bilhões em cinco anos. O comprimido diário segue no SUS.
 - [Semaglutida do Ozempic dura cerca de sete dias no sangue](https://thewelfjournal.com.br/artigos/ap-reel-ozempic-no-corpo-2026-11-29/): A semaglutida, princípio ativo do Ozempic, dura cerca de sete dias no sangue, e por isso a injeção é semanal. O GLP-1 natural do intestino dura uns dois minutos. A versão do remédio se liga à albumina, a proteína mais comum do sangue, e fica longe dos rins e da enzima que destrói o hormônio natural.
 - [Cirurgia das pálpebras passa a do nariz nos Estados Unidos](https://thewelfjournal.com.br/artigos/r13-cirurgia-palpebras/): Desde 2022, a cirurgia das pálpebras passou a do nariz e virou a plástica de rosto mais feita nos Estados Unidos, segundo reportagem do The New York Times publicada na Folha. A maioria dos pacientes tem mais de 55 anos, mas o grupo que mais cresce é o de até 35. Médicos citam as canetas emagrecedoras como explicação.
 - [Miopia já atinge de 2 a 3 bilhões de pessoas, aponta estimativa](https://thewelfjournal.com.br/artigos/r26-miopia-2050/): Entre 2 e 3 bilhões de pessoas já têm miopia, segundo estimativa de Holden e colegas, de 2016, citada pela OMS e reportada pela Folha. A preocupação dos oftalmologistas é a miopia acima de 6 graus, ligada a mais risco de descolamento de retina, glaucoma e catarata precoce. Não há estudo único por trás do texto.
@@ -58,8 +60,6 @@
 - [Menina indiana com cútis laxa tem pele que estica e não volta](https://thewelfjournal.com.br/artigos/ap-aiza-e-a-cutis-laxa-2026-12-02/): A cútis laxa ocorre quando falha a elastina, proteína que funciona como elástico da pele e de órgãos como pulmão, vasos e intestino. Sem ela, a pele estica e não volta. Aiza, do sul da Índia, recebeu o diagnóstico por teste genético e já passou por cirurgia aos dois anos e meio, segundo a BBC News Brasil.
 - [SUS incorpora Keytruda só para câncer de pele](https://thewelfjournal.com.br/artigos/ap-mounjaro-contra-keytruda-2026-12-02/): O Keytruda é uma imunoterapia contra o câncer, hoje fabricada só nos Estados Unidos e na Irlanda. No SUS, está incorporado apenas para câncer de pele. A ampliação depende de aprovação para colo do útero, pulmão, mama e esôfago. Na rede privada, a dose sai por volta de R$ 20 mil, e o plano é obrigado a cobrir.
 - [Ensaio australiano não apoia injeção de rotina no tendão de Aquiles](https://thewelfjournal.com.br/artigos/ap-injecao-no-tendao-de-aquiles-2026-12-02/): Um ensaio feito na Austrália, publicado no The BMJ em 2026, sorteou pessoas com dor no tendão de Aquiles para três grupos: injeção com corticoide, injeção sem corticoide ou injeção falsa. O corticoide aliviou rápido e depois cobrou a conta. Para os autores, os dados não apoiam o uso de rotina da injeção.
-- [Especialistas apontam gargalo duplo no tratamento do câncer no Brasil](https://thewelfjournal.com.br/artigos/ap-o-gargalo-do-cancer-no-brasil-2026-12-02/): Quatro especialistas ouvidos pela BBC News Brasil veem avanço no tratamento do câncer, mas apontam um gargalo duplo, o de diagnosticar cedo e o de começar o tratamento a tempo. A lei fixa 60 dias, prazo nem sempre cumprido. A saída discutida são redes regionais, com exame perto de casa e tratamento em centro de referência.
-- [Câncer colorretal em jovens chega tarde ao diagnóstico, diz gastroenterologista](https://thewelfjournal.com.br/artigos/ap-cancer-colorretal-em-jovens-2026-12-02/): O câncer colorretal reúne dois tumores, o do cólon e o do reto, com tratamentos diferentes e os mesmos sinais de alerta. Em jovens, sangue nas fezes e cansaço costumam ser atribuídos a hemorroida e estresse, e o diagnóstico atrasa. Segundo o texto da MedicalXpress, a colonoscopia acha o tumor cedo e remove pólipos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
