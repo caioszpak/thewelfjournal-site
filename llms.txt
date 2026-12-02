@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 84 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 86 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 16 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 21 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 28 artigo(s)
@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 30 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 28 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 4 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 19 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 20 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 3 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 8 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 17 artigo(s)
@@ -27,6 +27,9 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 1 artigo(s)
 
 ## Artigos recentes
+- [Covid-19 no Rio: 20.196 casos em 2026, 81 óbitos e pedidos de leito estáveis](https://thewelfjournal.com.br/artigos/2026-12-01-covid-rio-casos-leitos-estaveis/): O Rio de Janeiro registrou 20.196 casos confirmados de covid-19 em 2026, com 656 internações e 81 óbitos, segundo boletim oficial da secretaria estadual de saúde. Os pedidos de leito não acompanharam o ritmo dos registros. A vacinação no estado já soma 721.950 doses no ano.
+- [HIV depois dos 50: SUS prioriza antirretroviral mais seguro para rins e ossos](https://thewelfjournal.com.br/artigos/2026-12-01-hiv-50-anos-sus-biktarvy-rins-ossos/): O Ministério da Saúde mudou em agosto a diretriz de tratamento do HIV no SUS: o Biktarvy virou prioridade para quem tem sensibilidade renal ou óssea ao tenofovir. A medida acompanha o envelhecimento das 373 mil pessoas com 50 anos ou mais que vivem com o vírus no país.
+- [Vídeos curtos e saúde mental: coorte segue 10.048 adolescentes por 3 anos](https://thewelfjournal.com.br/artigos/2026-12-01-videos-curtos-adolescentes-saude-mental-coorte/): Uma coorte prospectiva acompanhou 10.048 adolescentes no sul da China por 3 anos e observou que tempo alto de vídeos curtos somado a sinais de uso com dependência foi associado a risco maior de ideação suicida, tentativa de suicídio, autolesão e problemas emocionais e comportamentais. Cada ano a mais nesse padrão foi associado a risco maior nos 5 desfechos.
 - [The Welf Journal abre chamada para colunistas da área da saúde](https://thewelfjournal.com.br/artigos/2026-12-01-colunistas/): O The Welf Journal abriu uma chamada de colunistas para quem trabalha com saúde e sabe explicar a própria área em português claro. Não é preciso ser médico. Cada coluna passa pela checagem da redação, com fonte e link. Vínculo com empresa ou marca precisa ser declarado antes. O link da candidatura vem a quem comentar TIME.
 - [Humana reúne 37 nomes da saúde e do comportamento em estreia em São Paulo](https://thewelfjournal.com.br/artigos/2026-12-01-h01-humana-anuncio/): A Humana, criada por Julie Lamac e David Feffer, faz seu pré-lançamento nesta quinta, 3 de dezembro, no Parque Global, em São Paulo, das 14h às 21h. São 37 nomes no line-up, de William Ury e Marcelo Gleiser a médicos do Einstein, para 500 convidados.
 - [Reforma tributária muda imposto do médico PJ em janeiro de 2027](https://thewelfjournal.com.br/artigos/imposto-medico-2027/): A partir de janeiro de 2027, o médico que atende como empresa sente duas mudanças: a reforma tributária começa a trocar os impostos da nota fiscal e a Lei Complementar 239/2026, sancionada em 24 de novembro, dobra um acréscimo para receita acima de R$ 5 milhões por ano. A alíquota da CBS ainda sai do Senado.
@@ -54,9 +57,6 @@
 - [Estudo com 1.472 veterinários associa trabalho a sofrimento mental](https://thewelfjournal.com.br/artigos/2026-11-29-s26-fadiga-compaixao-veterinarios/): Um estudo na revista Veterinary World, com 1.472 veterinários brasileiros, encontrou ligação entre trabalho, estresse e sofrimento mental. A Folha de S.Paulo (28/11/2026) soma a isso a conta financeira: 50,2% dos homens ganham mais de R$ 10 mil por mês, contra 24,9% das mulheres.
 - [Estado do Rio passa de 20 mil casos de covid em 2026](https://thewelfjournal.com.br/artigos/2026-11-30-t04-covid-rio-20-mil/): O estado do Rio de Janeiro passou de 20 mil casos de covid em 2026, segundo a Secretaria de Estado de Saúde, via Agência Brasil. Os pedidos de leito e as mortes não acompanharam a alta. A secretaria associa a sublinhagem atual a quadros mais leves.
 - [Casos de HIV depois dos 50 chegam ao diagnóstico tarde, diz Folha](https://thewelfjournal.com.br/artigos/2026-11-30-t03-hiv-depois-dos-50/): O HIV depois dos 50 envolve dois grupos: quem se infectou nos anos 1980 e 1990 e envelhece com o vírus, e quem se infecta agora e quase nunca é testado. Segundo a Folha de S.Paulo, com dados do Ministério da Saúde, o resultado é diagnóstico tardio.
-- [Minas Gerais tem sarna em 40 cidades, aponta boletim estadual](https://thewelfjournal.com.br/artigos/2026-11-30-t01-sarna-minas-40-cidades/): Boletim da Secretaria de Estado de Saúde de Minas Gerais, de 19/11, aponta sarna em 40 cidades do estado. A secretaria pediu revisão dos diagnósticos, porque outras doenças de pele imitam a sarna, e parte do aumento pode refletir mais atenção dos municípios. No SUS, a primeira escolha é a permetrina 5%.
-- [Ronaldo fala sobre a convulsão de 1998 quase 30 anos depois](https://thewelfjournal.com.br/artigos/2026-11-29-s32-ronaldo-convulsao-1998/): Ronaldo falou em entrevista ao podcast The Overlap, publicada pela Folha em 28 de novembro de 2026, sobre a crise de convulsão que teve em 1998. Disse que, na época, quem pedia ajuda psicológica ouvia para voltar ao campo. Ele não contou a causa apontada pelos médicos, e uma crise isolada não significa epilepsia.
-- [Efeitos colaterais de remédios psiquiátricos: o que passa, o que pede médico](https://thewelfjournal.com.br/artigos/2026-11-29-dm64-efeitos-remedios/): Todo remédio que age no cérebro pode ter efeito colateral. Náusea e tontura costumam aparecer nas primeiras semanas e diminuir. Queda da libido, ganho de peso e sono demais têm ajuste de dose, horário ou remédio. No lítio, tremor forte, diarreia ou confusão pedem atendimento. Não pare por conta própria: há sintomas de retirada.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
