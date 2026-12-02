@@ -8,18 +8,18 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 89 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 90 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 22 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 19 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 35 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 32 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 6 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 33 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 7 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 27 artigo(s)
-- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 4 artigo(s)
+- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 5 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 12 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 22 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 23 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 33 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 5 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 4 artigo(s)
@@ -29,6 +29,11 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 2 artigo(s)
 
 ## Artigos recentes
+- [Revisão de 13 estudos aponta empate entre máquina e peso livre](https://thewelfjournal.com.br/artigos/s21-maquina-peso-livre/): Uma revisão de 2023 com 13 estudos e 1.016 participantes comparou treino só com máquina e só com peso livre. No ganho de força e de músculo, deu empate, e cada grupo foi melhor no teste feito com o próprio aparelho, segundo post editorial da redação baseado também em reportagem da Women's Health.
+- [Estudo de Yale associa escoliose a mais problemas cardíacos na vida adulta](https://thewelfjournal.com.br/artigos/2026-12-01-u11-escoliose-coracao/): Um estudo retrospectivo de Yale, publicado em 2026 no Journal of the American Academy of Orthopaedic Surgeons, associou três tipos de escoliose a maior risco de problema no coração na vida adulta. Usou registros de planos de saúde, então mostra apenas associação. O post da redação não traz o tamanho da amostra.
+- [Post explica como terminações revelam o sentido de termos médicos](https://thewelfjournal.com.br/artigos/2026-11-28-lote15-latim-grego/): Termos médicos costumam juntar um órgão, em latim ou grego, a um final que diz o que acontece com ele, explica post editorial da redação com base na Terminologia Anatomica e em programa da BBC Radio 4. Terminações como ite, que indica inflamação, ose, condição ou desgaste, e algia, dor, ajudam a ler laudos.
+- [Vitamina D e ômega-3 pedem refeição com gordura; ferro tem outras regras](https://thewelfjournal.com.br/artigos/2026-11-28-dm93-horario-suplementos/): Vitamina D e ômega-3 são absorvidas junto com a gordura da comida, então tomar com refeição que tenha azeite, ovo ou peixe ajuda, diz post editorial da redação. Cálcio, leite, café e chá atrapalham a absorção do ferro, que pede intervalo de algumas horas. Na creatina, o horário quase não importa.
+- [Inchaço no rosto de manhã costuma ser água retida durante a noite](https://thewelfjournal.com.br/artigos/2026-11-28-dm92-inchaco-manha/): O inchaço da manhã quase sempre é água parada, diz post editorial da redação apoiado em fontes da Organização Mundial da Saúde e do NIH MedlinePlus. O sódio segura água no corpo, e uma noite deitado a espalha pelo rosto, em volta dos olhos. Falta de ar, pernas inchadas ou urina espumosa pedem avaliação médica.
 - [Uma semana sem redes sociais melhora bem-estar e ansiedade, indica ensaio](https://thewelfjournal.com.br/artigos/d06-post-para-largar-o-instagram/): Um ensaio de 2022 sorteou voluntários para passar uma semana longe das redes sociais e registrou melhora em bem-estar, ansiedade e depressão, que acompanhou o quanto cada pessoa cortou de tela. Um experimento de 2014 mostrou que muita gente preferiu um choque leve a ficar sozinha com os próprios pensamentos.
 - [Post da redação defende que cada adiamento também treina um hábito](https://thewelfjournal.com.br/artigos/2026-11-28-lote14-adiar/): Texto editorial da redação, sem estudo único por trás, afirma que cada repetição ensina algo ao cérebro, inclusive a de deixar para depois. Quem adia o treino três vezes na semana está treinando o adiamento. O mesmo vale ao contrário, cinco minutos de caminhada, uma página lida ou um copo de água já contam.
 - [Post sugere escolher a atividade da noite pela energia disponível](https://thewelfjournal.com.br/artigos/2026-11-28-lote10-depois-trabalho/): Post editorial diz que o celular parece descanso depois do trabalho, mas quase nunca é. A proposta é trocar a pergunta "o que eu faço agora?" por "quanta energia eu tenho agora?" e escolher a atividade pelo nível de energia. Não há estudo por trás: é um texto da redação.
@@ -54,11 +59,6 @@
 - [Estudo associa maconha frequente a sintomas psicóticos em jovens e adultos](https://thewelfjournal.com.br/artigos/2026-12-01-u22-maconha-adolescente-adulto/): Um estudo de observação com 274 pessoas em Londres, acompanhadas por cerca de 4 anos, associou o uso mais frequente de maconha a mais sintomas do tipo psicótico e a pior memória de trabalho espacial. Adolescentes tiveram mais uso problemático que adultos. Parar de usar foi associado a menos sintomas de psicose e depressão.
 - [Post reúne sete hábitos com estudos de pesos diferentes](https://thewelfjournal.com.br/artigos/2026-11-28-dm97-sete-habitos/): Um post editorial reúne sete hábitos de saúde e separa o peso da prova de cada um. Caminhada depois de comer, dieta mediterrânea e exercício na depressão vêm de ensaios com sorteio. Músculo, sono e leitura vêm de estudos de observação, que mostram associação, não efeito comprovado. Não há estudo único por trás.
 - [Brasil abriu quase 200 cursos de medicina em dez anos, aponta estudo](https://thewelfjournal.com.br/artigos/ap-reel-medicos-por-mil-habitantes-2026-12-01/): O Brasil abriu quase 200 cursos de medicina em dez anos. Se o ritmo seguir, a projeção do estudo Demografia Médica no Brasil 2025 é passar de 1 milhão de médicos em 2033. A média já supera Japão, Estados Unidos e Canadá, mas o Distrito Federal tem quase cinco vezes mais médicos por habitante que o Maranhão.
-- [Estudos associam aperto de mão fraco a mais queda, internação e morte](https://thewelfjournal.com.br/artigos/ap-reel-forca-da-mao-por-idade-2026-12-01/): Em estudos que acompanharam pessoas por anos, aperto de mão mais fraco para a idade foi associado a mais queda, internação e morte mais cedo. É associação, não prova de causa. Depois do auge, a perda começa lenta e acelera depois dos 60. A Organização Mundial da Saúde recomenda treino de força pelo menos duas vezes por semana.
-- [Proteína por 100 gramas não mostra porção real nem qualidade do alimento](https://thewelfjournal.com.br/artigos/ap-reel-campeoes-da-proteina-2026-12-01/): Comparar alimentos por 100 gramas mostra quem é mais concentrado em proteína, mas ninguém come 100 g de whey ou de parmesão de uma vez. A dose do whey costuma ser de 30 g de pó. Proteína animal traz todos os aminoácidos essenciais, e a lentilha com arroz completa o que falta.
-- [Antialérgicos ficam tempos diferentes no corpo, mas isso não indica efeito maior](https://thewelfjournal.com.br/artigos/ap-reel-antialergico-no-sangue-2026-12-01/): Prometazina, levocetirizina e desloratadina aliviam alergia, mas diferem no tempo de permanência no corpo e na chegada ao cérebro. A prometazina, mais antiga, entra no cérebro com facilidade e dá sono. As outras, mais novas, chegam pouco lá. Mais tempo no sangue não quer dizer efeito mais forte.
-- [Antidepressivo e vida sexual: quais atrapalham mais e quais atrapalham menos](https://thewelfjournal.com.br/artigos/rank-antidepressivos-libido-2026-10-29/): O único ranking que compara cada antidepressivo com placebo é uma meta-análise de 2009: sertralina e venlafaxina lideram, e bupropiona, mirtazapina e agomelatina não diferiram do placebo. Estudos de 2022 a 2025 confirmam o padrão, apontam trazodona, vortioxetina e vilazodona entre as opções de menor impacto e mostram que o problema pode persistir em poucos casos.
-- [Médicos alertam para produtos de limpeza e pilhas ao alcance de crianças](https://thewelfjournal.com.br/artigos/s22-limpeza-bateria-criancas/): A campanha Fora Cáusticos, da Sociedade Brasileira de Endoscopia Digestiva e da Sociedade Brasileira de Pediatria, alerta para o risco de produtos de limpeza, maior em crianças menores de 5 anos. Nos casos graves, o esôfago pode ficar estreito, e a criança pode precisar de internação. Pilha usada, moeda e ímã também devem ficar fora do alcance.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
