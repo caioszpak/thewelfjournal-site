@@ -14,19 +14,23 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 30 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 17 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 35 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 31 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 32 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 6 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 24 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 4 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 10 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 11 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 22 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 33 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 4 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 4 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 5 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 1 artigo(s)
 
 ## Artigos recentes
+- [Na anemia perniciosa, a vitamina B12 passa direto, sem ser absorvida](https://thewelfjournal.com.br/artigos/2026-11-30-t12-b12-anemia-perniciosa/): Na anemia perniciosa, doença autoimune descrita pela Veja Saúde, anticorpos destroem as células do estômago que fabricam o fator intrínseco, proteína necessária para absorver a vitamina B12. Os sintomas aparecem devagar, incluem formigamento e falhas de memória, e o tratamento dura a vida toda. Não é um estudo.
+- [Suco, pão e bolacha diários ocupam o lugar da proteína em idosos](https://thewelfjournal.com.br/artigos/2026-11-28-lote02-prato-idoso/): Post editorial do The Welf Journal afirma que suco, pão do jantar e bolacha da tarde não são proibidos para idosos. O problema é repeti-los todo dia, no lugar da proteína. Depois dos 60 anos, o músculo pede mais proteína por refeição. Não há estudo único por trás.
+- [Redação explica por que desculpas repetidas pesam mais que um dia ruim](https://thewelfjournal.com.br/artigos/2026-11-28-dm86-desculpas-orgaos/): Segundo post editorial do The Welf Journal, nenhum órgão se transforma por causa de um único dia. O que pesa é a soma: a desculpa que vira rotina por anos. O texto trata de água, café e cigarro, não traz estudo único e faz ressalvas para idosos.
 - [Médicos afirmam que PSA alto nem sempre indica câncer de próstata](https://thewelfjournal.com.br/artigos/lote-u5-psa-alto/): Um PSA alto nem sempre indica câncer de próstata, afirmam o urologista Gustavo Caserta Lemos e o patologista Adagmar Andriolo, em reportagem da Agência Einstein de 19 de novembro de 2026. Infecções, inflamações, próstata maior com a idade, bicicleta e relações sexuais antes da coleta alteram o resultado. Um PSA normal também não exclui a doença.
 - [Estudo associa parar antidepressivo na gravidez a mais atendimentos de emergência](https://thewelfjournal.com.br/artigos/lote-c5-antidepressivo-gravidez/): Interromper o antidepressivo na gravidez foi associado a quase duas vezes mais atendimentos de emergência por saúde mental. No nono mês, foram 59 casos por mil entre quem parou e 29 por mil entre quem continuou. É um estudo observacional com 3.983 mulheres, publicado na Obstetrics & Gynecology, e não prova que a suspensão tenha sido o motivo.
 - [Post reúne 8 termos da cardiologia e explica o pré-condicionamento](https://thewelfjournal.com.br/artigos/d01-coracao-ja-sabia/): O post reúne 8 termos da cardiologia. A legenda destaca o pré-condicionamento, descrito em cães em 1986 e com tradução ainda limitada para o tratamento em gente, e a fração de ejeção, um dos números que o cardiologista mais olha. Texto editorial, sem estudo único.
@@ -54,9 +58,6 @@
 - [Baxdrostat reduz pressão em 8,1 mmHg frente ao placebo em doença renal](https://thewelfjournal.com.br/artigos/2026-12-01-u10-baxdrostat-pressao-rim/): Em ensaio randomizado de fase 2, com 195 pessoas com doença renal crônica e pressão alta descontrolada, o baxdrostat reduziu a pressão sistólica em 8,1 mmHg a mais que o placebo após 26 semanas. A hiperpotassemia, excesso de potássio no sangue, foi o efeito adverso mais frequente: 41% contra 5% no placebo.
 - [Soro contra veneno de abelha africanizada passa por testes iniciais em pessoas](https://thewelfjournal.com.br/artigos/2026-12-01-u03-soro-abelha-africanizada/): Um soro antiapílico, criado por Unesp, Instituto Vital Brazil e Instituto Butantan, passou pelos testes iniciais em pessoas contra o veneno da abelha africanizada. Hoje não existe soro aprovado, e quem leva centenas de picadas recebe tratamento de suporte. A fase 3, última exigida pela Anvisa antes do registro, ainda precisa dar certo.
 - [Cardiologista diz que o pré-treino soma cafeína ao total do dia](https://thewelfjournal.com.br/artigos/s19-pre-treino-arritmia/): Segundo a Boa Forma, o cardiologista Raphael Boesche Guimarães lembra que conta a cafeína do dia inteiro, não só a do pré-treino. A FDA, agência de saúde dos Estados Unidos, indica limite de 400 mg por dia. Batimento muito acelerado ou irregular, com tontura, falta de ar ou desconforto no peito, precisa ser investigado.
-- [Ortopedista vê alívio de sintomas, não cartilagem nova, com gordura no joelho](https://thewelfjournal.com.br/artigos/s17-gordura-joelho-artrose/): Segundo a Veja Saúde, uma metanálise da revista Knee Surgery, Sports Traumatology, Arthroscopy reuniu 6 ensaios randomizados com 551 pacientes sobre gordura injetada no joelho com artrose. A redação não localizou o artigo original. O ortopedista Pedro Debieux resume: alívio dos sintomas para pacientes bem escolhidos, sim. Cartilagem nova ainda é meta.
-- [DNA de mechas separa cabelo de Beethoven do de outras pessoas](https://thewelfjournal.com.br/artigos/s15-beethoven-cabelo/): Em 2023, o sequenciamento do DNA de mechas de cabelo de Beethoven separou os fios dele dos de outras pessoas, misturados às coleções com o tempo. Na autópsia de 1827, o fígado tinha nódulos do tamanho de um feijão. O chumbo achado em 2024 não basta para explicar a morte, mas pode ter contribuído.
-- [Substância da saliva do monstro-de-gila abriu caminho para remédios como o Ozempic](https://thewelfjournal.com.br/artigos/s12-monstro-gila-ozempic/): Em 1992, pesquisadores acharam na saliva do monstro-de-gila a exendina-4, substância parecida com o GLP-1, hormônio que o intestino solta depois de comer. Em camundongos com diabetes, ela baixou o açúcar do sangue. A molécula inspirada no lagarto deu origem à exenatida, vendida desde 2005, e depois vieram semaglutida e tirzepatida.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
