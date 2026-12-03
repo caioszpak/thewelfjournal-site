@@ -11,7 +11,7 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 106 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 28 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 37 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 38 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 28 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 55 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 43 artigo(s)
@@ -19,7 +19,7 @@
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 34 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 28 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 29 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 48 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 7 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [Modelo estima benefício maior que risco de queda com remédio de pressão](https://thewelfjournal.com.br/artigos/lote-n5-pressao-idoso-queda/): Um modelo da Universidade de Oxford, publicado na Nature Communications em 2026, estima que o remédio para pressão alta tem saldo favorável: o ganho em infartos e derrames supera o risco de queda grave, inclusive em idosos frágeis. A cada mil pacientes tratados por dez anos, são oito eventos cardiovasculares a menos e duas quedas graves a mais.
+- [CEO da Panvel diz que há exagero no uso de canetas emagrecedoras](https://thewelfjournal.com.br/artigos/lote-m3-panvel-ceo/): Júlio Mottin, CEO do Grupo Panvel, afirmou em entrevista publicada em 19 de novembro de 2026 que há um certo exagero no uso de canetas emagrecedoras, sobretudo por quem quer perder um ou dois quilos. A fala é opinião de executivo, não resultado de pesquisa. Ele defendeu que a orientação passe pelo médico.
 - [Post lista passos, força, proteína e sono como o básico para 2027](https://thewelfjournal.com.br/artigos/melhor-versao-2027/): Post editorial do The Welf Journal define a melhor versão de 2027 como o básico bem feito: passos, treino de força, proteína e sono. Em estudos observacionais que somam 47 mil adultos, o risco de morrer foi caindo até cerca de 6 a 8 mil passos por dia em quem tem 60 anos ou mais.
 - [Anvisa avalia proibir clínicas de aplicar canetas emagrecedoras manipuladas](https://thewelfjournal.com.br/artigos/lote-k1-anvisa-manipuladas/): A diretoria da Anvisa analisa uma proposta do diretor Thiago Campos para proibir farmácias de manipulação de fornecer canetas emagrecedoras a clínicas, consultórios e terceiros, para estoque, aplicação ou revenda. A votação, marcada para 25 de novembro, foi adiada para 16 de dezembro. Até lá, vale a regra atual, segundo a Folha e o Futuro da Saúde.
 - [Post mostra a lista de ingredientes de lanches de fast food, item por item](https://thewelfjournal.com.br/artigos/2026-11-29-so-fastfood/): Um post editorial do The Welf Journal mostra, em camadas, a lista de ingredientes de batata frita, nuggets, hambúrguer, pão, miojo, Doritos e Coca, a partir de rótulos de supermercado. Não há estudo por trás. A legenda diz que comer um desses itens de vez em quando não muda a saúde de ninguém.
@@ -58,8 +60,6 @@
 - [Consultoria projeta alta do mercado de diagnóstico molecular até 2031](https://thewelfjournal.com.br/artigos/2026-11-29-s07-mercado-diagnostico-molecular/): A consultoria Wissen Research projeta crescimento do mercado de diagnóstico molecular até 2031, segundo release divulgado pela PR Newswire em 28 de novembro de 2026. Diagnóstico molecular reúne exames que procuram material genético de vírus, bactérias e tumores. A previsão vem de uma empresa que vende relatórios e não é um estudo científico.
 - [Diretriz orienta investigar desmaio em queda de idoso sem causa clara](https://thewelfjournal.com.br/artigos/r25-queda-idoso-desmaio/): A Diretriz Brasileira de Cardiogeriatria, da Sociedade Brasileira de Cardiologia, orienta investigar perda de consciência sempre que a queda de um idoso não tiver causa clara, como um tropeço ou um escorregão. O relato de quem viu ajuda, e a revisão dos remédios deve ser feita com o médico.
 - [Estudo associa tremor na pálpebra a mais horas de tela](https://thewelfjournal.com.br/artigos/ig-dgnl2dnsyjt/): O tremor na pálpebra se chama mioquimia palpebral. Em estudo observacional de 2024 na Cureus, quem tinha o tremor havia mais de duas semanas passava em média 6,9 horas por dia na tela, contra 4,8 de quem não tinha. Minerais no sangue ficaram iguais nos grupos. O estudo mostra associação, não prova que uma coisa leve à outra.
-- [Texto editorial liga o apelo das bets à incerteza de ganhar](https://thewelfjournal.com.br/artigos/ig-dgu6d09y56i/): Texto editorial da redação diz que a bet prende pela dúvida de ganhar, não pelo prêmio. Cita estudo de 2003 em que neurônios de dopamina de macacos disparavam mais com chance de 50%, e trabalho de 2009 sobre quase vitória em pessoas. Não é estudo único.
-- [Origem da energia no treino não prevê sozinha o peso futuro](https://thewelfjournal.com.br/artigos/ap-esteira-inclinada-e-corrida-2026-11-17/): O corpo alterna entre carboidratos e gorduras para sustentar o exercício, e a intensidade muda essa mistura. Segundo o post da redação, baseado em pesquisa publicada em 2025 no International Journal of Exercise Science, a origem da energia em uma sessão não prevê, sozinha, o que acontece com o peso nas semanas seguintes.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
