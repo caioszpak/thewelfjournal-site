@@ -14,7 +14,7 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 30 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 58 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 43 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 44 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 36 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [Rótulos de salsicha, Toddynho e Danoninho mostram ingredientes pouco óbvios](https://thewelfjournal.com.br/artigos/ig-dgntjjanj40/): Rótulos de produtos comuns de geladeira e lancheira trazem ingredientes pouco óbvios. A salsicha mais vendida começa por carne mecanicamente separada de frango e leva carmim, corante de inseto. O Toddynho tem soro de leite como primeiro ingrediente. No Danoninho, o xarope de açúcar vem em segundo. Texto editorial, sem estudo único.
 - [Estudo da USP aponta 48% de usuários de GLP-1 sem receita](https://thewelfjournal.com.br/artigos/lote-k4-sem-receita/): Levantamento do Cepedisa, centro de direito sanitário da USP, com o Datafolha indica que cerca de 48% dos usuários de medicamentos agonistas de GLP-1 relataram comprar sem receita. Entre os entrevistados, 61% acham fácil obter sem prescrição e 57% receberam oferta sem receita nos nove meses anteriores. Foi apresentado à Anvisa em 25 de novembro de 2026.
 - [Anvisa manda apreender lotes falsificados de remédios contra câncer](https://thewelfjournal.com.br/artigos/lote-a1-anvisa-falsificados/): A Anvisa determinou a apreensão de quatro lotes de medicamentos para tratar câncer, em resolução publicada no Diário Oficial da União em 25 de novembro de 2026. Entre eles estão Darzalex e Imbruvica. A Janssen-Cilag, detentora do registro, informou que os produtos são irregulares. A resolução também proíbe produtos da marca GMP.
 - [Bruno Lagoeiro, ex-Afya, investe e aconselha fundadores da saúde](https://thewelfjournal.com.br/artigos/bruno-lagoeiro/): Bruno Lagoeiro passou 17 anos sem parar, do cursinho em 2006 à saída da Afya em 2023, entre faculdade, residência, uma empresa e um cargo de executivo. Ao sair, não criou nada novo de imediato. Hoje investe, aconselha e constrói com fundadores na Alma, na Caveo e na Beba.
@@ -59,7 +60,6 @@
 - [Covid sobe no Brasil, mas casos de 2026 seguem abaixo de 2025](https://thewelfjournal.com.br/artigos/r03-covid-vacina-sobrando/): A Covid voltou a subir no Brasil, mas os casos graves seguem baixos. Até o começo de novembro, os casos de síndrome gripal por Covid caíram 66,5% em relação ao ano passado. Internações e mortes de 2026 também estão abaixo de 2025, e a vacina sobra nos postos.
 - [Mulheres vivem 6,6 anos a mais que homens no Brasil, aponta IBGE](https://thewelfjournal.com.br/artigos/2026-11-28-mulheres-vivem-mais/): No Brasil, as mulheres vivem 6,6 anos a mais que os homens. A diferença não se explica por um fator só: a morte masculina entre 15 e 29 anos, o adiamento de exames e a biologia entram na conta. As mulheres, porém, passam mais anos com dor, limitação ou doença crônica.
 - [Queixas de insônia ficam mais frequentes entre adultos de São Paulo](https://thewelfjournal.com.br/artigos/ig-dge0-79btar/): Pesquisadores da Unifesp compararam três levantamentos com adultos de São Paulo, feitos em 1987, 1995 e 2007. As três queixas clássicas de insônia, demorar para dormir, acordar no meio da noite e acordar cedo demais, ficaram mais frequentes. O estudo mostra a tendência, não a causa, e se baseia em respostas das próprias pessoas.
-- [Kéfera toma providências após caso de sigilo médico, diz escritório](https://thewelfjournal.com.br/artigos/r29-kefera-sigilo-medico/): Kéfera contou um caso em vídeo no dia 25 e, segundo o escritório que a representa, tomou providências nas esferas criminal, cível e ético-profissional. A Folha de S.Paulo procurou a médica, que não respondeu até a publicação. Segundo o post, o sigilo médico vale mesmo quando o fato já é público.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
