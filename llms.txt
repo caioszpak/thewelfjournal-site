@@ -8,11 +8,11 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 107 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 108 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 21 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 29 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 31 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 59 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 44 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [Paratleta Fernando Fernandes diz que medicina anda racional demais](https://thewelfjournal.com.br/artigos/ap-entrevista-fernando-fernandes-humana-2026-12-03/): O paratleta e comunicador Fernando Fernandes disse à redação do The Welf Journal que a medicina anda racional demais. Segundo ele, a longevidade vem do amor, de desejos e de sonhos. A fala é uma opinião, não um resultado de estudo, e foi dada no Humana Experience, em São Paulo, em 03/12/2026.
+- [Terapeuta Bruna Neri aponta peso da forma como o diagnóstico chega](https://thewelfjournal.com.br/artigos/ap-entrevista-bruna-neri-humana-2026-12-03/): A terapeuta integrativa Bruna Neri, autora de “Minha Vida com Gertrudes”, disse à redação do The Welf Journal que a forma como a notícia do diagnóstico chega ao paciente pesa no consultório. Para ela, mudar esse olhar seria um caminho extraordinário. A conversa ocorreu no Humana Experience, em São Paulo, em 03/12/2026.
 - [BoxFarma desenvolve máquina de absorvente gratuito do SUS para escolas](https://thewelfjournal.com.br/artigos/2026-12-03-w05-absorvente-gratis-escola/): A empresa BoxFarma desenvolveu uma máquina para entregar, dentro da escola, o absorvente gratuito do SUS, pelo mesmo fluxo do Programa Dignidade Menstrual. Segundo a empresa, o projeto levou um ano e teve conversa com o Ministério da Saúde. O piloto ainda não tem anúncio oficial do ministério.
 - [Meta-análise indica clomipramina como mais eficaz no TOC, mas menos tolerada](https://thewelfjournal.com.br/artigos/2026-12-03-w02-clomipramina-toc/): Uma meta-análise em rede de 52 ensaios randomizados, com 7316 participantes, comparou remédios para o transtorno obsessivo-compulsivo, o TOC. A clomipramina teve o maior efeito estimado, em adultos e em crianças e adolescentes. Em adultos, também foi a menos tolerada, com mais abandonos por efeitos adversos. Os autores pedem decisão compartilhada entre médico e paciente.
 - [IA prevê pressão na cirurgia com menos erro que anestesistas, mostra estudo](https://thewelfjournal.com.br/artigos/2026-12-03-w06-ia-anestesia-oracle/): Um modelo de inteligência artificial chamado ORacle, treinado com 29 milhões de minutos de cirurgia, errou menos que anestesistas ao prever a pressão arterial média: erro médio de 13,3% contra 18,3%. O estudo, na Nature Biomedical Engineering em 2026, usou dados retrospectivos e não testou o modelo em pacientes.
@@ -58,8 +60,6 @@
 - [Estudos associam cabelo branco precoce a falta de B12 e de ferro](https://thewelfjournal.com.br/artigos/lote-d5-cabelo-branco/): Estudos pequenos, feitos sobretudo na Índia, associam o cabelo branco precoce à falta de vitamina B12 e de ferro. Eles compararam pessoas com e sem fios brancos, em desenho observacional. Mostram associação e não provam que a deficiência pintou o cabelo. Fumo e casos na família também apareceram.
 - [São Paulo começa a distribuir mil doses de vacina contra mpox](https://thewelfjournal.com.br/artigos/lote-u3-vacina-mpox-sp/): O estado de São Paulo começou a distribuir em 23 de novembro de 2026 mil doses de vacina contra mpox recebidas do Ministério da Saúde. A capital recebe 600 doses e outras regiões, 400. A vacina é destinada a grupos prioritários, como pessoas que vivem com o vírus HIV e profissionais de laboratório expostos ao vírus da mpox.
 - [Estudo associa depressão circadiana a pior resposta a antidepressivos comuns](https://thewelfjournal.com.br/artigos/lote-d3-depressao-circadiana/): Análise de dados clínicos e genéticos de mais de 10.000 australianos com depressão identificou um subtipo circadiano em 2.604 participantes, perto de um quarto do grupo. Ele foi associado a ser noturno, dormir muito e acordar exausto, além de sintomas mais intensos. O estudo é observacional e não testou tratamentos.
-- [Mosquito com Wolbachia reduz infecções por arbovírus em crianças de Belo Horizonte](https://thewelfjournal.com.br/artigos/lote-c2-wolbachia-bh/): Ensaio randomizado em Belo Horizonte, com 5.757 crianças em idade escolar, mostrou que soltar mosquitos Aedes aegypti com a bactéria Wolbachia reduziu em 68,6% as infecções por dengue, zika e chikungunya. Os resultados foram apresentados em congresso em novembro de 2026 e ainda não saíram em revista científica.
-- [Relatório da Jama defende combinar canetas emagrecedoras com prevenção da obesidade](https://thewelfjournal.com.br/artigos/lote-u1-canetas-pais/): Relatório da revista Jama, publicado em 17 de novembro de 2026, conclui que as canetas emagrecedoras inauguraram uma nova era no tratamento da obesidade, mas não resolvem sozinhas a epidemia. O documento defende combiná-las com prevenção, mudanças no ambiente alimentar e ampliação do acesso à assistência. Não é estudo clínico: resulta de um encontro de maio, em Chicago.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
