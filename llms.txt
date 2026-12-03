@@ -13,13 +13,13 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 50 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 51 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 40 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 31 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 14 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 26 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 15 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 40 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 9 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Após um desmaio comum, deitar a pessoa no chão costuma bastar](https://thewelfjournal.com.br/artigos/ap-reel-desmaio-2026-11-28/): No desmaio comum, a pressão cai de repente e o cérebro fica alguns segundos sem sangue suficiente. Com a pessoa deitada, o sangue volta a chegar à cabeça sem vencer a subida, e ela costuma acordar em menos de um minuto. Depois, deve ficar sentada uns minutos. Desmaio com sinais de alerta pede o 192.
+- [Estudo apresentado em congresso relata efeito imediato do vape nos vasos sanguíneos](https://thewelfjournal.com.br/artigos/lote-n1-vape-vasos/): Estudo da Universidade da Pensilvânia, apresentado em congresso de radiologia, avaliou os vasos de 41 adultos que fumavam ou usavam vape todo dia, antes e depois de cigarro, vape com nicotina e vape sem nicotina. Os autores se surpreenderam com o resultado do vape sem nicotina. O resultado é preliminar: não há artigo publicado nem números completos.
+- [FDA aprova giredestrant para câncer de mama inicial com receptor hormonal](https://thewelfjournal.com.br/artigos/lote-m5-giredestrant-fda/): A FDA, agência de remédios dos Estados Unidos, aprovou em 23 de novembro de 2026 o giredestrant, o Wilserdly, para o tipo mais comum de câncer de mama inicial, depois da cirurgia. Em ensaio randomizado com 4.170 adultos, o risco de recidiva invasiva ou morte foi 30% menor do que com a terapia hormonal padrão.
 - [Remela é o sistema de limpeza do olho parado durante o sono](https://thewelfjournal.com.br/artigos/ap-reel-remela-2026-11-28/): Segundo o post da redação, remela não é sinal de olho doente: é o sistema de limpeza do olho que parou para dormir. Durante o dia, cada piscada espalha a lágrima e leva o que grudou nela para o canto de dentro. Um pouco de remela seca ao acordar é normal. O texto é editorial, sem estudo único.
 - [Inclinar a cabeça para trás não estanca sangramento nasal, diz post da redação](https://thewelfjournal.com.br/artigos/ap-reel-nariz-sangrando-2026-11-28/): Segundo o post da redação, jogar a cabeça para trás não para o sangramento do nariz, só manda o sangue para a garganta. O aperto fecha os vasinhos por fora enquanto o coágulo se forma, e soltar para espiar desfaz o que já tinha começado. O texto é editorial, sem estudo único.
 - [Cólica menstrual é contração muscular e pesa mais no início da menstruação](https://thewelfjournal.com.br/artigos/ap-reel-colica-2026-11-28/): Segundo o post da redação, cólica menstrual não é exagero nem dor de barriga: é um músculo apertando até faltar oxigênio. As prostaglandinas, substâncias que se acumulam no forro do útero, são liberadas quando ele descama. A dor costuma ser mais forte no primeiro e no segundo dia. Não há estudo único por trás.
@@ -57,9 +60,6 @@
 - [FoodMarble capta US$ 8,9 milhões em série A para aparelho de sopro](https://thewelfjournal.com.br/artigos/2026-12-02-v06-foodmarble-sopro-intestino/): FoodMarble, empresa de um aparelho de teste de sopro para o intestino, captou US$ 8,9 milhões em rodada série A, segundo o TechCrunch em 1º de dezembro de 2026. Gastroenterologistas já usam o teste de sopro há décadas, e a empresa o leva para casa. O que o aparelho entrega é o que a empresa diz.
 - [Relatório da Anvisa registra receitas de canetas emagrecedoras assinadas por veterinários](https://thewelfjournal.com.br/artigos/2026-12-02-v05-canetas-veterinarios-anvisa/): Segundo reportagem do Metrópoles, em 2026, um relatório da Anvisa no sistema que registra a venda de remédios controlados mostra receitas de canetas emagrecedoras assinadas por veterinários, que não são habilitados para tratar pessoas. Uma pesquisadora da USP que ajudou no relatório aponta falhas nas farmácias: muitas não pedem, não guardam e não lançam a receita.
 - [Casos graves após Butantan-DV levam especialistas a cobrar decisão da Anvisa](https://thewelfjournal.com.br/artigos/2026-12-02-v04-vacina-dengue-butantan/): Segundo a Folha de S.Paulo, três profissionais de saúde tiveram casos graves após a vacina Butantan-DV contra a dengue, e dois morreram. O primeiro presidente da Anvisa vê provável ligação em uma das mortes e diz que não dá para afirmar na outra. Especialistas pedem decisão do ministério e da Anvisa.
-- [Meta-análise associa ultraprocessados a mais doenças crônicas e morte](https://thewelfjournal.com.br/artigos/2026-12-02-v02-ultraprocessados-8-riscos/): Meta-análise de 51 estudos de coorte, com 8 819 894 adultos, associou o maior consumo de ultraprocessados a mais eventos cardiovasculares (razão de risco 1,24), depressão ou ansiedade (1,27) e morte por qualquer causa (1,18). Estudos observacionais mostram associação, não causa. Os autores classificam a evidência como baixa ou moderada.
-- [Análise associa ultraprocessados a riscos e não acha nível seguro de consumo](https://thewelfjournal.com.br/artigos/ap-ultraprocessados-e-8-riscos-2026-12-02/): Análise de Liu X. e colaboradores, de 2026, não encontrou nível seguro de ultraprocessados. O risco sobe junto com a quantidade, sem ponto claro de início. Os estudos são observacionais, então mostram associação, não prova de efeito. O texto é editorial e não traz amostra.
-- [Sistema da Anvisa registra receitas de canetas emagrecedoras ligadas a veterinários](https://thewelfjournal.com.br/artigos/ap-canetas-receitadas-por-veterinarios-2026-12-02/): Receitas de canetas emagrecedoras aparecem no sistema da Anvisa ligadas a veterinários, que não são habilitados para tratar pessoas. Segundo pesquisadora da USP que ajudou no relatório, muitas farmácias não pedem, não guardam nem lançam a receita. O texto é editorial, sem estudo único, e não traz números de casos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

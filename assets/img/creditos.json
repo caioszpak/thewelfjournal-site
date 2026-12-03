@@ -1513,5 +1513,11 @@
     "pagina": "https://braziljournal.com/essa-startup-quer-prevenir-doencas-com-exames-geneticos-e-ajuda-da-ai",
     "tipo": "fonte",
     "imagem_original": "https://codex-braziljournal.codexcdn.net/assets/as8My6hjzmA1ENzlH.jpg?width=1200&height=630&quality=85&resize=fill"
+  },
+  "artigos/lote-m5-giredestrant-fda-fonte.jpg": {
+    "fonte": "FDA",
+    "pagina": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+    "tipo": "fonte",
+    "imagem_original": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png"
   }
 }
