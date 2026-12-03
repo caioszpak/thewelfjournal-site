@@ -13,12 +13,12 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 24 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 51 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 53 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 32 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 16 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 41 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 10 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Science Corporation levanta US$ 400 milhões para neurotecnologia da visão](https://thewelfjournal.com.br/artigos/ap-science-corp-visao-us-3-5-bi-2026-11-19/): A Science Corporation, de Max Hodak, ex-presidente da Neuralink, levantou US$ 400 milhões na Série D. Segundo uma fonte ouvida pelo TechCrunch, passa a valer US$ 3,5 bilhões. O chip PRIMA, que segundo a empresa ajuda pessoas com degeneração macular avançada, está aprovado na Europa. A rodada indica confiança de investidores, não resultado clínico.
+- [Nova infecção por dengue pode ter risco maior que a anterior](https://thewelfjournal.com.br/artigos/ap-dengue-pode-voltar-pior-2026-11-19/): Em algumas novas infecções por dengue, anticorpos feitos contra um tipo do vírus reconhecem outro tipo sem bloqueá-lo bem e podem facilitar a entrada nas células de defesa. Esse mecanismo ajuda a explicar o risco maior, mas não decide sozinho a evolução. A primeira dengue também pode ser grave.
+- [CG Oncology anuncia redução de 68% na recidiva de câncer de bexiga](https://thewelfjournal.com.br/artigos/ap-cg-oncology-cancer-de-bexiga-2026-11-19/): A CG Oncology anunciou uma redução de 68% no risco de recidiva do câncer de bexiga com a cretostimogene, em comparação com a vigilância padrão após a cirurgia, num ensaio de fase 3 com 17 meses de acompanhamento. O dado é da própria empresa, sem revisão por outros cientistas, e a amostra não foi informada.
 - [Post lista valores de referência de exames que todo adulto deve reconhecer](https://thewelfjournal.com.br/artigos/ap-valores-de-referencia-notas-2026-11-19/): Post da redação reúne os principais valores de referência dos check-ups, da pressão arterial à glicemia de jejum, do colesterol aos eletrólitos. A ideia não é memorizar tabela nem tratar como meta universal, e sim reconhecer quando um exame pede nova conversa com o médico. Cada laboratório usa faixas próprias.
 - [Mapa das artérias do cérebro ajuda a explicar sintomas do AVC isquêmico](https://thewelfjournal.com.br/artigos/ap-territorios-vasculares-cerebrais-2026-11-19/): Um AVC isquêmico acontece quando um coágulo entope uma artéria do cérebro, e cada artéria costuma alimentar um território típico. Saber qual vaso entupiu ajuda a explicar o padrão de sintomas, mas não fecha diagnóstico. Sinal súbito de um lado do corpo, fala enrolada ou perda de visão pede o 192.
 - [Tabela da Unicamp mostra que a porção muda a conta de calorias](https://thewelfjournal.com.br/artigos/ap-calorias-que-enganam-2026-11-19/): A tabela brasileira de composição de alimentos da Unicamp, a TACO, lista as calorias por 100 g. A castanha-do-Brasil tem 643 kcal nessa medida, mas um punhado de 30 g fica perto de 190. O post da redação diz que caloria alta não torna a comida ruim: o que importa é a porção.
@@ -57,9 +60,6 @@
 - [Redação lista sinais de AVC e orienta chamar o 192 na hora](https://thewelfjournal.com.br/artigos/ap-reel-avc-2026-11-28/): Sorriso torto, braço que cai e fala enrolada são os sinais mais comuns de AVC, mas não os únicos. Perda súbita de visão de um lado, tontura forte com desequilíbrio e a pior dor de cabeça da vida pedem chamar o 192. O horário de início dos sintomas é o dado que mais pesa na decisão do hospital.
 - [Ciera Genomics vende exames genéticos com inteligência artificial a médicos](https://thewelfjournal.com.br/artigos/lote-w5-ciera-genomics/): A Ciera Genomics, startup fundada em 2023, vende a médicos e nutricionistas quatro exames genéticos, de saliva, urina, fezes e sangue, por R$ 1 mil a R$ 2,5 mil. Segundo o Brazil Journal, em 24/11/2026, a empresa usa inteligência artificial para resumir laudos e tem cerca de 300 clientes ativos.
 - [Anuário aponta 1,1 milhão de pacientes com cannabis medicinal no Brasil](https://thewelfjournal.com.br/artigos/lote-m1-cannabis-1milhao/): O número de pacientes em tratamento com cannabis medicinal no Brasil passou de 873 mil em 2025 para 1,1 milhão em 2026, segundo o anuário da empresa Kaya Mind, divulgado pela Agência Brasil em 20/11/2026. É um levantamento de empresa do setor, não um censo oficial, e não avalia se os tratamentos funcionam.
-- [Brasil registra queda de infecções, casos e mortes por aids](https://thewelfjournal.com.br/artigos/2026-12-02-v03-aids-tripla-reducao/): O Ministério da Saúde divulgou, no Dia Mundial de Luta contra a Aids, que as infecções por HIV, os casos de aids e as mortes caíram ao mesmo tempo. As quedas são pequenas, mas é a primeira vez em 40 anos que as três caem juntas, segundo a Agência Brasil em 01/12/2026.
-- [Conitec rejeita PrEP injetável de cabotegravir, e comprimido segue no SUS](https://thewelfjournal.com.br/artigos/2026-12-02-v01-prep-injetavel-conitec/): A Conitec rejeitou a PrEP injetável de cabotegravir, informou a Folha de S.Paulo em 01/12/2026. A conta da comissão usou R$ 1.110 por dose; para todo o público que hoje pode usar PrEP, o gasto chegaria a R$ 4,2 bilhões em cinco anos. O comprimido diário segue no SUS.
-- [Semaglutida do Ozempic dura cerca de sete dias no sangue](https://thewelfjournal.com.br/artigos/ap-reel-ozempic-no-corpo-2026-11-29/): A semaglutida, princípio ativo do Ozempic, dura cerca de sete dias no sangue, e por isso a injeção é semanal. O GLP-1 natural do intestino dura uns dois minutos. A versão do remédio se liga à albumina, a proteína mais comum do sangue, e fica longe dos rins e da enzima que destrói o hormônio natural.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
