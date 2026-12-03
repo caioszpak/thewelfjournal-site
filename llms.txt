@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 99 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 101 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 15 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 40 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 41 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 9 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Relatório americano diz que vape provavelmente faz menos mal que cigarro](https://thewelfjournal.com.br/artigos/ap-reel-cigarro-ou-vape-2026-11-27/): Segundo as Academias Nacionais dos Estados Unidos, em 2018, o vape provavelmente faz bem menos mal que o cigarro, porque aquece um líquido sem chama e boa parte das substâncias da fumaça nem se forma. O mesmo relatório avisa que o líquido não é inofensivo e que o efeito do uso por décadas é desconhecido.
+- [PSA alto não é diagnóstico de tumor e pede avaliação médica completa](https://thewelfjournal.com.br/artigos/ap-psa-alto-nao-e-diagnostico-2026-11-26/): Um PSA alto não é diagnóstico. Segundo a Agência Einstein, em texto de 19/11/2026, o número sobe por motivos sem relação com tumor, e remédios como finasterida e dutasterida derrubam o PSA pela metade. Entre 4 e 10, o médico pode pedir o PSA livre, que sozinho não fecha diagnóstico.
+- [Câmara aprova trecho que abre discussão sobre vapes, hoje proibidos no Brasil](https://thewelfjournal.com.br/artigos/lote-m2-vapes-jabutis/): A Câmara dos Deputados aprovou um trecho que não cita cigarro eletrônico pelo nome, mas lista os códigos de comércio do Mercosul desses produtos e diz que a Anvisa criaria regras para a comercialização. Na prática, abre discussão jurídica sobre a proibição em vigor desde 2009. Segundo a reportagem, 22 senadores pediram a retirada do trecho.
 - [Após um desmaio comum, deitar a pessoa no chão costuma bastar](https://thewelfjournal.com.br/artigos/ap-reel-desmaio-2026-11-28/): No desmaio comum, a pressão cai de repente e o cérebro fica alguns segundos sem sangue suficiente. Com a pessoa deitada, o sangue volta a chegar à cabeça sem vencer a subida, e ela costuma acordar em menos de um minuto. Depois, deve ficar sentada uns minutos. Desmaio com sinais de alerta pede o 192.
 - [Estudo apresentado em congresso relata efeito imediato do vape nos vasos sanguíneos](https://thewelfjournal.com.br/artigos/lote-n1-vape-vasos/): Estudo da Universidade da Pensilvânia, apresentado em congresso de radiologia, avaliou os vasos de 41 adultos que fumavam ou usavam vape todo dia, antes e depois de cigarro, vape com nicotina e vape sem nicotina. Os autores se surpreenderam com o resultado do vape sem nicotina. O resultado é preliminar: não há artigo publicado nem números completos.
 - [FDA aprova giredestrant para câncer de mama inicial com receptor hormonal](https://thewelfjournal.com.br/artigos/lote-m5-giredestrant-fda/): A FDA, agência de remédios dos Estados Unidos, aprovou em 23 de novembro de 2026 o giredestrant, o Wilserdly, para o tipo mais comum de câncer de mama inicial, depois da cirurgia. Em ensaio randomizado com 4.170 adultos, o risco de recidiva invasiva ou morte foi 30% menor do que com a terapia hormonal padrão.
@@ -57,9 +60,6 @@
 - [Estudo em células encontrou dano ao DNA com composto da sucralose](https://thewelfjournal.com.br/artigos/2026-12-02-v15-sucralose-dna-laboratorio/): Um estudo de 2023, de Schiffman e colaboradores, testou em células humanas e em tecido de intestino cultivado a sucralose-6-acetato, composto ligado à sucralose. Além do dano ao DNA, houve mudança na atividade de genes de inflamação. É um sinal de laboratório, não um risco medido em pessoas, e a dose não é a de um refrigerante zero.
 - [Estudo associa Viagra a menos metástase em células e camundongos](https://thewelfjournal.com.br/artigos/2026-12-02-v14-viagra-metastase-colesterol/): Em células humanas e camundongos, o sildenafil, princípio ativo do Viagra, foi seguido de acúmulo de colesterol nas células de câncer e de menos migração e metástase, segundo estudo da Cancer Research de 2026. Prontuários mostraram sobrevida melhor entre usuários. Não é ensaio em pessoas.
 - [CFM regulamenta ultrassom focalizado para câncer de próstata no Brasil](https://thewelfjournal.com.br/artigos/2026-12-02-v10-ultrassom-focalizado-prostata/): O Conselho Federal de Medicina regulamentou em maio, com a Resolução 2.457/2026, o uso do HIFU, ultrassom focalizado de alta intensidade, no Brasil. Segundo o Portal Drauzio Varella, a técnica trata tumor de próstata que pede tratamento, mas está bem delimitado numa parte pequena da glândula, e tende a poupar nervos da ereção e músculo da urina.
-- [FoodMarble capta US$ 8,9 milhões em série A para aparelho de sopro](https://thewelfjournal.com.br/artigos/2026-12-02-v06-foodmarble-sopro-intestino/): FoodMarble, empresa de um aparelho de teste de sopro para o intestino, captou US$ 8,9 milhões em rodada série A, segundo o TechCrunch em 1º de dezembro de 2026. Gastroenterologistas já usam o teste de sopro há décadas, e a empresa o leva para casa. O que o aparelho entrega é o que a empresa diz.
-- [Relatório da Anvisa registra receitas de canetas emagrecedoras assinadas por veterinários](https://thewelfjournal.com.br/artigos/2026-12-02-v05-canetas-veterinarios-anvisa/): Segundo reportagem do Metrópoles, em 2026, um relatório da Anvisa no sistema que registra a venda de remédios controlados mostra receitas de canetas emagrecedoras assinadas por veterinários, que não são habilitados para tratar pessoas. Uma pesquisadora da USP que ajudou no relatório aponta falhas nas farmácias: muitas não pedem, não guardam e não lançam a receita.
-- [Casos graves após Butantan-DV levam especialistas a cobrar decisão da Anvisa](https://thewelfjournal.com.br/artigos/2026-12-02-v04-vacina-dengue-butantan/): Segundo a Folha de S.Paulo, três profissionais de saúde tiveram casos graves após a vacina Butantan-DV contra a dengue, e dois morreram. O primeiro presidente da Anvisa vê provável ligação em uma das mortes e diz que não dá para afirmar na outra. Especialistas pedem decisão do ministério e da Anvisa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
