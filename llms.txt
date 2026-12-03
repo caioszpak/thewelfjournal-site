@@ -8,18 +8,18 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 104 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 105 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 25 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 54 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 55 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 32 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 28 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 43 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 7 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Guia orienta médicos a revisar rótulo de alergia à penicilina em crianças](https://thewelfjournal.com.br/artigos/lote-v2-alergia-antibiotico/): Os médicos Rebecca Payne e Manohar Joishy afirmam, em artigo publicado em 18 de novembro de 2026 pelo The Conversation, que a maioria das crianças com alergia à penicilina anotada no prontuário provavelmente não é alérgica. Cerca de 1 em cada 20 crianças nos Estados Unidos tem esse registro. Eles descrevem como revisar o rótulo.
+- [Duas substâncias químicas eternas se destacam em estudo sobre câncer de fígado](https://thewelfjournal.com.br/artigos/2026-11-29-s03-quimicos-eternos-figado/): Um estudo observacional publicado na Environmental Health Perspectives em 2026 destacou duas substâncias da família dos químicos eternos, PFHpA e PFNA, em pessoas com câncer de fígado. Os participantes vêm de uma coorte com mais de 215 mil moradores da Califórnia e do Havaí. O sangue foi guardado anos antes do diagnóstico.
+- [FDA aprova enlicitide, primeiro comprimido da classe PCSK9 para o colesterol ruim](https://thewelfjournal.com.br/artigos/2026-11-29-s02-pilula-colesterol-enlicitide/): A FDA, agência que regula remédios nos Estados Unidos, aprovou a enlicitide em 16 de julho de 2026. É o primeiro remédio oral da classe que bloqueia a PCSK9, proteína que atrapalha a limpeza do colesterol ruim. Em estudos de fase 2 e 3, o colesterol ruim caiu entre 57,1% e 64,6% em 24 semanas.
 - [Em ratos, pente com estímulo elétrico leva recrescimento de 1% a 40%](https://thewelfjournal.com.br/artigos/r18-pente-calvicie/): Pesquisadores chineses testaram em ratos um pente que dá estímulo elétrico leve no couro cabeludo. Em animais com calvície induzida por testosterona, o pente sozinho levou o recrescimento de 1% para cerca de 40%. Combinado a duas moléculas experimentais, chegou a quase 98%. É estudo em animais, publicado na Nature Communications em 2026, sem teste em pessoas.
 - [Consultoria projeta alta do mercado de diagnóstico molecular até 2031](https://thewelfjournal.com.br/artigos/2026-11-29-s07-mercado-diagnostico-molecular/): A consultoria Wissen Research projeta crescimento do mercado de diagnóstico molecular até 2031, segundo release divulgado pela PR Newswire em 28 de novembro de 2026. Diagnóstico molecular reúne exames que procuram material genético de vírus, bactérias e tumores. A previsão vem de uma empresa que vende relatórios e não é um estudo científico.
 - [Diretriz orienta investigar desmaio em queda de idoso sem causa clara](https://thewelfjournal.com.br/artigos/r25-queda-idoso-desmaio/): A Diretriz Brasileira de Cardiogeriatria, da Sociedade Brasileira de Cardiologia, orienta investigar perda de consciência sempre que a queda de um idoso não tiver causa clara, como um tropeço ou um escorregão. O relato de quem viu ajuda, e a revisão dos remédios deve ser feita com o médico.
@@ -57,9 +60,6 @@
 - [Fiozinhos brancos no nariz são filamentos sebáceos, não cravos, diz post](https://thewelfjournal.com.br/artigos/ap-reel-filamento-2026-11-25/): Post editorial da redação diz que os fiozinhos brancos do nariz não são cravos, e sim filamentos sebáceos, que fazem parte do poro e voltam depois de espremidos. Diferencia a mília, bolinha de queratina sem saída para fora. O texto não se baseia em estudo único.
 - [Cesárea afasta músculos da barriga em vez de cortá-los, diz material editorial](https://thewelfjournal.com.br/artigos/ap-reel-cesarea-2026-11-25/): Um post editorial descreve a cesárea: o bebê sai em poucos minutos e fechar a mãe leva quase uma hora. Segundo o texto, os músculos da barriga são afastados, não cortados, e esperar antes de cortar o cordão deixa passar mais sangue da placenta. A cesárea é indicada quando o parto normal fica arriscado.
 - [Post reúne riscos de cigarro, charuto, narguilé, vape e saquinho de nicotina](https://thewelfjournal.com.br/artigos/ap-nao-e-tao-ruim-cigarro-charuto-vape-2026-11-26-v3-padrao-notas/): Post da redação reúne cigarro, charuto, narguilé, vape e saquinho de nicotina e afirma que menos risco do que o cigarro não é risco zero. A fumaça de cigarro tem mais de 7.000 substâncias químicas, e pelo menos 69 são cancerígenas. O texto é editorial, sem estudo único.
-- [Sobras da ceia devem ir à geladeira em até duas horas](https://thewelfjournal.com.br/artigos/2026-11-30-t25-sobras-ceia-prazo/): Segundo o USDA e o The Health Brief, a intoxicação alimentar depois das festas costuma vir da comida que ficou horas na mesa, não da geladeira. A regra das duas horas cai para uma hora acima de 32 °C. A geladeira deve estar a 4 °C ou menos, e o micro-ondas pede mexer o prato na metade do tempo.
-- [Pesquisadores associam comer acompanhado a efeitos na saúde, apontam estudos de observação](https://thewelfjournal.com.br/artigos/2026-11-30-t17-comer-acompanhado/): Comensalidade é o hábito de comer na companhia de outras pessoas. Segundo a BBC News Brasil, pesquisadores associam o hábito a efeitos na saúde, e o efeito apareceu depois de descontar renda, saúde e o fato de morar sozinho. Os estudos são de observação e não provam causa.
-- [Escolha das palavras acompanha desempenho em testes de memória, mostra estudo](https://thewelfjournal.com.br/artigos/2026-11-30-t16-palavras-vagas-memoria/): Estudo publicado pela Springer Nature analisou gravações de fala espontânea e mediu velocidade, pausas e escolha de palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o desempenho em testes de memória e raciocínio. Ainda não existe padrão de fala que sirva de diagnóstico, e a fala sozinha não confirma demência.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
