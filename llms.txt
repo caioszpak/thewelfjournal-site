@@ -12,7 +12,7 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 24 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 25 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 53 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
@@ -20,16 +20,19 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 41 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 42 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 10 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
-- [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 3 artigo(s)
+- [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 9 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 5 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [ONU Brasil define desinformação como informação com intenção de enganar](https://thewelfjournal.com.br/artigos/ap-notas-desinformacao-onu-r1119-2026-11-19/): A ONU Brasil define desinformação como informação não apenas imprecisa, mas com intenção de enganar, espalhada com o objetivo de gerar danos. Texto editorial da redação usa um exemplo ilustrativo para mostrar que um trecho coberto leva a uma conclusão e, à mostra, a outra. Por isso, vale perguntar o que ficou de fora.
+- [Sidcup fez mais de 11 mil operações em soldados feridos no rosto](https://thewelfjournal.com.br/artigos/ap-mascaras-primeira-guerra-editorial-2026-11-18/): Texto editorial da redação conta como a equipe do hospital de Sidcup, montado pelo cirurgião Harold Gillies, fez mais de 11 mil operações em cerca de 5 mil soldados entre 1917 e 1925. Para casos que a cirurgia não alcançava, escultores faziam máscaras finas de cobre, pintadas à mão. Não é um estudo.
+- [Caminhada, sono e convívio social aparecem associados à saúde do cérebro](https://thewelfjournal.com.br/artigos/ap-cerebro-treino-3-habitos-editorial-2026-11-18/): Texto editorial da redação resume três hábitos associados à saúde do cérebro com a idade: caminhar, dormir bem e manter relações sociais fortes. Os dados citados vêm de estudos diferentes, incluindo uma coorte britânica e experimentos em camundongos. O texto não é um estudo único e não prova relação de causa e efeito.
 - [Science Corporation levanta US$ 400 milhões para neurotecnologia da visão](https://thewelfjournal.com.br/artigos/ap-science-corp-visao-us-3-5-bi-2026-11-19/): A Science Corporation, de Max Hodak, ex-presidente da Neuralink, levantou US$ 400 milhões na Série D. Segundo uma fonte ouvida pelo TechCrunch, passa a valer US$ 3,5 bilhões. O chip PRIMA, que segundo a empresa ajuda pessoas com degeneração macular avançada, está aprovado na Europa. A rodada indica confiança de investidores, não resultado clínico.
 - [Nova infecção por dengue pode ter risco maior que a anterior](https://thewelfjournal.com.br/artigos/ap-dengue-pode-voltar-pior-2026-11-19/): Em algumas novas infecções por dengue, anticorpos feitos contra um tipo do vírus reconhecem outro tipo sem bloqueá-lo bem e podem facilitar a entrada nas células de defesa. Esse mecanismo ajuda a explicar o risco maior, mas não decide sozinho a evolução. A primeira dengue também pode ser grave.
 - [CG Oncology anuncia redução de 68% na recidiva de câncer de bexiga](https://thewelfjournal.com.br/artigos/ap-cg-oncology-cancer-de-bexiga-2026-11-19/): A CG Oncology anunciou uma redução de 68% no risco de recidiva do câncer de bexiga com a cretostimogene, em comparação com a vigilância padrão após a cirurgia, num ensaio de fase 3 com 17 meses de acompanhamento. O dado é da própria empresa, sem revisão por outros cientistas, e a amostra não foi informada.
@@ -57,9 +60,6 @@
 - [Remela é o sistema de limpeza do olho parado durante o sono](https://thewelfjournal.com.br/artigos/ap-reel-remela-2026-11-28/): Segundo o post da redação, remela não é sinal de olho doente: é o sistema de limpeza do olho que parou para dormir. Durante o dia, cada piscada espalha a lágrima e leva o que grudou nela para o canto de dentro. Um pouco de remela seca ao acordar é normal. O texto é editorial, sem estudo único.
 - [Inclinar a cabeça para trás não estanca sangramento nasal, diz post da redação](https://thewelfjournal.com.br/artigos/ap-reel-nariz-sangrando-2026-11-28/): Segundo o post da redação, jogar a cabeça para trás não para o sangramento do nariz, só manda o sangue para a garganta. O aperto fecha os vasinhos por fora enquanto o coágulo se forma, e soltar para espiar desfaz o que já tinha começado. O texto é editorial, sem estudo único.
 - [Cólica menstrual é contração muscular e pesa mais no início da menstruação](https://thewelfjournal.com.br/artigos/ap-reel-colica-2026-11-28/): Segundo o post da redação, cólica menstrual não é exagero nem dor de barriga: é um músculo apertando até faltar oxigênio. As prostaglandinas, substâncias que se acumulam no forro do útero, são liberadas quando ele descama. A dor costuma ser mais forte no primeiro e no segundo dia. Não há estudo único por trás.
-- [Redação lista sinais de AVC e orienta chamar o 192 na hora](https://thewelfjournal.com.br/artigos/ap-reel-avc-2026-11-28/): Sorriso torto, braço que cai e fala enrolada são os sinais mais comuns de AVC, mas não os únicos. Perda súbita de visão de um lado, tontura forte com desequilíbrio e a pior dor de cabeça da vida pedem chamar o 192. O horário de início dos sintomas é o dado que mais pesa na decisão do hospital.
-- [Ciera Genomics vende exames genéticos com inteligência artificial a médicos](https://thewelfjournal.com.br/artigos/lote-w5-ciera-genomics/): A Ciera Genomics, startup fundada em 2023, vende a médicos e nutricionistas quatro exames genéticos, de saliva, urina, fezes e sangue, por R$ 1 mil a R$ 2,5 mil. Segundo o Brazil Journal, em 24/11/2026, a empresa usa inteligência artificial para resumir laudos e tem cerca de 300 clientes ativos.
-- [Anuário aponta 1,1 milhão de pacientes com cannabis medicinal no Brasil](https://thewelfjournal.com.br/artigos/lote-m1-cannabis-1milhao/): O número de pacientes em tratamento com cannabis medicinal no Brasil passou de 873 mil em 2025 para 1,1 milhão em 2026, segundo o anuário da empresa Kaya Mind, divulgado pela Agência Brasil em 20/11/2026. É um levantamento de empresa do setor, não um censo oficial, e não avalia se os tratamentos funcionam.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
