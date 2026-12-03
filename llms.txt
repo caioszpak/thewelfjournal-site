@@ -9,7 +9,7 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 107 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 20 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 21 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 29 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 31 artigo(s)
@@ -19,8 +19,8 @@
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 37 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 31 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 54 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 32 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 55 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [IA prevê pressão na cirurgia com menos erro que anestesistas, mostra estudo](https://thewelfjournal.com.br/artigos/2026-12-03-w06-ia-anestesia-oracle/): Um modelo de inteligência artificial chamado ORacle, treinado com 29 milhões de minutos de cirurgia, errou menos que anestesistas ao prever a pressão arterial média: erro médio de 13,3% contra 18,3%. O estudo, na Nature Biomedical Engineering em 2026, usou dados retrospectivos e não testou o modelo em pacientes.
+- [Ensaio mostra que vacinar contra HPV aos 9 anos antecipa esquema completo](https://thewelfjournal.com.br/artigos/2026-12-03-w01-hpv-vacina-9-anos/): Em ensaio randomizado com 31 clínicas pediátricas dos Estados Unidos, a política de oferecer a vacina contra o HPV aos 9 ou 10 anos levou mais crianças a completar as 2 doses até os 13 anos: 61,7%, contra 45,1% quando a recomendação começou aos 11 ou 12 anos. O estudo saiu no JAMA em 2026.
+- [Lei 15.556 cria campanha sobre engasgo e primeiros socorros na infância](https://thewelfjournal.com.br/artigos/2026-12-03-w03-engasgo-cartaz-manobra/): A Lei 15.556/2026, publicada no Diário Oficial da União em 30 de novembro, cria a campanha nacional permanente Recrutando Anjos sobre prevenção e primeiros socorros. A diretriz de 2025 da American Heart Association pede pancadas nas costas antes das compressões na barriga em adultos e crianças acima de 1 ano. Não há estudo único por trás.
 - [Ginecologista defende mais espaço para hormônios na formação médica](https://thewelfjournal.com.br/artigos/ap-entrevista-andre-vinicius-humana-2026-12-03/): O ginecologista André Vinícius, que fala de terapia hormonal para 1,7 milhão de seguidores, disse à redação do The Welf Journal que o tema ocupa pouco espaço na faculdade de medicina. Para ele, falar de reposição hormonal faz parte do healthspan, os anos vividos com saúde, sempre com indicação e acompanhamento médico.
 - [Julie Lamac e David Feffer lançam a Humana, empresa de bem-estar com ciência](https://thewelfjournal.com.br/artigos/20261203-mercado-wellness-humana/): A Humana, empresa de bem-estar de Julie Lamac e do marido, David Feffer, fez o pré-lançamento em 3 de dezembro de 2026, no Parque Global, em São Paulo, para 500 convidados. A proposta junta encontros presenciais, conteúdo digital e um festival em 2027, com cientistas e médicos no palco.
 - [Clínicas que começam HPV aos 9 ou 10 anos mantêm outras vacinas](https://thewelfjournal.com.br/artigos/ap-vacina-hpv-aos-9-anos-2026-12-03/): Artigo de Kempe e colegas no JAMA, em 2026, relata que clínicas que começaram a vacina do HPV aos 9 ou 10 anos não deixaram de lado as outras vacinas. Nos Estados Unidos, a recomendação padrão é começar aos 11 ou 12. No Brasil, o SUS oferece dose única para crianças de 9 a 14 anos.
@@ -57,9 +60,6 @@
 - [Relatório da Jama defende combinar canetas emagrecedoras com prevenção da obesidade](https://thewelfjournal.com.br/artigos/lote-u1-canetas-pais/): Relatório da revista Jama, publicado em 17 de novembro de 2026, conclui que as canetas emagrecedoras inauguraram uma nova era no tratamento da obesidade, mas não resolvem sozinhas a epidemia. O documento defende combiná-las com prevenção, mudanças no ambiente alimentar e ampliação do acesso à assistência. Não é estudo clínico: resulta de um encontro de maio, em Chicago.
 - [Tratar apneia reduz pressão e batimentos de quem dorme ao lado](https://thewelfjournal.com.br/artigos/lote-s4-ronco-passivo/): Ensaio randomizado da USP com 63 casais, publicado na revista Thorax, mostrou que tratar a apneia do sono de um dos dois com máscara de ar reduz a pressão arterial e os batimentos de quem dorme ao lado. A pressão máxima recuou 0,85 mmHg no grupo tratado e subiu 3,14 mmHg no grupo placebo.
 - [Fisioterapeutas apontam cinco grupos musculares para treinar após os 60](https://thewelfjournal.com.br/artigos/lote-r4-cinco-musculos/): Reportagem do The New York Times, publicada pela Folha em 21 de novembro de 2026, ouviu fisioterapeutas sobre quais músculos treinar com a idade. Os cinco grupos citados são glúteos e quadríceps, romboides, panturrilhas e o core profundo, mais três extras. Não é estudo novo: é opinião de especialistas.
-- [JBS planeja ir além da carne com suplementos sob Wesley Batista Filho](https://thewelfjournal.com.br/artigos/lote-w1-jbs-suplementos/): Wesley Batista Filho assume a JBS em janeiro de 2027, no lugar de Gilberto Tomazoni. Segundo a empresa, o plano é usar biotecnologia para transformar partes da carne de pouco valor comercial em colágeno e peptídeos. A compra da Flora e do Canal Rural deve ser concluída em dezembro. É notícia de negócios, sem estudo.
-- [Princesa Catherine anunciou diagnóstico de câncer em vídeo da BBC Studios](https://thewelfjournal.com.br/artigos/lote-r3-kate-cancer/): A princesa Catherine anunciou o diagnóstico de câncer em 22 de março de 2024, em vídeo gravado pela BBC Studios. O tipo e o estágio seguem como informação médica privada. A quimioterapia preventiva, também chamada de adjuvante, terminou em setembro de 2024. Este é um texto editorial da redação, sem estudo por trás.
-- [Modelo estima benefício maior que risco de queda com remédio de pressão](https://thewelfjournal.com.br/artigos/lote-n5-pressao-idoso-queda/): Um modelo da Universidade de Oxford, publicado na Nature Communications em 2026, estima que o remédio para pressão alta tem saldo favorável: o ganho em infartos e derrames supera o risco de queda grave, inclusive em idosos frágeis. A cada mil pacientes tratados por dez anos, são oito eventos cardiovasculares a menos e duas quedas graves a mais.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
