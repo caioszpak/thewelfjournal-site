@@ -10,13 +10,13 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 105 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 25 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 26 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 34 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 25 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 55 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 32 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 33 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 28 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Levantamento sueco mostra mais mulheres com insônia que atrapalha o dia](https://thewelfjournal.com.br/artigos/ig-dget4pzhpbv/): Um levantamento nacional na Suécia entrevistou 1.128 adultos e separou quem tem noites ruins de quem também sente prejuízo no dia. Em todas as faixas de idade, as mulheres apareceram mais no segundo grupo, com pico entre os 40 e os 49 anos. É estudo observacional, que mostra um padrão e não explica a causa.
+- [Colunista da USP diz que exercício segue indispensável com semaglutida e tirzepatida](https://thewelfjournal.com.br/artigos/lote-k9-caneta-exercicio/): Em coluna na Folha de S.Paulo, o professor Bruno Gualano, da USP, afirma que o exercício continua indispensável para quem usa semaglutida ou tirzepatida. Segundo ele, nos estudos dessas canetas os voluntários perderam de 15% a 21% do peso, contra 2% a 3% no placebo, ambos com orientação de dieta e exercício.
+- [Pesquisa encontra sintomas depressivos em dois de cada três alunos de medicina](https://thewelfjournal.com.br/artigos/2026-11-28-crise-esperanca-medicina/): Uma pesquisa com mais de mil estudantes de 74 faculdades de medicina do Brasil encontrou sintomas de depressão moderados ou graves em dois de cada três. A média mundial gira em torno de um em cada quatro. A falta de tempo apareceu como principal fator de estresse. O estudo saiu no Brazilian Journal of Psychiatry, em 2026.
 - [Inca lança atlas do câncer na população brasileira com R$ 8 milhões](https://thewelfjournal.com.br/artigos/r16-inca-atlas-chimarrao/): O Instituto Nacional de Câncer lançou o Atlas Tumoral da População Brasileira, com R$ 8 milhões do Ministério da Saúde, na véspera do Dia Nacional de Combate ao Câncer. Os dados ainda não estão abertos. A estimativa oficial é que o câncer atinja cerca de 20% dos brasileiros ao longo da vida.
 - [Estudo associa idade a limpeza cerebral mais fraca durante o sono](https://thewelfjournal.com.br/artigos/lote-s5-faxina-cerebro/): Estudo do MIT na Nature Aging, em 2026, comparou adultos de 18 a 39 anos com idosos de 60 a 84 durante o sono. Nos mais velhos, as ondas de líquido que ajudam a levar resíduos para fora do cérebro foram menores. A idade foi associada a essa queda, e o estudo não prova que a queda leve à demência.
 - [Lei sancionada exige aprovação no Enamed para alunos de Medicina terem registro](https://thewelfjournal.com.br/artigos/2026-11-28-dm98-enamed-99-cursos/): A lei sancionada em 6 de novembro transforma o Enamed, prova nacional do fim do curso de Medicina, em exigência para o aluno. Quem entrou na faculdade a partir de 19 de junho de 2026 só terá registro de médico se passar. Na prática, os 99 cursos mal avaliados em 2025 não podem ser punidos por essa nota.
@@ -57,9 +60,6 @@
 - [Voz rouca após show pede pausas e atenção a sinais de alerta](https://thewelfjournal.com.br/artigos/ap-rouquidao-apos-o-show-2026-11-21/): Gritar ou cantar por muito tempo pode deixar a voz rouca. O texto editorial, com base no NIH/NIDCD, recomenda reduzir o esforço, beber água e fazer pausas. Rouquidão por mais de três semanas pede médico. Dificuldade para respirar pede atendimento imediato; dificuldade para engolir ou sangue ao tossir pedem avaliação médica.
 - [Pesquisa com 145 países aponta fundo da felicidade perto dos 47 anos](https://thewelfjournal.com.br/artigos/ap-reel-curva-da-felicidade-2026-11-24/): Em média, a satisfação com a vida atinge o ponto mais baixo por volta dos 47 anos, formando um U ao longo da idade. O economista David Blanchflower reuniu pesquisas de 145 países. O padrão persiste entre pessoas com renda, emprego e estado civil parecidos. A causa é desconhecida e a queda é pequena.
 - [Post lembra médicos negros pioneiros e as barreiras que enfrentaram](https://thewelfjournal.com.br/artigos/ap-medicos-negros-pioneiros-2026-11-20/): Texto editorial da redação lembra médicos negros pioneiros como pessoas que fizeram ciência e cuidaram de pacientes enquanto enfrentavam restrições para estudar, trabalhar e participar de instituições médicas. O post alerta que nem todo pioneirismo pode ser afirmado de forma absoluta e que foto atribuída à pessoa errada apaga a história dela.
-- [Relógios medem batimentos com luz verde, mas erram fases do sono](https://thewelfjournal.com.br/artigos/ap-reel-luz-verde-do-relogio-2026-11-24/): Relógios, pulseiras e anéis usam luz verde porque o sangue a absorve: a cada batida, volta menos luz ao sensor, e daí saem batimento, intervalo entre batidas e respiração. Em comparação com o exame de sono em laboratório, esses aparelhos acertam se você dorme, mas erram as fases. Serve como tendência, não diagnóstico.
-- [Estudos associam leite desnatado a mais acne, mas sem regra geral](https://thewelfjournal.com.br/artigos/ap-reel-espinha-2026-11-25/): Texto da redação sobre acne: o ponto preto do cravo é óleo e pele morta escurecendo ao contato com o ar, não sujeira. Em um estudo com mulheres, leite desnatado na adolescência foi associado a mais acne, e em um ensaio pequeno de dez semanas, as espinhas inflamadas diminuíram com cápsulas de ômega-3. São pistas, não regra.
-- [Estimativa aponta 18,1 milhões de pessoas com anorexia ou bulimia no mundo](https://thewelfjournal.com.br/artigos/anorexia-bulimia-alta/): Um levantamento publicado na JAMA Psychiatry em 2026 estimou 18,1 milhões de pessoas com anorexia ou bulimia no mundo em 2023. Os casos subiram 71% desde 1990, mas a taxa ajustada por idade subiu 21%. São estimativas de modelo estatístico em 204 países, não contagem de diagnósticos em hospital.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

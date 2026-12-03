@@ -1536,5 +1536,11 @@
     "pagina": "https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
     "tipo": "fonte",
     "imagem_original": "https://www.sciencedaily.com/images/1920/brain-disease-neuroscience-psychology.webp"
+  },
+  "artigos/lote-k9-caneta-exercicio-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/colunas/bruno-gualano/2026/11/na-era-das-canetas-suar-pra-que.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2023/04/04/1680646567642ca1a7a235a_1680646567_3x2_rt.jpg"
   }
 }
