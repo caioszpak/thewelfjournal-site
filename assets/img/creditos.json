@@ -1650,5 +1650,23 @@
     "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/norte-e-nordeste-dependem-mais-do-sus-em-boa-vista-94-da-populacao-usa-apenas-a-rede-publica.shtml",
     "tipo": "fonte",
     "imagem_original": "https://f.i.uol.com.br/fotografia/2026/04/23/177696940969ea66c1ba9c4_1776969409_3x2_rt.jpg"
+  },
+  "artigos/lote-d1-remedios-demencia-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261124055854.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/senior-man-medication-problems.webp"
+  },
+  "artigos/lote-r1-joelho-robo-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/robotic-knee-surgery.webp"
+  },
+  "artigos/lote-u4-dose-dobrada-fonte.jpg": {
+    "fonte": "Metrópoles",
+    "pagina": "https://www.metropoles.com/saude/caso-rasmussen-superdosagem-de-mounjaro-pode-exacerbar-efeitos-colaterais",
+    "tipo": "fonte",
+    "imagem_original": "https://i.metroimg.com/1_t2Z0s2e6PGkT8T4IZ9So58MWzW4EvHeRnPxTdxpjY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/richard-rasmussen.jpg"
   }
 }
