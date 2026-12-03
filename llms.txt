@@ -10,7 +10,7 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 105 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 25 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 25 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 55 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 28 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 43 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 45 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 7 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Inca lança atlas do câncer na população brasileira com R$ 8 milhões](https://thewelfjournal.com.br/artigos/r16-inca-atlas-chimarrao/): O Instituto Nacional de Câncer lançou o Atlas Tumoral da População Brasileira, com R$ 8 milhões do Ministério da Saúde, na véspera do Dia Nacional de Combate ao Câncer. Os dados ainda não estão abertos. A estimativa oficial é que o câncer atinja cerca de 20% dos brasileiros ao longo da vida.
+- [Estudo associa idade a limpeza cerebral mais fraca durante o sono](https://thewelfjournal.com.br/artigos/lote-s5-faxina-cerebro/): Estudo do MIT na Nature Aging, em 2026, comparou adultos de 18 a 39 anos com idosos de 60 a 84 durante o sono. Nos mais velhos, as ondas de líquido que ajudam a levar resíduos para fora do cérebro foram menores. A idade foi associada a essa queda, e o estudo não prova que a queda leve à demência.
+- [Lei sancionada exige aprovação no Enamed para alunos de Medicina terem registro](https://thewelfjournal.com.br/artigos/2026-11-28-dm98-enamed-99-cursos/): A lei sancionada em 6 de novembro transforma o Enamed, prova nacional do fim do curso de Medicina, em exigência para o aluno. Quem entrou na faculdade a partir de 19 de junho de 2026 só terá registro de médico se passar. Na prática, os 99 cursos mal avaliados em 2025 não podem ser punidos por essa nota.
 - [Guia orienta médicos a revisar rótulo de alergia à penicilina em crianças](https://thewelfjournal.com.br/artigos/lote-v2-alergia-antibiotico/): Os médicos Rebecca Payne e Manohar Joishy afirmam, em artigo publicado em 18 de novembro de 2026 pelo The Conversation, que a maioria das crianças com alergia à penicilina anotada no prontuário provavelmente não é alérgica. Cerca de 1 em cada 20 crianças nos Estados Unidos tem esse registro. Eles descrevem como revisar o rótulo.
 - [Duas substâncias químicas eternas se destacam em estudo sobre câncer de fígado](https://thewelfjournal.com.br/artigos/2026-11-29-s03-quimicos-eternos-figado/): Um estudo observacional publicado na Environmental Health Perspectives em 2026 destacou duas substâncias da família dos químicos eternos, PFHpA e PFNA, em pessoas com câncer de fígado. Os participantes vêm de uma coorte com mais de 215 mil moradores da Califórnia e do Havaí. O sangue foi guardado anos antes do diagnóstico.
 - [FDA aprova enlicitide, primeiro comprimido da classe PCSK9 para o colesterol ruim](https://thewelfjournal.com.br/artigos/2026-11-29-s02-pilula-colesterol-enlicitide/): A FDA, agência que regula remédios nos Estados Unidos, aprovou a enlicitide em 16 de julho de 2026. É o primeiro remédio oral da classe que bloqueia a PCSK9, proteína que atrapalha a limpeza do colesterol ruim. Em estudos de fase 2 e 3, o colesterol ruim caiu entre 57,1% e 64,6% em 24 semanas.
@@ -57,9 +60,6 @@
 - [Relógios medem batimentos com luz verde, mas erram fases do sono](https://thewelfjournal.com.br/artigos/ap-reel-luz-verde-do-relogio-2026-11-24/): Relógios, pulseiras e anéis usam luz verde porque o sangue a absorve: a cada batida, volta menos luz ao sensor, e daí saem batimento, intervalo entre batidas e respiração. Em comparação com o exame de sono em laboratório, esses aparelhos acertam se você dorme, mas erram as fases. Serve como tendência, não diagnóstico.
 - [Estudos associam leite desnatado a mais acne, mas sem regra geral](https://thewelfjournal.com.br/artigos/ap-reel-espinha-2026-11-25/): Texto da redação sobre acne: o ponto preto do cravo é óleo e pele morta escurecendo ao contato com o ar, não sujeira. Em um estudo com mulheres, leite desnatado na adolescência foi associado a mais acne, e em um ensaio pequeno de dez semanas, as espinhas inflamadas diminuíram com cápsulas de ômega-3. São pistas, não regra.
 - [Estimativa aponta 18,1 milhões de pessoas com anorexia ou bulimia no mundo](https://thewelfjournal.com.br/artigos/anorexia-bulimia-alta/): Um levantamento publicado na JAMA Psychiatry em 2026 estimou 18,1 milhões de pessoas com anorexia ou bulimia no mundo em 2023. Os casos subiram 71% desde 1990, mas a taxa ajustada por idade subiu 21%. São estimativas de modelo estatístico em 204 países, não contagem de diagnósticos em hospital.
-- [Fiozinhos brancos no nariz são filamentos sebáceos, não cravos, diz post](https://thewelfjournal.com.br/artigos/ap-reel-filamento-2026-11-25/): Post editorial da redação diz que os fiozinhos brancos do nariz não são cravos, e sim filamentos sebáceos, que fazem parte do poro e voltam depois de espremidos. Diferencia a mília, bolinha de queratina sem saída para fora. O texto não se baseia em estudo único.
-- [Cesárea afasta músculos da barriga em vez de cortá-los, diz material editorial](https://thewelfjournal.com.br/artigos/ap-reel-cesarea-2026-11-25/): Um post editorial descreve a cesárea: o bebê sai em poucos minutos e fechar a mãe leva quase uma hora. Segundo o texto, os músculos da barriga são afastados, não cortados, e esperar antes de cortar o cordão deixa passar mais sangue da placenta. A cesárea é indicada quando o parto normal fica arriscado.
-- [Post reúne riscos de cigarro, charuto, narguilé, vape e saquinho de nicotina](https://thewelfjournal.com.br/artigos/ap-nao-e-tao-ruim-cigarro-charuto-vape-2026-11-26-v3-padrao-notas/): Post da redação reúne cigarro, charuto, narguilé, vape e saquinho de nicotina e afirma que menos risco do que o cigarro não é risco zero. A fumaça de cigarro tem mais de 7.000 substâncias químicas, e pelo menos 69 são cancerígenas. O texto é editorial, sem estudo único.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

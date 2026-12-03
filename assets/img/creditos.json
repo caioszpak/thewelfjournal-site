@@ -1525,5 +1525,16 @@
     "pagina": "https://www.nexojornal.com.br/externo/2026/11/21/cigarro-vape-pod-mp-jabutis-camara-dos-deputados-brasil",
     "tipo": "fonte",
     "imagem_original": "https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/11/53137408214_6a9b8abac3_k-1536x1024.webp"
+  },
+  "artigos/2026-11-28-dm98-enamed-99-cursos-post.jpg": {
+    "fonte": "Gazeta do Povo",
+    "pagina": "",
+    "tipo": "post"
+  },
+  "artigos/lote-s5-faxina-cerebro-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/brain-disease-neuroscience-psychology.webp"
   }
 }
