@@ -12,7 +12,7 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 20 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 29 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 30 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 31 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 59 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 44 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [Ginecologista defende mais espaço para hormônios na formação médica](https://thewelfjournal.com.br/artigos/ap-entrevista-andre-vinicius-humana-2026-12-03/): O ginecologista André Vinícius, que fala de terapia hormonal para 1,7 milhão de seguidores, disse à redação do The Welf Journal que o tema ocupa pouco espaço na faculdade de medicina. Para ele, falar de reposição hormonal faz parte do healthspan, os anos vividos com saúde, sempre com indicação e acompanhamento médico.
 - [Julie Lamac e David Feffer lançam a Humana, empresa de bem-estar com ciência](https://thewelfjournal.com.br/artigos/20261203-mercado-wellness-humana/): A Humana, empresa de bem-estar criada por Julie Lamac com o marido, David Feffer, presidente do conselho da Suzano, fez o pré-lançamento em 3 de dezembro de 2026, no Parque Global, em São Paulo, para 500 convidados. A proposta junta encontros, um festival anual e a plataforma Humana 365, com cientistas e médicos no lugar de gurus.
 - [Clínicas que começam HPV aos 9 ou 10 anos mantêm outras vacinas](https://thewelfjournal.com.br/artigos/ap-vacina-hpv-aos-9-anos-2026-12-03/): Artigo de Kempe e colegas no JAMA, em 2026, relata que clínicas que começaram a vacina do HPV aos 9 ou 10 anos não deixaram de lado as outras vacinas. Nos Estados Unidos, a recomendação padrão é começar aos 11 ou 12. No Brasil, o SUS oferece dose única para crianças de 9 a 14 anos.
 - [Análise compara clomipramina e remédios mais novos no tratamento do TOC](https://thewelfjournal.com.br/artigos/ap-clomipramina-e-toc-2026-12-03/): A clomipramina é um antidepressivo mais antigo, da família dos tricíclicos, usado no transtorno obsessivo-compulsivo, o TOC. Uma análise publicada na The Lancet Psychiatry em 2026 aponta uma troca: um pouco mais de efeito contra mais chance de efeito colateral. Por isso, os remédios da família da fluoxetina costumam ser a primeira escolha.
@@ -59,7 +60,6 @@
 - [JBS planeja ir além da carne com suplementos sob Wesley Batista Filho](https://thewelfjournal.com.br/artigos/lote-w1-jbs-suplementos/): Wesley Batista Filho assume a JBS em janeiro de 2027, no lugar de Gilberto Tomazoni. Segundo a empresa, o plano é usar biotecnologia para transformar partes da carne de pouco valor comercial em colágeno e peptídeos. A compra da Flora e do Canal Rural deve ser concluída em dezembro. É notícia de negócios, sem estudo.
 - [Princesa Catherine anunciou diagnóstico de câncer em vídeo da BBC Studios](https://thewelfjournal.com.br/artigos/lote-r3-kate-cancer/): A princesa Catherine anunciou o diagnóstico de câncer em 22 de março de 2024, em vídeo gravado pela BBC Studios. O tipo e o estágio seguem como informação médica privada. A quimioterapia preventiva, também chamada de adjuvante, terminou em setembro de 2024. Este é um texto editorial da redação, sem estudo por trás.
 - [Modelo estima benefício maior que risco de queda com remédio de pressão](https://thewelfjournal.com.br/artigos/lote-n5-pressao-idoso-queda/): Um modelo da Universidade de Oxford, publicado na Nature Communications em 2026, estima que o remédio para pressão alta tem saldo favorável: o ganho em infartos e derrames supera o risco de queda grave, inclusive em idosos frágeis. A cada mil pacientes tratados por dez anos, são oito eventos cardiovasculares a menos e duas quedas graves a mais.
-- [CEO da Panvel diz que há exagero no uso de canetas emagrecedoras](https://thewelfjournal.com.br/artigos/lote-m3-panvel-ceo/): Júlio Mottin, CEO do Grupo Panvel, afirmou em entrevista publicada em 19 de novembro de 2026 que há um certo exagero no uso de canetas emagrecedoras, sobretudo por quem quer perder um ou dois quilos. A fala é opinião de executivo, não resultado de pesquisa. Ele defendeu que a orientação passe pelo médico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
