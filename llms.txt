@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 101 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 103 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
@@ -26,10 +26,13 @@
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 8 artigo(s)
-- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 3 artigo(s)
+- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 4 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Fiozinhos brancos no nariz são filamentos sebáceos, não cravos, diz post](https://thewelfjournal.com.br/artigos/ap-reel-filamento-2026-11-25/): Post editorial da redação diz que os fiozinhos brancos do nariz não são cravos, e sim filamentos sebáceos, que fazem parte do poro e voltam depois de espremidos. Diferencia a mília, bolinha de queratina sem saída para fora. O texto não se baseia em estudo único.
+- [Cesárea afasta músculos da barriga em vez de cortá-los, diz material editorial](https://thewelfjournal.com.br/artigos/ap-reel-cesarea-2026-11-25/): Um post editorial descreve a cesárea: o bebê sai em poucos minutos e fechar a mãe leva quase uma hora. Segundo o texto, os músculos da barriga são afastados, não cortados, e esperar antes de cortar o cordão deixa passar mais sangue da placenta. A cesárea é indicada quando o parto normal fica arriscado.
+- [Post reúne riscos de cigarro, charuto, narguilé, vape e saquinho de nicotina](https://thewelfjournal.com.br/artigos/ap-nao-e-tao-ruim-cigarro-charuto-vape-2026-11-26-v3-padrao-notas/): Post da redação reúne cigarro, charuto, narguilé, vape e saquinho de nicotina e afirma que menos risco do que o cigarro não é risco zero. A fumaça de cigarro tem mais de 7.000 substâncias químicas, e pelo menos 69 são cancerígenas. O texto é editorial, sem estudo único.
 - [Sobras da ceia devem ir à geladeira em até duas horas](https://thewelfjournal.com.br/artigos/2026-11-30-t25-sobras-ceia-prazo/): Segundo o USDA e o The Health Brief, a intoxicação alimentar depois das festas costuma vir da comida que ficou horas na mesa, não da geladeira. A regra das duas horas cai para uma hora acima de 32 °C. A geladeira deve estar a 4 °C ou menos, e o micro-ondas pede mexer o prato na metade do tempo.
 - [Pesquisadores associam comer acompanhado a efeitos na saúde, apontam estudos de observação](https://thewelfjournal.com.br/artigos/2026-11-30-t17-comer-acompanhado/): Comensalidade é o hábito de comer na companhia de outras pessoas. Segundo a BBC News Brasil, pesquisadores associam o hábito a efeitos na saúde, e o efeito apareceu depois de descontar renda, saúde e o fato de morar sozinho. Os estudos são de observação e não provam causa.
 - [Escolha das palavras acompanha desempenho em testes de memória, mostra estudo](https://thewelfjournal.com.br/artigos/2026-11-30-t16-palavras-vagas-memoria/): Estudo publicado pela Springer Nature analisou gravações de fala espontânea e mediu velocidade, pausas e escolha de palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o desempenho em testes de memória e raciocínio. Ainda não existe padrão de fala que sirva de diagnóstico, e a fala sozinha não confirma demência.
@@ -57,9 +60,6 @@
 - [Especialistas apontam gargalo no tempo até o tratamento do câncer no Brasil](https://thewelfjournal.com.br/artigos/2026-12-02-v23-cancer-gargalo-tratamento/): Reportagem da BBC News Brasil ouviu quatro especialistas em câncer e encontrou um gargalo duplo: diagnosticar cedo e começar o tratamento a tempo. A lei fixa prazo de 60 dias, que nem sempre é cumprido. A saída discutida é organizar redes regionais, com exame perto de casa e tratamento em centro de referência.
 - [Médico alerta para atraso no diagnóstico de câncer colorretal em jovens](https://thewelfjournal.com.br/artigos/2026-12-02-v22-cancer-colorretal-jovens/): O câncer colorretal reúne dois tumores, o do cólon e o do reto, com os mesmos sinais de alerta. Em pessoas mais jovens, o problema apontado é o atraso: sangue nas fezes é atribuído a hemorroida e o diagnóstico chega tarde. A colonoscopia acha o câncer cedo e remove o pólipo.
 - [Meta-análise com 102 estudos estima ansiedade em 29% das mulheres na perimenopausa](https://thewelfjournal.com.br/artigos/2026-12-02-v11-perimenopausa-ansiedade/): Uma meta-análise de 102 estudos, com 1.141.955 mulheres, estimou que 29% das mulheres na perimenopausa e 39% das na pós-menopausa têm sintomas de ansiedade. Para depressão, a estimativa foi de 32% e 30%; para insônia, 27% e 42%. São dados de prevalência, que não indicam a causa dos sintomas.
-- [Injeção no tendão de Aquiles não superou injeção falsa em 192 adultos](https://thewelfjournal.com.br/artigos/2026-12-02-v20-tendao-aquiles-injecao/): Num ensaio randomizado publicado no BMJ em 2026, 192 adultos com tendinopatia no meio do tendão de Aquiles receberam injeção de alto volume, com ou sem corticoide, ou injeção falsa. Em 12 meses, a dor e a incapacidade não diferiram de forma clara entre os grupos. Os autores dizem que os dados não apoiam o uso de rotina.
-- [Atibaia alerta hospitais para casos de febre após corrida de lama](https://thewelfjournal.com.br/artigos/2026-12-02-v24-atibaia-febre-corrida-lama/): A Prefeitura de Atibaia, no interior de São Paulo, enviou alerta a hospitais e unidades de saúde da região após casos de febre em participantes da corrida de lama Brutus Race, etapa Selva, segundo a Folha de S.Paulo de 1º de dezembro de 2026. A causa está em investigação e nenhum microrganismo foi confirmado até agora.
-- [Parceria do Butantan e da MSD prevê produzir o Keytruda no Brasil](https://thewelfjournal.com.br/artigos/2026-12-02-v21-mounjaro-keytruda-versus/): Segundo o NeoFeed, a parceria entre a MSD, o Instituto Butantan e o Ministério da Saúde inclui a passagem da tecnologia do Keytruda, imunoterapia contra o câncer, para o Brasil. Hoje toda caixa vem dos Estados Unidos ou da Irlanda. O governo garante a compra por dez anos, e a ampliação no SUS depende de quatro aprovações esperadas em 2026.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
