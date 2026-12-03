@@ -9,14 +9,14 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 103 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 17 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 24 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 51 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 41 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 31 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 32 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 15 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
@@ -26,10 +26,13 @@
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 8 artigo(s)
-- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 4 artigo(s)
+- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 5 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Relógios medem batimentos com luz verde, mas erram fases do sono](https://thewelfjournal.com.br/artigos/ap-reel-luz-verde-do-relogio-2026-11-24/): Relógios, pulseiras e anéis usam luz verde porque o sangue a absorve: a cada batida, volta menos luz ao sensor, e daí saem batimento, intervalo entre batidas e respiração. Em comparação com o exame de sono em laboratório, esses aparelhos acertam se você dorme, mas erram as fases. Serve como tendência, não diagnóstico.
+- [Estudos associam leite desnatado a mais acne, mas sem regra geral](https://thewelfjournal.com.br/artigos/ap-reel-espinha-2026-11-25/): Texto da redação sobre acne: o ponto preto do cravo é óleo e pele morta escurecendo ao contato com o ar, não sujeira. Em um estudo com mulheres, leite desnatado na adolescência foi associado a mais acne, e em um ensaio pequeno de dez semanas, as espinhas inflamadas diminuíram com cápsulas de ômega-3. São pistas, não regra.
+- [Estimativa aponta 18,1 milhões de pessoas com anorexia ou bulimia no mundo](https://thewelfjournal.com.br/artigos/anorexia-bulimia-alta/): Um levantamento publicado na JAMA Psychiatry em 2026 estimou 18,1 milhões de pessoas com anorexia ou bulimia no mundo em 2023. Os casos subiram 71% desde 1990, mas a taxa ajustada por idade subiu 21%. São estimativas de modelo estatístico em 204 países, não contagem de diagnósticos em hospital.
 - [Fiozinhos brancos no nariz são filamentos sebáceos, não cravos, diz post](https://thewelfjournal.com.br/artigos/ap-reel-filamento-2026-11-25/): Post editorial da redação diz que os fiozinhos brancos do nariz não são cravos, e sim filamentos sebáceos, que fazem parte do poro e voltam depois de espremidos. Diferencia a mília, bolinha de queratina sem saída para fora. O texto não se baseia em estudo único.
 - [Cesárea afasta músculos da barriga em vez de cortá-los, diz material editorial](https://thewelfjournal.com.br/artigos/ap-reel-cesarea-2026-11-25/): Um post editorial descreve a cesárea: o bebê sai em poucos minutos e fechar a mãe leva quase uma hora. Segundo o texto, os músculos da barriga são afastados, não cortados, e esperar antes de cortar o cordão deixa passar mais sangue da placenta. A cesárea é indicada quando o parto normal fica arriscado.
 - [Post reúne riscos de cigarro, charuto, narguilé, vape e saquinho de nicotina](https://thewelfjournal.com.br/artigos/ap-nao-e-tao-ruim-cigarro-charuto-vape-2026-11-26-v3-padrao-notas/): Post da redação reúne cigarro, charuto, narguilé, vape e saquinho de nicotina e afirma que menos risco do que o cigarro não é risco zero. A fumaça de cigarro tem mais de 7.000 substâncias químicas, e pelo menos 69 são cancerígenas. O texto é editorial, sem estudo único.
@@ -57,9 +60,6 @@
 - [Conitec rejeita PrEP injetável com preço de R$ 1.110 por dose](https://thewelfjournal.com.br/artigos/ap-conitec-rejeita-prep-injetavel-2026-12-02/): A Conitec rejeitou a PrEP injetável com cabotegravir, aplicada a cada dois meses, segundo o relatório de novembro de 2026. A conta da comissão usou o preço proposto pela fabricante, R$ 1.110 por dose. Para todo o público que hoje pode usar PrEP, o gasto chegaria a R$ 4,2 bilhões em cinco anos. O comprimido diário segue disponível.
 - [Estudo associa café diário a diferenças no intestino](https://thewelfjournal.com.br/artigos/2026-11-29-s08-cafe-intestino/): Estudo observacional da Gut Microbiology, de 2026, associou o consumo habitual de café a diferenças nas bactérias e no funcionamento do intestino de adultos saudáveis da Dinamarca. Bebedores frequentes tomavam de 1 a 5 xícaras em mais de 3 de 8 dias. A amostra é pequena e ele não mostra que o café é o motivo das diferenças.
 - [Nature relata que vacina potente contra o HIV está ao alcance](https://thewelfjournal.com.br/artigos/2026-11-29-s04-vacina-hiv-nature/): Reportagem da Nature, publicada em 25 de novembro de 2026, afirma que uma vacina potente contra o HIV está ao alcance. A aposta são doses em sequência para levar o corpo a fabricar anticorpos amplamente neutralizantes. A fonte é uma reportagem, não um estudo novo: a vacina ainda não existe e a prevenção atual segue valendo.
-- [Especialistas apontam gargalo no tempo até o tratamento do câncer no Brasil](https://thewelfjournal.com.br/artigos/2026-12-02-v23-cancer-gargalo-tratamento/): Reportagem da BBC News Brasil ouviu quatro especialistas em câncer e encontrou um gargalo duplo: diagnosticar cedo e começar o tratamento a tempo. A lei fixa prazo de 60 dias, que nem sempre é cumprido. A saída discutida é organizar redes regionais, com exame perto de casa e tratamento em centro de referência.
-- [Médico alerta para atraso no diagnóstico de câncer colorretal em jovens](https://thewelfjournal.com.br/artigos/2026-12-02-v22-cancer-colorretal-jovens/): O câncer colorretal reúne dois tumores, o do cólon e o do reto, com os mesmos sinais de alerta. Em pessoas mais jovens, o problema apontado é o atraso: sangue nas fezes é atribuído a hemorroida e o diagnóstico chega tarde. A colonoscopia acha o câncer cedo e remove o pólipo.
-- [Meta-análise com 102 estudos estima ansiedade em 29% das mulheres na perimenopausa](https://thewelfjournal.com.br/artigos/2026-12-02-v11-perimenopausa-ansiedade/): Uma meta-análise de 102 estudos, com 1.141.955 mulheres, estimou que 29% das mulheres na perimenopausa e 39% das na pós-menopausa têm sintomas de ansiedade. Para depressão, a estimativa foi de 32% e 30%; para insônia, 27% e 42%. São dados de prevalência, que não indicam a causa dos sintomas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
