@@ -10,8 +10,8 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 106 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 27 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 35 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 28 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 36 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 27 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 55 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 28 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 45 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 46 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 7 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Queixas de insônia ficam mais frequentes entre adultos de São Paulo](https://thewelfjournal.com.br/artigos/ig-dge0-79btar/): Pesquisadores da Unifesp compararam três levantamentos com adultos de São Paulo, feitos em 1987, 1995 e 2007. As três queixas clássicas de insônia, demorar para dormir, acordar no meio da noite e acordar cedo demais, ficaram mais frequentes. O estudo mostra a tendência, não a causa, e se baseia em respostas das próprias pessoas.
+- [Kéfera toma providências após caso de sigilo médico, diz escritório](https://thewelfjournal.com.br/artigos/r29-kefera-sigilo-medico/): Kéfera contou um caso em vídeo no dia 25 e, segundo o escritório que a representa, tomou providências nas esferas criminal, cível e ético-profissional. A Folha de S.Paulo procurou a médica, que não respondeu até a publicação. Segundo o post, o sigilo médico vale mesmo quando o fato já é público.
+- [Coluna do Portal Drauzio Varella atribui queda de cabelo ao emagrecimento rápido](https://thewelfjournal.com.br/artigos/lote-k3-canetas-cabelo/): Coluna publicada em 2026 no Portal Drauzio Varella afirma que as canetas emagrecedoras não causam queda de cabelo por si. Segundo o texto, quem explica a queda é o emagrecimento rápido e a comida insuficiente, num quadro chamado telógeno eflúvio. A coluna estima que de 25% a 30% das pessoas em tratamento tenham perda de cabelo.
 - [Revisão associa diabetes tipo 2 a risco 53% maior de Alzheimer](https://thewelfjournal.com.br/artigos/lote-n2-diabetes-alzheimer/): Uma meta-análise de 40 estudos, da Curtin University, na Austrália, associou o diabetes tipo 2 a risco 53% maior de desenvolver Alzheimer, em comparação com quem não tem a condição. A estimativa é de cerca de 4,7 casos novos por ano a cada mil pessoas com diabetes. O resultado mostra associação, sem provar qual vem primeiro.
 - [Cirurgião do Einstein vê canetas como aliadas após bariátrica](https://thewelfjournal.com.br/artigos/lote-k8-bariatrica-canetas/): Em reportagem da Agência Einstein, publicada em 22 de novembro de 2026, o cirurgião Henrique Dametto afirma que semaglutida e tirzepatida podem ajudar quem recuperou peso após a bariátrica. Ele cita estudos observacionais com perdas de 8% a 15% do peso, mas diz que faltam estudos maiores e de acompanhamento longo.
 - [Revisão associa escitalopram e duloxetina a resposta mais duradoura que fluoxetina](https://thewelfjournal.com.br/artigos/lote-c3-antidepressivos-manutencao/): Uma meta-análise em rede de 115 ensaios randomizados, com mais de 30 mil pessoas, associou escitalopram, duloxetina e agomelatina a maior chance de resposta mantida no tratamento da depressão do que a fluoxetina. Escitalopram e duloxetina também tiveram menos abandonos. Mais da metade dos estudos tinha alto risco de falhas de método.
@@ -57,9 +60,6 @@
 - [ONU Brasil define desinformação como informação com intenção de enganar](https://thewelfjournal.com.br/artigos/ap-notas-desinformacao-onu-r1119-2026-11-19/): A ONU Brasil define desinformação como informação não apenas imprecisa, mas com intenção de enganar, espalhada com o objetivo de gerar danos. Texto editorial da redação usa um exemplo ilustrativo para mostrar que um trecho coberto leva a uma conclusão e, à mostra, a outra. Por isso, vale perguntar o que ficou de fora.
 - [Sidcup fez mais de 11 mil operações em soldados feridos no rosto](https://thewelfjournal.com.br/artigos/ap-mascaras-primeira-guerra-editorial-2026-11-18/): Texto editorial da redação conta como a equipe do hospital de Sidcup, montado pelo cirurgião Harold Gillies, fez mais de 11 mil operações em cerca de 5 mil soldados entre 1917 e 1925. Para casos que a cirurgia não alcançava, escultores faziam máscaras finas de cobre, pintadas à mão. Não é um estudo.
 - [Caminhada, sono e convívio social aparecem associados à saúde do cérebro](https://thewelfjournal.com.br/artigos/ap-cerebro-treino-3-habitos-editorial-2026-11-18/): Texto editorial da redação resume três hábitos associados à saúde do cérebro com a idade: caminhar, dormir bem e manter relações sociais fortes. Os dados citados vêm de estudos diferentes, incluindo uma coorte britânica e experimentos em camundongos. O texto não é um estudo único e não prova relação de causa e efeito.
-- [Science Corporation levanta US$ 400 milhões para neurotecnologia da visão](https://thewelfjournal.com.br/artigos/ap-science-corp-visao-us-3-5-bi-2026-11-19/): A Science Corporation, de Max Hodak, ex-presidente da Neuralink, levantou US$ 400 milhões na Série D. Segundo uma fonte ouvida pelo TechCrunch, passa a valer US$ 3,5 bilhões. O chip PRIMA, que segundo a empresa ajuda pessoas com degeneração macular avançada, está aprovado na Europa. A rodada indica confiança de investidores, não resultado clínico.
-- [Nova infecção por dengue pode ter risco maior que a anterior](https://thewelfjournal.com.br/artigos/ap-dengue-pode-voltar-pior-2026-11-19/): Em algumas novas infecções por dengue, anticorpos feitos contra um tipo do vírus reconhecem outro tipo sem bloqueá-lo bem e podem facilitar a entrada nas células de defesa. Esse mecanismo ajuda a explicar o risco maior, mas não decide sozinho a evolução. A primeira dengue também pode ser grave.
-- [CG Oncology anuncia redução de 68% na recidiva de câncer de bexiga](https://thewelfjournal.com.br/artigos/ap-cg-oncology-cancer-de-bexiga-2026-11-19/): A CG Oncology anunciou uma redução de 68% no risco de recidiva do câncer de bexiga com a cretostimogene, em comparação com a vigilância padrão após a cirurgia, num ensaio de fase 3 com 17 meses de acompanhamento. O dado é da própria empresa, sem revisão por outros cientistas, e a amostra não foi informada.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

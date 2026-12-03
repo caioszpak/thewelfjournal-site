@@ -1566,5 +1566,11 @@
     "pagina": "https://www.sciencedaily.com/releases/2026/11/261121221124.htm",
     "tipo": "fonte",
     "imagem_original": "https://www.sciencedaily.com/images/1920/senior-woman-aging-memory-loss-dementia-brain-puzzle-pieces.webp"
+  },
+  "artigos/lote-k3-canetas-cabelo-fonte.jpg": {
+    "fonte": "Portal Drauzio Varella - Informação sobre saúde para todos",
+    "pagina": "https://drauziovarella.uol.com.br/coluna-da-mariana-varella/canetas-emagrecedoras-e-queda-de-cabelo/",
+    "tipo": "fonte",
+    "imagem_original": "https://portaldrauziovarella.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/11/20220708/hair-loss-after-washing-of-Depositphotos_11781470_L-1-1.jpg"
   }
 }
