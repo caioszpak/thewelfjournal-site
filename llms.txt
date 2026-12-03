@@ -13,10 +13,10 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 29 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 31 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 58 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 59 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 44 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 37 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 38 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 32 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [BoxFarma desenvolve máquina de absorvente gratuito do SUS para escolas](https://thewelfjournal.com.br/artigos/2026-12-03-w05-absorvente-gratis-escola/): A empresa BoxFarma desenvolveu uma máquina para entregar, dentro da escola, o absorvente gratuito do SUS, pelo mesmo fluxo do Programa Dignidade Menstrual. Segundo a empresa, o projeto levou um ano e teve conversa com o Ministério da Saúde. O piloto ainda não tem anúncio oficial do ministério.
+- [Meta-análise indica clomipramina como mais eficaz no TOC, mas menos tolerada](https://thewelfjournal.com.br/artigos/2026-12-03-w02-clomipramina-toc/): Uma meta-análise em rede de 52 ensaios randomizados, com 7316 participantes, comparou remédios para o transtorno obsessivo-compulsivo, o TOC. A clomipramina teve o maior efeito estimado, em adultos e em crianças e adolescentes. Em adultos, também foi a menos tolerada, com mais abandonos por efeitos adversos. Os autores pedem decisão compartilhada entre médico e paciente.
 - [IA prevê pressão na cirurgia com menos erro que anestesistas, mostra estudo](https://thewelfjournal.com.br/artigos/2026-12-03-w06-ia-anestesia-oracle/): Um modelo de inteligência artificial chamado ORacle, treinado com 29 milhões de minutos de cirurgia, errou menos que anestesistas ao prever a pressão arterial média: erro médio de 13,3% contra 18,3%. O estudo, na Nature Biomedical Engineering em 2026, usou dados retrospectivos e não testou o modelo em pacientes.
 - [Ensaio mostra que vacinar contra HPV aos 9 anos antecipa esquema completo](https://thewelfjournal.com.br/artigos/2026-12-03-w01-hpv-vacina-9-anos/): Em ensaio randomizado com 31 clínicas pediátricas dos Estados Unidos, a política de oferecer a vacina contra o HPV aos 9 ou 10 anos levou mais crianças a completar as 2 doses até os 13 anos: 61,7%, contra 45,1% quando a recomendação começou aos 11 ou 12 anos. O estudo saiu no JAMA em 2026.
 - [Lei 15.556 cria campanha sobre engasgo e primeiros socorros na infância](https://thewelfjournal.com.br/artigos/2026-12-03-w03-engasgo-cartaz-manobra/): A Lei 15.556/2026, publicada no Diário Oficial da União em 30 de novembro, cria a campanha nacional permanente Recrutando Anjos sobre prevenção e primeiros socorros. A diretriz de 2025 da American Heart Association pede pancadas nas costas antes das compressões na barriga em adultos e crianças acima de 1 ano. Não há estudo único por trás.
@@ -58,8 +60,6 @@
 - [Estudo associa depressão circadiana a pior resposta a antidepressivos comuns](https://thewelfjournal.com.br/artigos/lote-d3-depressao-circadiana/): Análise de dados clínicos e genéticos de mais de 10.000 australianos com depressão identificou um subtipo circadiano em 2.604 participantes, perto de um quarto do grupo. Ele foi associado a ser noturno, dormir muito e acordar exausto, além de sintomas mais intensos. O estudo é observacional e não testou tratamentos.
 - [Mosquito com Wolbachia reduz infecções por arbovírus em crianças de Belo Horizonte](https://thewelfjournal.com.br/artigos/lote-c2-wolbachia-bh/): Ensaio randomizado em Belo Horizonte, com 5.757 crianças em idade escolar, mostrou que soltar mosquitos Aedes aegypti com a bactéria Wolbachia reduziu em 68,6% as infecções por dengue, zika e chikungunya. Os resultados foram apresentados em congresso em novembro de 2026 e ainda não saíram em revista científica.
 - [Relatório da Jama defende combinar canetas emagrecedoras com prevenção da obesidade](https://thewelfjournal.com.br/artigos/lote-u1-canetas-pais/): Relatório da revista Jama, publicado em 17 de novembro de 2026, conclui que as canetas emagrecedoras inauguraram uma nova era no tratamento da obesidade, mas não resolvem sozinhas a epidemia. O documento defende combiná-las com prevenção, mudanças no ambiente alimentar e ampliação do acesso à assistência. Não é estudo clínico: resulta de um encontro de maio, em Chicago.
-- [Tratar apneia reduz pressão e batimentos de quem dorme ao lado](https://thewelfjournal.com.br/artigos/lote-s4-ronco-passivo/): Ensaio randomizado da USP com 63 casais, publicado na revista Thorax, mostrou que tratar a apneia do sono de um dos dois com máscara de ar reduz a pressão arterial e os batimentos de quem dorme ao lado. A pressão máxima recuou 0,85 mmHg no grupo tratado e subiu 3,14 mmHg no grupo placebo.
-- [Fisioterapeutas apontam cinco grupos musculares para treinar após os 60](https://thewelfjournal.com.br/artigos/lote-r4-cinco-musculos/): Reportagem do The New York Times, publicada pela Folha em 21 de novembro de 2026, ouviu fisioterapeutas sobre quais músculos treinar com a idade. Os cinco grupos citados são glúteos e quadríceps, romboides, panturrilhas e o core profundo, mais três extras. Não é estudo novo: é opinião de especialistas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
