@@ -15,13 +15,13 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 25 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 53 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 32 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 43 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 10 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 6 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Texto editorial liga o apelo das bets à incerteza de ganhar](https://thewelfjournal.com.br/artigos/ig-dgu6d09y56i/): Texto editorial da redação diz que a bet prende pela dúvida de ganhar, não pelo prêmio. Cita estudo de 2003 em que neurônios de dopamina de macacos disparavam mais com chance de 50%, e trabalho de 2009 sobre quase vitória em pessoas. Não é estudo único.
+- [Origem da energia no treino não prevê sozinha o peso futuro](https://thewelfjournal.com.br/artigos/ap-esteira-inclinada-e-corrida-2026-11-17/): O corpo alterna entre carboidratos e gorduras para sustentar o exercício, e a intensidade muda essa mistura. Segundo o post da redação, baseado em pesquisa publicada em 2025 no International Journal of Exercise Science, a origem da energia em uma sessão não prevê, sozinha, o que acontece com o peso nas semanas seguintes.
 - [Dermatologistas leem sinais de doenças de pele em cinco quadros famosos](https://thewelfjournal.com.br/artigos/ap-quadros-doencas-de-pele-2026-11-18/): Cinco quadros famosos, de Goya, Van Gogh e Munch, entre outros, trazem figuras com marcas que dermatologistas associam a doenças de pele. As leituras citadas são alopecia areata, ceratose seborreica, impetigo, dermatite atópica e sífilis congênita. Nenhuma é diagnóstico, porque ninguém examinou quem posou para o pintor.
 - [Estudo associa última menstruação a mudança em 52 de 90 exames](https://thewelfjournal.com.br/artigos/ap-menopausa-marcadores-exames-2026-11-18/): Estudo observacional publicado na Nature Medicine em 2026 realinhou exames pela data da última menstruação e achou que 52 de 90 exames mudam de padrão juntos. A base reúne mais de 300 milhões de resultados de exames e mais de 1 milhão de mulheres. Nos homens da mesma idade, nenhum exame mudou assim.
 - [Coluna diz que cadeira de rodas escocesa custaria R$ 120 mil](https://thewelfjournal.com.br/artigos/ap-cadeira-de-rodas-luxo-editorial-2026-11-18/): Em coluna na Folha de S.Paulo, em novembro de 2026, o colunista Jairo Marques, que é cadeirante, diz que uma cadeira de rodas moderna, feita na Escócia, chegaria ao Brasil por cerca de R$ 120 mil. Segundo a Organização Mundial da Saúde, 1,3 bilhão de pessoas vivem com deficiência no mundo, cerca de 1 em cada 6.
@@ -58,8 +60,6 @@
 - [PSA alto não é diagnóstico de tumor e pede avaliação médica completa](https://thewelfjournal.com.br/artigos/ap-psa-alto-nao-e-diagnostico-2026-11-26/): Um PSA alto não é diagnóstico. Segundo a Agência Einstein, em texto de 19/11/2026, o número sobe por motivos sem relação com tumor, e remédios como finasterida e dutasterida derrubam o PSA pela metade. Entre 4 e 10, o médico pode pedir o PSA livre, que sozinho não fecha diagnóstico.
 - [Câmara aprova trecho que abre discussão sobre vapes, hoje proibidos no Brasil](https://thewelfjournal.com.br/artigos/lote-m2-vapes-jabutis/): A Câmara dos Deputados aprovou um trecho que não cita cigarro eletrônico pelo nome, mas lista os códigos de comércio do Mercosul desses produtos e diz que a Anvisa criaria regras para a comercialização. Na prática, abre discussão jurídica sobre a proibição em vigor desde 2009. Segundo a reportagem, 22 senadores pediram a retirada do trecho.
 - [Após um desmaio comum, deitar a pessoa no chão costuma bastar](https://thewelfjournal.com.br/artigos/ap-reel-desmaio-2026-11-28/): No desmaio comum, a pressão cai de repente e o cérebro fica alguns segundos sem sangue suficiente. Com a pessoa deitada, o sangue volta a chegar à cabeça sem vencer a subida, e ela costuma acordar em menos de um minuto. Depois, deve ficar sentada uns minutos. Desmaio com sinais de alerta pede o 192.
-- [Estudo apresentado em congresso relata efeito imediato do vape nos vasos sanguíneos](https://thewelfjournal.com.br/artigos/lote-n1-vape-vasos/): Estudo da Universidade da Pensilvânia, apresentado em congresso de radiologia, avaliou os vasos de 41 adultos que fumavam ou usavam vape todo dia, antes e depois de cigarro, vape com nicotina e vape sem nicotina. Os autores se surpreenderam com o resultado do vape sem nicotina. O resultado é preliminar: não há artigo publicado nem números completos.
-- [FDA aprova giredestrant para câncer de mama inicial com receptor hormonal](https://thewelfjournal.com.br/artigos/lote-m5-giredestrant-fda/): A FDA, agência de remédios dos Estados Unidos, aprovou em 23 de novembro de 2026 o giredestrant, o Wilserdly, para o tipo mais comum de câncer de mama inicial, depois da cirurgia. Em ensaio randomizado com 4.170 adultos, o risco de recidiva invasiva ou morte foi 30% menor do que com a terapia hormonal padrão.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
