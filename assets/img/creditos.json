@@ -1608,5 +1608,17 @@
     "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/canetas-emagrecedoras-nao-bastam-para-conter-epidemia-de-obesidade-diz-relatorio-internacional.shtml",
     "tipo": "fonte",
     "imagem_original": "https://f.i.uol.com.br/fotografia/2025/04/16/174482709867fff2da8a43a_1744827098_3x2_rt.jpg"
+  },
+  "artigos/lote-d3-depressao-circadiana-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/happy-and-sad-smiley-faces-depression.webp"
+  },
+  "artigos/lote-u3-vacina-mpox-sp-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/estado-de-sao-paulo-comeca-a-distribuir-vacina-contra-mpox-siaba-quem-pode-receber.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2024/11/18/1731946402673b67a277398_1731946402_3x2_rt.jpg"
   }
 }
