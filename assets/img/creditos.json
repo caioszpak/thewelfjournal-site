@@ -1638,5 +1638,17 @@
     "pagina": "https://futurodasaude.com.br/canetas-irregulares-de-glp-1-segue-mesmo-com-preocupacoes-com-seguranca/",
     "tipo": "fonte",
     "imagem_original": "https://media.futurodasaude.com.br/uploads/2026/11/Autocuidado-com-injecao-abdominal-1.png"
+  },
+  "artigos/lote-c1-pulmao-tarlatamabe-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/combinacao-de-medicamentos-aumenta-sobrevida-em-cancer-de-pulmao-agressivo-mostra-estudo.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2026/11/23/17954609426b048f4ee95cd_1795460942_3x2_rt.jpg"
+  },
+  "artigos/lote-r2-dependencia-sus-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/norte-e-nordeste-dependem-mais-do-sus-em-boa-vista-94-da-populacao-usa-apenas-a-rede-publica.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2026/04/23/177696940969ea66c1ba9c4_1776969409_3x2_rt.jpg"
   }
 }
