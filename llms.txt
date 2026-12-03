@@ -17,12 +17,12 @@
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 32 artigo(s)
-- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 6 artigo(s)
+- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 42 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 43 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 10 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 6 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 9 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Dermatologistas leem sinais de doenças de pele em cinco quadros famosos](https://thewelfjournal.com.br/artigos/ap-quadros-doencas-de-pele-2026-11-18/): Cinco quadros famosos, de Goya, Van Gogh e Munch, entre outros, trazem figuras com marcas que dermatologistas associam a doenças de pele. As leituras citadas são alopecia areata, ceratose seborreica, impetigo, dermatite atópica e sífilis congênita. Nenhuma é diagnóstico, porque ninguém examinou quem posou para o pintor.
+- [Estudo associa última menstruação a mudança em 52 de 90 exames](https://thewelfjournal.com.br/artigos/ap-menopausa-marcadores-exames-2026-11-18/): Estudo observacional publicado na Nature Medicine em 2026 realinhou exames pela data da última menstruação e achou que 52 de 90 exames mudam de padrão juntos. A base reúne mais de 300 milhões de resultados de exames e mais de 1 milhão de mulheres. Nos homens da mesma idade, nenhum exame mudou assim.
+- [Coluna diz que cadeira de rodas escocesa custaria R$ 120 mil](https://thewelfjournal.com.br/artigos/ap-cadeira-de-rodas-luxo-editorial-2026-11-18/): Em coluna na Folha de S.Paulo, em novembro de 2026, o colunista Jairo Marques, que é cadeirante, diz que uma cadeira de rodas moderna, feita na Escócia, chegaria ao Brasil por cerca de R$ 120 mil. Segundo a Organização Mundial da Saúde, 1,3 bilhão de pessoas vivem com deficiência no mundo, cerca de 1 em cada 6.
 - [ONU Brasil define desinformação como informação com intenção de enganar](https://thewelfjournal.com.br/artigos/ap-notas-desinformacao-onu-r1119-2026-11-19/): A ONU Brasil define desinformação como informação não apenas imprecisa, mas com intenção de enganar, espalhada com o objetivo de gerar danos. Texto editorial da redação usa um exemplo ilustrativo para mostrar que um trecho coberto leva a uma conclusão e, à mostra, a outra. Por isso, vale perguntar o que ficou de fora.
 - [Sidcup fez mais de 11 mil operações em soldados feridos no rosto](https://thewelfjournal.com.br/artigos/ap-mascaras-primeira-guerra-editorial-2026-11-18/): Texto editorial da redação conta como a equipe do hospital de Sidcup, montado pelo cirurgião Harold Gillies, fez mais de 11 mil operações em cerca de 5 mil soldados entre 1917 e 1925. Para casos que a cirurgia não alcançava, escultores faziam máscaras finas de cobre, pintadas à mão. Não é um estudo.
 - [Caminhada, sono e convívio social aparecem associados à saúde do cérebro](https://thewelfjournal.com.br/artigos/ap-cerebro-treino-3-habitos-editorial-2026-11-18/): Texto editorial da redação resume três hábitos associados à saúde do cérebro com a idade: caminhar, dormir bem e manter relações sociais fortes. Os dados citados vêm de estudos diferentes, incluindo uma coorte britânica e experimentos em camundongos. O texto não é um estudo único e não prova relação de causa e efeito.
@@ -57,9 +60,6 @@
 - [Após um desmaio comum, deitar a pessoa no chão costuma bastar](https://thewelfjournal.com.br/artigos/ap-reel-desmaio-2026-11-28/): No desmaio comum, a pressão cai de repente e o cérebro fica alguns segundos sem sangue suficiente. Com a pessoa deitada, o sangue volta a chegar à cabeça sem vencer a subida, e ela costuma acordar em menos de um minuto. Depois, deve ficar sentada uns minutos. Desmaio com sinais de alerta pede o 192.
 - [Estudo apresentado em congresso relata efeito imediato do vape nos vasos sanguíneos](https://thewelfjournal.com.br/artigos/lote-n1-vape-vasos/): Estudo da Universidade da Pensilvânia, apresentado em congresso de radiologia, avaliou os vasos de 41 adultos que fumavam ou usavam vape todo dia, antes e depois de cigarro, vape com nicotina e vape sem nicotina. Os autores se surpreenderam com o resultado do vape sem nicotina. O resultado é preliminar: não há artigo publicado nem números completos.
 - [FDA aprova giredestrant para câncer de mama inicial com receptor hormonal](https://thewelfjournal.com.br/artigos/lote-m5-giredestrant-fda/): A FDA, agência de remédios dos Estados Unidos, aprovou em 23 de novembro de 2026 o giredestrant, o Wilserdly, para o tipo mais comum de câncer de mama inicial, depois da cirurgia. Em ensaio randomizado com 4.170 adultos, o risco de recidiva invasiva ou morte foi 30% menor do que com a terapia hormonal padrão.
-- [Remela é o sistema de limpeza do olho parado durante o sono](https://thewelfjournal.com.br/artigos/ap-reel-remela-2026-11-28/): Segundo o post da redação, remela não é sinal de olho doente: é o sistema de limpeza do olho que parou para dormir. Durante o dia, cada piscada espalha a lágrima e leva o que grudou nela para o canto de dentro. Um pouco de remela seca ao acordar é normal. O texto é editorial, sem estudo único.
-- [Inclinar a cabeça para trás não estanca sangramento nasal, diz post da redação](https://thewelfjournal.com.br/artigos/ap-reel-nariz-sangrando-2026-11-28/): Segundo o post da redação, jogar a cabeça para trás não para o sangramento do nariz, só manda o sangue para a garganta. O aperto fecha os vasinhos por fora enquanto o coágulo se forma, e soltar para espiar desfaz o que já tinha começado. O texto é editorial, sem estudo único.
-- [Cólica menstrual é contração muscular e pesa mais no início da menstruação](https://thewelfjournal.com.br/artigos/ap-reel-colica-2026-11-28/): Segundo o post da redação, cólica menstrual não é exagero nem dor de barriga: é um músculo apertando até faltar oxigênio. As prostaglandinas, substâncias que se acumulam no forro do útero, são liberadas quando ele descama. A dor costuma ser mais forte no primeiro e no segundo dia. Não há estudo único por trás.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
