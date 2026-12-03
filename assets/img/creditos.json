@@ -1590,5 +1590,23 @@
     "pagina": "https://exame.com/negocios/a-nova-missao-de-wesley-batista-filho-como-ceo-global-da-jbs-crescer-para-alem-da-carne/",
     "tipo": "fonte",
     "imagem_original": "https://classic.exame.com/wp-content/uploads/2026/11/ALMOCO_NATAL_JBS_0191-1.jpg"
+  },
+  "artigos/lote-r4-cinco-musculos-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrio/2026/11/5-musculos-para-fortalecer-a-medida-que-voce-envelhece.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2023/04/11/16812419516435b75f84a37_1681241951_3x2_rt.jpg"
+  },
+  "artigos/lote-s4-ronco-passivo-fonte.jpg": {
+    "fonte": "Veja Saúde",
+    "pagina": "https://saude.abril.com.br/medicina/ronco-passivo-estudo-inedito-mostra-como-ele-afeta-o-coracao-e-o-sono-do-parceiro/",
+    "tipo": "fonte",
+    "imagem_original": "https://saude.abril.com.br/wp-content/uploads/2026/11/annoyed-woman-covering-her-ears-with-pillows-block-out-snoring-bedroom.jpg?quality=85&strip=info&resize=1200,630&crop=1"
+  },
+  "artigos/lote-u1-canetas-pais-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/canetas-emagrecedoras-nao-bastam-para-conter-epidemia-de-obesidade-diz-relatorio-internacional.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2025/04/16/174482709867fff2da8a43a_1744827098_3x2_rt.jpg"
   }
 }

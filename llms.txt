@@ -10,8 +10,8 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 106 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 28 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 38 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 29 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 39 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 28 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 56 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 43 artigo(s)
@@ -22,7 +22,7 @@
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 29 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 49 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 7 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 10 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [Relatório da Jama defende combinar canetas emagrecedoras com prevenção da obesidade](https://thewelfjournal.com.br/artigos/lote-u1-canetas-pais/): Relatório da revista Jama, publicado em 17 de novembro de 2026, conclui que as canetas emagrecedoras inauguraram uma nova era no tratamento da obesidade, mas não resolvem sozinhas a epidemia. O documento defende combiná-las com prevenção, mudanças no ambiente alimentar e ampliação do acesso à assistência. Não é estudo clínico: resulta de um encontro de maio, em Chicago.
+- [Tratar apneia reduz pressão e batimentos de quem dorme ao lado](https://thewelfjournal.com.br/artigos/lote-s4-ronco-passivo/): Ensaio randomizado da USP com 63 casais, publicado na revista Thorax, mostrou que tratar a apneia do sono de um dos dois com máscara de ar reduz a pressão arterial e os batimentos de quem dorme ao lado. A pressão máxima recuou 0,85 mmHg no grupo tratado e subiu 3,14 mmHg no grupo placebo.
+- [Fisioterapeutas apontam cinco grupos musculares para treinar após os 60](https://thewelfjournal.com.br/artigos/lote-r4-cinco-musculos/): Reportagem do The New York Times, publicada pela Folha em 21 de novembro de 2026, ouviu fisioterapeutas sobre quais músculos treinar com a idade. Os cinco grupos citados são glúteos e quadríceps, romboides, panturrilhas e o core profundo, mais três extras. Não é estudo novo: é opinião de especialistas.
 - [JBS planeja ir além da carne com suplementos sob Wesley Batista Filho](https://thewelfjournal.com.br/artigos/lote-w1-jbs-suplementos/): Wesley Batista Filho assume a JBS em janeiro de 2027, no lugar de Gilberto Tomazoni. Segundo a empresa, o plano é usar biotecnologia para transformar partes da carne de pouco valor comercial em colágeno e peptídeos. A compra da Flora e do Canal Rural deve ser concluída em dezembro. É notícia de negócios, sem estudo.
 - [Princesa Catherine anunciou diagnóstico de câncer em vídeo da BBC Studios](https://thewelfjournal.com.br/artigos/lote-r3-kate-cancer/): A princesa Catherine anunciou o diagnóstico de câncer em 22 de março de 2024, em vídeo gravado pela BBC Studios. O tipo e o estágio seguem como informação médica privada. A quimioterapia preventiva, também chamada de adjuvante, terminou em setembro de 2024. Este é um texto editorial da redação, sem estudo por trás.
 - [Modelo estima benefício maior que risco de queda com remédio de pressão](https://thewelfjournal.com.br/artigos/lote-n5-pressao-idoso-queda/): Um modelo da Universidade de Oxford, publicado na Nature Communications em 2026, estima que o remédio para pressão alta tem saldo favorável: o ganho em infartos e derrames supera o risco de queda grave, inclusive em idosos frágeis. A cada mil pacientes tratados por dez anos, são oito eventos cardiovasculares a menos e duas quedas graves a mais.
@@ -57,9 +60,6 @@
 - [Lei sancionada exige aprovação no Enamed para alunos de Medicina terem registro](https://thewelfjournal.com.br/artigos/2026-11-28-dm98-enamed-99-cursos/): A lei sancionada em 6 de novembro transforma o Enamed, prova nacional do fim do curso de Medicina, em exigência para o aluno. Quem entrou na faculdade a partir de 19 de junho de 2026 só terá registro de médico se passar. Na prática, os 99 cursos mal avaliados em 2025 não podem ser punidos por essa nota.
 - [Guia orienta médicos a revisar rótulo de alergia à penicilina em crianças](https://thewelfjournal.com.br/artigos/lote-v2-alergia-antibiotico/): Os médicos Rebecca Payne e Manohar Joishy afirmam, em artigo publicado em 18 de novembro de 2026 pelo The Conversation, que a maioria das crianças com alergia à penicilina anotada no prontuário provavelmente não é alérgica. Cerca de 1 em cada 20 crianças nos Estados Unidos tem esse registro. Eles descrevem como revisar o rótulo.
 - [Duas substâncias químicas eternas se destacam em estudo sobre câncer de fígado](https://thewelfjournal.com.br/artigos/2026-11-29-s03-quimicos-eternos-figado/): Um estudo observacional publicado na Environmental Health Perspectives em 2026 destacou duas substâncias da família dos químicos eternos, PFHpA e PFNA, em pessoas com câncer de fígado. Os participantes vêm de uma coorte com mais de 215 mil moradores da Califórnia e do Havaí. O sangue foi guardado anos antes do diagnóstico.
-- [FDA aprova enlicitide, primeiro comprimido da classe PCSK9 para o colesterol ruim](https://thewelfjournal.com.br/artigos/2026-11-29-s02-pilula-colesterol-enlicitide/): A FDA, agência que regula remédios nos Estados Unidos, aprovou a enlicitide em 16 de julho de 2026. É o primeiro remédio oral da classe que bloqueia a PCSK9, proteína que atrapalha a limpeza do colesterol ruim. Em estudos de fase 2 e 3, o colesterol ruim caiu entre 57,1% e 64,6% em 24 semanas.
-- [Em ratos, pente com estímulo elétrico leva recrescimento de 1% a 40%](https://thewelfjournal.com.br/artigos/r18-pente-calvicie/): Pesquisadores chineses testaram em ratos um pente que dá estímulo elétrico leve no couro cabeludo. Em animais com calvície induzida por testosterona, o pente sozinho levou o recrescimento de 1% para cerca de 40%. Combinado a duas moléculas experimentais, chegou a quase 98%. É estudo em animais, publicado na Nature Communications em 2026, sem teste em pessoas.
-- [Consultoria projeta alta do mercado de diagnóstico molecular até 2031](https://thewelfjournal.com.br/artigos/2026-11-29-s07-mercado-diagnostico-molecular/): A consultoria Wissen Research projeta crescimento do mercado de diagnóstico molecular até 2031, segundo release divulgado pela PR Newswire em 28 de novembro de 2026. Diagnóstico molecular reúne exames que procuram material genético de vírus, bactérias e tumores. A previsão vem de uma empresa que vende relatórios e não é um estudo científico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
