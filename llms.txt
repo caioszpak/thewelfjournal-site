@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 25 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 53 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 54 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 32 artigo(s)
@@ -26,10 +26,12 @@
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 10 artigo(s)
-- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 5 artigo(s)
+- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 6 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Em ratos, pente com estímulo elétrico leva recrescimento de 1% a 40%](https://thewelfjournal.com.br/artigos/r18-pente-calvicie/): Pesquisadores chineses testaram em ratos um pente que dá estímulo elétrico leve no couro cabeludo. Em animais com calvície induzida por testosterona, o pente sozinho levou o recrescimento de 1% para cerca de 40%. Combinado a duas moléculas experimentais, chegou a quase 98%. É estudo em animais, publicado na Nature Communications em 2026, sem teste em pessoas.
+- [Consultoria projeta alta do mercado de diagnóstico molecular até 2031](https://thewelfjournal.com.br/artigos/2026-11-29-s07-mercado-diagnostico-molecular/): A consultoria Wissen Research projeta crescimento do mercado de diagnóstico molecular até 2031, segundo release divulgado pela PR Newswire em 28 de novembro de 2026. Diagnóstico molecular reúne exames que procuram material genético de vírus, bactérias e tumores. A previsão vem de uma empresa que vende relatórios e não é um estudo científico.
 - [Diretriz orienta investigar desmaio em queda de idoso sem causa clara](https://thewelfjournal.com.br/artigos/r25-queda-idoso-desmaio/): A Diretriz Brasileira de Cardiogeriatria, da Sociedade Brasileira de Cardiologia, orienta investigar perda de consciência sempre que a queda de um idoso não tiver causa clara, como um tropeço ou um escorregão. O relato de quem viu ajuda, e a revisão dos remédios deve ser feita com o médico.
 - [Estudo associa tremor na pálpebra a mais horas de tela](https://thewelfjournal.com.br/artigos/ig-dgnl2dnsyjt/): O tremor na pálpebra se chama mioquimia palpebral. Em estudo observacional de 2024 na Cureus, quem tinha o tremor havia mais de duas semanas passava em média 6,9 horas por dia na tela, contra 4,8 de quem não tinha. Minerais no sangue ficaram iguais nos grupos. O estudo mostra associação, não prova que uma coisa leve à outra.
 - [Texto editorial liga o apelo das bets à incerteza de ganhar](https://thewelfjournal.com.br/artigos/ig-dgu6d09y56i/): Texto editorial da redação diz que a bet prende pela dúvida de ganhar, não pelo prêmio. Cita estudo de 2003 em que neurônios de dopamina de macacos disparavam mais com chance de 50%, e trabalho de 2009 sobre quase vitória em pessoas. Não é estudo único.
@@ -58,8 +60,6 @@
 - [Sobras da ceia devem ir à geladeira em até duas horas](https://thewelfjournal.com.br/artigos/2026-11-30-t25-sobras-ceia-prazo/): Segundo o USDA e o The Health Brief, a intoxicação alimentar depois das festas costuma vir da comida que ficou horas na mesa, não da geladeira. A regra das duas horas cai para uma hora acima de 32 °C. A geladeira deve estar a 4 °C ou menos, e o micro-ondas pede mexer o prato na metade do tempo.
 - [Pesquisadores associam comer acompanhado a efeitos na saúde, apontam estudos de observação](https://thewelfjournal.com.br/artigos/2026-11-30-t17-comer-acompanhado/): Comensalidade é o hábito de comer na companhia de outras pessoas. Segundo a BBC News Brasil, pesquisadores associam o hábito a efeitos na saúde, e o efeito apareceu depois de descontar renda, saúde e o fato de morar sozinho. Os estudos são de observação e não provam causa.
 - [Escolha das palavras acompanha desempenho em testes de memória, mostra estudo](https://thewelfjournal.com.br/artigos/2026-11-30-t16-palavras-vagas-memoria/): Estudo publicado pela Springer Nature analisou gravações de fala espontânea e mediu velocidade, pausas e escolha de palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o desempenho em testes de memória e raciocínio. Ainda não existe padrão de fala que sirva de diagnóstico, e a fala sozinha não confirma demência.
-- [Relatório americano diz que vape provavelmente faz menos mal que cigarro](https://thewelfjournal.com.br/artigos/ap-reel-cigarro-ou-vape-2026-11-27/): Segundo as Academias Nacionais dos Estados Unidos, em 2018, o vape provavelmente faz bem menos mal que o cigarro, porque aquece um líquido sem chama e boa parte das substâncias da fumaça nem se forma. O mesmo relatório avisa que o líquido não é inofensivo e que o efeito do uso por décadas é desconhecido.
-- [PSA alto não é diagnóstico de tumor e pede avaliação médica completa](https://thewelfjournal.com.br/artigos/ap-psa-alto-nao-e-diagnostico-2026-11-26/): Um PSA alto não é diagnóstico. Segundo a Agência Einstein, em texto de 19/11/2026, o número sobe por motivos sem relação com tumor, e remédios como finasterida e dutasterida derrubam o PSA pela metade. Entre 4 e 10, o médico pode pedir o PSA livre, que sozinho não fecha diagnóstico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
