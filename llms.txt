@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 24 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 33 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 23 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 48 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 50 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 40 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 10 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 31 artigo(s)
@@ -25,11 +25,14 @@
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 5 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 2 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 5 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 6 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 3 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 5 artigo(s)
 
 ## Artigos recentes
+- [Redação lista sinais de AVC e orienta chamar o 192 na hora](https://thewelfjournal.com.br/artigos/ap-reel-avc-2026-11-28/): Sorriso torto, braço que cai e fala enrolada são os sinais mais comuns de AVC, mas não os únicos. Perda súbita de visão de um lado, tontura forte com desequilíbrio e a pior dor de cabeça da vida pedem chamar o 192. O horário de início dos sintomas é o dado que mais pesa na decisão do hospital.
+- [Ciera Genomics vende exames genéticos com inteligência artificial a médicos](https://thewelfjournal.com.br/artigos/lote-w5-ciera-genomics/): A Ciera Genomics, startup fundada em 2023, vende a médicos e nutricionistas quatro exames genéticos, de saliva, urina, fezes e sangue, por R$ 1 mil a R$ 2,5 mil. Segundo o Brazil Journal, em 24/11/2026, a empresa usa inteligência artificial para resumir laudos e tem cerca de 300 clientes ativos.
+- [Anuário aponta 1,1 milhão de pacientes com cannabis medicinal no Brasil](https://thewelfjournal.com.br/artigos/lote-m1-cannabis-1milhao/): O número de pacientes em tratamento com cannabis medicinal no Brasil passou de 873 mil em 2025 para 1,1 milhão em 2026, segundo o anuário da empresa Kaya Mind, divulgado pela Agência Brasil em 20/11/2026. É um levantamento de empresa do setor, não um censo oficial, e não avalia se os tratamentos funcionam.
 - [Brasil registra queda de infecções, casos e mortes por aids](https://thewelfjournal.com.br/artigos/2026-12-02-v03-aids-tripla-reducao/): O Ministério da Saúde divulgou, no Dia Mundial de Luta contra a Aids, que as infecções por HIV, os casos de aids e as mortes caíram ao mesmo tempo. As quedas são pequenas, mas é a primeira vez em 40 anos que as três caem juntas, segundo a Agência Brasil em 01/12/2026.
 - [Conitec rejeita PrEP injetável de cabotegravir, e comprimido segue no SUS](https://thewelfjournal.com.br/artigos/2026-12-02-v01-prep-injetavel-conitec/): A Conitec rejeitou a PrEP injetável de cabotegravir, informou a Folha de S.Paulo em 01/12/2026. A conta da comissão usou R$ 1.110 por dose; para todo o público que hoje pode usar PrEP, o gasto chegaria a R$ 4,2 bilhões em cinco anos. O comprimido diário segue no SUS.
 - [Semaglutida do Ozempic dura cerca de sete dias no sangue](https://thewelfjournal.com.br/artigos/ap-reel-ozempic-no-corpo-2026-11-29/): A semaglutida, princípio ativo do Ozempic, dura cerca de sete dias no sangue, e por isso a injeção é semanal. O GLP-1 natural do intestino dura uns dois minutos. A versão do remédio se liga à albumina, a proteína mais comum do sangue, e fica longe dos rins e da enzima que destrói o hormônio natural.
@@ -57,9 +60,6 @@
 - [Três indicadores da aids caem juntos pela primeira vez em 40 anos](https://thewelfjournal.com.br/artigos/ap-aids-tripla-reducao-2026-12-02/): Dados divulgados no Dia Mundial de Luta contra a Aids mostram queda ao mesmo tempo de quem se infecta, de quem adoece e de quem morre, algo que não acontecia em 40 anos. As quedas são pequenas. O tratamento deixa o vírus indetectável no sangue, e quem está indetectável não transmite. O teste rápido é gratuito no SUS.
 - [Sildenafila aparece em estudo sobre colesterol e metástase do câncer](https://thewelfjournal.com.br/artigos/ap-viagra-e-metastase-2026-12-02/): Estudo publicado na Cancer Research em 2026 viu que a sildenafila, remédio conhecido contra disfunção erétil, interfere na entrada de colesterol em células de tumor. Os dados vêm de células, camundongos e prontuários. Não houve ensaio clínico em pessoas, então o achado não autoriza usar o remédio contra câncer.
 - [Teste em células humanas encontra dano ao DNA com composto da sucralose](https://thewelfjournal.com.br/artigos/ap-sucralose-e-dna-2026-12-02/): Em laboratório, o composto sucralose-6-acetato, produto de quebra da sucralose, foi associado a dano ao DNA em células humanas e em tecido de intestino cultivado, além de mudar a atividade de genes ligados a inflamação. É um sinal, não um risco medido em gente, e a dose do experimento não é a de quem toma refrigerante zero.
-- [Menina indiana com cútis laxa tem pele que estica e não volta](https://thewelfjournal.com.br/artigos/ap-aiza-e-a-cutis-laxa-2026-12-02/): A cútis laxa ocorre quando falha a elastina, proteína que funciona como elástico da pele e de órgãos como pulmão, vasos e intestino. Sem ela, a pele estica e não volta. Aiza, do sul da Índia, recebeu o diagnóstico por teste genético e já passou por cirurgia aos dois anos e meio, segundo a BBC News Brasil.
-- [SUS incorpora Keytruda só para câncer de pele](https://thewelfjournal.com.br/artigos/ap-mounjaro-contra-keytruda-2026-12-02/): O Keytruda é uma imunoterapia contra o câncer, hoje fabricada só nos Estados Unidos e na Irlanda. No SUS, está incorporado apenas para câncer de pele. A ampliação depende de aprovação para colo do útero, pulmão, mama e esôfago. Na rede privada, a dose sai por volta de R$ 20 mil, e o plano é obrigado a cobrir.
-- [Ensaio australiano não apoia injeção de rotina no tendão de Aquiles](https://thewelfjournal.com.br/artigos/ap-injecao-no-tendao-de-aquiles-2026-12-02/): Um ensaio feito na Austrália, publicado no The BMJ em 2026, sorteou pessoas com dor no tendão de Aquiles para três grupos: injeção com corticoide, injeção sem corticoide ou injeção falsa. O corticoide aliviou rápido e depois cobrou a conta. Para os autores, os dados não apoiam o uso de rotina da injeção.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
