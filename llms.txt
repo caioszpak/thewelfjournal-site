@@ -13,14 +13,14 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 28 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 38 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 28 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 55 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 56 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 43 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 34 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 29 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 48 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 49 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 7 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [JBS planeja ir além da carne com suplementos sob Wesley Batista Filho](https://thewelfjournal.com.br/artigos/lote-w1-jbs-suplementos/): Wesley Batista Filho assume a JBS em janeiro de 2027, no lugar de Gilberto Tomazoni. Segundo a empresa, o plano é usar biotecnologia para transformar partes da carne de pouco valor comercial em colágeno e peptídeos. A compra da Flora e do Canal Rural deve ser concluída em dezembro. É notícia de negócios, sem estudo.
+- [Princesa Catherine anunciou diagnóstico de câncer em vídeo da BBC Studios](https://thewelfjournal.com.br/artigos/lote-r3-kate-cancer/): A princesa Catherine anunciou o diagnóstico de câncer em 22 de março de 2024, em vídeo gravado pela BBC Studios. O tipo e o estágio seguem como informação médica privada. A quimioterapia preventiva, também chamada de adjuvante, terminou em setembro de 2024. Este é um texto editorial da redação, sem estudo por trás.
 - [Modelo estima benefício maior que risco de queda com remédio de pressão](https://thewelfjournal.com.br/artigos/lote-n5-pressao-idoso-queda/): Um modelo da Universidade de Oxford, publicado na Nature Communications em 2026, estima que o remédio para pressão alta tem saldo favorável: o ganho em infartos e derrames supera o risco de queda grave, inclusive em idosos frágeis. A cada mil pacientes tratados por dez anos, são oito eventos cardiovasculares a menos e duas quedas graves a mais.
 - [CEO da Panvel diz que há exagero no uso de canetas emagrecedoras](https://thewelfjournal.com.br/artigos/lote-m3-panvel-ceo/): Júlio Mottin, CEO do Grupo Panvel, afirmou em entrevista publicada em 19 de novembro de 2026 que há um certo exagero no uso de canetas emagrecedoras, sobretudo por quem quer perder um ou dois quilos. A fala é opinião de executivo, não resultado de pesquisa. Ele defendeu que a orientação passe pelo médico.
 - [Post lista passos, força, proteína e sono como o básico para 2027](https://thewelfjournal.com.br/artigos/melhor-versao-2027/): Post editorial do The Welf Journal define a melhor versão de 2027 como o básico bem feito: passos, treino de força, proteína e sono. Em estudos observacionais que somam 47 mil adultos, o risco de morrer foi caindo até cerca de 6 a 8 mil passos por dia em quem tem 60 anos ou mais.
@@ -58,8 +60,6 @@
 - [FDA aprova enlicitide, primeiro comprimido da classe PCSK9 para o colesterol ruim](https://thewelfjournal.com.br/artigos/2026-11-29-s02-pilula-colesterol-enlicitide/): A FDA, agência que regula remédios nos Estados Unidos, aprovou a enlicitide em 16 de julho de 2026. É o primeiro remédio oral da classe que bloqueia a PCSK9, proteína que atrapalha a limpeza do colesterol ruim. Em estudos de fase 2 e 3, o colesterol ruim caiu entre 57,1% e 64,6% em 24 semanas.
 - [Em ratos, pente com estímulo elétrico leva recrescimento de 1% a 40%](https://thewelfjournal.com.br/artigos/r18-pente-calvicie/): Pesquisadores chineses testaram em ratos um pente que dá estímulo elétrico leve no couro cabeludo. Em animais com calvície induzida por testosterona, o pente sozinho levou o recrescimento de 1% para cerca de 40%. Combinado a duas moléculas experimentais, chegou a quase 98%. É estudo em animais, publicado na Nature Communications em 2026, sem teste em pessoas.
 - [Consultoria projeta alta do mercado de diagnóstico molecular até 2031](https://thewelfjournal.com.br/artigos/2026-11-29-s07-mercado-diagnostico-molecular/): A consultoria Wissen Research projeta crescimento do mercado de diagnóstico molecular até 2031, segundo release divulgado pela PR Newswire em 28 de novembro de 2026. Diagnóstico molecular reúne exames que procuram material genético de vírus, bactérias e tumores. A previsão vem de uma empresa que vende relatórios e não é um estudo científico.
-- [Diretriz orienta investigar desmaio em queda de idoso sem causa clara](https://thewelfjournal.com.br/artigos/r25-queda-idoso-desmaio/): A Diretriz Brasileira de Cardiogeriatria, da Sociedade Brasileira de Cardiologia, orienta investigar perda de consciência sempre que a queda de um idoso não tiver causa clara, como um tropeço ou um escorregão. O relato de quem viu ajuda, e a revisão dos remédios deve ser feita com o médico.
-- [Estudo associa tremor na pálpebra a mais horas de tela](https://thewelfjournal.com.br/artigos/ig-dgnl2dnsyjt/): O tremor na pálpebra se chama mioquimia palpebral. Em estudo observacional de 2024 na Cureus, quem tinha o tremor havia mais de duas semanas passava em média 6,9 horas por dia na tela, contra 4,8 de quem não tinha. Minerais no sangue ficaram iguais nos grupos. O estudo mostra associação, não prova que uma coisa leve à outra.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
