@@ -1620,5 +1620,23 @@
     "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/estado-de-sao-paulo-comeca-a-distribuir-vacina-contra-mpox-siaba-quem-pode-receber.shtml",
     "tipo": "fonte",
     "imagem_original": "https://f.i.uol.com.br/fotografia/2024/11/18/1731946402673b67a277398_1731946402_3x2_rt.jpg"
+  },
+  "artigos/lote-d5-cabelo-branco-fonte.jpg": {
+    "fonte": "Metrópoles",
+    "pagina": "https://www.metropoles.com/saude/cabelos-brancos-antes-dos-30-anos-podem-indicar-falta-de-b12-ou-de-ferro",
+    "tipo": "fonte",
+    "imagem_original": "https://i.metroimg.com/OZs_zoGmJaua-6Zu4uswLk0Xx1qFfx1ByNhFJc4eblw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/cabelos-brancos-genetica-dermatologia-tricologia.jpg"
+  },
+  "artigos/lote-d2-demencia-sem-diagnostico-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/11/diagnostico-claro-de-demencia-ajuda-a-lidar-melhor-com-declinio-cognitivo.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2023/06/21/168736353164931fcb9841b_1687363531_3x2_rt.jpg"
+  },
+  "artigos/lote-k7-caneta-irregular-fonte.jpg": {
+    "fonte": "Futuro da Saúde",
+    "pagina": "https://futurodasaude.com.br/canetas-irregulares-de-glp-1-segue-mesmo-com-preocupacoes-com-seguranca/",
+    "tipo": "fonte",
+    "imagem_original": "https://media.futurodasaude.com.br/uploads/2026/11/Autocuidado-com-injecao-abdominal-1.png"
   }
 }
