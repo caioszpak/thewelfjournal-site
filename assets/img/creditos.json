@@ -1548,5 +1548,23 @@
     "pagina": "https://www.bbc.com/portuguese/articles/crx20xxz9pv2o",
     "tipo": "fonte",
     "imagem_original": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/8911/live/1a706db0-e6b9-11f1-bb92-6d8a0512bfb0.jpg"
+  },
+  "artigos/lote-c3-antidepressivos-manutencao-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261118065515.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/orange-happy-faces-antidepressant-pills.webp"
+  },
+  "artigos/lote-k8-bariatrica-canetas-fonte.jpg": {
+    "fonte": "Super",
+    "pagina": "https://super.abril.com.br/saude/canetas-emagrecedoras-podem-complementar-tratamento-apos-bariatrica/",
+    "tipo": "fonte",
+    "imagem_original": "https://super.abril.com.br/wp-content/uploads/2026/04/3004-canetas-emagrecedoras-layout_site.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+  },
+  "artigos/lote-n2-diabetes-alzheimer-fonte.jpg": {
+    "fonte": "ScienceDaily",
+    "pagina": "https://www.sciencedaily.com/releases/2026/11/261121221124.htm",
+    "tipo": "fonte",
+    "imagem_original": "https://www.sciencedaily.com/images/1920/senior-woman-aging-memory-loss-dementia-brain-puzzle-pieces.webp"
   }
 }
