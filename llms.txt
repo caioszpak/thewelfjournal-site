@@ -22,7 +22,7 @@
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 27 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 43 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 6 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 7 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 10 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Diretriz orienta investigar desmaio em queda de idoso sem causa clara](https://thewelfjournal.com.br/artigos/r25-queda-idoso-desmaio/): A Diretriz Brasileira de Cardiogeriatria, da Sociedade Brasileira de Cardiologia, orienta investigar perda de consciência sempre que a queda de um idoso não tiver causa clara, como um tropeço ou um escorregão. O relato de quem viu ajuda, e a revisão dos remédios deve ser feita com o médico.
 - [Estudo associa tremor na pálpebra a mais horas de tela](https://thewelfjournal.com.br/artigos/ig-dgnl2dnsyjt/): O tremor na pálpebra se chama mioquimia palpebral. Em estudo observacional de 2024 na Cureus, quem tinha o tremor havia mais de duas semanas passava em média 6,9 horas por dia na tela, contra 4,8 de quem não tinha. Minerais no sangue ficaram iguais nos grupos. O estudo mostra associação, não prova que uma coisa leve à outra.
 - [Texto editorial liga o apelo das bets à incerteza de ganhar](https://thewelfjournal.com.br/artigos/ig-dgu6d09y56i/): Texto editorial da redação diz que a bet prende pela dúvida de ganhar, não pelo prêmio. Cita estudo de 2003 em que neurônios de dopamina de macacos disparavam mais com chance de 50%, e trabalho de 2009 sobre quase vitória em pessoas. Não é estudo único.
 - [Origem da energia no treino não prevê sozinha o peso futuro](https://thewelfjournal.com.br/artigos/ap-esteira-inclinada-e-corrida-2026-11-17/): O corpo alterna entre carboidratos e gorduras para sustentar o exercício, e a intensidade muda essa mistura. Segundo o post da redação, baseado em pesquisa publicada em 2025 no International Journal of Exercise Science, a origem da energia em uma sessão não prevê, sozinha, o que acontece com o peso nas semanas seguintes.
@@ -59,7 +60,6 @@
 - [Escolha das palavras acompanha desempenho em testes de memória, mostra estudo](https://thewelfjournal.com.br/artigos/2026-11-30-t16-palavras-vagas-memoria/): Estudo publicado pela Springer Nature analisou gravações de fala espontânea e mediu velocidade, pausas e escolha de palavras. A variedade e a precisão do vocabulário foram o que mais acompanhou o desempenho em testes de memória e raciocínio. Ainda não existe padrão de fala que sirva de diagnóstico, e a fala sozinha não confirma demência.
 - [Relatório americano diz que vape provavelmente faz menos mal que cigarro](https://thewelfjournal.com.br/artigos/ap-reel-cigarro-ou-vape-2026-11-27/): Segundo as Academias Nacionais dos Estados Unidos, em 2018, o vape provavelmente faz bem menos mal que o cigarro, porque aquece um líquido sem chama e boa parte das substâncias da fumaça nem se forma. O mesmo relatório avisa que o líquido não é inofensivo e que o efeito do uso por décadas é desconhecido.
 - [PSA alto não é diagnóstico de tumor e pede avaliação médica completa](https://thewelfjournal.com.br/artigos/ap-psa-alto-nao-e-diagnostico-2026-11-26/): Um PSA alto não é diagnóstico. Segundo a Agência Einstein, em texto de 19/11/2026, o número sobe por motivos sem relação com tumor, e remédios como finasterida e dutasterida derrubam o PSA pela metade. Entre 4 e 10, o médico pode pedir o PSA livre, que sozinho não fecha diagnóstico.
-- [Câmara aprova trecho que abre discussão sobre vapes, hoje proibidos no Brasil](https://thewelfjournal.com.br/artigos/lote-m2-vapes-jabutis/): A Câmara dos Deputados aprovou um trecho que não cita cigarro eletrônico pelo nome, mas lista os códigos de comércio do Mercosul desses produtos e diz que a Anvisa criaria regras para a comercialização. Na prática, abre discussão jurídica sobre a proibição em vigor desde 2009. Segundo a reportagem, 22 senadores pediram a retirada do trecho.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
