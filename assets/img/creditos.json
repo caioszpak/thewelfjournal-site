@@ -1542,5 +1542,11 @@
     "pagina": "https://www1.folha.uol.com.br/colunas/bruno-gualano/2026/11/na-era-das-canetas-suar-pra-que.shtml",
     "tipo": "fonte",
     "imagem_original": "https://f.i.uol.com.br/fotografia/2023/04/04/1680646567642ca1a7a235a_1680646567_3x2_rt.jpg"
+  },
+  "artigos/lote-d4-parto-decadas-fonte.jpg": {
+    "fonte": "BBC",
+    "pagina": "https://www.bbc.com/portuguese/articles/crx20xxz9pv2o",
+    "tipo": "fonte",
+    "imagem_original": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/8911/live/1a706db0-e6b9-11f1-bb92-6d8a0512bfb0.jpg"
   }
 }

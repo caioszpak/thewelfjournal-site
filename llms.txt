@@ -8,11 +8,11 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 105 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 106 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 18 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 26 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 27 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 34 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 25 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 26 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 55 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 42 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 6 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa sono longo a maior risco de morte em doença cardíaca](https://thewelfjournal.com.br/artigos/lote-v5-sono-longo-coracao/): Em coorte com 3.287 adultos com doença cardíaca, dormir 9 horas ou mais por dia foi associado a risco 51% maior de morte por qualquer motivo e 53% maior de morte por problema do coração, em 15 anos, frente a 7 a 8 horas. O estudo só observou pessoas ao longo do tempo.
+- [Reportagem da BBC associa parto a problemas de saúde que duram décadas](https://thewelfjournal.com.br/artigos/lote-d4-parto-decadas/): Reportagem da BBC Future reúne estudos observacionais sobre as complicações tardias do parto. Em estudo com 43.646 mães acompanhadas por 50 anos, a cesárea foi associada a risco 16% maior de morte. Outro estudo, feito de 20 a 26 anos após o parto, encontrou incontinência urinária em 61% das mulheres. A reportagem não é um estudo único.
+- [Associação de Alzheimer envia carta a Lula após fala sobre FHC](https://thewelfjournal.com.br/artigos/2026-11-29-s01-abraz-lula-fhc-demencia/): A Associação Brasileira de Alzheimer enviou carta em resposta a Lula, noticiada pela Folha de S.Paulo em 28/11/2026. A entidade não pede punição. Pede que demência seja tratada como doença, com fases, e que a pessoa mantenha história, vínculos e direitos até o fim. A Fundação FHC contestou o relato sobre uma visita.
 - [Levantamento sueco mostra mais mulheres com insônia que atrapalha o dia](https://thewelfjournal.com.br/artigos/ig-dget4pzhpbv/): Um levantamento nacional na Suécia entrevistou 1.128 adultos e separou quem tem noites ruins de quem também sente prejuízo no dia. Em todas as faixas de idade, as mulheres apareceram mais no segundo grupo, com pico entre os 40 e os 49 anos. É estudo observacional, que mostra um padrão e não explica a causa.
 - [Colunista da USP diz que exercício segue indispensável com semaglutida e tirzepatida](https://thewelfjournal.com.br/artigos/lote-k9-caneta-exercicio/): Em coluna na Folha de S.Paulo, o professor Bruno Gualano, da USP, afirma que o exercício continua indispensável para quem usa semaglutida ou tirzepatida. Segundo ele, nos estudos dessas canetas os voluntários perderam de 15% a 21% do peso, contra 2% a 3% no placebo, ambos com orientação de dieta e exercício.
 - [Pesquisa encontra sintomas depressivos em dois de cada três alunos de medicina](https://thewelfjournal.com.br/artigos/2026-11-28-crise-esperanca-medicina/): Uma pesquisa com mais de mil estudantes de 74 faculdades de medicina do Brasil encontrou sintomas de depressão moderados ou graves em dois de cada três. A média mundial gira em torno de um em cada quatro. A falta de tempo apareceu como principal fator de estresse. O estudo saiu no Brazilian Journal of Psychiatry, em 2026.
@@ -57,9 +60,6 @@
 - [Post lista valores de referência de exames que todo adulto deve reconhecer](https://thewelfjournal.com.br/artigos/ap-valores-de-referencia-notas-2026-11-19/): Post da redação reúne os principais valores de referência dos check-ups, da pressão arterial à glicemia de jejum, do colesterol aos eletrólitos. A ideia não é memorizar tabela nem tratar como meta universal, e sim reconhecer quando um exame pede nova conversa com o médico. Cada laboratório usa faixas próprias.
 - [Mapa das artérias do cérebro ajuda a explicar sintomas do AVC isquêmico](https://thewelfjournal.com.br/artigos/ap-territorios-vasculares-cerebrais-2026-11-19/): Um AVC isquêmico acontece quando um coágulo entope uma artéria do cérebro, e cada artéria costuma alimentar um território típico. Saber qual vaso entupiu ajuda a explicar o padrão de sintomas, mas não fecha diagnóstico. Sinal súbito de um lado do corpo, fala enrolada ou perda de visão pede o 192.
 - [Tabela da Unicamp mostra que a porção muda a conta de calorias](https://thewelfjournal.com.br/artigos/ap-calorias-que-enganam-2026-11-19/): A tabela brasileira de composição de alimentos da Unicamp, a TACO, lista as calorias por 100 g. A castanha-do-Brasil tem 643 kcal nessa medida, mas um punhado de 30 g fica perto de 190. O post da redação diz que caloria alta não torna a comida ruim: o que importa é a porção.
-- [Voz rouca após show pede pausas e atenção a sinais de alerta](https://thewelfjournal.com.br/artigos/ap-rouquidao-apos-o-show-2026-11-21/): Gritar ou cantar por muito tempo pode deixar a voz rouca. O texto editorial, com base no NIH/NIDCD, recomenda reduzir o esforço, beber água e fazer pausas. Rouquidão por mais de três semanas pede médico. Dificuldade para respirar pede atendimento imediato; dificuldade para engolir ou sangue ao tossir pedem avaliação médica.
-- [Pesquisa com 145 países aponta fundo da felicidade perto dos 47 anos](https://thewelfjournal.com.br/artigos/ap-reel-curva-da-felicidade-2026-11-24/): Em média, a satisfação com a vida atinge o ponto mais baixo por volta dos 47 anos, formando um U ao longo da idade. O economista David Blanchflower reuniu pesquisas de 145 países. O padrão persiste entre pessoas com renda, emprego e estado civil parecidos. A causa é desconhecida e a queda é pequena.
-- [Post lembra médicos negros pioneiros e as barreiras que enfrentaram](https://thewelfjournal.com.br/artigos/ap-medicos-negros-pioneiros-2026-11-20/): Texto editorial da redação lembra médicos negros pioneiros como pessoas que fizeram ciência e cuidaram de pacientes enquanto enfrentavam restrições para estudar, trabalhar e participar de instituições médicas. O post alerta que nem todo pioneirismo pode ser afirmado de forma absoluta e que foto atribuída à pessoa errada apaga a história dela.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
