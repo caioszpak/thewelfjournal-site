@@ -9,7 +9,7 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 108 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 21 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 22 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 33 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
@@ -19,8 +19,8 @@
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 38 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 32 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 56 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 33 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 57 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 9 artigo(s)
 
 ## Artigos recentes
+- [Hospitais grandes dos EUA adotam IA no prontuário antes dos pequenos](https://thewelfjournal.com.br/artigos/ap-ia-nos-hospitais-2026-12-04/): Um levantamento com 2.174 hospitais americanos olhou a inteligência artificial generativa dentro do prontuário eletrônico, a que resume histórico, sugere texto de evolução ou rascunha respostas ao paciente. Hospitais grandes, com equipe de tecnologia e contratos, aparecem na frente. Os pequenos e independentes chegam depois. O estudo não mediu se o atendimento melhorou.
+- [Contratação por empresa está no centro da greve de médicos do Rio](https://thewelfjournal.com.br/artigos/ap-greve-dos-medicos-rj-2026-12-04/): Nas unidades de pronto atendimento estaduais do Rio, os médicos trabalham por contrato com empresas próprias, recebem por plantão e não têm 13º, férias nem fundo de garantia. Esse modelo está no centro da briga. Em urgência, a orientação é procurar a unidade, e casos graves seguem atendidos. A data da paralisação nacional depende de assembleias.
+- [Estudo registra mudança no hipocampo após 20 minutos de pedalada](https://thewelfjournal.com.br/artigos/ap-exercicio-e-memoria-2026-12-04/): Em pessoas com eletrodos implantados no cérebro, 20 minutos de pedalada foram seguidos por mais conversa entre os disparos rápidos do hipocampo e o córtex. Os voluntários tinham de 17 a 50 anos. Esse padrão aparece, em animais, quando uma lembrança é fixada. O estudo não testou se a memória melhorou.
 - [Hormônios e temperatura do corpo seguem uma agenda fixa durante a noite](https://thewelfjournal.com.br/artigos/ig-dgier1pyqm4/): Durante a noite, melatonina, hormônio do crescimento, temperatura do corpo e cortisol seguem um padrão que se repete. A melatonina sobe antes de deitar, o pico do hormônio do crescimento vem no primeiro sono profundo, a temperatura cai até pouco antes de acordar e o cortisol sobe no fim. Texto editorial, sem estudo único.
 - [Marcelo Serrado defende olhar para dentro e desligar o celular](https://thewelfjournal.com.br/artigos/20261203-entrevista-marcelo-serrado/): O ator Marcelo Serrado disse à redação do The Welf Journal, no Humana Experience, que passou a olhar para dentro, descobriu os próprios problemas e chegou à meditação e ao mindfulness. Para o dia a dia, aconselha desligar o celular ao máximo e tentar estar presente. A fonte é uma entrevista gravada em 03/12/2026, sem estudo por trás.
 - [Fernando Fernandes diz que a longevidade vem do amor](https://thewelfjournal.com.br/artigos/20261203-entrevista-fernando-fernandes/): Fernando Fernandes, multiatleta, apresentador e produtor, disse à redação do The Welf Journal, no Humana Experience, que a medicina está “muito racional” e que a longevidade vem do amor, de desejos e de sonhos. Ele pediu uma pausa no excesso de velocidade. A fonte é uma entrevista gravada em 03/12/2026, sem estudo por trás.
@@ -57,9 +60,6 @@
 - [Lei 15.556 cria campanha sobre engasgo e primeiros socorros na infância](https://thewelfjournal.com.br/artigos/2026-12-03-w03-engasgo-cartaz-manobra/): A Lei 15.556/2026, publicada no Diário Oficial da União em 30 de novembro, cria a campanha nacional permanente Recrutando Anjos sobre prevenção e primeiros socorros. A diretriz de 2025 da American Heart Association pede pancadas nas costas antes das compressões na barriga em adultos e crianças acima de 1 ano. Não há estudo único por trás.
 - [André Vinícius: “A reposição hormonal tem que ser vista igual à menstruação”](https://thewelfjournal.com.br/artigos/ap-entrevista-andre-vinicius-humana-2026-12-03/): André Vinícius é ginecologista e obstetra, mestre em Ciências da Saúde e professor, com atuação em saúde feminina, menopausa e longevidade. No Humana Experience, em 3 de dezembro de 2026, ele disse à redação que a faculdade dedica pouco tempo aos hormônios e defendeu falar de reposição hormonal com naturalidade.
 - [Julie Lamac e David Feffer lançam a Humana, empresa de bem-estar com ciência](https://thewelfjournal.com.br/artigos/20261203-mercado-wellness-humana/): A Humana, empresa de bem-estar de Julie Lamac e do marido, David Feffer, fez o pré-lançamento em 3 de dezembro de 2026, no Parque Global, em São Paulo, para 500 convidados. A proposta junta encontros presenciais, conteúdo digital e um festival em 2027, com cientistas e médicos no palco.
-- [Clínicas que começam HPV aos 9 ou 10 anos mantêm outras vacinas](https://thewelfjournal.com.br/artigos/ap-vacina-hpv-aos-9-anos-2026-12-03/): Artigo de Kempe e colegas no JAMA, em 2026, relata que clínicas que começaram a vacina do HPV aos 9 ou 10 anos não deixaram de lado as outras vacinas. Nos Estados Unidos, a recomendação padrão é começar aos 11 ou 12. No Brasil, o SUS oferece dose única para crianças de 9 a 14 anos.
-- [Análise compara clomipramina e remédios mais novos no tratamento do TOC](https://thewelfjournal.com.br/artigos/ap-clomipramina-e-toc-2026-12-03/): A clomipramina é um antidepressivo mais antigo, da família dos tricíclicos, usado no transtorno obsessivo-compulsivo, o TOC. Uma análise publicada na The Lancet Psychiatry em 2026 aponta uma troca: um pouco mais de efeito contra mais chance de efeito colateral. Por isso, os remédios da família da fluoxetina costumam ser a primeira escolha.
-- [Lei cria campanha Recrutando Anjos sobre primeiros socorros em acidentes infantis](https://thewelfjournal.com.br/artigos/ap-cartaz-de-engasgo-e-manobra-2026-12-03/): A Lei nº 15.556/2026, publicada no Diário Oficial da União em 30/11/2026, cria a campanha nacional permanente Recrutando Anjos, de prevenção e primeiros socorros. Também muda o Estatuto da Criança e do Adolescente: quem faz pré-natal ou parto terá de orientar gestantes e acompanhantes sobre acidentes na primeira infância.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
