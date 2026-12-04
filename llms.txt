@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 29 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 30 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 68 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 69 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 44 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 38 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 7 artigo(s)
 
 ## Artigos recentes
+- [Roberta Carbonari Muzy: “Nós simplesmente não temos isso na grade”](https://thewelfjournal.com.br/artigos/ap-entrevista-roberta-carbonari-humana-2026-12-03/): Roberta Carbonari Muzy é nutricionista, mestre em Nutrição e sócia-diretora da Clínica Muzy. No Humana Experience, em 3 de dezembro de 2026, ela disse à redação que a formação em saúde precisa preparar quem quer empreender e ter o próprio consultório, algo que hoje não está na grade dos cursos.
 - [David Feffer, da Humana: “A tecnologia e o afeto convergem”](https://thewelfjournal.com.br/artigos/ap-entrevista-david-feffer-humana-2026-12-03/): David Feffer é cofundador e mentor da Humana, empresa de bem-estar que fez o pré-lançamento em 3 de dezembro de 2026, em São Paulo. À redação, disse que meditação e testes genéticos convivem rumo a uma medicina individualizada e aconselhou jovens médicos a começar pelo problema que o próprio conhecimento resolve.
 - [João Motarelli: “A melhor dieta é aquela que o paciente consegue seguir”](https://thewelfjournal.com.br/artigos/ap-entrevista-joao-motarelli-humana-2026-12-03/): João Motarelli é nutricionista, mestre em Ciências da Saúde e fundador do Instituto de Educação em Saúde Mental. No Humana Experience, em 3 de dezembro de 2026, ele disse à redação que publicações deste ano pedem avaliar transtorno alimentar antes de indicar canetas emagrecedoras e que a melhor dieta é a que o paciente segue.
 - [Julie Lamac, da Humana: “O que faz diferença é a qualidade do vínculo”](https://thewelfjournal.com.br/artigos/ap-entrevista-julie-lamac-humana-2026-12-03/): Julie Lamac é cofundadora, CEO e curadora da Humana, empresa de bem-estar que fez o pré-lançamento em 3 de dezembro de 2026, em São Paulo. À redação, ela contou que o projeto junta tudo o que já fez e disse que, na era da inteligência artificial, o que diferencia o médico é o vínculo com o paciente.
@@ -59,7 +60,6 @@
 - [Cirurgia de joelho com robô não supera a convencional em um ano](https://thewelfjournal.com.br/artigos/lote-r1-joelho-robo/): O ensaio RACER-Knee, publicado na The Lancet, sorteou 339 pacientes entre prótese de joelho com robô e cirurgia convencional. Após um ano, a pontuação de quanto a pessoa nota a prótese, a dor e a mobilidade ficaram semelhantes. O robô levou 10,5 minutos a mais, custou cerca de £950 a mais e não trouxe mais complicações graves.
 - [Uso de remédios de risco por idosos com demência cai a 29,3%](https://thewelfjournal.com.br/artigos/lote-d1-remedios-demencia/): Entre 2011 e 2022, caiu de 39,3% para 29,3% a parcela de idosos com demência ou outros problemas cognitivos que tomam remédios potencialmente inadequados, segundo análise observacional da Universidade de Buffalo com 2.796 adultos. Ainda assim, quase um em cada três segue exposto. O estudo observou dados de pesquisa nacional ao longo dos anos.
 - [Estudo associa antidepressivo do pai a pressão alta levemente maior nos filhos](https://thewelfjournal.com.br/artigos/lote-s2-antidepressivo-pai/): Estudo de coorte dinamarquês, publicado em 2026 na revista The BMJ, acompanhou por 12 anos, em média, filhos de pais que usaram antidepressivo cerca de três meses antes da gravidez. Só a pressão alta teve diferença clara, e pequena. Diabetes tipo 2, colesterol alto e excesso de peso não mudaram. O desenho não prova o motivo.
-- [Levantamento aponta 93,6% de dependência exclusiva do SUS em Boa Vista](https://thewelfjournal.com.br/artigos/lote-r2-dependencia-sus/): Levantamento do Observatório de Saúde Pública da Umane, com dados da ANS, mostra que 93,6% da população de Boa Vista usa exclusivamente o SUS, contra 33,4% em Vitória. Norte e Nordeste dependem mais da rede pública que Sul e Sudeste. A Umane cita emprego formal, oferta de médicos e presença de operadoras como causas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
