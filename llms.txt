@@ -12,7 +12,7 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 21 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 32 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 31 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 69 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 45 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
@@ -20,16 +20,19 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 32 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 55 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 56 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 10 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 7 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 8 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 9 artigo(s)
 
 ## Artigos recentes
+- [Marcelo Serrado defende olhar para dentro e desligar o celular](https://thewelfjournal.com.br/artigos/20261203-entrevista-marcelo-serrado/): O ator Marcelo Serrado disse à redação do The Welf Journal, no Humana Experience, que passou a olhar para dentro, descobriu os próprios problemas e chegou à meditação e ao mindfulness. Para o dia a dia, aconselha desligar o celular ao máximo e tentar estar presente. A fonte é uma entrevista gravada em 03/12/2026, sem estudo por trás.
+- [Fernando Fernandes diz que a longevidade vem do amor](https://thewelfjournal.com.br/artigos/20261203-entrevista-fernando-fernandes/): Fernando Fernandes, multiatleta, apresentador e produtor, disse à redação do The Welf Journal, no Humana Experience, que a medicina está “muito racional” e que a longevidade vem do amor, de desejos e de sonhos. Ele pediu uma pausa no excesso de velocidade. A fonte é uma entrevista gravada em 03/12/2026, sem estudo por trás.
+- [Terapeuta Bruna Neri defende novo olhar sobre diagnóstico e saúde](https://thewelfjournal.com.br/artigos/20261203-entrevista-bruna-neri/): Bruna Neri, terapeuta integrativa e autora de “Minha Vida com Gertrudes”, disse à redação do The Welf Journal, no Humana Experience, que vê no consultório o impacto da forma como o diagnóstico é comunicado. Para ela, mudar esse olhar seria um caminho extraordinário. A fonte é uma entrevista gravada em 03/12/2026, sem estudo por trás.
 - [Psicóloga Tatiana Loureiro diz que saúde e trabalho tratam pessoas como tarefa](https://thewelfjournal.com.br/artigos/20261203-entrevista-tatiana-loureiro/): Tatiana Loureiro, psicóloga e empreendedora à frente do Empreendedora no Divã, disse à redação do The Welf Journal no Humana Experience que, mergulhadas em eficiência, as pessoas passaram a olhar umas às outras como tarefa. Para ela, conexão não é mais soft skill, e o gesto proposto é perguntar a alguém se está tudo bem.
 - [Revisão de 24 estudos associa cafeína à noite a menos sono](https://thewelfjournal.com.br/artigos/ig-dgifpotsskx/): Uma revisão juntou 24 estudos sobre cafeína e sono. Na média, a cafeína perto da hora de dormir foi associada a 45 minutos a menos de sono total. Pelas contas dos autores, um café coado, com cerca de 107 mg em 250 ml, deveria ser tomado ao menos 8,8 horas antes de deitar.
 - [Calor no quarto é associado a 1 hora a menos de sono](https://thewelfjournal.com.br/artigos/ig-dgifgudsejr/): Pesquisadores de Harvard acompanharam 50 pessoas com 65 anos ou mais, em casa, por 10.903 noites. O sono foi mais eficiente entre 20 e 25 °C. Comparado com 22 °C, o quarto a 30 °C foi associado a 1 hora a menos de sono e eficiência 10% menor. O estudo é observacional.
@@ -57,9 +60,6 @@
 - [Análise compara clomipramina e remédios mais novos no tratamento do TOC](https://thewelfjournal.com.br/artigos/ap-clomipramina-e-toc-2026-12-03/): A clomipramina é um antidepressivo mais antigo, da família dos tricíclicos, usado no transtorno obsessivo-compulsivo, o TOC. Uma análise publicada na The Lancet Psychiatry em 2026 aponta uma troca: um pouco mais de efeito contra mais chance de efeito colateral. Por isso, os remédios da família da fluoxetina costumam ser a primeira escolha.
 - [Lei cria campanha Recrutando Anjos sobre primeiros socorros em acidentes infantis](https://thewelfjournal.com.br/artigos/ap-cartaz-de-engasgo-e-manobra-2026-12-03/): A Lei nº 15.556/2026, publicada no Diário Oficial da União em 30/11/2026, cria a campanha nacional permanente Recrutando Anjos, de prevenção e primeiros socorros. Também muda o Estatuto da Criança e do Adolescente: quem faz pré-natal ou parto terá de orientar gestantes e acompanhantes sobre acidentes na primeira infância.
 - [Vacina antes da gravidez é a defesa contra o sarampo congênito](https://thewelfjournal.com.br/artigos/ap-sarampo-congenito-e-americas-2026-12-03/): O sarampo congênito ocorre quando a mãe pega o vírus na gravidez e ele chega ao bebê antes do parto. A vacina tem vírus vivo enfraquecido e não é aplicada na gestação, por isso a defesa é vacinar a mulher antes de engravidar.
-- [Modelo de IA ORacle estima risco na anestesia com sinais vitais e remédios](https://thewelfjournal.com.br/artigos/ap-ia-de-stanford-na-anestesia-2026-12-03/): O ORacle é um modelo de base, a mesma ideia das IAs de texto, treinado com sinais vitais e remédios em vez de palavras. Os pesquisadores o usaram com a pressão, para estimar risco de lesão nos rins após a cirurgia e simular doses em casos antigos. Nada foi testado em pacientes.
-- [Máquina de absorvente gratuito chega à escola em piloto da BoxFarma](https://thewelfjournal.com.br/artigos/ap-absorvente-gratis-na-escola-2026-12-03/): A BoxFarma desenvolveu, em um ano e em conversa com o Ministério da Saúde, uma máquina que segue o fluxo do Programa Dignidade Menstrual dentro da escola. O piloto ainda não tem anúncio oficial. Segundo o IBGE, faltar à aula por falta de absorvente é quase três vezes mais comum em escola pública.
-- [Rótulos de salsicha, Toddynho e Danoninho mostram ingredientes pouco óbvios](https://thewelfjournal.com.br/artigos/ig-dgntjjanj40/): Rótulos de produtos comuns de geladeira e lancheira trazem ingredientes pouco óbvios. A salsicha mais vendida começa por carne mecanicamente separada de frango e leva carmim, corante de inseto. O Toddynho tem soro de leite como primeiro ingrediente. No Danoninho, o xarope de açúcar vem em segundo. Texto editorial, sem estudo único.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
