@@ -8,15 +8,15 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 108 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 109 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 22 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 33 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 69 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 45 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 11 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 38 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 12 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 39 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 33 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 9 artigo(s)
 
 ## Artigos recentes
+- [Sociedade Brasileira de Pediatria lista sinais de câncer infantil que merecem atenção](https://thewelfjournal.com.br/artigos/ap-sinais-de-cancer-infantil-2026-12-04/): Febre, íngua e dor nas pernas, sozinhos, não indicam câncer infantil e quase sempre somem em poucos dias. O que chama atenção é o sintoma que fica, volta ou vem acompanhado. Em centro especializado, 70% a 80% das crianças se curam; no Brasil, a sobrevida média é de cerca de 64%.
+- [Teste aponta esteira com maior gasto de calorias que bicicleta de spinning](https://thewelfjournal.com.br/artigos/ap-bicicleta-ou-esteira-2026-12-04/): Em teste citado pelo post, a esteira gastou 17,4 kcal por minuto no esforço máximo, contra 14,3 no spinning. Escada e elíptico ficaram logo atrás da esteira, e o remo perto das bicicletas. Os aparelhos foram comparados no mesmo esforço percebido, e a bicicleta não vira escolha ruim para quem não gosta de correr.
+- [Especialistas da UT Southwestern orientam pais sobre ansiedade infantil na escola](https://thewelfjournal.com.br/artigos/ap-ansiedade-na-escola-2026-12-04/): Criança ansiosa raramente diz que está ansiosa e costuma mostrar o problema no corpo e no comportamento, como queixas de barriga e sono difícil. Segundo especialistas da UT Southwestern, ajudam validar o sentimento, manter a rotina, ensinar respiração lenta e movimentar o corpo ao ar livre. Se atrapalhar escola, sono ou amizades, procure um profissional.
 - [Hospitais grandes dos EUA adotam IA no prontuário antes dos pequenos](https://thewelfjournal.com.br/artigos/ap-ia-nos-hospitais-2026-12-04/): Um levantamento com 2.174 hospitais americanos olhou a inteligência artificial generativa dentro do prontuário eletrônico, a que resume histórico, sugere texto de evolução ou rascunha respostas ao paciente. Hospitais grandes, com equipe de tecnologia e contratos, aparecem na frente. Os pequenos e independentes chegam depois. O estudo não mediu se o atendimento melhorou.
 - [Contratação por empresa está no centro da greve de médicos do Rio](https://thewelfjournal.com.br/artigos/ap-greve-dos-medicos-rj-2026-12-04/): Nas unidades de pronto atendimento estaduais do Rio, os médicos trabalham por contrato com empresas próprias, recebem por plantão e não têm 13º, férias nem fundo de garantia. Esse modelo está no centro da briga. Em urgência, a orientação é procurar a unidade, e casos graves seguem atendidos. A data da paralisação nacional depende de assembleias.
 - [Estudo registra mudança no hipocampo após 20 minutos de pedalada](https://thewelfjournal.com.br/artigos/ap-exercicio-e-memoria-2026-12-04/): Em pessoas com eletrodos implantados no cérebro, 20 minutos de pedalada foram seguidos por mais conversa entre os disparos rápidos do hipocampo e o córtex. Os voluntários tinham de 17 a 50 anos. Esse padrão aparece, em animais, quando uma lembrança é fixada. O estudo não testou se a memória melhorou.
@@ -57,9 +60,6 @@
 - [Meta-análise indica clomipramina como mais eficaz no TOC, mas menos tolerada](https://thewelfjournal.com.br/artigos/2026-12-03-w02-clomipramina-toc/): Uma meta-análise em rede de 52 ensaios randomizados, com 7316 participantes, comparou remédios para o transtorno obsessivo-compulsivo, o TOC. A clomipramina teve o maior efeito estimado, em adultos e em crianças e adolescentes. Em adultos, também foi a menos tolerada, com mais abandonos por efeitos adversos. Os autores pedem decisão compartilhada entre médico e paciente.
 - [IA prevê pressão na cirurgia com menos erro que anestesistas, mostra estudo](https://thewelfjournal.com.br/artigos/2026-12-03-w06-ia-anestesia-oracle/): Um modelo de inteligência artificial chamado ORacle, treinado com 29 milhões de minutos de cirurgia, errou menos que anestesistas ao prever a pressão arterial média: erro médio de 13,3% contra 18,3%. O estudo, na Nature Biomedical Engineering em 2026, usou dados retrospectivos e não testou o modelo em pacientes.
 - [Ensaio mostra que vacinar contra HPV aos 9 anos antecipa esquema completo](https://thewelfjournal.com.br/artigos/2026-12-03-w01-hpv-vacina-9-anos/): Em ensaio randomizado com 31 clínicas pediátricas dos Estados Unidos, a política de oferecer a vacina contra o HPV aos 9 ou 10 anos levou mais crianças a completar as 2 doses até os 13 anos: 61,7%, contra 45,1% quando a recomendação começou aos 11 ou 12 anos. O estudo saiu no JAMA em 2026.
-- [Lei 15.556 cria campanha sobre engasgo e primeiros socorros na infância](https://thewelfjournal.com.br/artigos/2026-12-03-w03-engasgo-cartaz-manobra/): A Lei 15.556/2026, publicada no Diário Oficial da União em 30 de novembro, cria a campanha nacional permanente Recrutando Anjos sobre prevenção e primeiros socorros. A diretriz de 2025 da American Heart Association pede pancadas nas costas antes das compressões na barriga em adultos e crianças acima de 1 ano. Não há estudo único por trás.
-- [André Vinícius: “A reposição hormonal tem que ser vista igual à menstruação”](https://thewelfjournal.com.br/artigos/ap-entrevista-andre-vinicius-humana-2026-12-03/): André Vinícius é ginecologista e obstetra, mestre em Ciências da Saúde e professor, com atuação em saúde feminina, menopausa e longevidade. No Humana Experience, em 3 de dezembro de 2026, ele disse à redação que a faculdade dedica pouco tempo aos hormônios e defendeu falar de reposição hormonal com naturalidade.
-- [Julie Lamac e David Feffer lançam a Humana, empresa de bem-estar com ciência](https://thewelfjournal.com.br/artigos/20261203-mercado-wellness-humana/): A Humana, empresa de bem-estar de Julie Lamac e do marido, David Feffer, fez o pré-lançamento em 3 de dezembro de 2026, no Parque Global, em São Paulo, para 500 convidados. A proposta junta encontros presenciais, conteúdo digital e um festival em 2027, com cientistas e médicos no palco.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
