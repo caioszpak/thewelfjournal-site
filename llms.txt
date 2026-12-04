@@ -11,13 +11,13 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 109 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 22 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 33 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 42 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 43 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 69 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 70 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 45 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 12 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 39 artigo(s)
-- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 7 artigo(s)
+- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 8 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 33 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 57 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 9 artigo(s)
 
 ## Artigos recentes
+- [Tribunal decide contra recuperação extrajudicial da Unimed Ferj](https://thewelfjournal.com.br/artigos/ap-unimed-ferj-tj-2026-12-04/): Tribunal decidiu contra o pedido de recuperação extrajudicial da Unimed Ferj, cooperativa que operou de fevereiro de 2024 a novembro de 2025. A lei exige dois anos de atividade regular, e isso foi um dos pontos contra. A Ferj pode recorrer. Para quem tem plano, nada muda por enquanto. Texto editorial, sem estudo único.
+- [Teste do Grupo Hospitalar Conceição avalia semaglutida antes de cirurgia bariátrica](https://thewelfjournal.com.br/artigos/ap-canetas-no-sus-4-kg-2026-12-04/): Teste do Grupo Hospitalar Conceição acompanha 250 pessoas por dois anos para avaliar a semaglutida antes da cirurgia bariátrica. Os pacientes têm IMC médio de 54. Os 4 kg do primeiro mês são dado preliminar, sem comparação com quem não recebeu o remédio. É texto editorial, sem estudo único.
+- [Sob anestesia geral o tempo some, e cientistas debatem o motivo](https://thewelfjournal.com.br/artigos/ap-anestesia-e-o-tempo-2026-12-04/): Na anestesia geral, o paciente não guarda lembrança do tempo que passou, diferente do sono comum. Anestesistas sabem conduzir o procedimento com segurança, mas a ciência ainda discute qual parte do cérebro desliga a contagem do tempo e quando a consciência sai de cena. É texto editorial, sem estudo único.
 - [Sociedade Brasileira de Pediatria lista sinais de câncer infantil que merecem atenção](https://thewelfjournal.com.br/artigos/ap-sinais-de-cancer-infantil-2026-12-04/): Febre, íngua e dor nas pernas, sozinhos, não indicam câncer infantil e quase sempre somem em poucos dias. O que chama atenção é o sintoma que fica, volta ou vem acompanhado. Em centro especializado, 70% a 80% das crianças se curam; no Brasil, a sobrevida média é de cerca de 64%.
 - [Teste aponta esteira com maior gasto de calorias que bicicleta de spinning](https://thewelfjournal.com.br/artigos/ap-bicicleta-ou-esteira-2026-12-04/): Em teste citado pelo post, a esteira gastou 17,4 kcal por minuto no esforço máximo, contra 14,3 no spinning. Escada e elíptico ficaram logo atrás da esteira, e o remo perto das bicicletas. Os aparelhos foram comparados no mesmo esforço percebido, e a bicicleta não vira escolha ruim para quem não gosta de correr.
 - [Especialistas da UT Southwestern orientam pais sobre ansiedade infantil na escola](https://thewelfjournal.com.br/artigos/ap-ansiedade-na-escola-2026-12-04/): Criança ansiosa raramente diz que está ansiosa e costuma mostrar o problema no corpo e no comportamento, como queixas de barriga e sono difícil. Segundo especialistas da UT Southwestern, ajudam validar o sentimento, manter a rotina, ensinar respiração lenta e movimentar o corpo ao ar livre. Se atrapalhar escola, sono ou amizades, procure um profissional.
@@ -57,9 +60,6 @@
 - [Fernando Fernandes: “A longevidade vem através do amor”](https://thewelfjournal.com.br/artigos/ap-entrevista-fernando-fernandes-humana-2026-12-03/): Fernando Fernandes é multiatleta, apresentador e produtor, com trajetória marcada pelo esporte e pela superação de desafios. No Humana Experience, em 3 de dezembro de 2026, ele disse à redação que está na hora de parar o excesso de velocidade, rever o que é sucesso e que a longevidade vem do amor.
 - [Bruna Neri: “Existem outras formas de olhar para a própria vida”](https://thewelfjournal.com.br/artigos/ap-entrevista-bruna-neri-humana-2026-12-03/): Bruna Neri é terapeuta integrativa e autora de "Minha Vida com Gertrudes", livro sobre a esclerose múltipla dela. No Humana Experience, em 3 de dezembro de 2026, ela disse à redação que vê no consultório o impacto da forma como a notícia do diagnóstico chega ao paciente e que mudar isso seria um caminho extraordinário.
 - [BoxFarma desenvolve máquina de absorvente gratuito do SUS para escolas](https://thewelfjournal.com.br/artigos/2026-12-03-w05-absorvente-gratis-escola/): A empresa BoxFarma desenvolveu uma máquina para entregar, dentro da escola, o absorvente gratuito do SUS, pelo mesmo fluxo do Programa Dignidade Menstrual. Segundo a empresa, o projeto levou um ano e teve conversa com o Ministério da Saúde. O piloto ainda não tem anúncio oficial do ministério.
-- [Meta-análise indica clomipramina como mais eficaz no TOC, mas menos tolerada](https://thewelfjournal.com.br/artigos/2026-12-03-w02-clomipramina-toc/): Uma meta-análise em rede de 52 ensaios randomizados, com 7316 participantes, comparou remédios para o transtorno obsessivo-compulsivo, o TOC. A clomipramina teve o maior efeito estimado, em adultos e em crianças e adolescentes. Em adultos, também foi a menos tolerada, com mais abandonos por efeitos adversos. Os autores pedem decisão compartilhada entre médico e paciente.
-- [IA prevê pressão na cirurgia com menos erro que anestesistas, mostra estudo](https://thewelfjournal.com.br/artigos/2026-12-03-w06-ia-anestesia-oracle/): Um modelo de inteligência artificial chamado ORacle, treinado com 29 milhões de minutos de cirurgia, errou menos que anestesistas ao prever a pressão arterial média: erro médio de 13,3% contra 18,3%. O estudo, na Nature Biomedical Engineering em 2026, usou dados retrospectivos e não testou o modelo em pacientes.
-- [Ensaio mostra que vacinar contra HPV aos 9 anos antecipa esquema completo](https://thewelfjournal.com.br/artigos/2026-12-03-w01-hpv-vacina-9-anos/): Em ensaio randomizado com 31 clínicas pediátricas dos Estados Unidos, a política de oferecer a vacina contra o HPV aos 9 ou 10 anos levou mais crianças a completar as 2 doses até os 13 anos: 61,7%, contra 45,1% quando a recomendação começou aos 11 ou 12 anos. O estudo saiu no JAMA em 2026.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
