@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 33 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 43 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 70 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 71 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 45 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 12 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 39 artigo(s)
@@ -27,9 +27,11 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 10 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 7 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 9 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 10 artigo(s)
 
 ## Artigos recentes
+- [Especialista diz que comer antes de beber pesa no tamanho da ressaca](https://thewelfjournal.com.br/artigos/ap-ressaca-e-comida-2026-12-04/): Segundo Andrew Scholey, da Universidade de Northumbria, álcool e alimentos ultraprocessados estão associados a inflamação, e juntos podem piorar névoa mental, enjoo e mal-estar. Comer bem antes de beber e intercalar água ajudam a frear a absorção do álcool. Balinhas e comprimidos têm pouca prova de que funcionam.
+- [Anvisa aprova injeção semestral de lenacapavir para prevenir HIV](https://thewelfjournal.com.br/artigos/ap-lenacapavir-versus-comprimido-2026-12-04/): A Anvisa aprovou em janeiro de 2026 o lenacapavir, injeção sob a pele aplicada a cada seis meses para prevenir o HIV, para adultos e adolescentes com pelo menos 35 quilos e teste negativo. A tabela oficial fixou até R$ 20,9 mil por aplicação, e a PrEP em comprimido segue gratuita na rede pública.
 - [Tribunal decide contra recuperação extrajudicial da Unimed Ferj](https://thewelfjournal.com.br/artigos/ap-unimed-ferj-tj-2026-12-04/): Tribunal decidiu contra o pedido de recuperação extrajudicial da Unimed Ferj, cooperativa que operou de fevereiro de 2024 a novembro de 2025. A lei exige dois anos de atividade regular, e isso foi um dos pontos contra. A Ferj pode recorrer. Para quem tem plano, nada muda por enquanto. Texto editorial, sem estudo único.
 - [Teste do Grupo Hospitalar Conceição avalia semaglutida antes de cirurgia bariátrica](https://thewelfjournal.com.br/artigos/ap-canetas-no-sus-4-kg-2026-12-04/): Teste do Grupo Hospitalar Conceição acompanha 250 pessoas por dois anos para avaliar a semaglutida antes da cirurgia bariátrica. Os pacientes têm IMC médio de 54. Os 4 kg do primeiro mês são dado preliminar, sem comparação com quem não recebeu o remédio. É texto editorial, sem estudo único.
 - [Sob anestesia geral o tempo some, e cientistas debatem o motivo](https://thewelfjournal.com.br/artigos/ap-anestesia-e-o-tempo-2026-12-04/): Na anestesia geral, o paciente não guarda lembrança do tempo que passou, diferente do sono comum. Anestesistas sabem conduzir o procedimento com segurança, mas a ciência ainda discute qual parte do cérebro desliga a contagem do tempo e quando a consciência sai de cena. É texto editorial, sem estudo único.
@@ -58,8 +60,6 @@
 - [Tati Loureiro: “A gente olha a pessoa como uma tarefa, não como uma pessoa”](https://thewelfjournal.com.br/artigos/ap-entrevista-tatiana-loureiro-humana-2026-12-03/): Tati Loureiro é psicóloga, empreendedora e fundadora do Empreendedora no Divã e do Emotional Lab Club, programas de inteligência emocional para lideranças. No Humana Experience, em 3 de dezembro de 2026, ela disse à redação que, mergulhados em eficiência, passamos a olhar a pessoa como uma tarefa.
 - [Luísa Comerlato: “As conexões sociais são os maiores preditores de longevidade”](https://thewelfjournal.com.br/artigos/ap-entrevista-luisa-comerlato-humana-2026-12-03/): Luísa Comerlato é médica especialista em clínica médica, com formação em medicina do estilo de vida, e atua em saúde metabólica e longevidade. No Humana Experience, em 3 de dezembro de 2026, ela disse à redação que não adianta sono, alimentação e metabolismo em dia sem conexões sociais fortes.
 - [Fernando Fernandes: “A longevidade vem através do amor”](https://thewelfjournal.com.br/artigos/ap-entrevista-fernando-fernandes-humana-2026-12-03/): Fernando Fernandes é multiatleta, apresentador e produtor, com trajetória marcada pelo esporte e pela superação de desafios. No Humana Experience, em 3 de dezembro de 2026, ele disse à redação que está na hora de parar o excesso de velocidade, rever o que é sucesso e que a longevidade vem do amor.
-- [Bruna Neri: “Existem outras formas de olhar para a própria vida”](https://thewelfjournal.com.br/artigos/ap-entrevista-bruna-neri-humana-2026-12-03/): Bruna Neri é terapeuta integrativa e autora de "Minha Vida com Gertrudes", livro sobre a esclerose múltipla dela. No Humana Experience, em 3 de dezembro de 2026, ela disse à redação que vê no consultório o impacto da forma como a notícia do diagnóstico chega ao paciente e que mudar isso seria um caminho extraordinário.
-- [BoxFarma desenvolve máquina de absorvente gratuito do SUS para escolas](https://thewelfjournal.com.br/artigos/2026-12-03-w05-absorvente-gratis-escola/): A empresa BoxFarma desenvolveu uma máquina para entregar, dentro da escola, o absorvente gratuito do SUS, pelo mesmo fluxo do Programa Dignidade Menstrual. Segundo a empresa, o projeto levou um ano e teve conversa com o Ministério da Saúde. O piloto ainda não tem anúncio oficial do ministério.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
