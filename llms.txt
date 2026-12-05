@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 110 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 111 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 34 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 45 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 10 artigo(s)
 
 ## Artigos recentes
+- [Mutirão contra câncer de pele reúne 2 mil dermatologistas no país](https://thewelfjournal.com.br/artigos/ap-mutirao-cancer-de-pele-2026-12-04/): O mutirão do Dezembro Laranja, campanha da Sociedade Brasileira de Dermatologia, reúne cerca de 2 mil dermatologistas em mais de 100 postos. Basta levar um documento. O câncer de pele é o mais frequente no Brasil: o Instituto Nacional de Câncer estima 263.280 casos não melanoma e 9.360 de melanoma por ano.
 - [Estudo mostra inteligência artificial generativa em 31,5% dos hospitais americanos](https://thewelfjournal.com.br/artigos/2026-12-04-r07-ia-hospitais/): Um levantamento com 2.174 hospitais americanos, publicado no JAMA Network Open em 2025, mostrou que 31,5% já usavam IA generativa integrada ao prontuário eletrônico em 2024. Outros 24,7% planejavam adotar em um ano. É um estudo transversal, feito por questionário: descreve quem usa, sem medir se o atendimento melhorou.
 - [Anvisa aprovou em janeiro injeção semestral de lenacapavir contra o HIV](https://thewelfjournal.com.br/artigos/2026-12-04-r18-lenacapavir-versus/): A Anvisa aprovou em janeiro de 2026 o lenacapavir, injeção sob a pele a cada seis meses, como PrEP, a prevenção do HIV antes da exposição, para quem tem pelo menos 35 quilos e teste negativo. Nos estudos, foi 89% superior à PrEP oral diária. O preço máximo é de R$ 20,9 mil por aplicação.
 - [Revisão de 14 estudos indica que cafeína provavelmente eleva pressão de jovens](https://thewelfjournal.com.br/artigos/2026-12-04-r17-cafeina-pressao-jovens/): Uma revisão sistemática no Archives of Disease in Childhood, com 14 estudos e 984 participantes de 7 a 19 anos, indica que bebida com cafeína provavelmente eleva a pressão arterial nas horas seguintes. Com 3 mg por quilo, a pressão máxima subiu até 5,2 mmHg em 4 horas. A certeza das evidências é baixa a moderada.
@@ -59,7 +60,6 @@
 - [Contratação por empresa está no centro da greve de médicos do Rio](https://thewelfjournal.com.br/artigos/ap-greve-dos-medicos-rj-2026-12-04/): Nas unidades de pronto atendimento estaduais do Rio, os médicos trabalham por contrato com empresas próprias, recebem por plantão e não têm 13º, férias nem fundo de garantia. Esse modelo está no centro da briga. Em urgência, a orientação é procurar a unidade, e casos graves seguem atendidos. A data da paralisação nacional depende de assembleias.
 - [Estudo registra mudança no hipocampo após 20 minutos de pedalada](https://thewelfjournal.com.br/artigos/ap-exercicio-e-memoria-2026-12-04/): Em pessoas com eletrodos implantados no cérebro, 20 minutos de pedalada foram seguidos por mais conversa entre os disparos rápidos do hipocampo e o córtex. Os voluntários tinham de 17 a 50 anos. Esse padrão aparece, em animais, quando uma lembrança é fixada. O estudo não testou se a memória melhorou.
 - [Hormônios e temperatura do corpo seguem uma agenda fixa durante a noite](https://thewelfjournal.com.br/artigos/ig-dgier1pyqm4/): Durante a noite, melatonina, hormônio do crescimento, temperatura do corpo e cortisol seguem um padrão que se repete. A melatonina sobe antes de deitar, o pico do hormônio do crescimento vem no primeiro sono profundo, a temperatura cai até pouco antes de acordar e o cortisol sobe no fim. Texto editorial, sem estudo único.
-- [Marcelo Serrado defende olhar para dentro e desligar o celular](https://thewelfjournal.com.br/artigos/20261203-entrevista-marcelo-serrado/): O ator Marcelo Serrado disse à redação do The Welf Journal, no Humana Experience, que passou a olhar para dentro, descobriu os próprios problemas e chegou à meditação e ao mindfulness. Para o dia a dia, aconselha desligar o celular ao máximo e tentar estar presente. A fonte é uma entrevista gravada em 03/12/2026, sem estudo por trás.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
