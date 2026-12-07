@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 113 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 114 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 36 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 46 artigo(s)
@@ -20,8 +20,8 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 19 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 36 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 65 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 66 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 12 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 13 artigo(s)
 
 ## Artigos recentes
+- [Presidente passa por blefaroplastia nas duas pálpebras de baixo](https://thewelfjournal.com.br/artigos/ap-lula-retira-lesao-de-pele-2026-12-07/): O presidente fez blefaroplastia, a cirurgia das pálpebras, nas duas pálpebras de baixo. Os médicos Roberto Kalil Filho e Ana Helena Germoglio acompanharam o caso, e a volta ao trabalho estava prevista para segunda-feira, dia 7. O texto lembra o carcinoma basocelular e a prevenção: protetor solar fator 30 ou mais e consulta anual.
+- [Gravidez foi associada a mudanças no cérebro de mulheres em dois estudos](https://thewelfjournal.com.br/artigos/ap-gravidez-muda-o-cerebro-2026-12-07/): Dois estudos, de 2017 e 2021, acompanharam mulheres antes e depois da primeira gestação e descreveram mudanças no cérebro. Um trabalho posterior do mesmo grupo relacionou essas mudanças aos hormônios do fim da gravidez. Menos massa cinzenta não quer dizer cérebro pior, mas as amostras são pequenas e pedem confirmação.
+- [Relatório traz perfil do câncer de mama lobular nos Estados Unidos](https://thewelfjournal.com.br/artigos/ap-cancer-de-mama-lobular-2026-12-07/): Relatório de 2025 publicado na revista Cancer descreve o câncer de mama lobular: idade mediana de 66 anos no diagnóstico, contra 63 nos outros tipos, e 9 em cada 10 tumores respondem a hormônio. Em estágio avançado, a sobrevida em dez anos é menor. Os dados são dos Estados Unidos, não do Brasil.
 - [Texto reúne estudos pequenos sobre saltos para ossos e potência](https://thewelfjournal.com.br/artigos/ap-saltos-depois-dos-50-2026-12-07/): Texto de Hayley Legg, publicado no The Conversation e republicado pelo Medical Xpress em 02/12/2026, reúne estudos pequenos de saltos com treino acompanhado. Cerca de 50 impactos por dia podem bastar para estimular o osso. Uma revisão com mulheres depois da menopausa e com osteoporose não registrou lesões. Não é estudo único.
 - [Epidídimo é etapa obrigatória do espermatozoide e pouco lembrada na fertilidade](https://thewelfjournal.com.br/artigos/ap-epididimo-tubo-enrolado-2026-12-07/): O epidídimo, tubo enrolado ligado ao testículo, aparece pouco nas conversas sobre fertilidade, mas é etapa obrigatória: sem passar por ele, o espermatozoide não consegue se mover direito nem fecundar o óvulo. O tempo da travessia não é informado porque as fontes divergem. Dor forte e repentina no testículo exige pronto-socorro.
 - [Checklist de alergia em adulto traz sinais, mas só exame confirma](https://thewelfjournal.com.br/artigos/ap-checklist-alergia-em-adulto-2026-12-07/): Alergistas da Cleveland Clinic e uma especialista do Brigham and Women's Hospital, ouvida pela Harvard Health, embasam uma lista de sinais de alergia em adultos. O texto é editorial, sem estudo único. A lista ajuda a notar sintomas, mas só o exame confirma a alergia e aponta o gatilho.
@@ -57,9 +60,6 @@
 - [Greve atinge UPAs do governo do estado e mantém urgência e emergência](https://thewelfjournal.com.br/artigos/ap-greve-upas-o-que-fazer-2026-12-07/): A greve de médicos atinge apenas as UPAs do governo do estado, geridas pela Fundação Saúde. UPAs e clínicas da prefeitura funcionam normalmente. Nas unidades em greve, a triagem e o atendimento de urgência e emergência continuam, com classificação de risco. Em emergência sem condição de deslocamento, a orientação é ligar 192.
 - [Conselho de Medicina fiscaliza a profissão e sindicato negocia salário e greve](https://thewelfjournal.com.br/artigos/ap-crm-nao-e-sindicato-2026-12-07/): O Conselho Regional de Medicina registra o médico, julga infração ética e pode cassar o registro, mas não negocia salário. Quem defende os direitos coletivos da categoria, convoca assembleia, fecha acordo e decide greve é o sindicato. Os sindicatos se reúnem na Federação Nacional dos Médicos, que organiza a paralisação nacional.
 - [Revisão de 12 ensaios não apoia magnésio contra insônia](https://thewelfjournal.com.br/artigos/magnesio-sono-1205/): Uma revisão sistemática publicada em 2026 reuniu 12 ensaios randomizados sobre magnésio oral para dormir em adultos. Os resultados foram inconsistentes e a certeza das provas ficou entre baixa e muito baixa. Os autores concluem que a evidência atual não apoia o magnésio como tratamento de rotina para insônia, embora possa ajudar um pouco em medidas subjetivas.
-- [Revisão de 2026 classifica como baixa a certeza sobre magnésio e sono](https://thewelfjournal.com.br/artigos/ap-magnesio-para-dormir-2026-12-05/): Suplemento de magnésio para dormir não tem prova suficiente para virar tratamento. Os ensaios com pessoas são pequenos e muito diferentes entre si: cada um usou um tipo de magnésio, uma dose, um tempo de uso e um jeito de medir o sono. A revisão de 2026 classificou a certeza das provas como baixa a muito baixa.
-- [Mutirão contra câncer de pele reúne 2 mil dermatologistas no país](https://thewelfjournal.com.br/artigos/ap-mutirao-cancer-de-pele-2026-12-04/): O mutirão do Dezembro Laranja, campanha da Sociedade Brasileira de Dermatologia, reúne cerca de 2 mil dermatologistas em mais de 100 postos. Basta levar um documento. O câncer de pele é o mais frequente no Brasil: o Instituto Nacional de Câncer estima 263.280 casos não melanoma e 9.360 de melanoma por ano.
-- [Estudo mostra inteligência artificial generativa em 31,5% dos hospitais americanos](https://thewelfjournal.com.br/artigos/2026-12-04-r07-ia-hospitais/): Um levantamento com 2.174 hospitais americanos, publicado no JAMA Network Open em 2025, mostrou que 31,5% já usavam IA generativa integrada ao prontuário eletrônico em 2024. Outros 24,7% planejavam adotar em um ano. É um estudo transversal, feito por questionário: descreve quem usa, sem medir se o atendimento melhorou.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
