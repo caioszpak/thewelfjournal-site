@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 111 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 113 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 36 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 45 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 13 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 40 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 17 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 18 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 35 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 65 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 11 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 13 artigo(s)
 
 ## Artigos recentes
+- [Infarto e parada cardíaca são problemas diferentes, diz a American Heart Association](https://thewelfjournal.com.br/artigos/ap-versus-infarto-x-parada-cardiaca-2026-12-07/): Infarto e parada cardíaca se confundem, mas são situações diferentes. A parada pode vir depois de um infarto, e a maioria dos infartos não termina em parada na hora. Em ambos os casos, chamar o socorro é o primeiro passo. No Brasil, o Samu atende no 192.
+- [Hemograma de rotina também acompanha infecção, anemia e cânceres do sangue](https://thewelfjournal.com.br/artigos/ap-aula-de-bolso-hemograma-6-numeros-2026-12-07/): O hemograma costuma entrar no check-up de rotina e também acompanha infecção, anemia, doenças do sistema imune e cânceres do sangue. Hemácias, hemoglobina e hematócrito fora do esperado podem aparecer na desidratação, na anemia, em doença do coração ou na falta de ferro. A coleta é de uma veia do braço e leva menos de cinco minutos.
+- [Exame dos 12 nervos cranianos quase dispensa aparelho](https://thewelfjournal.com.br/artigos/ap-aula-de-bolso-12-nervos-cranianos-2026-12-07/): São 12 pares de nervos cranianos, numerados em algarismos romanos. O exame deles faz parte do exame neurológico e quase tudo se faz sem aparelho: o nervo VIII é testado com um diapasão, e o X, pedindo que a pessoa repita sons enquanto o médico olha o céu da boca.
 - [Médico em dia com a anuidade tem desconto em passagem e carro](https://thewelfjournal.com.br/artigos/2026-12-07-g7-beneficios-medico/): Médico com a anuidade do conselho em dia tem acesso ao CFM+ Benefícios, clube do Conselho Federal de Medicina, com 8% na LATAM e cheque-bônus de até R$ 13.200 na Chevrolet. O certificado digital em nuvem também é gratuito. Parte dos benefícios depende do estado e das regras de cada parceiro.
 - [Distrito Federal tem quase 5 vezes mais médicos que o Maranhão](https://thewelfjournal.com.br/artigos/2026-12-07-g6-medicos-por-estado/): O Distrito Federal tem 6,28 médicos para cada mil habitantes, e o Maranhão, 1,27, o que dá quase 5 vezes de diferença. A média do Brasil é 2,98, com 635.706 médicos. Os dados são da Demografia Médica no Brasil 2025, da Faculdade de Medicina da USP e da Associação Médica Brasileira.
 - [Carf trata médicos sócios de hospital como empregados e mantém cobrança](https://thewelfjournal.com.br/artigos/2026-12-07-g3-scp-medicos/): O Carf, tribunal administrativo de impostos, desconsiderou em março de 2026 uma sociedade em conta de participação (SCP) num hospital, reconheceu vínculo de emprego com os médicos e manteve a cobrança de mais de R$ 4,3 milhões. Os julgados olham participação, decisões, risco e pagamento por plantão. O resultado não vale para toda SCP.
@@ -57,9 +60,6 @@
 - [Especialista diz que comida errada pode piorar a ressaca](https://thewelfjournal.com.br/artigos/2026-12-04-r19-ressaca-comida/): O professor Andrew Scholey, da Universidade de Northumbria, diz à BBC News que álcool e alimentos ultraprocessados, cheios de gordura e açúcar, têm efeito inflamatório no corpo. Juntos, podem piorar a névoa mental, o enjoo e o mal-estar no estômago. É opinião de especialista, não resultado de estudo novo.
 - [Revista médica relata morte por alergia à carne após picadas de carrapato](https://thewelfjournal.com.br/artigos/2026-12-04-r16-alfa-gal/): Uma carta no New England Journal of Medicine, de 2026, relata o caso de um homem de cerca de 35 anos, do Missouri, que teve cólica e diarreia cerca de 6 horas depois de um sanduíche de carne e foi achado morto na manhã seguinte. É um relato de um único paciente, com anticorpos contra o açúcar alfa-gal.
 - [App Flo compra a Elektra Health e anuncia clínica online](https://thewelfjournal.com.br/artigos/2026-12-04-r14-flo-clinic/): O app de saúde feminina Flo comprou a Elektra Health, sem valor divulgado, e vai abrir a Flo Clinic, uma clínica online que começa pela perimenopausa. Segundo o TechCrunch de 03/12/2026, o serviço chega no início de 2027, só nos Estados Unidos, para maiores de 18 anos. O preço não foi divulgado.
-- [Cremerj cancela registro da OS Ideas por atraso no pagamento de médicos](https://thewelfjournal.com.br/artigos/2026-12-04-r12-cremerj-os-ideas/): O Conselho Regional de Medicina do Rio (Cremerj) cancelou o registro da organização social Ideas no Hospital Estadual Alberto Torres, por unanimidade, e suspendeu por 1 ano o da UPA Colubandê. Os casos envolvem atrasos de pagamento de maio e junho de 2026. A OS fica impedida de atuar no estado, segundo a Agência Brasil de 03/12/2026.
-- [PF apura denúncia contra diretor da Anvisa, e regra da caneta atrasa](https://thewelfjournal.com.br/artigos/2026-12-04-r10-anvisa-tirzepatida/): A Polícia Federal apura denúncia contra o diretor da Anvisa Daniel Meirelles Fernandes Pereira, que nega irregularidade, e a regra que endurece a manipulação de tirzepatida foi adiada de novo. A decisão passou de 25/11 para 16/12, segundo a Veja Saúde de 03/12/2026.
-- [Greve nas UPAs estaduais do Rio ameaça virar paralisação nacional de médicos](https://thewelfjournal.com.br/artigos/2026-12-04-r09-greve-medicos-rj/): Médicos das UPAs do governo do estado do Rio estão em greve desde 30/11 e só atendem urgência e emergência. O plantão de 12 horas caiu de R$ 1.100 para R$ 900, segundo o Diário do Rio. A Federação Nacional dos Médicos prepara uma paralisação nacional de 1 dia, ainda sem data.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
