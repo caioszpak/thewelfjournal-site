@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 19 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 36 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 70 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 71 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 12 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 14 artigo(s)
 
 ## Artigos recentes
+- [Código de Ética permite ao médico recusar trabalho sem condições dignas](https://thewelfjournal.com.br/artigos/ap-assinar-ou-sair-da-escala-2026-12-08/): O Código de Ética Médica dá ao médico o direito de recusar o trabalho onde as condições não são dignas. Também permite suspender as atividades, sozinho ou em grupo, quando falta remuneração justa, com aviso ao Conselho Regional de Medicina. Urgência e emergência ficam de fora. Na Justiça, pesa a prática, não o nome do contrato.
 - [Enfermagem sustenta a alta do paciente e quase nunca aparece na história](https://thewelfjournal.com.br/artigos/ap-enfermagem-invisivel-2026-12-08/): Quando um paciente se estabiliza e volta para casa, a recuperação costuma ser contada como se tivesse acontecido sozinha. Segundo o texto editorial da redação, houve alguém monitorando, medicando, evitando complicações e avisando a equipe de cada mudança, de dia e de noite. Esse trabalho aparece pouco justamente porque deu certo. Não é um estudo.
 - [Prefeitura de Atibaia e organização divergem após casos em corrida de lama](https://thewelfjournal.com.br/artigos/ap-corrida-na-lama-atibaia-leptospirose-2026-12-07/): Depois de relatos de sintomas entre participantes da Brutus Race, etapa Selva, a Prefeitura de Atibaia diz que o evento era privado e que o alvará não citava lama nem água. A organização afirma que não há relação confirmada. A leptospirose é hipótese, à espera de exames.
 - [FAPESP anuncia o CEVIR, centro de pesquisa em vírus emergentes, com a USP](https://thewelfjournal.com.br/artigos/ap-cevir-centro-de-virus-emergentes-2026-12-07/): A FAPESP anunciou cinco novos Centros de Pesquisa, Inovação e Difusão, e um deles é o CEVIR, dedicado a vírus emergentes. Da USP participam institutos e faculdades de São Paulo e de Ribeirão Preto. A matéria da Agência FAPESP não informa o valor do apoio nem o prazo do projeto.
@@ -59,7 +60,6 @@
 - [CRM fiscaliza, sindicato negocia e AMB cuida das especialidades médicas](https://thewelfjournal.com.br/artigos/2026-12-07-g5-orgaos-medicos/): O CRM registra, fiscaliza e julga infração ética do médico. O CFM edita o Código de Ética. O sindicato negocia salário e plantão e decide greve. A Federação Nacional dos Médicos une os sindicatos, e a AMB cuida das especialidades. Segundo texto editorial da redação baseado em lei e Constituição, sem estudo único.
 - [Greve nas UPAs do Rio vale só para as unidades estaduais](https://thewelfjournal.com.br/artigos/2026-12-07-g4-greve-upa-guia/): A greve de médicos nas UPAs do Rio atinge só as unidades do governo do estado, geridas pela Fundação Saúde. UPAs e clínicas da prefeitura funcionam normalmente. Nas unidades em greve, a triagem e o atendimento de urgência e emergência continuam. Nova reunião entre médicos e Fundação Saúde estava marcada para 7 de dezembro, às 11h.
 - [SUS paga R$ 94,71 à equipe médica por reanimação e R$ 10 por consulta](https://thewelfjournal.com.br/artigos/2026-12-07-g1-tabela-sus/): A tabela nacional do SUS, a SIGTAP, de novembro de 2026, prevê R$ 94,71 para a parte médica do tratamento de uma parada cardíaca com ressuscitação e R$ 10 por consulta com especialista. É texto editorial da redação, sem estudo único. Na internação e na cirurgia, a fatia do médico é quase sempre a menor.
-- [Tabela do SUS paga R$ 10 por consulta com especialista desde 2008](https://thewelfjournal.com.br/artigos/ap-tabela-sus-consulta-10-reais-2026-12-07/): A tabela nacional do SUS, a SIGTAP, paga R$ 10 por consulta com especialista na competência de novembro de 2026. O valor passou de R$ 7,55 para R$ 10 em 2008 e não mudou mais. Estados e prefeituras podem complementar com dinheiro próprio, como faz São Paulo. Trata-se de texto editorial, sem estudo único.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
