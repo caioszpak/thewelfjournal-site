@@ -10,17 +10,17 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 114 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 36 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 37 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 46 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 79 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 49 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 50 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 40 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 19 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 36 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 66 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 67 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 12 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 13 artigo(s)
 
 ## Artigos recentes
+- [Simulação estima 1,85 milhão de mortes a menos com sal de potássio](https://thewelfjournal.com.br/artigos/ap-versus-sal-comum-x-sal-com-potassio-2026-12-07/): Pesquisadores do George Institute for Global Health simularam a troca do sal comum por sal com potássio em 193 países. Trocando só o sal de casa, a estimativa é de 1,85 milhão de mortes a menos por ano no mundo. É uma simulação publicada na Nature Health, não uma previsão.
+- [Agência da OMS avalia fumaça da maconha em monografia sobre câncer](https://thewelfjournal.com.br/artigos/ap-maconha-fumada-e-cancer-iarc-2026-12-07/): A IARC, agência de pesquisa em câncer da Organização Mundial da Saúde, avaliou a maconha fumada no volume 143 das Monografias, e o resumo saiu na The Lancet Oncology. A classificação mostra o grau de certeza da ciência, não o tamanho do perigo. A fumaça tem milhares de substâncias químicas, várias já conhecidas como cancerígenas.
+- [Estudo compara exercício e cochilo na memória após noite em claro](https://thewelfjournal.com.br/artigos/ap-exercicio-x-cochilo-memoria-2026-12-07/): Pesquisadores da Universidade McGill, no Canadá, compararam exercício e cochilo em adultos jovens e saudáveis que passaram uma noite em claro. Três dias depois, mediram do que cada um lembrava de uma série de imagens. O estudo, com 54 pessoas em laboratório, saiu na PNAS e não vale para quem dorme mal todo dia.
 - [Presidente passa por blefaroplastia nas duas pálpebras de baixo](https://thewelfjournal.com.br/artigos/ap-lula-retira-lesao-de-pele-2026-12-07/): O presidente fez blefaroplastia, a cirurgia das pálpebras, nas duas pálpebras de baixo. Os médicos Roberto Kalil Filho e Ana Helena Germoglio acompanharam o caso, e a volta ao trabalho estava prevista para segunda-feira, dia 7. O texto lembra o carcinoma basocelular e a prevenção: protetor solar fator 30 ou mais e consulta anual.
 - [Gravidez foi associada a mudanças no cérebro de mulheres em dois estudos](https://thewelfjournal.com.br/artigos/ap-gravidez-muda-o-cerebro-2026-12-07/): Dois estudos, de 2017 e 2021, acompanharam mulheres antes e depois da primeira gestação e descreveram mudanças no cérebro. Um trabalho posterior do mesmo grupo relacionou essas mudanças aos hormônios do fim da gravidez. Menos massa cinzenta não quer dizer cérebro pior, mas as amostras são pequenas e pedem confirmação.
 - [Relatório traz perfil do câncer de mama lobular nos Estados Unidos](https://thewelfjournal.com.br/artigos/ap-cancer-de-mama-lobular-2026-12-07/): Relatório de 2025 publicado na revista Cancer descreve o câncer de mama lobular: idade mediana de 66 anos no diagnóstico, contra 63 nos outros tipos, e 9 em cada 10 tumores respondem a hormônio. Em estágio avançado, a sobrevida em dez anos é menor. Os dados são dos Estados Unidos, não do Brasil.
@@ -57,9 +60,6 @@
 - [Carf vê vínculo de emprego em sociedade com médicos e mantém cobrança](https://thewelfjournal.com.br/artigos/ap-medico-socio-scp-carf-2026-12-07/): O Carf, Conselho Administrativo de Recursos Fiscais, entendeu em março que médicos de um hospital trabalhavam como empregados, apesar da sociedade em conta de participação, e manteve a cobrança de mais de R$ 4,3 milhões. O modelo não é ilegal por si, mas os julgados olham a prática.
 - [Anuidade em dia dá ao médico acesso a benefícios do CFM](https://thewelfjournal.com.br/artigos/ap-beneficios-do-medico-victor-cunha-2026-12-07/): Médico com a anuidade do conselho em dia tem acesso ao CFM+ Benefícios, clube do Conselho Federal de Medicina com parcerias que vão de passagem aérea a carro novo. O certificado digital em nuvem, que assina receita e atestado eletrônico, também sai de graça pelo CFM. Parte dos itens depende do estado e do banco.
 - [Distrito Federal tem 6,28 médicos por mil habitantes e Maranhão, 1,27](https://thewelfjournal.com.br/artigos/ap-medicos-por-estado-ranking-2026-12-07/): A Demografia Médica no Brasil 2025, da Faculdade de Medicina da USP com a Associação Médica Brasileira, aponta média nacional de 2,98 médicos por mil habitantes. O Distrito Federal tem 6,28 e o Maranhão, 1,27. As cidades com mais de 500 mil habitantes concentram mais da metade dos médicos do país.
-- [Greve atinge UPAs do governo do estado e mantém urgência e emergência](https://thewelfjournal.com.br/artigos/ap-greve-upas-o-que-fazer-2026-12-07/): A greve de médicos atinge apenas as UPAs do governo do estado, geridas pela Fundação Saúde. UPAs e clínicas da prefeitura funcionam normalmente. Nas unidades em greve, a triagem e o atendimento de urgência e emergência continuam, com classificação de risco. Em emergência sem condição de deslocamento, a orientação é ligar 192.
-- [Conselho de Medicina fiscaliza a profissão e sindicato negocia salário e greve](https://thewelfjournal.com.br/artigos/ap-crm-nao-e-sindicato-2026-12-07/): O Conselho Regional de Medicina registra o médico, julga infração ética e pode cassar o registro, mas não negocia salário. Quem defende os direitos coletivos da categoria, convoca assembleia, fecha acordo e decide greve é o sindicato. Os sindicatos se reúnem na Federação Nacional dos Médicos, que organiza a paralisação nacional.
-- [Revisão de 12 ensaios não apoia magnésio contra insônia](https://thewelfjournal.com.br/artigos/magnesio-sono-1205/): Uma revisão sistemática publicada em 2026 reuniu 12 ensaios randomizados sobre magnésio oral para dormir em adultos. Os resultados foram inconsistentes e a certeza das provas ficou entre baixa e muito baixa. Os autores concluem que a evidência atual não apoia o magnésio como tratamento de rotina para insônia, embora possa ajudar um pouco em medidas subjetivas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
