@@ -10,7 +10,7 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 115 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 37 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 38 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 46 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 79 artigo(s)
@@ -21,7 +21,7 @@
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 23 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 78 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 12 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 13 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 14 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa gravidez a menos massa cinzenta por ao menos 2 anos](https://thewelfjournal.com.br/artigos/2026-12-07-h21-gestacao-cerebro/): Um estudo observacional publicado na Nature Neuroscience acompanhou mulheres antes e depois da primeira gravidez e comparou com mulheres sem filhos. A gestação foi associada a menos massa cinzenta, o tecido cerebral rico em corpos de neurônios, em áreas da cognição social. A redução durou pelo menos 2 anos. Os autores a veem como adaptação, não como perda.
+- [Exercício de 20 minutos preserva memória após noite em claro, aponta estudo](https://thewelfjournal.com.br/artigos/2026-12-07-h18-exercicio-x-cochilo/): Um estudo publicado na PNAS em 2026 comparou 20 minutos de bicicleta e um cochilo de 90 minutos em 54 adultos jovens que ficaram 30 horas acordados. Três dias depois, os dois grupos lembraram em média 22% mais imagens do que o grupo sem intervenção. O estudo é pequeno, feito em laboratório, e não substitui o sono.
 - [Aula de bolso explica seis números do hemograma e o que mostram](https://thewelfjournal.com.br/artigos/2026-12-07-h5-hemograma/): O hemograma mede o número e o tamanho das células do sangue. Segundo a MedlinePlus, da Biblioteca Nacional de Medicina dos Estados Unidos, os seis itens do post são hemácias, hemoglobina, hematócrito, o tamanho médio das hemácias, leucócitos e plaquetas. Resultado fora do normal nem sempre é doença, e em geral não há preparo especial.
 - [Aula de bolso mostra a função dos 12 nervos cranianos](https://thewelfjournal.com.br/artigos/2026-12-07-h4-nervos-cranianos/): São 12 pares de nervos cranianos, numerados em algarismos romanos. Segundo o livro OpenStax Anatomy and Physiology 2e, 3 são sensitivos, 5 motores e 4 mistos. Três deles, o III, o IV e o VI, servem só para mover os olhos. O exame de cada um se faz quase sem aparelho.
 - [Epidídimo, tubo de quase 6 metros atrás do testículo, amadurece espermatozoides](https://thewelfjournal.com.br/artigos/2026-12-07-h24-epididimo/): O epidídimo é um tubo enrolado atrás do testículo, em forma de vírgula, que mede quase 6 metros esticado. Segundo o Manual MSD, é nele que os espermatozoides amadurecem e ganham a capacidade de se mover e de fecundar. Ele pode inflamar por infecção sexualmente transmissível ou caxumba.
@@ -58,8 +60,6 @@
 - [Presidente passa por blefaroplastia nas duas pálpebras de baixo](https://thewelfjournal.com.br/artigos/ap-lula-retira-lesao-de-pele-2026-12-07/): O presidente fez blefaroplastia, a cirurgia das pálpebras, nas duas pálpebras de baixo. Os médicos Roberto Kalil Filho e Ana Helena Germoglio acompanharam o caso, e a volta ao trabalho estava prevista para segunda-feira, dia 7. O texto lembra o carcinoma basocelular e a prevenção: protetor solar fator 30 ou mais e consulta anual.
 - [Gravidez foi associada a mudanças no cérebro de mulheres em dois estudos](https://thewelfjournal.com.br/artigos/ap-gravidez-muda-o-cerebro-2026-12-07/): Dois estudos, de 2017 e 2021, acompanharam mulheres antes e depois da primeira gestação e descreveram mudanças no cérebro. Um trabalho posterior do mesmo grupo relacionou essas mudanças aos hormônios do fim da gravidez. Menos massa cinzenta não quer dizer cérebro pior, mas as amostras são pequenas e pedem confirmação.
 - [Relatório traz perfil do câncer de mama lobular nos Estados Unidos](https://thewelfjournal.com.br/artigos/ap-cancer-de-mama-lobular-2026-12-07/): Relatório de 2025 publicado na revista Cancer descreve o câncer de mama lobular: idade mediana de 66 anos no diagnóstico, contra 63 nos outros tipos, e 9 em cada 10 tumores respondem a hormônio. Em estágio avançado, a sobrevida em dez anos é menor. Os dados são dos Estados Unidos, não do Brasil.
-- [Texto reúne estudos pequenos sobre saltos para ossos e potência](https://thewelfjournal.com.br/artigos/ap-saltos-depois-dos-50-2026-12-07/): Texto de Hayley Legg, publicado no The Conversation e republicado pelo Medical Xpress em 02/12/2026, reúne estudos pequenos de saltos com treino acompanhado. Cerca de 50 impactos por dia podem bastar para estimular o osso. Uma revisão com mulheres depois da menopausa e com osteoporose não registrou lesões. Não é estudo único.
-- [Epidídimo é etapa obrigatória do espermatozoide e pouco lembrada na fertilidade](https://thewelfjournal.com.br/artigos/ap-epididimo-tubo-enrolado-2026-12-07/): O epidídimo, tubo enrolado ligado ao testículo, aparece pouco nas conversas sobre fertilidade, mas é etapa obrigatória: sem passar por ele, o espermatozoide não consegue se mover direito nem fecundar o óvulo. O tempo da travessia não é informado porque as fontes divergem. Dor forte e repentina no testículo exige pronto-socorro.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
