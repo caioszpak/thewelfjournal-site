@@ -11,10 +11,10 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 115 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 38 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 46 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 47 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 79 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 53 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 54 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 40 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
@@ -25,11 +25,14 @@
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 13 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 14 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 7 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 14 artigo(s)
 
 ## Artigos recentes
+- [Análise de 443 alimentos mostra aminoácidos essenciais em quase todos](https://thewelfjournal.com.br/artigos/h8-443-alimentos-proteina/): Uma análise de 443 alimentos consumidos nos Estados Unidos achou os nove aminoácidos essenciais em quase todos, o que torna pouco útil a divisão entre proteína completa e incompleta. O estudo, publicado no npj Science of Food em 2026, também comparou impacto ambiental, mas não avaliou digestibilidade.
+- [Meta-análise de 139 ensaios põe joelheira à frente contra dor no joelho](https://thewelfjournal.com.br/artigos/h7-ranking-dor-joelho/): Uma meta-análise em rede de 139 ensaios randomizados, com 9.644 pessoas com artrose de joelho, comparou 12 tratamentos sem remédio. A joelheira teve a maior chance de ser a melhor opção, seguida de hidroterapia e exercício. O ultrassom ficou em último na dor e na função. A maioria das diferenças não foi significativa.
+- [Caneta emagrecedora é associada a menos recaída de câncer de mama](https://thewelfjournal.com.br/artigos/h12-caneta-cancer-mama/): Em sobreviventes de câncer de mama com obesidade ou sobrepeso, começar uma caneta emagrecedora da classe GLP-1 foi associado a 26% menos risco de recaída e 23% menos risco de morte. É um estudo observacional com 1.791 pessoas que usaram o remédio, e não prova que o remédio seja o motivo.
 - [Estudo associa gravidez a menos massa cinzenta por ao menos 2 anos](https://thewelfjournal.com.br/artigos/2026-12-07-h21-gestacao-cerebro/): Um estudo observacional publicado na Nature Neuroscience acompanhou mulheres antes e depois da primeira gravidez e comparou com mulheres sem filhos. A gestação foi associada a menos massa cinzenta, o tecido cerebral rico em corpos de neurônios, em áreas da cognição social. A redução durou pelo menos 2 anos. Os autores a veem como adaptação, não como perda.
 - [Exercício de 20 minutos preserva memória após noite em claro, aponta estudo](https://thewelfjournal.com.br/artigos/2026-12-07-h18-exercicio-x-cochilo/): Um estudo publicado na PNAS em 2026 comparou 20 minutos de bicicleta e um cochilo de 90 minutos em 54 adultos jovens que ficaram 30 horas acordados. Três dias depois, os dois grupos lembraram em média 22% mais imagens do que o grupo sem intervenção. O estudo é pequeno, feito em laboratório, e não substitui o sono.
 - [Aula de bolso explica seis números do hemograma e o que mostram](https://thewelfjournal.com.br/artigos/2026-12-07-h5-hemograma/): O hemograma mede o número e o tamanho das células do sangue. Segundo a MedlinePlus, da Biblioteca Nacional de Medicina dos Estados Unidos, os seis itens do post são hemácias, hemoglobina, hematócrito, o tamanho médio das hemácias, leucócitos e plaquetas. Resultado fora do normal nem sempre é doença, e em geral não há preparo especial.
@@ -57,9 +60,6 @@
 - [Simulação estima 1,85 milhão de mortes a menos com sal de potássio](https://thewelfjournal.com.br/artigos/ap-versus-sal-comum-x-sal-com-potassio-2026-12-07/): Pesquisadores do George Institute for Global Health simularam a troca do sal comum por sal com potássio em 193 países. Trocando só o sal de casa, a estimativa é de 1,85 milhão de mortes a menos por ano no mundo. É uma simulação publicada na Nature Health, não uma previsão.
 - [Agência da OMS avalia fumaça da maconha em monografia sobre câncer](https://thewelfjournal.com.br/artigos/ap-maconha-fumada-e-cancer-iarc-2026-12-07/): A IARC, agência de pesquisa em câncer da Organização Mundial da Saúde, avaliou a maconha fumada no volume 143 das Monografias, e o resumo saiu na The Lancet Oncology. A classificação mostra o grau de certeza da ciência, não o tamanho do perigo. A fumaça tem milhares de substâncias químicas, várias já conhecidas como cancerígenas.
 - [Estudo compara exercício e cochilo na memória após noite em claro](https://thewelfjournal.com.br/artigos/ap-exercicio-x-cochilo-memoria-2026-12-07/): Pesquisadores da Universidade McGill, no Canadá, compararam exercício e cochilo em adultos jovens e saudáveis que passaram uma noite em claro. Três dias depois, mediram do que cada um lembrava de uma série de imagens. O estudo, com 54 pessoas em laboratório, saiu na PNAS e não vale para quem dorme mal todo dia.
-- [Presidente passa por blefaroplastia nas duas pálpebras de baixo](https://thewelfjournal.com.br/artigos/ap-lula-retira-lesao-de-pele-2026-12-07/): O presidente fez blefaroplastia, a cirurgia das pálpebras, nas duas pálpebras de baixo. Os médicos Roberto Kalil Filho e Ana Helena Germoglio acompanharam o caso, e a volta ao trabalho estava prevista para segunda-feira, dia 7. O texto lembra o carcinoma basocelular e a prevenção: protetor solar fator 30 ou mais e consulta anual.
-- [Gravidez foi associada a mudanças no cérebro de mulheres em dois estudos](https://thewelfjournal.com.br/artigos/ap-gravidez-muda-o-cerebro-2026-12-07/): Dois estudos, de 2017 e 2021, acompanharam mulheres antes e depois da primeira gestação e descreveram mudanças no cérebro. Um trabalho posterior do mesmo grupo relacionou essas mudanças aos hormônios do fim da gravidez. Menos massa cinzenta não quer dizer cérebro pior, mas as amostras são pequenas e pedem confirmação.
-- [Relatório traz perfil do câncer de mama lobular nos Estados Unidos](https://thewelfjournal.com.br/artigos/ap-cancer-de-mama-lobular-2026-12-07/): Relatório de 2025 publicado na revista Cancer descreve o câncer de mama lobular: idade mediana de 66 anos no diagnóstico, contra 63 nos outros tipos, e 9 em cada 10 tumores respondem a hormônio. Em estágio avançado, a sobrevida em dez anos é menor. Os dados são dos Estados Unidos, não do Brasil.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
