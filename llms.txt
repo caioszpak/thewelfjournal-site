@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 80 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 56 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 43 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 42 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Revisão de 24 estudos mostra que cada ansiedade começa em uma idade](https://thewelfjournal.com.br/artigos/ap-reel-cada-ansiedade-tem-uma-idade-v3-2026-12-09/): Uma revisão de 24 estudos com pessoas da população geral reuniu a idade de início de cada transtorno de ansiedade. Medo de separação, fobias e fobia social aparecem, em média, antes dos 15 anos. Pânico e ansiedade generalizada tendem a começar na vida adulta. A média geral ficou em 21 anos, sem diferença entre homens e mulheres.
 - [Moleza após o almoço tem relógio biológico e prato pesado como pistas](https://thewelfjournal.com.br/artigos/ap-reel-moleza-depois-do-almoco-2026-12-09/): Num estudo de 2017, o fluxo de sangue para o intestino subiu depois de comer e o do cérebro ficou igual. A queda do começo da tarde faz parte do relógio biológico. Em motoristas jovens que dormiram pouco, um almoço pesado trouxe mais sinais de sono ao volante do que um leve.
 - [Cirurgia de catarata costuma ter alta no mesmo dia, com paciente acordado](https://thewelfjournal.com.br/artigos/ap-reel-cirurgia-de-catarata-2026-12-09/): A catarata acontece quando o cristalino, a lente natural do olho, fica turvo. Na cirurgia, a pessoa fica acordada, com anestesia por colírio, injeção ou os dois. Em geral volta para casa no mesmo dia, mas sem dirigir. Infecção e descolamento de retina são raros, cerca de 1 em cada 3.000 cirurgias cada um.
 - [Médicos PJ de Ipatinga paralisam de novo por 4 meses sem pagamento](https://thewelfjournal.com.br/artigos/ipatinga-pj/): Cerca de 125 médicos contratados como PJ pela prefeitura de Ipatinga (MG), estimativa dos próprios médicos, suspenderam desde segunda-feira (7) consultas e procedimentos que podem esperar. Cobram honorários de agosto a novembro. A prefeitura reconhece o atraso e diz que quita tudo em dezembro. Urgência e emergência seguem funcionando. O texto é editorial, sem estudo único.
@@ -59,7 +60,6 @@
 - [Disco artificial no pescoço é alternativa à fusão para alguns pacientes](https://thewelfjournal.com.br/artigos/ap-reel-artroplastia-cervical-2026-12-09/): A artroplastia cervical troca um disco da coluna do pescoço, ou dois, por um implante. Para alguns pacientes, é alternativa à fusão, que junta as vértebras. A meta é preservar o movimento, mas o osso que cresce em volta pode limitar isso. Nem todos são candidatos, e a fonte é texto editorial, não estudo.
 - [Remela clara de manhã é normal, e a amarela ou verde pede médico](https://thewelfjournal.com.br/artigos/ap-reel-remela-2026-12-09/): Um pouco de remela de manhã é normal. Segundo a Universidade de Utah, ela costuma ser clara, branca ou creme. Remela amarela ou verde pede médico, porque pode indicar infecção por bactéria. Conjuntivite com pus que gruda os cílios é contagiosa, e o tratamento depende da causa.
 - [Nariz entupido alternado no resfriado tem nome: ciclo nasal](https://thewelfjournal.com.br/artigos/ap-reel-nariz-entupido-no-resfriado-2026-12-09/): O revezamento do nariz entupido entre um lado e outro tem nome: ciclo nasal. Segundo uma revisão de 2021, a infecção por vírus deixou o ciclo mais intenso e um lado entupiu mais que o outro. Os cornetos incham com alergia e irritação. O serviço de saúde britânico lista nariz entupido como sintoma de resfriado, não de gripe.
-- [Ibuprofeno bloqueia duas versões da enzima COX, e uma protege o estômago](https://thewelfjournal.com.br/artigos/ap-reel-ibuprofeno-e-a-cox-2026-12-09/): O ibuprofeno bloqueia as duas versões principais da enzima COX. A COX 2 fabrica as prostaglandinas da inflamação e da dor. A COX 1 fabrica as que ajudam a proteger o estômago do ácido. Por isso o remédio pode irritar a mucosa e, em algumas pessoas, aparecer úlcera. A explicação vem de texto editorial, sem estudo único.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
