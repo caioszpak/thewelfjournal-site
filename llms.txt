@@ -9,8 +9,8 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 119 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 38 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 39 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 47 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 80 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 33 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 34 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 78 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 13 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Sono por vingança é hábito associado a pouco sono, não doença](https://thewelfjournal.com.br/artigos/ap-reel-sono-por-vinganca-2026-12-09/): Sono por vingança descreve quem adia a hora de deitar para ganhar tempo livre. As fontes tratam como hábito, não doença. O estudo de origem, de 2014, ouviu 177 adultos num questionário online e achou ligação entre adiar o deitar e dormir pouco, sem provar causa. Quem deita e não dorme tem outro problema.
+- [Glicosímetro mostra estimativa da glicose, e nenhum aparelho acerta 100%](https://thewelfjournal.com.br/artigos/ap-reel-glicosimetro-2026-12-09/): O número na tela do glicosímetro é a glicose em miligramas por decilitro de sangue, e é uma estimativa, não um valor exato. Nenhum aparelho nem tira acerta 100% das vezes. Tira mal guardada, altitude e temperatura podem mudar o resultado. Valor estranho sem sintomas pede repetir com tira nova e falar com o médico.
+- [Disco artificial no pescoço é alternativa à fusão para alguns pacientes](https://thewelfjournal.com.br/artigos/ap-reel-artroplastia-cervical-2026-12-09/): A artroplastia cervical troca um disco da coluna do pescoço, ou dois, por um implante. Para alguns pacientes, é alternativa à fusão, que junta as vértebras. A meta é preservar o movimento, mas o osso que cresce em volta pode limitar isso. Nem todos são candidatos, e a fonte é texto editorial, não estudo.
 - [Remela clara de manhã é normal, e a amarela ou verde pede médico](https://thewelfjournal.com.br/artigos/ap-reel-remela-2026-12-09/): Um pouco de remela de manhã é normal. Segundo a Universidade de Utah, ela costuma ser clara, branca ou creme. Remela amarela ou verde pede médico, porque pode indicar infecção por bactéria. Conjuntivite com pus que gruda os cílios é contagiosa, e o tratamento depende da causa.
 - [Nariz entupido alternado no resfriado tem nome: ciclo nasal](https://thewelfjournal.com.br/artigos/ap-reel-nariz-entupido-no-resfriado-2026-12-09/): O revezamento do nariz entupido entre um lado e outro tem nome: ciclo nasal. Segundo uma revisão de 2021, a infecção por vírus deixou o ciclo mais intenso e um lado entupiu mais que o outro. Os cornetos incham com alergia e irritação. O serviço de saúde britânico lista nariz entupido como sintoma de resfriado, não de gripe.
 - [Ibuprofeno bloqueia duas versões da enzima COX, e uma protege o estômago](https://thewelfjournal.com.br/artigos/ap-reel-ibuprofeno-e-a-cox-2026-12-09/): O ibuprofeno bloqueia as duas versões principais da enzima COX. A COX 2 fabrica as prostaglandinas da inflamação e da dor. A COX 1 fabrica as que ajudam a proteger o estômago do ácido. Por isso o remédio pode irritar a mucosa e, em algumas pessoas, aparecer úlcera. A explicação vem de texto editorial, sem estudo único.
@@ -57,9 +60,6 @@
 - [Cortisol tem pico após acordar e mínimo à meia-noite, mostra coleta de sangue](https://thewelfjournal.com.br/artigos/ap-reel-hormonio-do-estresse-tem-hora-marcada-2026-12-08/): O cortisol, conhecido como hormônio do estresse, segue um ritmo diário. Pesquisadores colheram sangue de 33 adultos saudáveis a cada 20 minutos, por 24 horas. O nível começa a subir de madrugada, chega ao pico pouco depois de acordar e cai até o mínimo perto da meia-noite. Vale para quem dorme à noite.
 - [Análise de 443 alimentos mostra aminoácidos essenciais em quase todos](https://thewelfjournal.com.br/artigos/h8-443-alimentos-proteina/): Uma análise de 443 alimentos consumidos nos Estados Unidos achou os nove aminoácidos essenciais em quase todos, o que torna pouco útil a divisão entre proteína completa e incompleta. O estudo, publicado no npj Science of Food em 2026, também comparou impacto ambiental, mas não avaliou digestibilidade.
 - [Meta-análise de 139 ensaios põe joelheira à frente contra dor no joelho](https://thewelfjournal.com.br/artigos/h7-ranking-dor-joelho/): Uma meta-análise em rede de 139 ensaios randomizados, com 9.644 pessoas com artrose de joelho, comparou 12 tratamentos sem remédio. A joelheira teve a maior chance de ser a melhor opção, seguida de hidroterapia e exercício. O ultrassom ficou em último na dor e na função. A maioria das diferenças não foi significativa.
-- [Caneta emagrecedora é associada a menos recaída de câncer de mama](https://thewelfjournal.com.br/artigos/h12-caneta-cancer-mama/): Em sobreviventes de câncer de mama com obesidade ou sobrepeso, começar uma caneta emagrecedora da classe GLP-1 foi associado a 26% menos risco de recaída e 23% menos risco de morte. É um estudo observacional com 1.791 pessoas que usaram o remédio, e não prova que o remédio seja o motivo.
-- [Estudo associa gravidez a menos massa cinzenta por ao menos 2 anos](https://thewelfjournal.com.br/artigos/2026-12-07-h21-gestacao-cerebro/): Um estudo observacional publicado na Nature Neuroscience acompanhou mulheres antes e depois da primeira gravidez e comparou com mulheres sem filhos. A gestação foi associada a menos massa cinzenta, o tecido cerebral rico em corpos de neurônios, em áreas da cognição social. A redução durou pelo menos 2 anos. Os autores a veem como adaptação, não como perda.
-- [Exercício de 20 minutos preserva memória após noite em claro, aponta estudo](https://thewelfjournal.com.br/artigos/2026-12-07-h18-exercicio-x-cochilo/): Um estudo publicado na PNAS em 2026 comparou 20 minutos de bicicleta e um cochilo de 90 minutos em 54 adultos jovens que ficaram 30 horas acordados. Três dias depois, os dois grupos lembraram em média 22% mais imagens do que o grupo sem intervenção. O estudo é pequeno, feito em laboratório, e não substitui o sono.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
