@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 80 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 56 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 15 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 42 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Esteira inclinada a 12% gasta 2,5 vezes mais energia que a reta](https://thewelfjournal.com.br/artigos/ap-reel-esteira-reta-x-inclinada-2026-12-09/): Na mesma esteira, à mesma velocidade e pelo mesmo tempo, uma rampa de 12% faz o corpo gastar cerca de 2,5 vezes mais energia. Para um adulto de 80 kg a 5 km/h, a estimativa é de uns 140 kcal em 30 minutos na reta e uns 360 na subida. É média estimada, não medida individual.
 - [Implanon contém só etonogestrel e não leva estrogênio, diz bula](https://thewelfjournal.com.br/artigos/ap-reel-implanon-no-braco-2026-12-09/): O Implanon, implante contraceptivo colocado no braço, tem um único hormônio, o etonogestrel, um progestagênio, sem estrogênio. O efeito principal é suprimir a ovulação. Muco mais grosso e mudanças no endométrio reforçam. A liberação é maior nas primeiras semanas e cai devagar. Após a retirada, a fertilidade pode voltar logo.
 - [Origem do estalo dos dedos segue em disputa entre pesquisadores](https://thewelfjournal.com.br/artigos/ap-reel-estalo-dos-dedos-2026-12-09/): O som do estalo dos dedos ainda não tem explicação fechada. Uma ressonância em tempo real, publicada em 2015, mostrou uma cavidade surgindo quando a articulação se separa. Um modelo matemático de 2018 atribuiu o som ao colapso parcial da bolha. Na mão, um estudo de 2011 não achou diferença de artrose.
 - [Covitel registra ansiedade diagnosticada em mais de 1 em cada 4 adultos](https://thewelfjournal.com.br/artigos/ap-reel-brasil-ansioso-por-idade-v3-2026-12-09/): O Covitel 2023, inquérito por telefone feito com brasileiros de todas as regiões, apontou que pouco mais de 1 em cada 4 adultos já recebeu de um médico o diagnóstico de ansiedade. Os mais jovens aparecem na frente, e entre as mulheres o índice foi quase o dobro do dos homens. O dado mede diagnóstico, não sintomas.
@@ -59,7 +60,6 @@
 - [Mancha vermelha no olho tem nome e quase nunca é grave](https://thewelfjournal.com.br/artigos/ap-reel-olhos-vermelhos-2026-12-09/): A mancha vermelho vivo no olho se chama hemorragia subconjuntival. Costuma aparecer depois de fazer força ou tossir e quase nunca é grave. Olho vermelho, porém, não é sinônimo de conjuntivite. Dor forte, dor ao olhar para a luz ou mudança na visão pedem atendimento urgente. Texto editorial, sem estudo único.
 - [Guias de viagem ligam enjoo no carro ao ouvido interno](https://thewelfjournal.com.br/artigos/ap-reel-enjoo-do-celular-no-carro-2026-12-09/): O enjoo de movimento aparece quando o cérebro compara o que ouvido interno, olhos e corpo informam com o que ele espera do movimento e os sinais não batem. Ler ou usar o celular no carro cria esse conflito. Olhar para um ponto fixo à frente ajuda. Texto editorial, sem estudo único.
 - [Sono por vingança é hábito associado a pouco sono, não doença](https://thewelfjournal.com.br/artigos/ap-reel-sono-por-vinganca-2026-12-09/): Sono por vingança descreve quem adia a hora de deitar para ganhar tempo livre. As fontes tratam como hábito, não doença. O estudo de origem, de 2014, ouviu 177 adultos num questionário online e achou ligação entre adiar o deitar e dormir pouco, sem provar causa. Quem deita e não dorme tem outro problema.
-- [Glicosímetro mostra estimativa da glicose, e nenhum aparelho acerta 100%](https://thewelfjournal.com.br/artigos/ap-reel-glicosimetro-2026-12-09/): O número na tela do glicosímetro é a glicose em miligramas por decilitro de sangue, e é uma estimativa, não um valor exato. Nenhum aparelho nem tira acerta 100% das vezes. Tira mal guardada, altitude e temperatura podem mudar o resultado. Valor estranho sem sintomas pede repetir com tira nova e falar com o médico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
