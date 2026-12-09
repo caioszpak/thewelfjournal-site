@@ -8,17 +8,17 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 123 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 124 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 47 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 80 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 55 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 56 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 40 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 41 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 79 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Embalagem do refrigerante tem riscos incertos, e o efeito do açúcar é conhecido](https://thewelfjournal.com.br/artigos/ap-reel-refrigerante-vidro-lata-ou-plastico-2026-12-09/): Plástico deixa o gás escapar mais; no vidro, a tampa também conta. Num estudo na França, bebidas em vidro tiveram mais microplástico, provavelmente da tinta da tampinha. BPA na lata divide reguladores. O açúcar tem efeito conhecido: a OMS sugere açúcar livre abaixo de 10% das calorias do dia.
+- [Cirurgia usa osso da perna para reconstruir mandíbula e maxilar](https://thewelfjournal.com.br/artigos/ap-reel-fibula-que-vira-mandibula-2026-12-09/): O retalho livre de fíbula transfere um osso da perna, com a própria artéria e veia, para a mandíbula ou o maxilar de cima. O cirurgião molda o osso na forma do espaço que ficou, segundo o Memorial Sloan Kettering. Folhetos do NHS dizem que tirar boa parte da fíbula não deveria atrapalhar a caminhada.
+- [Fontes oficiais desaconselham proteger a língua de quem tem convulsão](https://thewelfjournal.com.br/artigos/ap-reel-convulsao-2026-12-09/): Nem toda crise convulsiva tem tremor: na crise de ausência, a pessoa fica alguns segundos com o olhar parado. Na crise com tremor, não se deve segurar a pessoa nem proteger a língua, e fontes médicas desaconselham a manobra. Ligue 192 se a crise passar de cinco minutos.
 - [Fontes divergem sobre a digestão de quem retirou a vesícula](https://thewelfjournal.com.br/artigos/ap-reel-vida-sem-vesicula-2026-12-09/): A vesícula guarda e concentra a bile, tirando boa parte da água, segundo o Manual MSD. Sem ela, o fígado manda a bile direto para o intestino delgado. Sobre a digestão depois da retirada, as fontes divergem. A Cleveland Clinic cita mais dificuldade com gordura no primeiro mês, e o Manual MSD diz que nada muda.
 - [Cafeína ajuda no alerta de quem dormiu pouco, mas pouco no raciocínio](https://thewelfjournal.com.br/artigos/ap-reel-cafe-e-cansaco-2026-12-09/): A cafeína melhora o alerta e a atenção de quem dormiu pouco, mas ajuda pouco no raciocínio mais complexo. O efeito é maior quando o sono acumulado é grande e em quem não toma café todo dia. O texto é editorial, sem estudo único: reúne artigos de 2015 e 2022 e orientação do NHS.
 - [Médicos PJ de Ipatinga suspendem atendimentos adiáveis por honorários atrasados](https://thewelfjournal.com.br/artigos/ap-paralisacao-medicos-pj-ipatinga-2026-12-09/): Cerca de 125 médicos contratados como PJ pela prefeitura de Ipatinga (MG) suspenderam, desde segunda-feira (7), consultas e procedimentos que podem esperar. Eles cobram honorários de agosto a novembro. A prefeitura reconhece o atraso e diz que quita tudo em dezembro. Urgência e emergência seguem funcionando.
@@ -57,9 +60,6 @@
 - [Cãibra noturna na panturrilha costuma ficar sem origem definida](https://thewelfjournal.com.br/artigos/ap-reel-caibra-na-panturrilha-2026-12-09/): Na maioria das vezes, a cãibra da noite na panturrilha não tem origem definida. Idade, exercício puxado, fim da gravidez, pouca água e alguns remédios, como estatinas e diuréticos, estão associados a mais chance. Uma revisão de 2017 não achou evidência de benefício do magnésio, e os manuais sugerem alongar.
 - [Manuais divergem no ângulo da agulha na coleta de sangue](https://thewelfjournal.com.br/artigos/ap-reel-bisel-da-agulha-2026-12-09/): Nos manuais de coleta de sangue, o ângulo da agulha varia, mas o limite de cima é o mesmo: trinta graus. O Manual MSD também orienta a agulha no mesmo sentido em que o sangue corre na veia. Por que o bisel fica para cima, a redação não achou manual nem estudo de coleta que explique.
 - [Alongamento ósseo estético tem recuperação de meses e risco de rigidez](https://thewelfjournal.com.br/artigos/ap-reel-alongamento-osseo-2026-12-09/): O alongamento ósseo usa uma armação por fora da perna ou uma haste dentro do osso. Numa revisão de estudos sobre a versão estética, o ganho médio final foi de 6,7 cm, e o problema mais frequente foi o tornozelo travado com o pé em ponta. O osso novo ainda leva meses para firmar.
-- [Fratura exposta ocorre quando ferida chega até a quebra do osso](https://thewelfjournal.com.br/artigos/ap-reel-tipos-de-fratura-2026-12-09/): Na fratura exposta, o osso nem sempre fura a pele, basta uma ferida que chegue até a quebra, e por ali as bactérias entram. Gesso e tala não colam o osso, só mantêm as pontas alinhadas enquanto o corpo repara. Texto editorial da redação, sem estudo único.
-- [Divertículo de Zenker forma bolsa na garganta e dificulta engolir](https://thewelfjournal.com.br/artigos/ap-reel-diverticulo-de-zenker-2026-12-09/): O divertículo de Zenker é uma bolsa que se forma no fundo da garganta, na passagem para o esôfago. Costuma aparecer depois dos 70 anos, mais em homens. O sintoma mais comum é a dificuldade para engolir, e a comida pode voltar. Na septotomia, a bolsa fica e é aberta para o esôfago.
-- [Luz espalhada à noite nem sempre é astigmatismo, apontam fontes médicas](https://thewelfjournal.com.br/artigos/ap-reel-astigmatismo-2026-12-09/): Luz que espalha ou estoura à noite nem sempre é astigmatismo. Olho seco, catarata e outros problemas também podem espalhar a luz, e só o exame de olhos separa uma causa da outra. A curva desigual pode estar na córnea ou no cristalino. Halo súbito com dor e vômito pede atendimento rápido.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
