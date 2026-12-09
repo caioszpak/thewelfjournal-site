@@ -18,18 +18,21 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 38 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 39 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 78 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 19 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 21 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Pneumotórax hipertensivo é emergência clínica tratada sem esperar o raio X](https://thewelfjournal.com.br/artigos/ap-reel-pneumotorax-hipertensivo-2026-12-09/): No pneumotórax hipertensivo, uma lesão funciona como válvula de sentido único. O ar entra no espaço em volta do pulmão ao puxar o ar e não consegue sair. O diagnóstico é clínico, e a equipe não espera o raio X para tirar o ar. Este é um texto editorial, sem estudo único por trás.
+- [Tremor na pálpebra é mioquimia palpebral e em geral não é grave](https://thewelfjournal.com.br/artigos/ap-reel-palpebra-tremendo-2026-12-09/): O tremor na pálpebra tem nome. É a mioquimia palpebral. São contrações finas e involuntárias do músculo em volta do olho, e em geral não são nada grave. Estresse, cansaço, sono curto, cafeína e excesso de álcool aparecem entre os gatilhos. Este é um texto editorial, sem estudo único por trás.
+- [Roxo na pele vira hematoma quando o acúmulo de sangue é maior](https://thewelfjournal.com.br/artigos/ap-reel-hematoma-2026-12-09/): No dia a dia, o roxo na pele é chamado de hematoma. Para o médico, hematoma é um acúmulo maior de sangue, que costuma fazer volume, doer ao toque e demorar mais para sumir. O texto lista sinais para procurar atendimento, como roxo sem pancada ou que dure mais de duas semanas.
 - [Osso se regenera sozinho e a placa de metal só precisa segurar](https://thewelfjournal.com.br/artigos/ap-reel-placa-e-parafusos-2026-12-09/): O osso é um dos poucos tecidos que se curam sem deixar cicatriz fibrosa. Por isso, a placa e os parafusos só precisam manter os pedaços firmes. Quando a placa comprime bem a fratura, o osso solda direto; com menos rigidez, forma um calo antes de fechar. O tempo vai de semanas a um ano ou mais.
 - [Hemodiálise não cura o rim e, sem transplante, segue pela vida toda](https://thewelfjournal.com.br/artigos/ap-reel-hemodialise-2026-12-09/): A hemodiálise não cura o rim: ela faz parte do trabalho dele. Sem transplante, quem tem falência crônica segue no tratamento pela vida toda. Em centro, o mais comum são 3 sessões por semana, de algumas horas cada, e a Sociedade Brasileira de Nefrologia lembra que o número varia de pessoa para pessoa.
 - [Revisão de 2019 vê inércia do sono menos provável após cochilo curto](https://thewelfjournal.com.br/artigos/ap-reel-cochilo-curto-2026-12-09/): Uma revisão de 2019, publicada na Nature and Science of Sleep, diz que o cochilo curto torna a inércia do sono, aquela lentidão ao acordar, menos provável. Mas nem sempre afasta. Cochilo longo não é proibido: o CDC diz que pode ser útil para enfermeiros de plantão, ao custo de acordar mais lento.
@@ -57,9 +60,6 @@
 - [Tontura ao levantar corresponde a uma queda breve da pressão arterial](https://thewelfjournal.com.br/artigos/ap-reel-tontura-ao-levantar-2026-12-09/): A tontura ao ficar de pé tem nome: hipotensão ortostática inicial. A pressão cai nos primeiros segundos de pé e volta logo, porque o reflexo corrige rápido. Os manuais falam em meio a um litro de sangue descendo para as pernas e a barriga. Tontura repetida ou desmaio pedem consulta.
 - [Revisão mostra que lança-perfume não tem receita fixa](https://thewelfjournal.com.br/artigos/ap-reel-lanca-perfume-2026-12-09/): O lança-perfume não tem receita fixa: uma revisão de 2019 cita cloreto de etila, éter e clorofórmio, e o tricloroetileno aparece cada vez mais. A NIDA avisa que inalantes podem levar à morte súbita numa única sessão. Se alguém desmaiar ou parar de respirar depois de inalar, ligue 192.
 - [Apendicite atinge de 5 a 9 em cada 100 pessoas ao longo da vida](https://thewelfjournal.com.br/artigos/ap-reel-apendicite-por-video-2026-12-09/): A apendicite acomete de 5 a 9 em cada 100 pessoas em algum momento da vida. A cirurgia pode ser feita por vídeo, com pequenos cortes, e vira cirurgia aberta se o apêndice já estourou ou há aderências. Dor forte na barriga pede pronto atendimento. O texto é editorial, sem estudo único.
-- [Formigamento de braço dormente tem duas levas e sinal nervoso anormal](https://thewelfjournal.com.br/artigos/ap-reel-mao-formigando-2026-12-09/): O formigamento de um braço dormente vem em duas levas: a primeira pode surgir com o braço ainda apoiado, e a segunda começa cerca de meio minuto depois de soltar, quando o sangue já voltou. Um estudo de 1980 registrou fibras de nervo sem sangue disparando sozinhas, fora de ritmo. O sinal é anormal, não ausente.
-- [Fases da cicatrização se sobrepõem, e a cicatriz fica menos forte](https://thewelfjournal.com.br/artigos/ap-reel-como-uma-ferida-cicatriza-2026-12-09/): As fases da cicatrização de uma ferida não andam em fila: elas se sobrepõem, e uma começa antes de a outra acabar. As plaquetas formam um tampão provisório, e uma rede de fibrina deixa esse tampão firme. A pele da cicatriz não recupera toda a força de antes, e clarear pode levar até dois anos.
-- [Braquioplastia não retira músculo, mas tem risco para nervo e vaso](https://thewelfjournal.com.br/artigos/ap-reel-braquioplastia-2026-12-09/): A braquioplastia, cirurgia que retira a pele sobrando do braço, não retira músculo. Mesmo assim, a ASPS, sociedade americana de cirurgiões plásticos, lista dano a músculo, nervo ou vaso entre os riscos, e uma revisão de 2017 registra lesão de nervo como complicação rara. A cicatriz fica na parte de dentro do braço e não some.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
