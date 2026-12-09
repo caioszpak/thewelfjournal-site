@@ -14,14 +14,14 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 47 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 80 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 54 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 55 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 35 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 36 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 78 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 13 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Cirurgia de hemisferectomia atua em crianças com crises que remédios não controlam](https://thewelfjournal.com.br/artigos/ap-reel-hemisferectomia-2026-12-09/): Um texto editorial descreve a hemisferectomia, cirurgia feita sobretudo em crianças quando as crises nascem num só hemisfério do cérebro e os remédios não controlam. O cirurgião retira um pouco de tecido e desconecta o resto. Depois vem a reabilitação, e a mão do lado oposto pode perder a destreza fina.
+- [Texto editorial explica a abstinência de nicotina e o papel da dopamina](https://thewelfjournal.com.br/artigos/ap-reel-cigarro-e-abstinencia-2026-12-09/): Um texto editorial explica que, sem nicotina, a dopamina cai nos circuitos de recompensa do cérebro, e é daí que vêm irritação, ansiedade e fissura. Os receptores ficam menos sensíveis e o cérebro passa a ter mais deles. A melhora após parar vem de estudos observacionais; uma revisão Cochrane de 2021 achou menos ansiedade, com certeza baixa.
+- [Texto editorial defende pequenas trocas na rotina em vez de esperar tempo livre](https://thewelfjournal.com.br/artigos/ap-nao-espere-ter-tempo-2026-12-09/): Um texto editorial do The Welf Journal afirma que esperar ter mais tempo para cuidar da alimentação costuma adiar o começo para sempre, porque a rotina perfeita não existe. A proposta é ajustar a rotina de hoje com trocas pequenas, como marmita pronta e fruta à mão. Não há estudo por trás, e o texto não é plano alimentar.
 - [Torniquete frouxo aperta as veias, mas deixa a artéria aberta](https://thewelfjournal.com.br/artigos/ap-reel-torniquete-frouxo-2026-12-09/): Um torniquete frouxo engana: aperta o bastante para fechar as veias, de pressão baixa, mas não a artéria, de pressão alta. O texto da redação, sem estudo único por trás, orienta colocá-lo de cinco a sete centímetros acima da ferida, preferir o de fábrica e ligar 192.
 - [Mancha vermelha no olho tem nome e quase nunca é grave](https://thewelfjournal.com.br/artigos/ap-reel-olhos-vermelhos-2026-12-09/): A mancha vermelho vivo no olho se chama hemorragia subconjuntival. Costuma aparecer depois de fazer força ou tossir e quase nunca é grave. Olho vermelho, porém, não é sinônimo de conjuntivite. Dor forte, dor ao olhar para a luz ou mudança na visão pedem atendimento urgente. Texto editorial, sem estudo único.
 - [Guias de viagem ligam enjoo no carro ao ouvido interno](https://thewelfjournal.com.br/artigos/ap-reel-enjoo-do-celular-no-carro-2026-12-09/): O enjoo de movimento aparece quando o cérebro compara o que ouvido interno, olhos e corpo informam com o que ele espera do movimento e os sinais não batem. Ler ou usar o celular no carro cria esse conflito. Olhar para um ponto fixo à frente ajuda. Texto editorial, sem estudo único.
@@ -57,9 +60,6 @@
 - [Anestesia geral usa tubo ou máscara laríngea, conforme a cirurgia](https://thewelfjournal.com.br/artigos/ap-reel-anestesia-geral-e-intubacao-2026-12-09/): Na anestesia geral, o anestésico muda a atividade de substâncias químicas do cérebro e bloqueia os sinais dos nervos que chegam até ele. Esse é o mecanismo da perda de consciência, e não cansaço. O tubo na traqueia não é a única via: existe a máscara laríngea. O remédio segue sendo dado durante toda a cirurgia.
 - [Médicos dos EUA adotam OpenEvidence, IA avaliada em US$ 12 bilhões](https://thewelfjournal.com.br/artigos/2026-12-09-bruno-openevidence-m2/): A OpenEvidence, IA de consulta clínica, foi de US$ 1 bilhão a US$ 12 bilhões em avaliação entre o início de 2025 e janeiro de 2026. Segundo a empresa, cerca de 65% dos médicos dos EUA a usaram em abril. É grátis para o médico e paga por anunciantes.
 - [Post de enfermeiro diz que enfermagem some quando o cuidado dá certo](https://thewelfjournal.com.br/artigos/enfermagem-invisivel/): Um vídeo do enfermeiro @kesslerkoetzler.nurse, de 07/12/2026, afirma que o reconhecimento da enfermagem some quando o paciente evolui bem e vai para casa. O texto é opinião de profissional da área. Não traz estudo, número nem dado novo, e não mede o peso da enfermagem em nenhum desfecho clínico.
-- [Estudo associa tempo na natureza a queda de cortisol na cidade](https://thewelfjournal.com.br/artigos/ap-reel-20-minutos-de-natureza-2026-12-08/): Pesquisadores da Universidade de Michigan pediram a 36 moradores de cidade que passassem pelo menos 10 minutos, três vezes por semana, em contato com a natureza, por 8 semanas. O cortisol na saliva caiu mais do que cairia sozinho. O efeito por minuto foi maior entre 20 e 30 minutos. O estudo é pequeno e não teve grupo de comparação.
-- [Escala de 1967 classifica 43 eventos da vida pelo esforço de adaptação](https://thewelfjournal.com.br/artigos/ap-reel-ranking-do-que-mais-estressa-2026-12-08/): Em 1967, dois psiquiatras americanos, Holmes e Rahe, listaram 43 acontecimentos da vida e deram a cada um uma nota de 0 a 100. A nota não mede se o evento é bom ou ruim, e sim quanto ele obriga a pessoa a se reorganizar. Casamento e demissão entram na mesma escala.
-- [OMS aponta animais como medo mais frequente em 22 países](https://thewelfjournal.com.br/artigos/ap-reel-os-medos-mais-comuns-do-mundo-2026-12-08/): Entrevistas da Organização Mundial da Saúde com quase 125 mil pessoas em 22 países mostraram que o medo de animais é o mais frequente, seguido por sangue, ferimento e agulha, e por altura. O de voar ficou em último. Menos de 1 em cada 4 pessoas com fobia recebeu algum tratamento.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
