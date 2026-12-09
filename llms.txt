@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 42 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 81 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 82 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [FENAM marca 18 de dezembro como dia nacional contra trabalho médico precarizado](https://thewelfjournal.com.br/artigos/ap-fenam-dia-nacional-18-de-dezembro-2026-12-09/): A Federação Nacional dos Médicos (FENAM) definiu 18 de dezembro de 2026, uma sexta-feira, como o Dia Nacional Contra o Trabalho Médico Precarizado. A data saiu de assembleia com sindicatos de base e foi anunciada em 8 de dezembro. Não há ordem de parada única: cada sindicato local decide a forma de ação.
 - [Comissão do Senado aprova projeto que proíbe cotas na residência médica](https://thewelfjournal.com.br/artigos/h2-cotas-residencia-senado-v2/): A Comissão de Direitos Humanos e Legislação Participativa do Senado aprovou, em 2 de dezembro de 2026, o PL 452/2025, do senador Dr. Hiran. O texto proíbe cotas e bônus por critério racial, social ou econômico na residência médica e deixa só a nota da prova decidir. O projeto ainda passa por outra comissão e pela Câmara.
 - [Esteira inclinada a 12% gasta 2,5 vezes mais energia que a reta](https://thewelfjournal.com.br/artigos/ap-reel-esteira-reta-x-inclinada-2026-12-09/): Na mesma esteira, à mesma velocidade e pelo mesmo tempo, uma rampa de 12% faz o corpo gastar cerca de 2,5 vezes mais energia. Para um adulto de 80 kg a 5 km/h, a estimativa é de uns 140 kcal em 30 minutos na reta e uns 360 na subida. É média estimada, não medida individual.
 - [Implanon contém só etonogestrel e não leva estrogênio, diz bula](https://thewelfjournal.com.br/artigos/ap-reel-implanon-no-braco-2026-12-09/): O Implanon, implante contraceptivo colocado no braço, tem um único hormônio, o etonogestrel, um progestagênio, sem estrogênio. O efeito principal é suprimir a ovulação. Muco mais grosso e mudanças no endométrio reforçam. A liberação é maior nas primeiras semanas e cai devagar. Após a retirada, a fertilidade pode voltar logo.
@@ -59,7 +60,6 @@
 - [Texto editorial defende pequenas trocas na rotina em vez de esperar tempo livre](https://thewelfjournal.com.br/artigos/ap-nao-espere-ter-tempo-2026-12-09/): Um texto editorial do The Welf Journal afirma que esperar ter mais tempo para cuidar da alimentação costuma adiar o começo para sempre, porque a rotina perfeita não existe. A proposta é ajustar a rotina de hoje com trocas pequenas, como marmita pronta e fruta à mão. Não há estudo por trás, e o texto não é plano alimentar.
 - [Torniquete frouxo aperta as veias, mas deixa a artéria aberta](https://thewelfjournal.com.br/artigos/ap-reel-torniquete-frouxo-2026-12-09/): Um torniquete frouxo engana: aperta o bastante para fechar as veias, de pressão baixa, mas não a artéria, de pressão alta. O texto da redação, sem estudo único por trás, orienta colocá-lo de cinco a sete centímetros acima da ferida, preferir o de fábrica e ligar 192.
 - [Mancha vermelha no olho tem nome e quase nunca é grave](https://thewelfjournal.com.br/artigos/ap-reel-olhos-vermelhos-2026-12-09/): A mancha vermelho vivo no olho se chama hemorragia subconjuntival. Costuma aparecer depois de fazer força ou tossir e quase nunca é grave. Olho vermelho, porém, não é sinônimo de conjuntivite. Dor forte, dor ao olhar para a luz ou mudança na visão pedem atendimento urgente. Texto editorial, sem estudo único.
-- [Guias de viagem ligam enjoo no carro ao ouvido interno](https://thewelfjournal.com.br/artigos/ap-reel-enjoo-do-celular-no-carro-2026-12-09/): O enjoo de movimento aparece quando o cérebro compara o que ouvido interno, olhos e corpo informam com o que ele espera do movimento e os sinais não batem. Ler ou usar o celular no carro cria esse conflito. Olhar para um ponto fixo à frente ajuda. Texto editorial, sem estudo único.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
