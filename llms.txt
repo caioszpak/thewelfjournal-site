@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 119 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 120 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 39 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 47 artigo(s)
@@ -18,18 +18,21 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 34 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 35 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 78 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 13 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 18 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 19 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Torniquete frouxo aperta as veias, mas deixa a artéria aberta](https://thewelfjournal.com.br/artigos/ap-reel-torniquete-frouxo-2026-12-09/): Um torniquete frouxo engana: aperta o bastante para fechar as veias, de pressão baixa, mas não a artéria, de pressão alta. O texto da redação, sem estudo único por trás, orienta colocá-lo de cinco a sete centímetros acima da ferida, preferir o de fábrica e ligar 192.
+- [Mancha vermelha no olho tem nome e quase nunca é grave](https://thewelfjournal.com.br/artigos/ap-reel-olhos-vermelhos-2026-12-09/): A mancha vermelho vivo no olho se chama hemorragia subconjuntival. Costuma aparecer depois de fazer força ou tossir e quase nunca é grave. Olho vermelho, porém, não é sinônimo de conjuntivite. Dor forte, dor ao olhar para a luz ou mudança na visão pedem atendimento urgente. Texto editorial, sem estudo único.
+- [Guias de viagem ligam enjoo no carro ao ouvido interno](https://thewelfjournal.com.br/artigos/ap-reel-enjoo-do-celular-no-carro-2026-12-09/): O enjoo de movimento aparece quando o cérebro compara o que ouvido interno, olhos e corpo informam com o que ele espera do movimento e os sinais não batem. Ler ou usar o celular no carro cria esse conflito. Olhar para um ponto fixo à frente ajuda. Texto editorial, sem estudo único.
 - [Sono por vingança é hábito associado a pouco sono, não doença](https://thewelfjournal.com.br/artigos/ap-reel-sono-por-vinganca-2026-12-09/): Sono por vingança descreve quem adia a hora de deitar para ganhar tempo livre. As fontes tratam como hábito, não doença. O estudo de origem, de 2014, ouviu 177 adultos num questionário online e achou ligação entre adiar o deitar e dormir pouco, sem provar causa. Quem deita e não dorme tem outro problema.
 - [Glicosímetro mostra estimativa da glicose, e nenhum aparelho acerta 100%](https://thewelfjournal.com.br/artigos/ap-reel-glicosimetro-2026-12-09/): O número na tela do glicosímetro é a glicose em miligramas por decilitro de sangue, e é uma estimativa, não um valor exato. Nenhum aparelho nem tira acerta 100% das vezes. Tira mal guardada, altitude e temperatura podem mudar o resultado. Valor estranho sem sintomas pede repetir com tira nova e falar com o médico.
 - [Disco artificial no pescoço é alternativa à fusão para alguns pacientes](https://thewelfjournal.com.br/artigos/ap-reel-artroplastia-cervical-2026-12-09/): A artroplastia cervical troca um disco da coluna do pescoço, ou dois, por um implante. Para alguns pacientes, é alternativa à fusão, que junta as vértebras. A meta é preservar o movimento, mas o osso que cresce em volta pode limitar isso. Nem todos são candidatos, e a fonte é texto editorial, não estudo.
@@ -57,9 +60,6 @@
 - [Estudo associa tempo na natureza a queda de cortisol na cidade](https://thewelfjournal.com.br/artigos/ap-reel-20-minutos-de-natureza-2026-12-08/): Pesquisadores da Universidade de Michigan pediram a 36 moradores de cidade que passassem pelo menos 10 minutos, três vezes por semana, em contato com a natureza, por 8 semanas. O cortisol na saliva caiu mais do que cairia sozinho. O efeito por minuto foi maior entre 20 e 30 minutos. O estudo é pequeno e não teve grupo de comparação.
 - [Escala de 1967 classifica 43 eventos da vida pelo esforço de adaptação](https://thewelfjournal.com.br/artigos/ap-reel-ranking-do-que-mais-estressa-2026-12-08/): Em 1967, dois psiquiatras americanos, Holmes e Rahe, listaram 43 acontecimentos da vida e deram a cada um uma nota de 0 a 100. A nota não mede se o evento é bom ou ruim, e sim quanto ele obriga a pessoa a se reorganizar. Casamento e demissão entram na mesma escala.
 - [OMS aponta animais como medo mais frequente em 22 países](https://thewelfjournal.com.br/artigos/ap-reel-os-medos-mais-comuns-do-mundo-2026-12-08/): Entrevistas da Organização Mundial da Saúde com quase 125 mil pessoas em 22 países mostraram que o medo de animais é o mais frequente, seguido por sangue, ferimento e agulha, e por altura. O de voar ficou em último. Menos de 1 em cada 4 pessoas com fobia recebeu algum tratamento.
-- [Cortisol tem pico após acordar e mínimo à meia-noite, mostra coleta de sangue](https://thewelfjournal.com.br/artigos/ap-reel-hormonio-do-estresse-tem-hora-marcada-2026-12-08/): O cortisol, conhecido como hormônio do estresse, segue um ritmo diário. Pesquisadores colheram sangue de 33 adultos saudáveis a cada 20 minutos, por 24 horas. O nível começa a subir de madrugada, chega ao pico pouco depois de acordar e cai até o mínimo perto da meia-noite. Vale para quem dorme à noite.
-- [Análise de 443 alimentos mostra aminoácidos essenciais em quase todos](https://thewelfjournal.com.br/artigos/h8-443-alimentos-proteina/): Uma análise de 443 alimentos consumidos nos Estados Unidos achou os nove aminoácidos essenciais em quase todos, o que torna pouco útil a divisão entre proteína completa e incompleta. O estudo, publicado no npj Science of Food em 2026, também comparou impacto ambiental, mas não avaliou digestibilidade.
-- [Meta-análise de 139 ensaios põe joelheira à frente contra dor no joelho](https://thewelfjournal.com.br/artigos/h7-ranking-dor-joelho/): Uma meta-análise em rede de 139 ensaios randomizados, com 9.644 pessoas com artrose de joelho, comparou 12 tratamentos sem remédio. A joelheira teve a maior chance de ser a melhor opção, seguida de hidroterapia e exercício. O ultrassom ficou em último na dor e na função. A maioria das diferenças não foi significativa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
