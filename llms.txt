@@ -18,18 +18,21 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 31 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 32 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 78 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 13 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 16 artigo(s)
-- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 8 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 17 artigo(s)
+- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Cãibra noturna na panturrilha costuma ficar sem origem definida](https://thewelfjournal.com.br/artigos/ap-reel-caibra-na-panturrilha-2026-12-09/): Na maioria das vezes, a cãibra da noite na panturrilha não tem origem definida. Idade, exercício puxado, fim da gravidez, pouca água e alguns remédios, como estatinas e diuréticos, estão associados a mais chance. Uma revisão de 2017 não achou evidência de benefício do magnésio, e os manuais sugerem alongar.
+- [Manuais divergem no ângulo da agulha na coleta de sangue](https://thewelfjournal.com.br/artigos/ap-reel-bisel-da-agulha-2026-12-09/): Nos manuais de coleta de sangue, o ângulo da agulha varia, mas o limite de cima é o mesmo: trinta graus. O Manual MSD também orienta a agulha no mesmo sentido em que o sangue corre na veia. Por que o bisel fica para cima, a redação não achou manual nem estudo de coleta que explique.
+- [Alongamento ósseo estético tem recuperação de meses e risco de rigidez](https://thewelfjournal.com.br/artigos/ap-reel-alongamento-osseo-2026-12-09/): O alongamento ósseo usa uma armação por fora da perna ou uma haste dentro do osso. Numa revisão de estudos sobre a versão estética, o ganho médio final foi de 6,7 cm, e o problema mais frequente foi o tornozelo travado com o pé em ponta. O osso novo ainda leva meses para firmar.
 - [Fratura exposta ocorre quando ferida chega até a quebra do osso](https://thewelfjournal.com.br/artigos/ap-reel-tipos-de-fratura-2026-12-09/): Na fratura exposta, o osso nem sempre fura a pele, basta uma ferida que chegue até a quebra, e por ali as bactérias entram. Gesso e tala não colam o osso, só mantêm as pontas alinhadas enquanto o corpo repara. Texto editorial da redação, sem estudo único.
 - [Divertículo de Zenker forma bolsa na garganta e dificulta engolir](https://thewelfjournal.com.br/artigos/ap-reel-diverticulo-de-zenker-2026-12-09/): O divertículo de Zenker é uma bolsa que se forma no fundo da garganta, na passagem para o esôfago. Costuma aparecer depois dos 70 anos, mais em homens. O sintoma mais comum é a dificuldade para engolir, e a comida pode voltar. Na septotomia, a bolsa fica e é aberta para o esôfago.
 - [Luz espalhada à noite nem sempre é astigmatismo, apontam fontes médicas](https://thewelfjournal.com.br/artigos/ap-reel-astigmatismo-2026-12-09/): Luz que espalha ou estoura à noite nem sempre é astigmatismo. Olho seco, catarata e outros problemas também podem espalhar a luz, e só o exame de olhos separa uma causa da outra. A curva desigual pode estar na córnea ou no cristalino. Halo súbito com dor e vômito pede atendimento rápido.
@@ -57,9 +60,6 @@
 - [Aula de bolso explica seis números do hemograma e o que mostram](https://thewelfjournal.com.br/artigos/2026-12-07-h5-hemograma/): O hemograma mede o número e o tamanho das células do sangue. Segundo a MedlinePlus, da Biblioteca Nacional de Medicina dos Estados Unidos, os seis itens do post são hemácias, hemoglobina, hematócrito, o tamanho médio das hemácias, leucócitos e plaquetas. Resultado fora do normal nem sempre é doença, e em geral não há preparo especial.
 - [Aula de bolso mostra a função dos 12 nervos cranianos](https://thewelfjournal.com.br/artigos/2026-12-07-h4-nervos-cranianos/): São 12 pares de nervos cranianos, numerados em algarismos romanos. Segundo o livro OpenStax Anatomy and Physiology 2e, 3 são sensitivos, 5 motores e 4 mistos. Três deles, o III, o IV e o VI, servem só para mover os olhos. O exame de cada um se faz quase sem aparelho.
 - [Epidídimo, tubo de quase 6 metros atrás do testículo, amadurece espermatozoides](https://thewelfjournal.com.br/artigos/2026-12-07-h24-epididimo/): O epidídimo é um tubo enrolado atrás do testículo, em forma de vírgula, que mede quase 6 metros esticado. Segundo o Manual MSD, é nele que os espermatozoides amadurecem e ganham a capacidade de se mover e de fecundar. Ele pode inflamar por infecção sexualmente transmissível ou caxumba.
-- [Modelo estima 2,96 milhões de mortes a menos com sal com potássio](https://thewelfjournal.com.br/artigos/2026-12-07-h17-sal-comum-x-potassio/): Um estudo de modelagem da Nature Health, com 4,6 bilhões de adultos de 193 países, estima que trocar todo o sal comum por sal enriquecido com potássio resultaria em 2,96 milhões de mortes a menos por ano por doença do coração e dos rins. É simulação, não ensaio, e o próprio autor chama a troca total de aspiracional.
-- [Modelo estima queda de iodo com troca de leite por bebida vegetal](https://thewelfjournal.com.br/artigos/2026-12-07-h10-leite-x-bebida-vegetal/): Uma simulação com dados de mais de 3.500 britânicos, publicada na The Lancet Planetary Health, estima que trocar parte dos laticínios por bebidas vegetais do mercado diminuiria a ingestão de iodo, cálcio, riboflavina e vitamina B12. A queda do iodo ficaria entre 13% e 28% na simulação alinhada às metas EAT-Lancet. É modelagem, não medição.
-- [Meta-análise de 8 ensaios não vê efeito da creatina no colesterol](https://thewelfjournal.com.br/artigos/2026-12-07-h9-creatina-gordura-sangue/): Meta-análise de 8 ensaios randomizados com adultos que tomaram creatina ou placebo não encontrou efeito estatisticamente significativo no colesterol total, no LDL, no HDL nem nos triglicérides. A certeza da evidência foi baixa ou muito baixa. Os autores recomendam estudos maiores e mais rigorosos para confirmar o resultado.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
