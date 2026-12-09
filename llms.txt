@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 41 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 79 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 80 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Médicos PJ de Ipatinga paralisam de novo por 4 meses sem pagamento](https://thewelfjournal.com.br/artigos/ipatinga-pj/): Cerca de 125 médicos contratados como PJ pela prefeitura de Ipatinga (MG), estimativa dos próprios médicos, suspenderam desde segunda-feira (7) consultas e procedimentos que podem esperar. Cobram honorários de agosto a novembro. A prefeitura reconhece o atraso e diz que quita tudo em dezembro. Urgência e emergência seguem funcionando. O texto é editorial, sem estudo único.
 - [Embalagem do refrigerante tem riscos incertos, e o efeito do açúcar é conhecido](https://thewelfjournal.com.br/artigos/ap-reel-refrigerante-vidro-lata-ou-plastico-2026-12-09/): Plástico deixa o gás escapar mais; no vidro, a tampa também conta. Num estudo na França, bebidas em vidro tiveram mais microplástico, provavelmente da tinta da tampinha. BPA na lata divide reguladores. O açúcar tem efeito conhecido: a OMS sugere açúcar livre abaixo de 10% das calorias do dia.
 - [Cirurgia usa osso da perna para reconstruir mandíbula e maxilar](https://thewelfjournal.com.br/artigos/ap-reel-fibula-que-vira-mandibula-2026-12-09/): O retalho livre de fíbula transfere um osso da perna, com a própria artéria e veia, para a mandíbula ou o maxilar de cima. O cirurgião molda o osso na forma do espaço que ficou, segundo o Memorial Sloan Kettering. Folhetos do NHS dizem que tirar boa parte da fíbula não deveria atrapalhar a caminhada.
 - [Fontes oficiais desaconselham proteger a língua de quem tem convulsão](https://thewelfjournal.com.br/artigos/ap-reel-convulsao-2026-12-09/): Nem toda crise convulsiva tem tremor: na crise de ausência, a pessoa fica alguns segundos com o olhar parado. Na crise com tremor, não se deve segurar a pessoa nem proteger a língua, e fontes médicas desaconselham a manobra. Ligue 192 se a crise passar de cinco minutos.
@@ -59,7 +60,6 @@
 - [Ibuprofeno bloqueia duas versões da enzima COX, e uma protege o estômago](https://thewelfjournal.com.br/artigos/ap-reel-ibuprofeno-e-a-cox-2026-12-09/): O ibuprofeno bloqueia as duas versões principais da enzima COX. A COX 2 fabrica as prostaglandinas da inflamação e da dor. A COX 1 fabrica as que ajudam a proteger o estômago do ácido. Por isso o remédio pode irritar a mucosa e, em algumas pessoas, aparecer úlcera. A explicação vem de texto editorial, sem estudo único.
 - [Cãibra noturna na panturrilha costuma ficar sem origem definida](https://thewelfjournal.com.br/artigos/ap-reel-caibra-na-panturrilha-2026-12-09/): Na maioria das vezes, a cãibra da noite na panturrilha não tem origem definida. Idade, exercício puxado, fim da gravidez, pouca água e alguns remédios, como estatinas e diuréticos, estão associados a mais chance. Uma revisão de 2017 não achou evidência de benefício do magnésio, e os manuais sugerem alongar.
 - [Manuais divergem no ângulo da agulha na coleta de sangue](https://thewelfjournal.com.br/artigos/ap-reel-bisel-da-agulha-2026-12-09/): Nos manuais de coleta de sangue, o ângulo da agulha varia, mas o limite de cima é o mesmo: trinta graus. O Manual MSD também orienta a agulha no mesmo sentido em que o sangue corre na veia. Por que o bisel fica para cima, a redação não achou manual nem estudo de coleta que explique.
-- [Alongamento ósseo estético tem recuperação de meses e risco de rigidez](https://thewelfjournal.com.br/artigos/ap-reel-alongamento-osseo-2026-12-09/): O alongamento ósseo usa uma armação por fora da perna ou uma haste dentro do osso. Numa revisão de estudos sobre a versão estética, o ganho médio final foi de 6,7 cm, e o problema mais frequente foi o tornozelo travado com o pé em ponta. O osso novo ainda leva meses para firmar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
