@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 116 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 118 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 23 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 38 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 47 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 30 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 31 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 78 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 13 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Fratura exposta ocorre quando ferida chega até a quebra do osso](https://thewelfjournal.com.br/artigos/ap-reel-tipos-de-fratura-2026-12-09/): Na fratura exposta, o osso nem sempre fura a pele, basta uma ferida que chegue até a quebra, e por ali as bactérias entram. Gesso e tala não colam o osso, só mantêm as pontas alinhadas enquanto o corpo repara. Texto editorial da redação, sem estudo único.
+- [Divertículo de Zenker forma bolsa na garganta e dificulta engolir](https://thewelfjournal.com.br/artigos/ap-reel-diverticulo-de-zenker-2026-12-09/): O divertículo de Zenker é uma bolsa que se forma no fundo da garganta, na passagem para o esôfago. Costuma aparecer depois dos 70 anos, mais em homens. O sintoma mais comum é a dificuldade para engolir, e a comida pode voltar. Na septotomia, a bolsa fica e é aberta para o esôfago.
+- [Luz espalhada à noite nem sempre é astigmatismo, apontam fontes médicas](https://thewelfjournal.com.br/artigos/ap-reel-astigmatismo-2026-12-09/): Luz que espalha ou estoura à noite nem sempre é astigmatismo. Olho seco, catarata e outros problemas também podem espalhar a luz, e só o exame de olhos separa uma causa da outra. A curva desigual pode estar na córnea ou no cristalino. Halo súbito com dor e vômito pede atendimento rápido.
 - [Tontura ao levantar corresponde a uma queda breve da pressão arterial](https://thewelfjournal.com.br/artigos/ap-reel-tontura-ao-levantar-2026-12-09/): A tontura ao ficar de pé tem nome: hipotensão ortostática inicial. A pressão cai nos primeiros segundos de pé e volta logo, porque o reflexo corrige rápido. Os manuais falam em meio a um litro de sangue descendo para as pernas e a barriga. Tontura repetida ou desmaio pedem consulta.
 - [Revisão mostra que lança-perfume não tem receita fixa](https://thewelfjournal.com.br/artigos/ap-reel-lanca-perfume-2026-12-09/): O lança-perfume não tem receita fixa: uma revisão de 2019 cita cloreto de etila, éter e clorofórmio, e o tricloroetileno aparece cada vez mais. A NIDA avisa que inalantes podem levar à morte súbita numa única sessão. Se alguém desmaiar ou parar de respirar depois de inalar, ligue 192.
 - [Apendicite atinge de 5 a 9 em cada 100 pessoas ao longo da vida](https://thewelfjournal.com.br/artigos/ap-reel-apendicite-por-video-2026-12-09/): A apendicite acomete de 5 a 9 em cada 100 pessoas em algum momento da vida. A cirurgia pode ser feita por vídeo, com pequenos cortes, e vira cirurgia aberta se o apêndice já estourou ou há aderências. Dor forte na barriga pede pronto atendimento. O texto é editorial, sem estudo único.
@@ -57,9 +60,6 @@
 - [Modelo estima 2,96 milhões de mortes a menos com sal com potássio](https://thewelfjournal.com.br/artigos/2026-12-07-h17-sal-comum-x-potassio/): Um estudo de modelagem da Nature Health, com 4,6 bilhões de adultos de 193 países, estima que trocar todo o sal comum por sal enriquecido com potássio resultaria em 2,96 milhões de mortes a menos por ano por doença do coração e dos rins. É simulação, não ensaio, e o próprio autor chama a troca total de aspiracional.
 - [Modelo estima queda de iodo com troca de leite por bebida vegetal](https://thewelfjournal.com.br/artigos/2026-12-07-h10-leite-x-bebida-vegetal/): Uma simulação com dados de mais de 3.500 britânicos, publicada na The Lancet Planetary Health, estima que trocar parte dos laticínios por bebidas vegetais do mercado diminuiria a ingestão de iodo, cálcio, riboflavina e vitamina B12. A queda do iodo ficaria entre 13% e 28% na simulação alinhada às metas EAT-Lancet. É modelagem, não medição.
 - [Meta-análise de 8 ensaios não vê efeito da creatina no colesterol](https://thewelfjournal.com.br/artigos/2026-12-07-h9-creatina-gordura-sangue/): Meta-análise de 8 ensaios randomizados com adultos que tomaram creatina ou placebo não encontrou efeito estatisticamente significativo no colesterol total, no LDL, no HDL nem nos triglicérides. A certeza da evidência foi baixa ou muito baixa. Os autores recomendam estudos maiores e mais rigorosos para confirmar o resultado.
-- [Alergistas listam cinco sinais de alergia que surge na vida adulta](https://thewelfjournal.com.br/artigos/2026-12-07-h22-alergia-em-adulto/): Alergia pode surgir em qualquer idade, e é mais comum entre os 30 e os 40 anos, segundo alergistas da Cleveland Clinic. Cerca de 10% dos adultos dos Estados Unidos têm alergia alimentar, e em metade dos casos ela começou na vida adulta. Só o teste confirma o diagnóstico. A lista é orientação geral, não diagnóstico.
-- [Estudo mostra picos noturnos de hormônio em pressão alta de origem tratável](https://thewelfjournal.com.br/artigos/2026-12-07-h11-pressao-alta-causa-curavel/): Um estudo de prova de conceito com 60 pacientes, publicado na Science Translational Medicine em 2026, mediu hormônios das suprarrenais por 24 horas em pessoas com hiperaldosteronismo primário, uma forma de pressão alta que atinge de 5 a 20% dos hipertensos. A aldosterona subiu em picos durante o sono e normalizou após cirurgia. O trabalho é pequeno e inicial.
-- [Infarto é problema de circulação e parada cardíaca é falha elétrica](https://thewelfjournal.com.br/artigos/2026-12-07-h6-infarto-x-parada/): Segundo a American Heart Association, infarto é um problema de circulação, com artéria bloqueada, e o coração geralmente continua batendo. Na parada cardíaca há falha elétrica, a pessoa perde a consciência e o pulso. A página diz que a massagem pode dobrar ou até triplicar a chance de sobrevivência.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
