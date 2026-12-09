@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 124 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 125 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 47 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 14 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 42 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 10 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 41 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 42 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 80 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Moleza após o almoço tem relógio biológico e prato pesado como pistas](https://thewelfjournal.com.br/artigos/ap-reel-moleza-depois-do-almoco-2026-12-09/): Num estudo de 2017, o fluxo de sangue para o intestino subiu depois de comer e o do cérebro ficou igual. A queda do começo da tarde faz parte do relógio biológico. Em motoristas jovens que dormiram pouco, um almoço pesado trouxe mais sinais de sono ao volante do que um leve.
+- [Cirurgia de catarata costuma ter alta no mesmo dia, com paciente acordado](https://thewelfjournal.com.br/artigos/ap-reel-cirurgia-de-catarata-2026-12-09/): A catarata acontece quando o cristalino, a lente natural do olho, fica turvo. Na cirurgia, a pessoa fica acordada, com anestesia por colírio, injeção ou os dois. Em geral volta para casa no mesmo dia, mas sem dirigir. Infecção e descolamento de retina são raros, cerca de 1 em cada 3.000 cirurgias cada um.
 - [Médicos PJ de Ipatinga paralisam de novo por 4 meses sem pagamento](https://thewelfjournal.com.br/artigos/ipatinga-pj/): Cerca de 125 médicos contratados como PJ pela prefeitura de Ipatinga (MG), estimativa dos próprios médicos, suspenderam desde segunda-feira (7) consultas e procedimentos que podem esperar. Cobram honorários de agosto a novembro. A prefeitura reconhece o atraso e diz que quita tudo em dezembro. Urgência e emergência seguem funcionando. O texto é editorial, sem estudo único.
 - [Embalagem do refrigerante tem riscos incertos, e o efeito do açúcar é conhecido](https://thewelfjournal.com.br/artigos/ap-reel-refrigerante-vidro-lata-ou-plastico-2026-12-09/): Plástico deixa o gás escapar mais; no vidro, a tampa também conta. Num estudo na França, bebidas em vidro tiveram mais microplástico, provavelmente da tinta da tampinha. BPA na lata divide reguladores. O açúcar tem efeito conhecido: a OMS sugere açúcar livre abaixo de 10% das calorias do dia.
 - [Cirurgia usa osso da perna para reconstruir mandíbula e maxilar](https://thewelfjournal.com.br/artigos/ap-reel-fibula-que-vira-mandibula-2026-12-09/): O retalho livre de fíbula transfere um osso da perna, com a própria artéria e veia, para a mandíbula ou o maxilar de cima. O cirurgião molda o osso na forma do espaço que ficou, segundo o Memorial Sloan Kettering. Folhetos do NHS dizem que tirar boa parte da fíbula não deveria atrapalhar a caminhada.
@@ -58,8 +60,6 @@
 - [Remela clara de manhã é normal, e a amarela ou verde pede médico](https://thewelfjournal.com.br/artigos/ap-reel-remela-2026-12-09/): Um pouco de remela de manhã é normal. Segundo a Universidade de Utah, ela costuma ser clara, branca ou creme. Remela amarela ou verde pede médico, porque pode indicar infecção por bactéria. Conjuntivite com pus que gruda os cílios é contagiosa, e o tratamento depende da causa.
 - [Nariz entupido alternado no resfriado tem nome: ciclo nasal](https://thewelfjournal.com.br/artigos/ap-reel-nariz-entupido-no-resfriado-2026-12-09/): O revezamento do nariz entupido entre um lado e outro tem nome: ciclo nasal. Segundo uma revisão de 2021, a infecção por vírus deixou o ciclo mais intenso e um lado entupiu mais que o outro. Os cornetos incham com alergia e irritação. O serviço de saúde britânico lista nariz entupido como sintoma de resfriado, não de gripe.
 - [Ibuprofeno bloqueia duas versões da enzima COX, e uma protege o estômago](https://thewelfjournal.com.br/artigos/ap-reel-ibuprofeno-e-a-cox-2026-12-09/): O ibuprofeno bloqueia as duas versões principais da enzima COX. A COX 2 fabrica as prostaglandinas da inflamação e da dor. A COX 1 fabrica as que ajudam a proteger o estômago do ácido. Por isso o remédio pode irritar a mucosa e, em algumas pessoas, aparecer úlcera. A explicação vem de texto editorial, sem estudo único.
-- [Cãibra noturna na panturrilha costuma ficar sem origem definida](https://thewelfjournal.com.br/artigos/ap-reel-caibra-na-panturrilha-2026-12-09/): Na maioria das vezes, a cãibra da noite na panturrilha não tem origem definida. Idade, exercício puxado, fim da gravidez, pouca água e alguns remédios, como estatinas e diuréticos, estão associados a mais chance. Uma revisão de 2017 não achou evidência de benefício do magnésio, e os manuais sugerem alongar.
-- [Manuais divergem no ângulo da agulha na coleta de sangue](https://thewelfjournal.com.br/artigos/ap-reel-bisel-da-agulha-2026-12-09/): Nos manuais de coleta de sangue, o ângulo da agulha varia, mas o limite de cima é o mesmo: trinta graus. O Manual MSD também orienta a agulha no mesmo sentido em que o sangue corre na veia. Por que o bisel fica para cima, a redação não achou manual nem estudo de coleta que explique.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
