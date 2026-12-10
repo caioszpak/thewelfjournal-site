@@ -14,14 +14,14 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 84 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 68 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 70 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 17 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 43 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 84 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 15 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 16 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [200 mg de cafeína cabem em 500 ml de café coado](https://thewelfjournal.com.br/artigos/cf-cafeina-comida/): Para chegar a 200 mg de cafeína, a tabela do USDA aponta 500 ml de café coado, cerca de 95 ml de expresso, 1 litro de chá preto, mais de 2 litros de cola ou 250 g de chocolate amargo. A FDA cita 400 mg por dia como limite que costuma ser seguro para adultos.
+- [Meta-análise associa mais vídeo curto a pior atenção e controle do impulso](https://thewelfjournal.com.br/artigos/saramago-conteudo-raso/): Meta-análise de 71 estudos, com 98.299 pessoas, associou mais uso de vídeo curto a pior atenção (r = -.38) e pior controle do impulso (r = -.41). A ligação com saúde mental foi fraca. Por ser observacional, o trabalho, publicado na Psychological Bulletin em 2025, não prova que o vídeo cause o problema.
+- [Frango e pimentão lideram em proteína e vitamina C na comida comum](https://thewelfjournal.com.br/artigos/reis-proteina-vitc/): Entre alimentos comuns, o peito de frango assado tem 31 g de proteína por 100 g, e o pimentão vermelho cru, 128 mg de vitamina C, segundo a tabela americana USDA. Colágeno não tem ranking, porque a tabela não mede. O texto é editorial da redação, sem estudo único por trás.
 - [Semente de abóbora tem 300 mg de magnésio em 55 g, e a banana, em 1,1 kg](https://thewelfjournal.com.br/artigos/mg-magnesio-comida/): Para chegar a 300 mg de magnésio, a tabela do USDA, o Departamento de Agricultura dos EUA, aponta cerca de 55 g de semente de abóbora torrada, 110 g de amêndoa, 130 g de chocolate amargo, 345 g de espinafre cozido ou 1,1 kg de banana. Em suplemento, o limite superior para adultos é 350 mg por dia.
 - [Salmão tem 1 g de ômega 3 em 47 g, e o atum de lata exige 370 g](https://thewelfjournal.com.br/artigos/om-omega3-comida/): Quando se fala em ômega 3 de peixe, contam duas gorduras: EPA e DHA. Segundo a tabela do USDA, 1 g da soma delas está em cerca de 47 g de salmão assado, 100 g de sardinha em óleo, 370 g de atum light ou 740 g de tilápia. O ovo, só com DHA, exigiria 1,7 kg.
 - [Dose de whey de 25 g de proteína equivale a 4 ovos](https://thewelfjournal.com.br/artigos/wh-whey-comida/): Uma dose de whey costuma ter perto de 25 g de proteína, mas a medida muda de marca para marca. Pela tabela do USDA, o órgão de agricultura dos EUA, isso equivale a 4 ovos, 80 g de peito de frango assado, 95 g de carne moída cozida, 100 g de atum ou quase 800 ml de leite.
@@ -57,9 +60,6 @@
 - [Comissão do Senado aprova piso de R$ 100 por sessão de psicologia](https://thewelfjournal.com.br/artigos/ap-piso-dos-psicologos-2026-12-09/): A Comissão de Direitos Humanos do Senado aprovou em 9 de dezembro a sugestão popular que cria piso de R$ 100 por sessão individual de psicologia, de até 50 minutos. A SUG 12/2025 passa a tramitar como projeto de lei. Ainda não é lei. O texto vale para planos de saúde e plataformas digitais.
 - [Retatrutida reduz 25,0% do peso em 80 semanas em ensaio de fase 3](https://thewelfjournal.com.br/artigos/ap-retatrutida-editorial-2026-12-09/): Em ensaio de fase 3 com sorteio e duplo-cego, 2.339 adultos com obesidade, sem diabetes, receberam injeção semanal de retatrutida ou placebo por 80 semanas. Com 9 mg o peso caiu 23,7% e com 12 mg, 25,0%, contra 3,9% no placebo. O remédio é experimental e não está aprovado em lugar nenhum.
 - [FENAM marca 18 de dezembro como dia nacional contra trabalho médico precarizado](https://thewelfjournal.com.br/artigos/ap-fenam-dia-nacional-18-de-dezembro-2026-12-09/): A Federação Nacional dos Médicos (FENAM) definiu 18 de dezembro de 2026, uma sexta-feira, como o Dia Nacional Contra o Trabalho Médico Precarizado. A data saiu de assembleia com sindicatos de base e foi anunciada em 8 de dezembro. Não há ordem de parada única: cada sindicato local decide a forma de ação.
-- [Comissão do Senado aprova projeto que proíbe cotas na residência médica](https://thewelfjournal.com.br/artigos/h2-cotas-residencia-senado-v2/): A Comissão de Direitos Humanos e Legislação Participativa do Senado aprovou, em 2 de dezembro de 2026, o PL 452/2025, do senador Dr. Hiran. O texto proíbe cotas e bônus por critério racial, social ou econômico na residência médica e deixa só a nota da prova decidir. O projeto ainda passa por outra comissão e pela Câmara.
-- [Esteira inclinada a 12% gasta 2,5 vezes mais energia que a reta](https://thewelfjournal.com.br/artigos/ap-reel-esteira-reta-x-inclinada-2026-12-09/): Na mesma esteira, à mesma velocidade e pelo mesmo tempo, uma rampa de 12% faz o corpo gastar cerca de 2,5 vezes mais energia. Para um adulto de 80 kg a 5 km/h, a estimativa é de uns 140 kcal em 30 minutos na reta e uns 360 na subida. É média estimada, não medida individual.
-- [Implanon contém só etonogestrel e não leva estrogênio, diz bula](https://thewelfjournal.com.br/artigos/ap-reel-implanon-no-braco-2026-12-09/): O Implanon, implante contraceptivo colocado no braço, tem um único hormônio, o etonogestrel, um progestagênio, sem estrogênio. O efeito principal é suprimir a ovulação. Muco mais grosso e mudanças no endométrio reforçam. A liberação é maior nas primeiras semanas e cai devagar. Após a retirada, a fertilidade pode voltar logo.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
