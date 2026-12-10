@@ -14,7 +14,7 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 83 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 60 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 61 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 16 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [OMS recomenda 25 g de fibra por dia e o prato dá conta](https://thewelfjournal.com.br/artigos/checklist-25g-fibra/): A Organização Mundial da Saúde recomenda pelo menos 25 g de fibra por dia para adultos. Em post editorial, a redação do The Welf Journal mostra um dia de exemplo que soma 26,5 g, com feijão, aveia, chia e outros alimentos. Não é estudo: as porções são ilustrativas, com valores do USDA.
 - [MEC define supervisão de cursos de Medicina mal avaliados no Enamed](https://thewelfjournal.com.br/artigos/ap-mec-supervisao-cursos-enamed-1-ou-2-2026-12-10/): O Ministério da Educação publicou a Portaria 836, que padroniza a supervisão dos cursos de Medicina com conceito 1 ou 2 no Enamed, a prova nacional que mede a proficiência dos formandos. Medidas cautelares podem vir no dia em que o processo abre. A faculdade tem até dez meses para executar um plano de melhorias.
 - [Suco verde em pó da Jui traz 3 g de fibra por dose](https://thewelfjournal.com.br/artigos/ap-jui-4-propaganda-suco-verde-2026-12-10/): A Jui é um suco verde em pó que a empresa descreve como forma de somar fibra ao dia. Cada dose do sabor limão tem 3 g de fibra, de psyllium e inulina, 23 kcal e nenhum açúcar, segundo a tabela nutricional. A dose cobre 12% dos 25 g diários mínimos da OMS.
 - [Ensaio mostra menos mortes cardiovasculares décadas após cinco anos de estatina](https://thewelfjournal.com.br/artigos/ap-estatina-30-anos-depois-2026-12-10/): Homens escoceses que tomaram pravastatina, uma estatina, por cerca de cinco anos em ensaio com sorteio tiveram 16% menos mortes por doença cardiovascular no acompanhamento de até 29,8 anos. O estudo sorteou 6.595 homens com colesterol alto e sem infarto prévio. A mortalidade geral não foi menor.
@@ -59,7 +60,6 @@
 - [Fontes oficiais desaconselham proteger a língua de quem tem convulsão](https://thewelfjournal.com.br/artigos/ap-reel-convulsao-2026-12-09/): Nem toda crise convulsiva tem tremor: na crise de ausência, a pessoa fica alguns segundos com o olhar parado. Na crise com tremor, não se deve segurar a pessoa nem proteger a língua, e fontes médicas desaconselham a manobra. Ligue 192 se a crise passar de cinco minutos.
 - [Fontes divergem sobre a digestão de quem retirou a vesícula](https://thewelfjournal.com.br/artigos/ap-reel-vida-sem-vesicula-2026-12-09/): A vesícula guarda e concentra a bile, tirando boa parte da água, segundo o Manual MSD. Sem ela, o fígado manda a bile direto para o intestino delgado. Sobre a digestão depois da retirada, as fontes divergem. A Cleveland Clinic cita mais dificuldade com gordura no primeiro mês, e o Manual MSD diz que nada muda.
 - [Cafeína ajuda no alerta de quem dormiu pouco, mas pouco no raciocínio](https://thewelfjournal.com.br/artigos/ap-reel-cafe-e-cansaco-2026-12-09/): A cafeína melhora o alerta e a atenção de quem dormiu pouco, mas ajuda pouco no raciocínio mais complexo. O efeito é maior quando o sono acumulado é grande e em quem não toma café todo dia. O texto é editorial, sem estudo único: reúne artigos de 2015 e 2022 e orientação do NHS.
-- [Médicos PJ de Ipatinga suspendem atendimentos adiáveis por honorários atrasados](https://thewelfjournal.com.br/artigos/ap-paralisacao-medicos-pj-ipatinga-2026-12-09/): Cerca de 125 médicos contratados como PJ pela prefeitura de Ipatinga (MG) suspenderam, desde segunda-feira (7), consultas e procedimentos que podem esperar. Eles cobram honorários de agosto a novembro. A prefeitura reconhece o atraso e diz que quita tudo em dezembro. Urgência e emergência seguem funcionando.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
