@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 83 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 84 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 59 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 16 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Jui lança lata de edição limitada com o Cristo Redentor](https://thewelfjournal.com.br/artigos/jui-lata-cristo-redentor/): A Jui lançou em 10 de dezembro de 2026 a lata Limão Edição Limitada Cristo Redentor, em tiragem única. Parte de cada lata vendida vai para o Amigos do Redentor, programa de que a marca foi a primeira a participar. A dose segue com 3 g de fibra e zero açúcar.
 - [Revisão de 71 estudos mede atenção de quem vê vídeo curto](https://thewelfjournal.com.br/artigos/ap-saramago-e-o-conteudo-raso-editorial-2026-12-10/): Uma revisão de 71 estudos sobre vídeo curto mediu quase só atenção e controle do impulso. Memória e raciocínio foram pouco estudados, então não dá para dizer se há relação com a inteligência. A ligação também pode ir nos dois sentidos: quem tem dificuldade de foco talvez procure mais vídeo curto.
 - [Regulador chinês aperta regras de novelinhas de celular, sem proibir IA](https://thewelfjournal.com.br/artigos/ap-china-novelinhas-de-ia-editorial-2026-12-10/): A China não proibiu a novela de inteligência artificial. O regulador de rádio e TV chamou as plataformas e apertou as regras das novelinhas de celular consideradas vulgares e repetidas, com mais proteção a menores e revisão antes da exibição. Feita com IA ou não, a novelinha segue no ar se cumprir as regras.
 - [Suco de maracujá coado perde 98% da fibra da fruta](https://thewelfjournal.com.br/artigos/versus-fruta-suco-coado/): Segundo a tabela do Departamento de Agricultura dos Estados Unidos, o maracujá roxo cru tem 10,4 g de fibra a cada 100 g e o suco, 0,2 g. O suco retém 1,9% e perde 98%. No suco de laranja, a perda é de 92%, e no de abacaxi, de 86%.
@@ -59,7 +60,6 @@
 - [Cirurgia usa osso da perna para reconstruir mandíbula e maxilar](https://thewelfjournal.com.br/artigos/ap-reel-fibula-que-vira-mandibula-2026-12-09/): O retalho livre de fíbula transfere um osso da perna, com a própria artéria e veia, para a mandíbula ou o maxilar de cima. O cirurgião molda o osso na forma do espaço que ficou, segundo o Memorial Sloan Kettering. Folhetos do NHS dizem que tirar boa parte da fíbula não deveria atrapalhar a caminhada.
 - [Fontes oficiais desaconselham proteger a língua de quem tem convulsão](https://thewelfjournal.com.br/artigos/ap-reel-convulsao-2026-12-09/): Nem toda crise convulsiva tem tremor: na crise de ausência, a pessoa fica alguns segundos com o olhar parado. Na crise com tremor, não se deve segurar a pessoa nem proteger a língua, e fontes médicas desaconselham a manobra. Ligue 192 se a crise passar de cinco minutos.
 - [Fontes divergem sobre a digestão de quem retirou a vesícula](https://thewelfjournal.com.br/artigos/ap-reel-vida-sem-vesicula-2026-12-09/): A vesícula guarda e concentra a bile, tirando boa parte da água, segundo o Manual MSD. Sem ela, o fígado manda a bile direto para o intestino delgado. Sobre a digestão depois da retirada, as fontes divergem. A Cleveland Clinic cita mais dificuldade com gordura no primeiro mês, e o Manual MSD diz que nada muda.
-- [Cafeína ajuda no alerta de quem dormiu pouco, mas pouco no raciocínio](https://thewelfjournal.com.br/artigos/ap-reel-cafe-e-cansaco-2026-12-09/): A cafeína melhora o alerta e a atenção de quem dormiu pouco, mas ajuda pouco no raciocínio mais complexo. O efeito é maior quando o sono acumulado é grande e em quem não toma café todo dia. O texto é editorial, sem estudo único: reúne artigos de 2015 e 2022 e orientação do NHS.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
