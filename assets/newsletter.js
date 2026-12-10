@@ -8,6 +8,17 @@
     return o;
   }
 
+  // Depois do cadastro, um botão leva direto à caixa de entrada da pessoa, já na busca pelo nosso e-mail:
+  // metade de quem se cadastrava pelo site não achava a mensagem de confirmação (9 de 16 até 09/12/2026).
+  function caixaDe(email) {
+    var d = email.split("@")[1].toLowerCase(), de = "newsletter%40thewelfjournal.com.br";
+    if (d === "gmail.com" || d === "googlemail.com") return ["Gmail", "https://mail.google.com/mail/u/0/#search/from%3A" + de + "+in%3Aanywhere+newer_than%3A1d"];
+    if (/^(outlook|hotmail|live|msn)\./.test(d)) return ["Outlook", "https://outlook.live.com/mail/0/"];
+    if (/^(yahoo|ymail)\./.test(d)) return ["Yahoo Mail", "https://mail.yahoo.com/d/search/keyword=from%253A" + de];
+    if (d === "icloud.com" || d === "me.com") return ["iCloud Mail", "https://www.icloud.com/mail"];
+    return null;
+  }
+
   document.querySelectorAll("form[data-news]").forEach(function (f) {
     var st = f.querySelector(".form-status"), btn = f.querySelector("button[type=submit]");
     function msg(t, ok) { st.textContent = t; st.className = "form-status " + (ok ? "ok" : "erro"); st.hidden = false; }
@@ -26,6 +37,13 @@
           guarda("twj_news", "inscrito");
           f.querySelectorAll("label, button, .news-aceite").forEach(function (el) { el.hidden = true; });
           msg("Quase lá. Mandamos um e-mail para " + email + ". Abra e toque em confirmar. Se não achar, olhe em Promoções ou no Spam.", true);
+          var caixa = caixaDe(email);
+          if (caixa) {
+            var l = document.createElement("a");
+            l.className = "botao"; l.href = caixa[1]; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Abrir o " + caixa[0];
+            var pl = document.createElement("p"); pl.className = "news-abrir"; pl.appendChild(l);
+            st.parentNode.insertBefore(pl, st.nextSibling);
+          }
         } else { msg((j && j.erro) || "Não deu certo. Tente de novo em alguns minutos.", false); }
       }).catch(function () { msg("Não deu certo. Tente de novo em alguns minutos.", false); })
         .then(function () { btn.disabled = false; });
