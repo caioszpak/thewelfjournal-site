@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 127 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 128 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
@@ -18,9 +18,9 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 16 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 42 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 43 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 82 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 83 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Aula resume o que cada ritmo do coração faz no sinal elétrico](https://thewelfjournal.com.br/artigos/ap-reel-ritmos-do-coracao-2026-12-10/): No ritmo normal, o comando elétrico nasce no nó sinusal, no alto do átrio direito, e desce pelo coração de 60 a 100 vezes por minuto. Bradicardia é mais lento, taquicardia mais rápido. Nos bloqueios atrioventriculares o sinal atrasa ou falha no caminho entre átrios e ventrículos. Assistolia é a linha reta, parada cardíaca.
+- [Diretriz brasileira de 2025 passa a tratar 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/ap-reel-12-por-8-nao-e-um-numero-2026-12-10/): A Diretriz Brasileira de Hipertensão Arterial de 2025 mudou a régua da pressão: normal agora é abaixo de 12 por 8, e o próprio 12 por 8 já entra como pré-hipertensão. O número de cima mede a contração do coração, o de baixo, o relaxamento. Não é hipertensão, mas é aviso para medir com mais frequência.
+- [Opas alerta para dengue em 2027 após queda de 52% em 2026](https://thewelfjournal.com.br/artigos/ap-opas-dengue-el-nino-2027-2026-12-10/): A Organização Pan-Americana da Saúde fechou 2026 com mais de 2,1 milhões de casos suspeitos de dengue e 767 mortes nas Américas, 52% a menos que no ano anterior. O alerta é para 2027, quando o El Niño pode alterar calor e chuva e a transmissão costuma subir entre janeiro e abril.
 - [Musculação primeiro e cardio leve depois é a ordem sugerida](https://thewelfjournal.com.br/artigos/ap-reel-cardio-antes-ou-depois-do-peso-2026-12-10/): A redação indica musculação primeiro e cardio leve depois. Um cardio forte ou longo antes cansa o músculo, e a pessoa levanta menos peso. Num estudo, a oxidação de gordura no aeróbio foi maior depois de treino de força intenso. Mas queimar mais gordura na hora não é perder gordura no mês.
 - [Liminar do TRF-1 suspende regra do CFM contra calote em médicos](https://thewelfjournal.com.br/artigos/ap-calote-em-medico-regra-do-cfm-suspensa-2026-12-10/): Uma liminar do TRF-1 suspendeu em agosto a Resolução 2.462 do Conselho Federal de Medicina, que previa multa de até 50 anuidades a quem atrasasse pagamento de médico. Os CRMs pararam as apurações baseadas nela. A decisão é provisória. Conselhos estaduais, como o de Mato Grosso, seguem agindo com regras próprias.
 - [Fígado elimina álcool do sangue em ritmo quase constante, mostra revisão](https://thewelfjournal.com.br/artigos/ap-reel-alcool-no-sangue-2026-12-10/): Uma revisão da literatura de 2010 aponta que o fígado tira o álcool do sangue em ritmo quase constante. Em jejum, a queda é de 10 a 15 mg por 100 mL a cada hora. Depois de comer, de 15 a 20. Em desintoxicação, de 25 a 35. São médias, não valem para uma pessoa específica.
@@ -57,9 +60,6 @@
 - [Osso se regenera sozinho e a placa de metal só precisa segurar](https://thewelfjournal.com.br/artigos/ap-reel-placa-e-parafusos-2026-12-09/): O osso é um dos poucos tecidos que se curam sem deixar cicatriz fibrosa. Por isso, a placa e os parafusos só precisam manter os pedaços firmes. Quando a placa comprime bem a fratura, o osso solda direto; com menos rigidez, forma um calo antes de fechar. O tempo vai de semanas a um ano ou mais.
 - [Hemodiálise não cura o rim e, sem transplante, segue pela vida toda](https://thewelfjournal.com.br/artigos/ap-reel-hemodialise-2026-12-09/): A hemodiálise não cura o rim: ela faz parte do trabalho dele. Sem transplante, quem tem falência crônica segue no tratamento pela vida toda. Em centro, o mais comum são 3 sessões por semana, de algumas horas cada, e a Sociedade Brasileira de Nefrologia lembra que o número varia de pessoa para pessoa.
 - [Revisão de 2019 vê inércia do sono menos provável após cochilo curto](https://thewelfjournal.com.br/artigos/ap-reel-cochilo-curto-2026-12-09/): Uma revisão de 2019, publicada na Nature and Science of Sleep, diz que o cochilo curto torna a inércia do sono, aquela lentidão ao acordar, menos provável. Mas nem sempre afasta. Cochilo longo não é proibido: o CDC diz que pode ser útil para enfermeiros de plantão, ao custo de acordar mais lento.
-- [Aparelho automático de pressão calcula os valores pelas oscilações no manguito](https://thewelfjournal.com.br/artigos/ap-reel-por-que-o-aparelho-de-pressao-aperta-2026-12-09/): O aparelho automático de pressão não escuta o coração. Ele lê pequenas oscilações de pressão dentro do manguito e calcula os dois números com uma fórmula de cada fabricante. Manguito pequeno demais pode somar até 20 mmHg na pressão de cima; grande demais diminui o resultado.
-- [Iridotomia protege a visão restante, mas não desfaz o dano do glaucoma](https://thewelfjournal.com.br/artigos/ap-reel-glaucoma-e-iridotomia-2026-12-09/): No glaucoma de ângulo fechado, a íris curvada fecha o canto por onde o líquido do olho sairia. A iridotomia a laser protege a visão que restou, mas não desfaz o dano já ocorrido. Dor forte num olho, com olho vermelho e visão embaçada, é emergência e pede pronto atendimento imediato.
-- [Cisto sinovial pode voltar mesmo após cirurgia, e muitas vezes dispensa tratamento](https://thewelfjournal.com.br/artigos/ap-reel-cisto-sinovial-2026-12-09/): O cisto sinovial tem líquido gelatinoso, rico em ácido hialurônico, parecido com o da articulação, mas não igual. Muitas vezes não precisa de tratamento. Pode voltar mesmo depois da cirurgia, e as fontes não concordam no quanto. Cabe ao médico decidir entre esperar, esvaziar ou operar. Não estoure o cisto em casa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
