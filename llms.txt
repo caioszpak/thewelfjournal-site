@@ -14,12 +14,12 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 82 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 59 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 60 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 16 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 43 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 37 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 83 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 14 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Suco verde em pó da Jui traz 3 g de fibra por dose](https://thewelfjournal.com.br/artigos/ap-jui-4-propaganda-suco-verde-2026-12-10/): A Jui é um suco verde em pó que a empresa descreve como forma de somar fibra ao dia. Cada dose do sabor limão tem 3 g de fibra, de psyllium e inulina, 23 kcal e nenhum açúcar, segundo a tabela nutricional. A dose cobre 12% dos 25 g diários mínimos da OMS.
+- [Ensaio mostra menos mortes cardiovasculares décadas após cinco anos de estatina](https://thewelfjournal.com.br/artigos/ap-estatina-30-anos-depois-2026-12-10/): Homens escoceses que tomaram pravastatina, uma estatina, por cerca de cinco anos em ensaio com sorteio tiveram 16% menos mortes por doença cardiovascular no acompanhamento de até 29,8 anos. O estudo sorteou 6.595 homens com colesterol alto e sem infarto prévio. A mortalidade geral não foi menor.
 - [OMS recomenda 25 g de fibra por dia para adultos, e o feijão cobre mais de um terço](https://thewelfjournal.com.br/artigos/ap-jui-3-checklist-25-g-de-fibra-2026-12-10/): A Organização Mundial da Saúde recomenda pelo menos 25 g de fibra por dia para adultos. Segundo post editorial da redação, sem estudo único por trás, a meta cabe em um dia comum: o feijão sozinho entrega mais de um terço da conta. Feijão, aveia, chia e fruta com casca e semente são os atalhos mais fáceis.
 - [Suco coado perde até 98% da fibra do maracujá, mostra tabela dos EUA](https://thewelfjournal.com.br/artigos/ap-jui-2-versus-fruta-x-suco-2026-12-10/): Na comparação da redação, o suco coado perde grande parte da fibra da fruta: no maracujá, a perda chega a 98%. Os números são da tabela de composição de alimentos do Departamento de Agricultura dos Estados Unidos, por 100 g. Bater sem coar ou comer a fruta inteira mantém a fibra no copo.
 - [Maracujá lidera fibra entre frutas da estação, diz tabela dos EUA](https://thewelfjournal.com.br/artigos/ap-jui-1-ranking-frutas-com-fibra-2026-12-10/): O maracujá é a fruta com mais fibra no ranking da redação, que compara frutas da estação em gramas a cada 100 g da fruta crua. Os números vêm da tabela de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A OMS recomenda pelo menos 25 g de fibra por dia para adultos.
@@ -58,8 +60,6 @@
 - [Cafeína ajuda no alerta de quem dormiu pouco, mas pouco no raciocínio](https://thewelfjournal.com.br/artigos/ap-reel-cafe-e-cansaco-2026-12-09/): A cafeína melhora o alerta e a atenção de quem dormiu pouco, mas ajuda pouco no raciocínio mais complexo. O efeito é maior quando o sono acumulado é grande e em quem não toma café todo dia. O texto é editorial, sem estudo único: reúne artigos de 2015 e 2022 e orientação do NHS.
 - [Médicos PJ de Ipatinga suspendem atendimentos adiáveis por honorários atrasados](https://thewelfjournal.com.br/artigos/ap-paralisacao-medicos-pj-ipatinga-2026-12-09/): Cerca de 125 médicos contratados como PJ pela prefeitura de Ipatinga (MG) suspenderam, desde segunda-feira (7), consultas e procedimentos que podem esperar. Eles cobram honorários de agosto a novembro. A prefeitura reconhece o atraso e diz que quita tudo em dezembro. Urgência e emergência seguem funcionando.
 - [Pneumotórax hipertensivo é emergência clínica tratada sem esperar o raio X](https://thewelfjournal.com.br/artigos/ap-reel-pneumotorax-hipertensivo-2026-12-09/): No pneumotórax hipertensivo, uma lesão funciona como válvula de sentido único. O ar entra no espaço em volta do pulmão ao puxar o ar e não consegue sair. O diagnóstico é clínico, e a equipe não espera o raio X para tirar o ar. Este é um texto editorial, sem estudo único por trás.
-- [Tremor na pálpebra é mioquimia palpebral e em geral não é grave](https://thewelfjournal.com.br/artigos/ap-reel-palpebra-tremendo-2026-12-09/): O tremor na pálpebra tem nome. É a mioquimia palpebral. São contrações finas e involuntárias do músculo em volta do olho, e em geral não são nada grave. Estresse, cansaço, sono curto, cafeína e excesso de álcool aparecem entre os gatilhos. Este é um texto editorial, sem estudo único por trás.
-- [Roxo na pele vira hematoma quando o acúmulo de sangue é maior](https://thewelfjournal.com.br/artigos/ap-reel-hematoma-2026-12-09/): No dia a dia, o roxo na pele é chamado de hematoma. Para o médico, hematoma é um acúmulo maior de sangue, que costuma fazer volume, doer ao toque e demorar mais para sumir. O texto lista sinais para procurar atendimento, como roxo sem pancada ou que dure mais de duas semanas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
