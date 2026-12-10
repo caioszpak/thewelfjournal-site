@@ -14,7 +14,7 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 84 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 61 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 62 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 17 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Maracujá tem 26 vezes mais fibra que a melancia, mostra tabela do USDA](https://thewelfjournal.com.br/artigos/ranking-frutas-fibra-jui/): O maracujá roxo tem 10,4 g de fibra a cada 100 g de fruta crua, e a melancia, 0,4 g, ou seja, 26 vezes menos. Os dados são da tabela de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A Organização Mundial da Saúde recomenda pelo menos 25 g de fibra por dia para adultos.
 - [Salmão traz mais ômega 3 que atum de lata e tilápia](https://thewelfjournal.com.br/artigos/ap-omega-3-na-comida-de-verdade-2026-12-10/): Uma posta pequena de salmão já chega a 1 g de EPA e DHA, as duas gorduras do ômega 3 de peixe. O atum de lata pede quase quatro vezes mais para o mesmo total, e a tilápia quase não tem. Na cápsula, conta a soma de EPA e DHA no rótulo.
 - [Semente de abóbora tem mais magnésio que banana, aponta comparação de alimentos](https://thewelfjournal.com.br/artigos/ap-magnesio-na-comida-de-verdade-2026-12-10/): Um punhado e meio de semente de abóbora entrega 300 mg de magnésio. Para o mesmo total, seria preciso comer mais de um quilo de banana. Em suplemento, o teto seguro para adultos é 350 mg por dia, e o magnésio que vem da comida não entra nesse limite.
 - [Café concentra mais cafeína que chá, cola e chocolate amargo, mostra comparação](https://thewelfjournal.com.br/artigos/ap-cafeina-na-comida-de-verdade-2026-12-10/): Uma dose de 200 mg de cafeína, comum em pré-treinos em pó, equivale a duas canecas grandes de café coado. O mesmo total pede um litro de chá preto ou mais de dois litros de refrigerante de cola. A agência de alimentos dos EUA considera seguro até 400 mg por dia para a maioria dos adultos.
@@ -59,7 +60,6 @@
 - [Moleza após o almoço tem relógio biológico e prato pesado como pistas](https://thewelfjournal.com.br/artigos/ap-reel-moleza-depois-do-almoco-2026-12-09/): Num estudo de 2017, o fluxo de sangue para o intestino subiu depois de comer e o do cérebro ficou igual. A queda do começo da tarde faz parte do relógio biológico. Em motoristas jovens que dormiram pouco, um almoço pesado trouxe mais sinais de sono ao volante do que um leve.
 - [Cirurgia de catarata costuma ter alta no mesmo dia, com paciente acordado](https://thewelfjournal.com.br/artigos/ap-reel-cirurgia-de-catarata-2026-12-09/): A catarata acontece quando o cristalino, a lente natural do olho, fica turvo. Na cirurgia, a pessoa fica acordada, com anestesia por colírio, injeção ou os dois. Em geral volta para casa no mesmo dia, mas sem dirigir. Infecção e descolamento de retina são raros, cerca de 1 em cada 3.000 cirurgias cada um.
 - [Médicos PJ de Ipatinga paralisam de novo por 4 meses sem pagamento](https://thewelfjournal.com.br/artigos/ipatinga-pj/): Cerca de 125 médicos contratados como PJ pela prefeitura de Ipatinga (MG), estimativa dos próprios médicos, suspenderam desde segunda-feira (7) consultas e procedimentos que podem esperar. Cobram honorários de agosto a novembro. A prefeitura reconhece o atraso e diz que quita tudo em dezembro. Urgência e emergência seguem funcionando. O texto é editorial, sem estudo único.
-- [Embalagem do refrigerante tem riscos incertos, e o efeito do açúcar é conhecido](https://thewelfjournal.com.br/artigos/ap-reel-refrigerante-vidro-lata-ou-plastico-2026-12-09/): Plástico deixa o gás escapar mais; no vidro, a tampa também conta. Num estudo na França, bebidas em vidro tiveram mais microplástico, provavelmente da tinta da tampinha. BPA na lata divide reguladores. O açúcar tem efeito conhecido: a OMS sugere açúcar livre abaixo de 10% das calorias do dia.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
