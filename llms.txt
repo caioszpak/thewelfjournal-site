@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 126 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 127 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Fígado elimina álcool do sangue em ritmo quase constante, mostra revisão](https://thewelfjournal.com.br/artigos/ap-reel-alcool-no-sangue-2026-12-10/): Uma revisão da literatura de 2010 aponta que o fígado tira o álcool do sangue em ritmo quase constante. Em jejum, a queda é de 10 a 15 mg por 100 mL a cada hora. Depois de comer, de 15 a 20. Em desintoxicação, de 25 a 35. São médias, não valem para uma pessoa específica.
 - [Comissão do Senado aprova piso de R$ 100 por sessão de psicologia](https://thewelfjournal.com.br/artigos/ap-piso-dos-psicologos-2026-12-09/): A Comissão de Direitos Humanos do Senado aprovou em 9 de dezembro a sugestão popular que cria piso de R$ 100 por sessão individual de psicologia, de até 50 minutos. A SUG 12/2025 passa a tramitar como projeto de lei. Ainda não é lei. O texto vale para planos de saúde e plataformas digitais.
 - [Retatrutida reduz 25,0% do peso em 80 semanas em ensaio de fase 3](https://thewelfjournal.com.br/artigos/ap-retatrutida-editorial-2026-12-09/): Em ensaio de fase 3 com sorteio e duplo-cego, 2.339 adultos com obesidade, sem diabetes, receberam injeção semanal de retatrutida ou placebo por 80 semanas. Com 9 mg o peso caiu 23,7% e com 12 mg, 25,0%, contra 3,9% no placebo. O remédio é experimental e não está aprovado em lugar nenhum.
 - [FENAM marca 18 de dezembro como dia nacional contra trabalho médico precarizado](https://thewelfjournal.com.br/artigos/ap-fenam-dia-nacional-18-de-dezembro-2026-12-09/): A Federação Nacional dos Médicos (FENAM) definiu 18 de dezembro de 2026, uma sexta-feira, como o Dia Nacional Contra o Trabalho Médico Precarizado. A data saiu de assembleia com sindicatos de base e foi anunciada em 8 de dezembro. Não há ordem de parada única: cada sindicato local decide a forma de ação.
@@ -59,7 +60,6 @@
 - [Cisto sinovial pode voltar mesmo após cirurgia, e muitas vezes dispensa tratamento](https://thewelfjournal.com.br/artigos/ap-reel-cisto-sinovial-2026-12-09/): O cisto sinovial tem líquido gelatinoso, rico em ácido hialurônico, parecido com o da articulação, mas não igual. Muitas vezes não precisa de tratamento. Pode voltar mesmo depois da cirurgia, e as fontes não concordam no quanto. Cabe ao médico decidir entre esperar, esvaziar ou operar. Não estoure o cisto em casa.
 - [Cirurgia de hemisferectomia atua em crianças com crises que remédios não controlam](https://thewelfjournal.com.br/artigos/ap-reel-hemisferectomia-2026-12-09/): Um texto editorial descreve a hemisferectomia, cirurgia feita sobretudo em crianças quando as crises nascem num só hemisfério do cérebro e os remédios não controlam. O cirurgião retira um pouco de tecido e desconecta o resto. Depois vem a reabilitação, e a mão do lado oposto pode perder a destreza fina.
 - [Texto editorial explica a abstinência de nicotina e o papel da dopamina](https://thewelfjournal.com.br/artigos/ap-reel-cigarro-e-abstinencia-2026-12-09/): Um texto editorial explica que, sem nicotina, a dopamina cai nos circuitos de recompensa do cérebro, e é daí que vêm irritação, ansiedade e fissura. Os receptores ficam menos sensíveis e o cérebro passa a ter mais deles. A melhora após parar vem de estudos observacionais; uma revisão Cochrane de 2021 achou menos ansiedade, com certeza baixa.
-- [Texto editorial defende pequenas trocas na rotina em vez de esperar tempo livre](https://thewelfjournal.com.br/artigos/ap-nao-espere-ter-tempo-2026-12-09/): Um texto editorial do The Welf Journal afirma que esperar ter mais tempo para cuidar da alimentação costuma adiar o começo para sempre, porque a rotina perfeita não existe. A proposta é ajustar a rotina de hoje com trocas pequenas, como marmita pronta e fruta à mão. Não há estudo por trás, e o texto não é plano alimentar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
