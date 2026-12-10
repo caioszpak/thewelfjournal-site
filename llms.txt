@@ -14,7 +14,7 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 83 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 61 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 63 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 16 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Suco de maracujá coado perde 98% da fibra da fruta](https://thewelfjournal.com.br/artigos/versus-fruta-suco-coado/): Segundo a tabela do Departamento de Agricultura dos Estados Unidos, o maracujá roxo cru tem 10,4 g de fibra a cada 100 g e o suco, 0,2 g. O suco retém 1,9% e perde 98%. No suco de laranja, a perda é de 92%, e no de abacaxi, de 86%.
+- [Maracujá lidera ranking de fibra e melancia fica no fim da lista](https://thewelfjournal.com.br/artigos/ranking-frutas-fibra/): O maracujá tem 10,4 g de fibra a cada 100 g de fruta crua, segundo a tabela de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A melancia tem 0,4 g, 26 vezes menos. A Organização Mundial da Saúde recomenda pelo menos 25 g de fibra por dia para adultos.
 - [OMS recomenda 25 g de fibra por dia e o prato dá conta](https://thewelfjournal.com.br/artigos/checklist-25g-fibra/): A Organização Mundial da Saúde recomenda pelo menos 25 g de fibra por dia para adultos. Em post editorial, a redação do The Welf Journal mostra um dia de exemplo que soma 26,5 g, com feijão, aveia, chia e outros alimentos. Não é estudo: as porções são ilustrativas, com valores do USDA.
 - [MEC define supervisão de cursos de Medicina mal avaliados no Enamed](https://thewelfjournal.com.br/artigos/ap-mec-supervisao-cursos-enamed-1-ou-2-2026-12-10/): O Ministério da Educação publicou a Portaria 836, que padroniza a supervisão dos cursos de Medicina com conceito 1 ou 2 no Enamed, a prova nacional que mede a proficiência dos formandos. Medidas cautelares podem vir no dia em que o processo abre. A faculdade tem até dez meses para executar um plano de melhorias.
 - [Suco verde em pó da Jui traz 3 g de fibra por dose](https://thewelfjournal.com.br/artigos/ap-jui-4-propaganda-suco-verde-2026-12-10/): A Jui é um suco verde em pó que a empresa descreve como forma de somar fibra ao dia. Cada dose do sabor limão tem 3 g de fibra, de psyllium e inulina, 23 kcal e nenhum açúcar, segundo a tabela nutricional. A dose cobre 12% dos 25 g diários mínimos da OMS.
@@ -58,8 +60,6 @@
 - [Embalagem do refrigerante tem riscos incertos, e o efeito do açúcar é conhecido](https://thewelfjournal.com.br/artigos/ap-reel-refrigerante-vidro-lata-ou-plastico-2026-12-09/): Plástico deixa o gás escapar mais; no vidro, a tampa também conta. Num estudo na França, bebidas em vidro tiveram mais microplástico, provavelmente da tinta da tampinha. BPA na lata divide reguladores. O açúcar tem efeito conhecido: a OMS sugere açúcar livre abaixo de 10% das calorias do dia.
 - [Cirurgia usa osso da perna para reconstruir mandíbula e maxilar](https://thewelfjournal.com.br/artigos/ap-reel-fibula-que-vira-mandibula-2026-12-09/): O retalho livre de fíbula transfere um osso da perna, com a própria artéria e veia, para a mandíbula ou o maxilar de cima. O cirurgião molda o osso na forma do espaço que ficou, segundo o Memorial Sloan Kettering. Folhetos do NHS dizem que tirar boa parte da fíbula não deveria atrapalhar a caminhada.
 - [Fontes oficiais desaconselham proteger a língua de quem tem convulsão](https://thewelfjournal.com.br/artigos/ap-reel-convulsao-2026-12-09/): Nem toda crise convulsiva tem tremor: na crise de ausência, a pessoa fica alguns segundos com o olhar parado. Na crise com tremor, não se deve segurar a pessoa nem proteger a língua, e fontes médicas desaconselham a manobra. Ligue 192 se a crise passar de cinco minutos.
-- [Fontes divergem sobre a digestão de quem retirou a vesícula](https://thewelfjournal.com.br/artigos/ap-reel-vida-sem-vesicula-2026-12-09/): A vesícula guarda e concentra a bile, tirando boa parte da água, segundo o Manual MSD. Sem ela, o fígado manda a bile direto para o intestino delgado. Sobre a digestão depois da retirada, as fontes divergem. A Cleveland Clinic cita mais dificuldade com gordura no primeiro mês, e o Manual MSD diz que nada muda.
-- [Cafeína ajuda no alerta de quem dormiu pouco, mas pouco no raciocínio](https://thewelfjournal.com.br/artigos/ap-reel-cafe-e-cansaco-2026-12-09/): A cafeína melhora o alerta e a atenção de quem dormiu pouco, mas ajuda pouco no raciocínio mais complexo. O efeito é maior quando o sono acumulado é grande e em quem não toma café todo dia. O texto é editorial, sem estudo único: reúne artigos de 2015 e 2022 e orientação do NHS.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
