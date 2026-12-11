@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 128 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 129 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 43 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 87 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 88 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 16 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 6 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Casos de Covid sobem com variante PJ 2.1 e infectologista indica máscara](https://thewelfjournal.com.br/artigos/ap-covid-variante-pj-2-1-e-mascara-2026-12-11/): Uma nova linhagem do coronavírus, a PJ 2.1, apelidada de variante canadense, acompanha a alta de casos de Covid-19. As vacinas atuais parecem dar proteção ao menos parcial, e a maioria dos casos é leve. Quem tem sintoma respiratório deve usar máscara desde o primeiro sintoma, segundo o infectologista Alexandre Naime, da Unesp.
+- [Inca estima 272 mil casos anuais de câncer de pele no Brasil](https://thewelfjournal.com.br/artigos/ap-cancer-de-pele-8-sinais-2026-12-11/): O Instituto Nacional de Câncer estima 272 mil casos de câncer de pele por ano no Brasil entre 2026 e 2028. A maioria é de tipos de crescimento lento e alta chance de cura. O melanoma é minoria, mas pode se espalhar para outros órgãos se passar despercebido.
 - [FENAM marca para 18 de dezembro dia nacional contra trabalho médico precarizado](https://thewelfjournal.com.br/artigos/fenam-dia-nacional-18-de-dezembro-2026-12-09/): A Federação Nacional dos Médicos (FENAM) definiu 18 de dezembro de 2026 como Dia Nacional Contra o Trabalho Médico Precarizado, em assembleia com sindicatos de base. A entidade anunciou a data em 8 de dezembro. Cada sindicato local escolhe a forma de ação, que pode ir de paralisação a manifestações e reuniões com órgãos públicos.
 - [Plantonista pressionado a assinar contrato tem vias previstas em norma](https://thewelfjournal.com.br/artigos/assinar-ou-sair-da-escala-2026-12-08/): O Código de Ética Médica permite ao médico recusar trabalho em condições indignas e suspender atividades sem remuneração justa, avisando o Conselho Regional de Medicina. O Ministério Público do Trabalho aceita denúncia anônima, e o sindicato pode agir em nome da categoria. O prazo para cobrar na Justiça é de 5 anos, até 2 anos após sair.
 - [Comissão do Senado aprova piso de R$ 100 por sessão de psicologia](https://thewelfjournal.com.br/artigos/piso-dos-psicologos-2026-12-09/): A Comissão de Direitos Humanos do Senado aprovou em 9 de dezembro de 2026 a sugestão popular que fixa piso de R$ 100 por sessão individual de psicologia, de até 50 minutos. A SUG 12/2025 passa a tramitar como projeto de lei. Ainda não é lei, e o texto vale para planos de saúde e plataformas.
@@ -58,8 +60,6 @@
 - [OMS recomenda 25 g de fibra por dia e o prato dá conta](https://thewelfjournal.com.br/artigos/checklist-25g-fibra/): A Organização Mundial da Saúde recomenda pelo menos 25 g de fibra por dia para adultos. Em post editorial, a redação do The Welf Journal mostra um dia de exemplo que soma 26,5 g, com feijão, aveia, chia e outros alimentos. Não é estudo: as porções são ilustrativas, com valores do USDA.
 - [MEC define supervisão de cursos de Medicina mal avaliados no Enamed](https://thewelfjournal.com.br/artigos/ap-mec-supervisao-cursos-enamed-1-ou-2-2026-12-10/): O Ministério da Educação publicou a Portaria 836, que padroniza a supervisão dos cursos de Medicina com conceito 1 ou 2 no Enamed, a prova nacional que mede a proficiência dos formandos. Medidas cautelares podem vir no dia em que o processo abre. A faculdade tem até dez meses para executar um plano de melhorias.
 - [Ensaio mostra menos mortes cardiovasculares décadas após cinco anos de estatina](https://thewelfjournal.com.br/artigos/ap-estatina-30-anos-depois-2026-12-10/): Homens escoceses que tomaram pravastatina, uma estatina, por cerca de cinco anos em ensaio com sorteio tiveram 16% menos mortes por doença cardiovascular no acompanhamento de até 29,8 anos. O estudo sorteou 6.595 homens com colesterol alto e sem infarto prévio. A mortalidade geral não foi menor.
-- [Aula resume o que cada ritmo do coração faz no sinal elétrico](https://thewelfjournal.com.br/artigos/ap-reel-ritmos-do-coracao-2026-12-10/): No ritmo normal, o comando elétrico nasce no nó sinusal, no alto do átrio direito, e desce pelo coração de 60 a 100 vezes por minuto. Bradicardia é mais lento, taquicardia mais rápido. Nos bloqueios atrioventriculares o sinal atrasa ou falha no caminho entre átrios e ventrículos. Assistolia é a linha reta, parada cardíaca.
-- [Diretriz brasileira de 2025 passa a tratar 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/ap-reel-12-por-8-nao-e-um-numero-2026-12-10/): A Diretriz Brasileira de Hipertensão Arterial de 2025 mudou a régua da pressão: normal agora é abaixo de 12 por 8, e o próprio 12 por 8 já entra como pré-hipertensão. O número de cima mede a contração do coração, o de baixo, o relaxamento. Não é hipertensão, mas é aviso para medir com mais frequência.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
