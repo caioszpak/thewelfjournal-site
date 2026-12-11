@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 17 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 45 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 46 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 91 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 16 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 16 artigo(s)
 
 ## Artigos recentes
+- [Revisão da USP ensina a ler raio-X de tórax em sequência fixa](https://thewelfjournal.com.br/artigos/ap-raio-x-de-torax-em-ordem-aula-de-bolso-2026-12-11/): Uma revisão publicada na revista Medicina (Ribeirão Preto), da USP, propõe checar primeiro a técnica do raio-X de tórax e só depois ler a imagem, sempre na mesma sequência. O exame padrão é feito de pé, em inspiração profunda, com duas imagens, uma de costas e outra de perfil. Não é laudo.
 - [Aula resume os quatro ligamentos do joelho e como cada um rompe](https://thewelfjournal.com.br/artigos/ligamentos-do-joelho-aula-de-bolso-2026-12-11/): O joelho tem dois ligamentos colaterais, que impedem o movimento de lado, e dois cruzados, que limitam o movimento para a frente e para trás. Segundo o Manual MSD, os mais lesionados são o colateral medial e o cruzado anterior. Um estalido na hora da lesão costuma indicar ligamento rompido.
 - [Futebol profissional foi associado a risco dobrado de doença do neurônio motor](https://thewelfjournal.com.br/artigos/futebol-e-doenca-do-neuronio-motor-2026-12-11/): Uma análise de registros de saúde de mais de 26 mil jogadores homens, de 1946 a 2015, associou o futebol profissional a risco de cerca de 1 em 150 de doença do neurônio motor, contra 1 em 300 na população. Os dados foram apresentados em simpósio, sem artigo publicado, e não mostram que o futebol seja a origem.
 - [Cada classe de antibiótico mira uma peça diferente da bactéria](https://thewelfjournal.com.br/artigos/antibioticos-e-seus-alvos-aula-de-bolso-2026-12-11/): Cada classe de antibiótico atua em uma peça da bactéria: a parede, a produção de proteínas, a cópia do DNA ou o ácido fólico. O Manual MSD diz que o uso exige evidência de infecção bacteriana e que a resistência esteve associada a quase 5 milhões de mortes no mundo em 2019.
@@ -59,7 +60,6 @@
 - [Salmão traz mais ômega 3 que atum de lata e tilápia](https://thewelfjournal.com.br/artigos/ap-omega-3-na-comida-de-verdade-2026-12-10/): Uma posta pequena de salmão já chega a 1 g de EPA e DHA, as duas gorduras do ômega 3 de peixe. O atum de lata pede quase quatro vezes mais para o mesmo total, e a tilápia quase não tem. Na cápsula, conta a soma de EPA e DHA no rótulo.
 - [Semente de abóbora tem mais magnésio que banana, aponta comparação de alimentos](https://thewelfjournal.com.br/artigos/ap-magnesio-na-comida-de-verdade-2026-12-10/): Um punhado e meio de semente de abóbora entrega 300 mg de magnésio. Para o mesmo total, seria preciso comer mais de um quilo de banana. Em suplemento, o teto seguro para adultos é 350 mg por dia, e o magnésio que vem da comida não entra nesse limite.
 - [Café concentra mais cafeína que chá, cola e chocolate amargo, mostra comparação](https://thewelfjournal.com.br/artigos/ap-cafeina-na-comida-de-verdade-2026-12-10/): Uma dose de 200 mg de cafeína, comum em pré-treinos em pó, equivale a duas canecas grandes de café coado. O mesmo total pede um litro de chá preto ou mais de dois litros de refrigerante de cola. A agência de alimentos dos EUA considera seguro até 400 mg por dia para a maioria dos adultos.
-- [Jui lança lata de edição limitada com o Cristo Redentor](https://thewelfjournal.com.br/artigos/jui-lata-cristo-redentor/): A Jui lançou em 10 de dezembro de 2026 a lata Limão Edição Limitada Cristo Redentor, em tiragem única. Parte de cada lata vendida vai para o Amigos do Redentor, programa de que a marca foi a primeira a participar. A dose segue com 3 g de fibra e zero açúcar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
