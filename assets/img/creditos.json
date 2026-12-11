@@ -1769,5 +1769,23 @@
     "pagina": "https://www.metropoles.com/saude/opas-alerta-que-el-nino-pode-causar-surto-de-dengue-nas-americas-em-2027",
     "tipo": "fonte",
     "imagem_original": "https://i.metroimg.com/X1sHbbp0VX-FsFJJTIuEDhcl9QnFszYy2oERXkSFNxQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/11/17100418/mosquito-malaria-dengue.jpg"
+  },
+  "artigos/cancer-de-pele-8-sinais-2026-12-11-fonte.jpg": {
+    "fonte": "Veja Saúde",
+    "pagina": "https://saude.abril.com.br/medicina/cancer-de-pele-8-sinais-pouco-obvios-que-voce-talvez-nao-conheca/",
+    "tipo": "fonte",
+    "imagem_original": "https://saude.abril.com.br/wp-content/uploads/2020/12/prevenção-câncer-de-pele-2.jpg?quality=85&strip=info&resize=1200,630&crop=1"
+  },
+  "artigos/covid-variante-pj-2-1-e-mascara-2026-12-11-fonte.jpg": {
+    "fonte": "Veja Saúde",
+    "pagina": "https://saude.abril.com.br/medicina/covid-19-quando-usar-mascaras/",
+    "tipo": "fonte",
+    "imagem_original": "https://saude.abril.com.br/wp-content/uploads/2024/08/saude-coronavirus-covid-mascara-pandemia-doenca-respiratoria.png?quality=85&strip=info&resize=1200,630&crop=1"
+  },
+  "artigos/futebol-e-doenca-do-neuronio-motor-2026-12-11-fonte.jpg": {
+    "fonte": "BBC News",
+    "pagina": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
+    "tipo": "fonte",
+    "imagem_original": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg"
   }
 }
