@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 12 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 47 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 97 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 98 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 16 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 18 artigo(s)
 
 ## Artigos recentes
+- [São Paulo anuncia 2026 sem bebê infectado pelo HIV da mãe](https://thewelfjournal.com.br/artigos/ap-sao-paulo-zera-hiv-de-gestante-para-bebe-2026-12-13/): A Secretaria Municipal da Saúde de São Paulo anunciou em 11 de dezembro de 2026 que a capital fechou o ano sem registrar bebês infectados pelo HIV da mãe. É uma informação oficial da prefeitura, não um estudo. Em 2019, a cidade já havia recebido certificado de eliminação desse tipo de transmissão.
 - [Inglaterra libera goles de água até a entrada na cirurgia](https://thewelfjournal.com.br/artigos/ap-versus-agua-antes-da-cirurgia-2026-12-13/): O sistema público de saúde da Inglaterra anunciou em dezembro que a maioria dos pacientes de cirurgia marcada poderá dar goles de água até entrar no centro cirúrgico. Antes, a orientação era parar duas horas antes. O jejum de comida continua, e cada paciente deve seguir sua equipe.
 - [Pai entregador de gás leva botijão à formatura do filho médico](https://thewelfjournal.com.br/artigos/ap-pai-leva-botijao-na-formatura-de-medicina-2026-12-13/): Plábio Medeiros, descrito pelo G1 como entregador de gás, entrou com um botijão na formatura de Medicina do filho, Pedro Medeiros, de 24 anos. Segundo o Metrópoles, o gesto simboliza o orgulho pelo próprio trabalho, que, somado ao esforço da esposa, sustentou a família e os estudos dos dois filhos.
 - [Ministério Público denuncia ataque a médica como tentativa de homicídio](https://thewelfjournal.com.br/artigos/ap-medica-atacada-em-plantao-mppe-denuncia-2026-12-13/): O Ministério Público de Pernambuco denunciou o ataque à médica Jorgina Henriques como tentativa de homicídio qualificado, e não como lesão corporal. A denúncia foi oferecida em 9 de dezembro. Se a Justiça aceitar, o caso segue, em regra, para júri popular. Denúncia não é condenação.
@@ -59,7 +60,6 @@
 - [Plantonista pressionado a assinar contrato tem vias previstas em norma](https://thewelfjournal.com.br/artigos/assinar-ou-sair-da-escala-2026-12-08/): O Código de Ética Médica permite ao médico recusar trabalho em condições indignas e suspender atividades sem remuneração justa, avisando o Conselho Regional de Medicina. O Ministério Público do Trabalho aceita denúncia anônima, e o sindicato pode agir em nome da categoria. O prazo para cobrar na Justiça é de 5 anos, até 2 anos após sair.
 - [Comissão do Senado aprova piso de R$ 100 por sessão de psicologia](https://thewelfjournal.com.br/artigos/piso-dos-psicologos-2026-12-09/): A Comissão de Direitos Humanos do Senado aprovou em 9 de dezembro de 2026 a sugestão popular que fixa piso de R$ 100 por sessão individual de psicologia, de até 50 minutos. A SUG 12/2025 passa a tramitar como projeto de lei. Ainda não é lei, e o texto vale para planos de saúde e plataformas.
 - [Opas alerta para risco de surto de dengue nas Américas em 2027](https://thewelfjournal.com.br/artigos/opas-dengue-el-nino-2027-2026-12-10/): A Organização Pan-Americana da Saúde (Opas) fechou 2026 com mais de 2,1 milhões de casos suspeitos de dengue e 767 mortes nas Américas, 52% a menos que no ano anterior. O alerta é para 2027: o El Niño pode mudar o padrão de calor e chuva, e a transmissão costuma subir de janeiro a abril.
-- [Portaria do MEC fixa supervisão de cursos de Medicina com Enamed 1 ou 2](https://thewelfjournal.com.br/artigos/mec-supervisao-cursos-enamed-1-ou-2-2026-12-10/): O MEC publicou a Portaria 836, que padroniza a supervisão de cursos de Medicina com conceito 1 ou 2 no Enamed. O processo abre na fase saneadora e pode trazer medidas cautelares logo no início, como suspensão do ingresso de alunos e de novos contratos do Fies. A faculdade tem 30 dias para entregar um plano de melhorias.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
