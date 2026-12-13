@@ -13,14 +13,14 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 48 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 88 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 89 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 71 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 45 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 46 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 92 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 94 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 16 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 18 artigo(s)
 
 ## Artigos recentes
+- [Sindicatos decidem por estado a paralisação médica de 18 de dezembro](https://thewelfjournal.com.br/artigos/ap-paralisacao-18-de-dezembro-por-estado-2026-12-13/): A paralisação médica de 18 de dezembro, convocada pela Federação Nacional dos Médicos, está em estágios diferentes em cada estado. No retrato de 13 de dezembro, o Piauí anunciou adesão, a Bahia ainda dependia de assembleia no dia 16, e Ceará e Espírito Santo ainda iam decidir.
+- [Comissão da Câmara aprova parecer de projeto contra calote em médicos](https://thewelfjournal.com.br/artigos/ap-lei-anticalote-aprovada-na-ccj-2026-12-13/): A Comissão de Constituição e Justiça da Câmara aprovou em 9 de dezembro o parecer do projeto de lei 570/2025, sobre pagamento de profissionais em parcerias na saúde. Se virar lei, o contrato exigirá recibo de cada pagamento, e a falta dele autorizará o governo a pagar diretamente.
+- [Entidades médicas anulam segunda etapa do título de Clínica Médica](https://thewelfjournal.com.br/artigos/ap-amb-anula-prova-de-titulo-clinica-medica-2026-12-13/): A Associação Médica Brasileira e a Sociedade Brasileira de Clínica Médica anularam por inteiro a segunda etapa do exame de 2026 para o título de especialista em Clínica Médica. A prova foi aplicada em 29 de novembro e a decisão é de 9 de dezembro. A nota não informa o que deu errado.
 - [Diretriz dos Estados Unidos descarta começar a beber pelo coração](https://thewelfjournal.com.br/artigos/ap-diretriz-do-coracao-alcool-nao-protege-2026-12-13/): A diretriz de prevenção de infarto e derrame dos Estados Unidos, trocada em 10 de dezembro de 2026, diz que começar a beber para proteger o coração não traz benefício, em quantidade nenhuma. É uma recomendação de especialistas, assinada pela Associação Americana do Coração, pelo Colégio Americano de Cardiologia e mais sete entidades.
 - [Hábitos sem custo como sono e caminhada merecem lugar na rotina](https://thewelfjournal.com.br/artigos/ig-dg48ck8j4jt/): Dormir bem, beber água, pegar luz do dia e caminhar não custam nada e merecem lugar na rotina. Sobre a caminhada, uma análise de vários estudos com adultos associou mais passos diários a menor risco de morte, com ganho até algo entre 6 mil e 10 mil passos, conforme a idade.
 - [Metanálise encontra sintomas de retirada após parada de antidepressivo](https://thewelfjournal.com.br/artigos/ap-reel-parar-antidepressivo-2026-12-13/): Uma metanálise com 35 estudos, publicada em 2025 na Molecular Psychiatry, observou sintomas de retirada em 42,9% das pessoas que pararam de tomar antidepressivo, em média. Eles costumam aparecer em até 2 semanas. O dado não prevê o que acontecerá com cada pessoa, e qualquer mudança na dose deve ser combinada com quem receitou.
@@ -57,9 +60,6 @@
 - [Meta-análise associa mais vídeo curto a pior atenção e controle do impulso](https://thewelfjournal.com.br/artigos/saramago-conteudo-raso/): Meta-análise de 71 estudos, com 98.299 pessoas, associou mais uso de vídeo curto a pior atenção (r = -.38) e pior controle do impulso (r = -.41). A ligação com saúde mental foi fraca. Por ser observacional, o trabalho, publicado na Psychological Bulletin em 2025, não prova que o vídeo cause o problema.
 - [Frango e pimentão lideram em proteína e vitamina C na comida comum](https://thewelfjournal.com.br/artigos/reis-proteina-vitc/): Entre alimentos comuns, o peito de frango assado tem 31 g de proteína por 100 g, e o pimentão vermelho cru, 128 mg de vitamina C, segundo a tabela americana USDA. Colágeno não tem ranking, porque a tabela não mede. O texto é editorial da redação, sem estudo único por trás.
 - [Semente de abóbora tem 300 mg de magnésio em 55 g, e a banana, em 1,1 kg](https://thewelfjournal.com.br/artigos/mg-magnesio-comida/): Para chegar a 300 mg de magnésio, a tabela do USDA, o Departamento de Agricultura dos EUA, aponta cerca de 55 g de semente de abóbora torrada, 110 g de amêndoa, 130 g de chocolate amargo, 345 g de espinafre cozido ou 1,1 kg de banana. Em suplemento, o limite superior para adultos é 350 mg por dia.
-- [Salmão tem 1 g de ômega 3 em 47 g, e o atum de lata exige 370 g](https://thewelfjournal.com.br/artigos/om-omega3-comida/): Quando se fala em ômega 3 de peixe, contam duas gorduras: EPA e DHA. Segundo a tabela do USDA, 1 g da soma delas está em cerca de 47 g de salmão assado, 100 g de sardinha em óleo, 370 g de atum light ou 740 g de tilápia. O ovo, só com DHA, exigiria 1,7 kg.
-- [Dose de whey de 25 g de proteína equivale a 4 ovos](https://thewelfjournal.com.br/artigos/wh-whey-comida/): Uma dose de whey costuma ter perto de 25 g de proteína, mas a medida muda de marca para marca. Pela tabela do USDA, o órgão de agricultura dos EUA, isso equivale a 4 ovos, 80 g de peito de frango assado, 95 g de carne moída cozida, 100 g de atum ou quase 800 ml de leite.
-- [5 g de creatina vindos da comida exigem mais de 1 kg de carne](https://thewelfjournal.com.br/artigos/cr-creatina-comida/): O corpo repõe de 1 a 3 g de creatina por dia, e cerca de metade vem da dieta. Segundo o posicionamento da Sociedade Internacional de Nutrição Esportiva, de 2017, 5 g exigem de 1,1 a 2,3 kg de carne ou salmão crus. O documento é uma revisão da literatura, não um ensaio novo.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
