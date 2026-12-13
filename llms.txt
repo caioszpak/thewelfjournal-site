@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 88 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 71 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 44 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 45 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 46 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 17 artigo(s)
 
 ## Artigos recentes
+- [Metanálise encontra sintomas de retirada após parada de antidepressivo](https://thewelfjournal.com.br/artigos/ap-reel-parar-antidepressivo-2026-12-13/): Uma metanálise com 35 estudos, publicada em 2025 na Molecular Psychiatry, observou sintomas de retirada em 42,9% das pessoas que pararam de tomar antidepressivo, em média. Eles costumam aparecer em até 2 semanas. O dado não prevê o que acontecerá com cada pessoa, e qualquer mudança na dose deve ser combinada com quem receitou.
 - [Recuperação após o treino tem como base sono, proteína e comida](https://thewelfjournal.com.br/artigos/ig-dg3p2lgd4ys/): Segundo texto editorial do The Welf Journal, a base da recuperação é parecida depois de qualquer treino: sono, proteína e comida suficiente. O que muda é o desgaste de cada modalidade. A água gelada, por exemplo, pode servir entre um jogo e outro, mas não é boa escolha rotineira para quem busca ganhar músculo.
 - [Azul de metileno para memória tem evidência pequena e risco conhecido](https://thewelfjournal.com.br/artigos/ap-azul-de-metileno-cerebro-2026-12-12/): A prova de que o azul de metileno ajuda o foco e a memória ainda é pequena. O estudo mais lembrado, publicado em 2016, avaliou 26 adultos saudáveis uma hora após uma única dose e viu melhora discreta num teste de memória. A bula americana do injetável alerta para reação grave com alguns remédios.
 - [Mulheres predominam em 20 das 55 especialidades médicas no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-mulheres-na-medicina-2026-12-12/): As mulheres predominam em 20 das 55 especialidades médicas no Brasil, e a dermatologia lidera, com 80,6% de mulheres. Na sala de aula, elas eram 53,7% dos matriculados em medicina em 2010 e chegaram a 61,8% em 2023. Os dados vêm da Demografia Médica no Brasil 2025.
@@ -59,7 +60,6 @@
 - [5 g de creatina vindos da comida exigem mais de 1 kg de carne](https://thewelfjournal.com.br/artigos/cr-creatina-comida/): O corpo repõe de 1 a 3 g de creatina por dia, e cerca de metade vem da dieta. Segundo o posicionamento da Sociedade Internacional de Nutrição Esportiva, de 2017, 5 g exigem de 1,1 a 2,3 kg de carne ou salmão crus. O documento é uma revisão da literatura, não um ensaio novo.
 - [Quatro ovos ou 100 g de atum fecham a conta do whey](https://thewelfjournal.com.br/artigos/ap-whey-na-comida-de-verdade-2026-12-10/): Whey é a proteína do soro do leite, seca e em pó. Uma dose costuma ter perto de 25 g de proteína, mas varia por marca. Na comida, quatro ovos, um filé pequeno de frango ou 100 g de atum fecham a conta. Só o leite pede quase 800 ml. O whey é praticidade, não necessidade.
 - [Meio quilo de carne crua dá 1 a 2 g de creatina](https://thewelfjournal.com.br/artigos/ap-creatina-na-comida-de-verdade-2026-12-10/): A creatina existe no músculo da carne e do peixe. O corpo gasta de 1 a 3 g por dia e repõe cerca de metade sozinho. Os estudos de ganho de força usam 3 a 5 g diários, e meio quilo de carne crua entrega só 1 a 2 g. Suplementar é o caminho simples até a dose.
-- [Maracujá tem 26 vezes mais fibra que a melancia, mostra tabela do USDA](https://thewelfjournal.com.br/artigos/ranking-frutas-fibra-jui/): O maracujá roxo tem 10,4 g de fibra a cada 100 g de fruta crua, e a melancia, 0,4 g, ou seja, 26 vezes menos. Os dados são da tabela de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A Organização Mundial da Saúde recomenda pelo menos 25 g de fibra por dia para adultos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
