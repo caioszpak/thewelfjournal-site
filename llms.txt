@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 11 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 46 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 91 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 92 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 16 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 18 artigo(s)
 
 ## Artigos recentes
+- [Diretriz dos Estados Unidos descarta começar a beber pelo coração](https://thewelfjournal.com.br/artigos/ap-diretriz-do-coracao-alcool-nao-protege-2026-12-13/): A diretriz de prevenção de infarto e derrame dos Estados Unidos, trocada em 10 de dezembro de 2026, diz que começar a beber para proteger o coração não traz benefício, em quantidade nenhuma. É uma recomendação de especialistas, assinada pela Associação Americana do Coração, pelo Colégio Americano de Cardiologia e mais sete entidades.
 - [Hábitos sem custo como sono e caminhada merecem lugar na rotina](https://thewelfjournal.com.br/artigos/ig-dg48ck8j4jt/): Dormir bem, beber água, pegar luz do dia e caminhar não custam nada e merecem lugar na rotina. Sobre a caminhada, uma análise de vários estudos com adultos associou mais passos diários a menor risco de morte, com ganho até algo entre 6 mil e 10 mil passos, conforme a idade.
 - [Metanálise encontra sintomas de retirada após parada de antidepressivo](https://thewelfjournal.com.br/artigos/ap-reel-parar-antidepressivo-2026-12-13/): Uma metanálise com 35 estudos, publicada em 2025 na Molecular Psychiatry, observou sintomas de retirada em 42,9% das pessoas que pararam de tomar antidepressivo, em média. Eles costumam aparecer em até 2 semanas. O dado não prevê o que acontecerá com cada pessoa, e qualquer mudança na dose deve ser combinada com quem receitou.
 - [Recuperação após o treino tem como base sono, proteína e comida](https://thewelfjournal.com.br/artigos/ig-dg3p2lgd4ys/): Segundo texto editorial do The Welf Journal, a base da recuperação é parecida depois de qualquer treino: sono, proteína e comida suficiente. O que muda é o desgaste de cada modalidade. A água gelada, por exemplo, pode servir entre um jogo e outro, mas não é boa escolha rotineira para quem busca ganhar músculo.
@@ -59,7 +60,6 @@
 - [Salmão tem 1 g de ômega 3 em 47 g, e o atum de lata exige 370 g](https://thewelfjournal.com.br/artigos/om-omega3-comida/): Quando se fala em ômega 3 de peixe, contam duas gorduras: EPA e DHA. Segundo a tabela do USDA, 1 g da soma delas está em cerca de 47 g de salmão assado, 100 g de sardinha em óleo, 370 g de atum light ou 740 g de tilápia. O ovo, só com DHA, exigiria 1,7 kg.
 - [Dose de whey de 25 g de proteína equivale a 4 ovos](https://thewelfjournal.com.br/artigos/wh-whey-comida/): Uma dose de whey costuma ter perto de 25 g de proteína, mas a medida muda de marca para marca. Pela tabela do USDA, o órgão de agricultura dos EUA, isso equivale a 4 ovos, 80 g de peito de frango assado, 95 g de carne moída cozida, 100 g de atum ou quase 800 ml de leite.
 - [5 g de creatina vindos da comida exigem mais de 1 kg de carne](https://thewelfjournal.com.br/artigos/cr-creatina-comida/): O corpo repõe de 1 a 3 g de creatina por dia, e cerca de metade vem da dieta. Segundo o posicionamento da Sociedade Internacional de Nutrição Esportiva, de 2017, 5 g exigem de 1,1 a 2,3 kg de carne ou salmão crus. O documento é uma revisão da literatura, não um ensaio novo.
-- [Quatro ovos ou 100 g de atum fecham a conta do whey](https://thewelfjournal.com.br/artigos/ap-whey-na-comida-de-verdade-2026-12-10/): Whey é a proteína do soro do leite, seca e em pó. Uma dose costuma ter perto de 25 g de proteína, mas varia por marca. Na comida, quatro ovos, um filé pequeno de frango ou 100 g de atum fecham a conta. Só o leite pede quase 800 ml. O whey é praticidade, não necessidade.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
