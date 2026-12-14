@@ -8,19 +8,19 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 130 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 131 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 89 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 90 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 71 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 45 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 12 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 47 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 98 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 100 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 17 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 8 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,10 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 18 artigo(s)
 
 ## Artigos recentes
+- [Enamed dá nota máxima a 8 de 212 cursos particulares de Medicina](https://thewelfjournal.com.br/artigos/ranking-medicina-particular-enamed-2026-12-13/): O Enamed 2025, prova do Ministério da Educação para quem termina Medicina, deu conceito 5, o máximo, a 8 de 212 cursos particulares com nota. Outros 89 ficaram com conceito 1 ou 2. A conta considera faculdades privadas, comunitárias e confessionais, com base na planilha oficial de 19 de janeiro de 2026.
+- [Sindicatos da Bahia e do Piauí aderem à paralisação de médicos](https://thewelfjournal.com.br/artigos/paralisacao-18-de-dezembro-por-estado-2026-12-13/): Sindicatos médicos da Bahia e do Piauí aderiram à paralisação de 18 de dezembro, convocada pela Federação Nacional dos Médicos. Na Bahia, uma assembleia no dia 16 ainda vai ratificar a decisão e definir o alcance. Ceará e Espírito Santo votam no dia 14. Cada sindicato escolhe como participar.
+- [CCJ da Câmara aprova projeto que permite pagar médico direto](https://thewelfjournal.com.br/artigos/lei-anticalote-aprovada-na-ccj-2026-12-13/): A Comissão de Constituição e Justiça da Câmara aprovou em 9 de dezembro o parecer do projeto 570/2025. Pelo texto, se a entidade parceira não comprovar o pagamento, o governo poderá pagar diretamente os profissionais de saúde e descontar o valor do repasse. A proposta ainda não é lei.
+- [Nova diretriz dos Estados Unidos diz que álcool não protege coração](https://thewelfjournal.com.br/artigos/diretriz-do-coracao-alcool-nao-protege-2026-12-13/): A nova diretriz de prevenção cardiovascular dos Estados Unidos, assinada por 9 entidades médicas e publicada em 2026, diz que beber álcool não traz benefício ao coração. É uma recomendação de especialistas, sem estudo novo. Segundo a Associação Americana do Coração, mesmo uma dose por dia foi associada a pressão mais alta.
 - [Azul de metileno aumenta acertos de memória em ensaio pequeno](https://thewelfjournal.com.br/artigos/azul-de-metileno-cerebro-2026-12-12/): Um ensaio clínico randomizado, com sorteio, duplo-cego e controlado por placebo, reuniu 26 adultos saudáveis. Uma dose oral baixa de azul de metileno aumentou em 7% as respostas corretas num teste de memória de curto prazo, uma hora depois. O estudo, publicado na Radiology em 2016, não avaliou uso diário.
 - [São Paulo anuncia 2026 sem bebê infectado pelo HIV da mãe](https://thewelfjournal.com.br/artigos/ap-sao-paulo-zera-hiv-de-gestante-para-bebe-2026-12-13/): A Secretaria Municipal da Saúde de São Paulo anunciou em 11 de dezembro de 2026 que a capital fechou o ano sem registrar bebês infectados pelo HIV da mãe. É uma informação oficial da prefeitura, não um estudo. Em 2019, a cidade já havia recebido certificado de eliminação desse tipo de transmissão.
 - [Inglaterra libera goles de água até a entrada na cirurgia](https://thewelfjournal.com.br/artigos/ap-versus-agua-antes-da-cirurgia-2026-12-13/): O sistema público de saúde da Inglaterra anunciou em dezembro que a maioria dos pacientes de cirurgia marcada poderá dar goles de água até entrar no centro cirúrgico. Antes, a orientação era parar duas horas antes. O jejum de comida continua, e cada paciente deve seguir sua equipe.
@@ -56,10 +60,6 @@
 - [Casos de Covid sobem e variante PJ 2.1 circula no Brasil](https://thewelfjournal.com.br/artigos/covid-variante-pj-2-1-e-mascara-2026-12-11/): O InfoGripe, da Fiocruz, aponta alta de casos graves de Covid em pelo menos 10 estados e no Distrito Federal. A linhagem PJ 2.1, descendente da Ômicron, chegou ao Brasil em agosto. A maioria dos casos é leve e não há evidência de quadros mais graves. A máscara é indicada a quem tem sintoma respiratório.
 - [Revista lista 8 sinais pouco óbvios de câncer de pele](https://thewelfjournal.com.br/artigos/cancer-de-pele-8-sinais-2026-12-11/): A Veja Saúde reuniu 8 sinais pouco óbvios de câncer de pele, entre eles a listra escura na unha, a mancha no olho, a ferida que não cicatriza e lesões em áreas escondidas. O Inca estima 272 mil casos por ano no Brasil entre 2026 e 2028. Em fases iniciais, grande parte dos casos é indolor.
 - [Casos de Covid sobem com variante PJ 2.1 e infectologista indica máscara](https://thewelfjournal.com.br/artigos/ap-covid-variante-pj-2-1-e-mascara-2026-12-11/): Uma nova linhagem do coronavírus, a PJ 2.1, apelidada de variante canadense, acompanha a alta de casos de Covid-19. As vacinas atuais parecem dar proteção ao menos parcial, e a maioria dos casos é leve. Quem tem sintoma respiratório deve usar máscara desde o primeiro sintoma, segundo o infectologista Alexandre Naime, da Unesp.
-- [Inca estima 272 mil casos anuais de câncer de pele no Brasil](https://thewelfjournal.com.br/artigos/ap-cancer-de-pele-8-sinais-2026-12-11/): O Instituto Nacional de Câncer estima 272 mil casos de câncer de pele por ano no Brasil entre 2026 e 2028. A maioria é de tipos de crescimento lento e alta chance de cura. O melanoma é minoria, mas pode se espalhar para outros órgãos se passar despercebido.
-- [FENAM marca para 18 de dezembro dia nacional contra trabalho médico precarizado](https://thewelfjournal.com.br/artigos/fenam-dia-nacional-18-de-dezembro-2026-12-09/): A Federação Nacional dos Médicos (FENAM) definiu 18 de dezembro de 2026 como Dia Nacional Contra o Trabalho Médico Precarizado, em assembleia com sindicatos de base. A entidade anunciou a data em 8 de dezembro. Cada sindicato local escolhe a forma de ação, que pode ir de paralisação a manifestações e reuniões com órgãos públicos.
-- [Plantonista pressionado a assinar contrato tem vias previstas em norma](https://thewelfjournal.com.br/artigos/assinar-ou-sair-da-escala-2026-12-08/): O Código de Ética Médica permite ao médico recusar trabalho em condições indignas e suspender atividades sem remuneração justa, avisando o Conselho Regional de Medicina. O Ministério Público do Trabalho aceita denúncia anônima, e o sindicato pode agir em nome da categoria. O prazo para cobrar na Justiça é de 5 anos, até 2 anos após sair.
-- [Comissão do Senado aprova piso de R$ 100 por sessão de psicologia](https://thewelfjournal.com.br/artigos/piso-dos-psicologos-2026-12-09/): A Comissão de Direitos Humanos do Senado aprovou em 9 de dezembro de 2026 a sugestão popular que fixa piso de R$ 100 por sessão individual de psicologia, de até 50 minutos. A SUG 12/2025 passa a tramitar como projeto de lei. Ainda não é lei, e o texto vale para planos de saúde e plataformas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
