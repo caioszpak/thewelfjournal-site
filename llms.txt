@@ -8,20 +8,20 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 132 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 133 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 32 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 33 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 91 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 71 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 45 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 47 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 103 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 17 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 104 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 18 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
@@ -30,6 +30,11 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 18 artigo(s)
 
 ## Artigos recentes
+- [Ranking de faculdades particulares de Direito usa dados do 46º Exame](https://thewelfjournal.com.br/artigos/ap-reel-ranking-oab-direito-particulares-2026-12-13/): O ranking usa a tabela oficial do 46º Exame de Ordem, prova exigida para advogar, e considera faculdades particulares com 50 ou mais participantes. O corte deixa de fora a FGV Direito Rio, com 76,2% de aprovação, e a Faculdade de Direito de Vitória, com 63,8%.
+- [Revisão encontra 23% menos quedas em idosos que fazem exercício](https://thewelfjournal.com.br/artigos/ap-escolha-o-seu-dificil-2026-12-13/): Uma revisão de 59 estudos com pessoas de 60 anos ou mais encontrou 23% menos quedas com a prática de exercício. O trabalho saiu em 2019 na base de revisões Cochrane. O resultado fala de quedas nessa faixa etária e não define um único treino ideal para todos.
+- [Choro de raiva envolve circuito cerebral de ameaça e sinal social](https://thewelfjournal.com.br/artigos/ap-reel-por-que-choramos-de-raiva-2026-12-09/): Na raiva, a amígdala, uma região do cérebro, atua em um circuito de ameaça com outras áreas. O corpo liga o sistema de alarme antes das lágrimas e o sistema que acalma sobe durante e depois. Uma hipótese é que a lágrima pede ajuda. O alívio ainda não está provado.
+- [Anafilaxia pode acontecer sem manchas na pele e exige socorro](https://thewelfjournal.com.br/artigos/ap-reel-anafilaxia-2026-12-09/): A anafilaxia, uma reação alérgica grave, nem sempre deixa manchas na pele. O sinal pode aparecer na respiração ou na pressão. O antialérgico sozinho não abre a passagem do ar nem levanta a pressão. Até o socorro chegar, a pessoa não deve ficar em pé nem andar.
+- [Suspiro cíclico entra em estudo de Stanford sobre ansiedade e humor](https://thewelfjournal.com.br/artigos/ap-reel-respire-com-esta-linha-2026-12-08/): Suspiro cíclico é uma respiração com duas puxadas de ar pelo nariz e uma soltada longa pela boca. Em um estudo pequeno de Stanford, com estudantes, quem praticou 5 minutos por dia durante um mês relatou menos ansiedade depois da prática. O grupo que meditou também. Isso não substitui avaliação profissional.
 - [São Paulo não registra HIV de gestante para bebê, diz prefeitura](https://thewelfjournal.com.br/artigos/sao-paulo-zera-hiv-de-gestante-para-bebe-2026-12-13/): A Secretaria Municipal da Saúde de São Paulo informou em 11 de dezembro que a capital não registrou, em 2026, casos de HIV transmitido de mãe para filho. É a primeira vez desde 1985. A rede municipal acompanha cerca de 300 gestantes que vivem com o vírus todos os anos.
 - [Ministério Público denuncia homem por tentativa de homicídio contra médica](https://thewelfjournal.com.br/artigos/medica-atacada-em-plantao-mppe-denuncia-2026-12-13/): O Ministério Público de Pernambuco denunciou em 9 de dezembro de 2026 um homem de 38 anos por tentativa de homicídio qualificado contra a médica Jorgina Henriques, atacada com uma barra de ferro durante plantão em Triunfo, em 24 de novembro. A denúncia ainda não representa condenação.
 - [Exercício reduz quedas em pessoas com 60 anos ou mais](https://thewelfjournal.com.br/artigos/escolha-o-seu-dificil-2026-12-13/): Fazer exercício reduz em 23% a taxa de quedas de pessoas com 60 anos ou mais que vivem na comunidade. O número vem de uma meta-análise Cochrane de 2019, com 59 estudos com sorteio e 12.981 participantes. Os programas mais estudados trabalham equilíbrio e movimentos do dia a dia.
@@ -55,11 +60,6 @@
 - [Diretriz dos Estados Unidos descarta começar a beber pelo coração](https://thewelfjournal.com.br/artigos/ap-diretriz-do-coracao-alcool-nao-protege-2026-12-13/): A diretriz de prevenção de infarto e derrame dos Estados Unidos, trocada em 10 de dezembro de 2026, diz que começar a beber para proteger o coração não traz benefício, em quantidade nenhuma. É uma recomendação de especialistas, assinada pela Associação Americana do Coração, pelo Colégio Americano de Cardiologia e mais sete entidades.
 - [Hábitos sem custo como sono e caminhada merecem lugar na rotina](https://thewelfjournal.com.br/artigos/ig-dg48ck8j4jt/): Dormir bem, beber água, pegar luz do dia e caminhar não custam nada e merecem lugar na rotina. Sobre a caminhada, uma análise de vários estudos com adultos associou mais passos diários a menor risco de morte, com ganho até algo entre 6 mil e 10 mil passos, conforme a idade.
 - [Metanálise encontra sintomas de retirada após parada de antidepressivo](https://thewelfjournal.com.br/artigos/ap-reel-parar-antidepressivo-2026-12-13/): Uma metanálise com 35 estudos, publicada em 2025 na Molecular Psychiatry, observou sintomas de retirada em 42,9% das pessoas que pararam de tomar antidepressivo, em média. Eles costumam aparecer em até 2 semanas. O dado não prevê o que acontecerá com cada pessoa, e qualquer mudança na dose deve ser combinada com quem receitou.
-- [Recuperação após o treino tem como base sono, proteína e comida](https://thewelfjournal.com.br/artigos/ig-dg3p2lgd4ys/): Segundo texto editorial do The Welf Journal, a base da recuperação é parecida depois de qualquer treino: sono, proteína e comida suficiente. O que muda é o desgaste de cada modalidade. A água gelada, por exemplo, pode servir entre um jogo e outro, mas não é boa escolha rotineira para quem busca ganhar músculo.
-- [Azul de metileno para memória tem evidência pequena e risco conhecido](https://thewelfjournal.com.br/artigos/ap-azul-de-metileno-cerebro-2026-12-12/): A prova de que o azul de metileno ajuda o foco e a memória ainda é pequena. O estudo mais lembrado, publicado em 2016, avaliou 26 adultos saudáveis uma hora após uma única dose e viu melhora discreta num teste de memória. A bula americana do injetável alerta para reação grave com alguns remédios.
-- [Mulheres predominam em 20 das 55 especialidades médicas no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-mulheres-na-medicina-2026-12-12/): As mulheres predominam em 20 das 55 especialidades médicas no Brasil, e a dermatologia lidera, com 80,6% de mulheres. Na sala de aula, elas eram 53,7% dos matriculados em medicina em 2010 e chegaram a 61,8% em 2023. Os dados vêm da Demografia Médica no Brasil 2025.
-- [Revisão da USP ensina a ler raio-X de tórax em sequência fixa](https://thewelfjournal.com.br/artigos/ap-raio-x-de-torax-em-ordem-aula-de-bolso-2026-12-11/): Uma revisão publicada na revista Medicina (Ribeirão Preto), da USP, propõe checar primeiro a técnica do raio-X de tórax e só depois ler a imagem, sempre na mesma sequência. O exame padrão é feito de pé, em inspiração profunda, com duas imagens, uma de costas e outra de perfil. Não é laudo.
-- [Aula resume os quatro ligamentos do joelho e como cada um rompe](https://thewelfjournal.com.br/artigos/ligamentos-do-joelho-aula-de-bolso-2026-12-11/): O joelho tem dois ligamentos colaterais, que impedem o movimento de lado, e dois cruzados, que limitam o movimento para a frente e para trás. Segundo o Manual MSD, os mais lesionados são o colateral medial e o cruzado anterior. Um estalido na hora da lesão costuma indicar ligamento rompido.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
