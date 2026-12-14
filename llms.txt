@@ -13,14 +13,14 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 33 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 94 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 72 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 95 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 73 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 50 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 106 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 107 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 18 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 19 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa qualidade da dieta vegetal ao risco para o coração](https://thewelfjournal.com.br/artigos/dieta-vegetal-x-ultraprocessado-2026-12-14/): Um estudo observacional com 203.275 adultos associou a dieta vegetal saudável a menor risco de doença cardiovascular, diabetes tipo 2 e morte, com muito ou pouco ultraprocessado. A dieta vegetal de baixa qualidade foi associada a maior risco. No coração, a diferença chegou a 18% a menos e 21% a mais.
+- [Tribunal paulista favorece paciente em 29 de 32 decisões sobre CAR-T](https://thewelfjournal.com.br/artigos/car-t-acoes-contra-planos-2026-12-14/): O Tribunal de Justiça de São Paulo decidiu a favor do paciente em 29 de 32 julgamentos de segunda instância sobre a terapia CAR-T entre janeiro e 3 de dezembro de 2026. O levantamento é do escritório Vilhena Silva. A CAR-T modifica células de defesa do próprio paciente para reconhecer o câncer.
+- [PF encerra inquérito sobre curso de Medicina sem ouvir envolvidos](https://thewelfjournal.com.br/artigos/pf-inquerito-medicina-ulbra-2026-12-14/): A Polícia Federal encerrou em maio de 2024, sem ouvir nenhum envolvido, o inquérito sobre a venda do curso de Medicina da Ulbra, no Rio Grande do Sul. A justificativa foi que a venda saiu do plano de recuperação da universidade. O Ministério Público Federal pediu o arquivamento, homologado pela Justiça Federal.
 - [Tipos de insulina diferem no início, no pico e na duração](https://thewelfjournal.com.br/artigos/ap-insulina-de-15-minutos-a-24-horas-2026-12-14/): As insulinas fazem o mesmo trabalho, levar o açúcar do sangue para dentro das células, mas mudam no tempo de ação. A rápida e a regular cobrem as refeições. A intermediária e a longa cobrem o restante do dia. A escolha do tipo, da dose e do horário cabe ao médico.
 - [Estudo associa risco mais à qualidade da dieta que ao processamento](https://thewelfjournal.com.br/artigos/ap-dieta-vegetal-x-ultraprocessado-2026-12-14/): Um estudo observacional publicado no European Heart Journal em 2026 cruzou qualidade da dieta vegetal e processamento industrial. A qualidade foi o fator mais associado ao risco. Nas mortes, o pior resultado apareceu no grupo que juntou alimentos de baixa qualidade e muito ultraprocessados. O desenho mostra associação, sem demonstrar causa.
 - [Pulso, respiração, temperatura e pressão abrem o atendimento de saúde](https://thewelfjournal.com.br/artigos/ap-4-sinais-vitais-e-a-faixa-normal-2026-12-14/): Os sinais vitais são pulso, respiração, temperatura e pressão, o primeiro exame de um atendimento. As faixas de referência consideram o adulto saudável em repouso. Um valor isolado fora da faixa não fecha diagnóstico, mas respiração rápida e curta pede atendimento na hora. Pressão abaixo de 90/60 também está fora do normal.
@@ -57,9 +60,6 @@
 - [Sindicatos da Bahia e do Piauí aderem à paralisação de médicos](https://thewelfjournal.com.br/artigos/paralisacao-18-de-dezembro-por-estado-2026-12-13/): Sindicatos médicos da Bahia e do Piauí aderiram à paralisação de 18 de dezembro, convocada pela Federação Nacional dos Médicos. Na Bahia, uma assembleia no dia 16 ainda vai ratificar a decisão e definir o alcance. Ceará e Espírito Santo votam no dia 14. Cada sindicato escolhe como participar.
 - [CCJ da Câmara aprova projeto que permite pagar médico direto](https://thewelfjournal.com.br/artigos/lei-anticalote-aprovada-na-ccj-2026-12-13/): A Comissão de Constituição e Justiça da Câmara aprovou em 9 de dezembro o parecer do projeto 570/2025. Pelo texto, se a entidade parceira não comprovar o pagamento, o governo poderá pagar diretamente os profissionais de saúde e descontar o valor do repasse. A proposta ainda não é lei.
 - [Nova diretriz dos Estados Unidos diz que álcool não protege coração](https://thewelfjournal.com.br/artigos/diretriz-do-coracao-alcool-nao-protege-2026-12-13/): A nova diretriz de prevenção cardiovascular dos Estados Unidos, assinada por 9 entidades médicas e publicada em 2026, diz que beber álcool não traz benefício ao coração. É uma recomendação de especialistas, sem estudo novo. Segundo a Associação Americana do Coração, mesmo uma dose por dia foi associada a pressão mais alta.
-- [Azul de metileno aumenta acertos de memória em ensaio pequeno](https://thewelfjournal.com.br/artigos/azul-de-metileno-cerebro-2026-12-12/): Um ensaio clínico randomizado, com sorteio, duplo-cego e controlado por placebo, reuniu 26 adultos saudáveis. Uma dose oral baixa de azul de metileno aumentou em 7% as respostas corretas num teste de memória de curto prazo, uma hora depois. O estudo, publicado na Radiology em 2016, não avaliou uso diário.
-- [São Paulo anuncia 2026 sem bebê infectado pelo HIV da mãe](https://thewelfjournal.com.br/artigos/ap-sao-paulo-zera-hiv-de-gestante-para-bebe-2026-12-13/): A Secretaria Municipal da Saúde de São Paulo anunciou em 11 de dezembro de 2026 que a capital fechou o ano sem registrar bebês infectados pelo HIV da mãe. É uma informação oficial da prefeitura, não um estudo. Em 2019, a cidade já havia recebido certificado de eliminação desse tipo de transmissão.
-- [Inglaterra libera goles de água até a entrada na cirurgia](https://thewelfjournal.com.br/artigos/ap-versus-agua-antes-da-cirurgia-2026-12-13/): O sistema público de saúde da Inglaterra anunciou em dezembro que a maioria dos pacientes de cirurgia marcada poderá dar goles de água até entrar no centro cirúrgico. Antes, a orientação era parar duas horas antes. O jejum de comida continua, e cada paciente deve seguir sua equipe.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
