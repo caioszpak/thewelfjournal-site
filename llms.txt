@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 53 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 107 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 108 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 18 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 19 artigo(s)
 
 ## Artigos recentes
+- [Hospitais brasileiros lideram ranking de pesquisa médica na América Latina](https://thewelfjournal.com.br/artigos/ranking-hospitais-ciencia-america-latina-2026-12-14/): O Hospital das Clínicas da Universidade de São Paulo, o Hospital de Clínicas de Porto Alegre e o Einstein ocupam os três primeiros lugares do ranking Worldworthy de hospitais da América Latina, edição 2026. Dos 100 listados, 35 são brasileiros. A lista avalia pesquisa científica, não a qualidade do atendimento.
 - [Desenho da linha de fratura define o nome no raio-x](https://thewelfjournal.com.br/artigos/8-jeitos-de-um-osso-quebrar-2026-12-14/): O desenho da linha no osso ajuda a dar nome à fratura. Oito nomes usados são transversa, oblíqua, espiral, cominutiva, avulsão, impactada, tórus e galho verde. As duas últimas são fraturas da infância. A descrição vem do Manual MSD para profissionais, e o nome sozinho não decide o tratamento.
 - [Quatro sinais vitais têm faixas de referência para o adulto em repouso](https://thewelfjournal.com.br/artigos/4-sinais-vitais-e-a-faixa-normal-2026-12-14/): Em adultos saudáveis e em repouso, a pressão fica entre 90/60 e 120/80 mmHg, a respiração entre 12 e 18 por minuto, o pulso entre 60 e 100 por minuto e a temperatura entre 36,5 e 37,3 °C. As faixas variam conforme características de cada pessoa.
 - [Tipos de insulina diferem no início, no pico e na duração](https://thewelfjournal.com.br/artigos/insulina-de-15-minutos-a-24-horas-2026-12-14/): Os tipos de insulina diferem no início, no pico e na duração do efeito. A rápida começa em até 15 minutos e dura de 2 a 4 horas. A longa dura cerca de 24 horas. Os tempos são da Biblioteca Nacional de Medicina dos Estados Unidos, reunidos em texto editorial, sem estudo único.
@@ -59,7 +60,6 @@
 - [Cinco finais de palavra ajudam a entender termos de diagnóstico](https://thewelfjournal.com.br/artigos/aula-5-sufixos-que-traduzem-diagnostico-2026-12-13/): Cinco finais de palavra ajudam a ler laudos: ite indica inflamação; ose, uma condição em geral anormal; ectomia, retirada; tomia, corte; e ostomia, uma abertura. O começo do termo costuma apontar a parte do corpo. A palavra sozinha não informa a gravidade, que deve ser interpretada pelo médico.
 - [AMB anula a segunda etapa da prova de título de Clínica Médica](https://thewelfjournal.com.br/artigos/amb-anula-prova-de-titulo-clinica-medica-2026-12-13/): A Associação Médica Brasileira e a Sociedade Brasileira de Clínica Médica anularam por inteiro a segunda etapa do exame de título de especialista de 2026, feita em 29 de novembro. A nova prova será virtual, aplicada por outra empresa e sem custo. A primeira etapa continua válida.
 - [Pai leva botijão de gás à formatura de medicina do filho](https://thewelfjournal.com.br/artigos/pai-leva-botijao-na-formatura-de-medicina-2026-12-13/): Plábio Medeiros entrou na formatura de Medicina do filho, Pedro Medeiros, de 24 anos, segurando um botijão de gás. Segundo o Metrópoles, o gesto simboliza o orgulho pelo trabalho que, somado ao esforço da esposa, garantiu o sustento da família e os estudos dos dois filhos do casal.
-- [Enamed dá nota máxima a 8 de 212 cursos particulares de Medicina](https://thewelfjournal.com.br/artigos/ranking-medicina-particular-enamed-2026-12-13/): O Enamed 2025, prova do Ministério da Educação para quem termina Medicina, deu conceito 5, o máximo, a 8 de 212 cursos particulares com nota. Outros 89 ficaram com conceito 1 ou 2. A conta considera faculdades privadas, comunitárias e confessionais, com base na planilha oficial de 19 de janeiro de 2026.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
