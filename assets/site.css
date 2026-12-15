@@ -81,6 +81,42 @@ h3{font-size:23px;margin:22px 0 4px}
 .resposta .tipo{margin-top:8px}
 .fonte{border-top:1px solid var(--linha);margin-top:34px;padding-top:2px}
 .fonte h2{font-size:24px}
+.indice{background:var(--creme);border-radius:16px;padding:16px 22px 18px;margin:26px 0 6px;font-size:16px}
+.indice p{margin:0 0 6px;font-weight:600}
+.indice ol{margin:0;padding-left:22px;columns:2;column-gap:32px}
+.indice li{margin:0 0 6px;break-inside:avoid;line-height:1.4}
+.indice a{color:var(--grafite)}
+.artigo section[id]{scroll-margin-top:20px}
+.rolagem{overflow-x:auto;margin:14px 0 18px}
+.rolagem table{margin:0}
+.rolagem caption{text-align:left;font-weight:600;font-size:16px;padding:0 0 6px}
+.rolagem tbody th{font-size:16px;letter-spacing:0;text-transform:none;color:var(--grafite);font-weight:600}
+.rolagem td{font-variant-numeric:tabular-nums}
+.guia-lista{margin:12px 0 18px;padding-left:24px}
+.guia-lista li{margin:0 0 12px;padding-left:4px}
+.guia-nota{background:var(--creme);border-left:4px solid var(--marca);border-radius:0 12px 12px 0;padding:14px 18px;margin:16px 0 18px;font-size:17px}
+.calc{background:var(--creme);border:1px solid var(--linha);border-radius:20px;padding:6px 26px 24px;margin:34px 0;scroll-margin-top:20px}
+.calc [hidden]{display:none!important}
+.calc .calc-aviso{font-size:16px;color:var(--suave)}
+.calc .form-twj input,.calc .form-twj select{background-color:var(--branco)}
+.calc .form-twj>fieldset>legend{font-size:24px;line-height:1.2}
+.calc fieldset .dica,.calc-saida .dica{margin:0;font-size:14px;line-height:1.5;color:var(--suave)}
+.calc summary{cursor:pointer;font-weight:600;font-size:16px;padding:6px 0}
+.calc details label{margin:10px 0 14px}
+.calc-porta{background:var(--branco);border-radius:16px;padding:18px 20px;margin-top:18px}
+.calc-titulo{font-family:var(--serif);font-size:26px;line-height:1.15;margin:0}
+.calc-saida{background:var(--branco);border-radius:16px;padding:18px 20px;margin-top:18px;scroll-margin-top:16px;outline:0}
+.calc-numero{font-family:var(--serif);font-size:30px;line-height:1.15;margin:0 0 8px}
+.calc-saida table th{font-size:16px;letter-spacing:0;text-transform:none;color:var(--grafite);font-weight:400}
+.calc-saida td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.calc-saida .forte th,.calc-saida .forte td{font-weight:700}
+.calc-confirme{font-size:16px}
+.calc-curtir{background:var(--marca);border-radius:12px;padding:14px 18px;margin-top:18px}
+.calc-curtir p{margin:0 0 10px}
+@media (max-width:600px){.calc{padding:4px 16px 18px}.calc-saida,.calc-porta{padding:16px 14px}.calc-saida td{white-space:normal}.calc-numero{font-size:26px}}
+.fontes-guia{padding-left:20px;font-size:16px}
+.fontes-guia li{margin:0 0 8px}
+@media (max-width:600px){.indice ol{columns:1}.rolagem table{font-size:15px}.rolagem th,.rolagem td{padding:9px 8px}}
 .lista{list-style:none;margin:0;padding:0}
 .lista li{padding:16px 0;border-top:1px solid var(--linha)}
 .lista li:first-child{border-top:0}

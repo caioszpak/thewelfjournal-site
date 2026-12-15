@@ -149,30 +149,31 @@
     <p class="tipo">Tipo de evidência: estudo retrospectivo de modelo de inteligência artificial, com dados de cirurgias já realizadas</p>
   </section>
 
-  <section>
+
+  <section id="s1">
     <h2>O que o estudo fez</h2>
 <p>Pesquisadores liderados por Ghanem apresentaram na Nature Biomedical Engineering, em 2026, o ORacle, um modelo de inteligência artificial para acompanhar o paciente durante a anestesia. Ele aprendeu com sinais vitais contínuos e com os remédios dados em cada momento da cirurgia, e tenta prever como o corpo vai reagir.</p>
 <p>O treino usou 29 milhões de minutos de cirurgia, de muitos milhares de procedimentos. É um modelo de base, a mesma ideia por trás das IAs de texto, só que alimentado com sinais vitais e doses de remédio em vez de palavras. Os dados são retrospectivos: registros de pacientes de casos que já tinham acontecido.</p>
 <p>Os autores também testaram o modelo com dados de um hospital independente e compararam o desempenho dele, na mesma tarefa de previsão, com o de anestesistas em atividade.</p>
   </section>
-  <section>
+  <section id="s2">
     <h2>O que encontraram</h2>
 <p>Na previsão dos sinais do corpo, o ORacle superou outros modelos usados como comparação, com correlação de Pearson entre 0,70 e 0,83. Nos dados do hospital independente, a correlação ficou entre 0,72 e 0,87. Quanto mais perto de 1, mais as previsões acompanharam o que de fato aconteceu.</p>
 <p>Diante dos anestesistas, o erro médio ao prever a pressão arterial média foi de 13,3% no modelo e de 18,3% nos médicos, diferença com P menor que 0,001. O modelo também detectou a queda de pressão antes de ela começar. Na nota que mede a capacidade de separar quem terá queda de quem não terá, ficou em 0,90, e 1 seria o acerto perfeito. Na medida que penaliza alarmes falsos, ficou em 0,46.</p>
 <p>Para o risco de lesão nos rins depois da cirurgia, as informações aprendidas pelo modelo deram 0,74 e 0,37 nas duas medidas usadas. Em simulações com casos antigos, outra dose do remédio que sobe a pressão teria levado 20,1% dos pacientes de alto risco para faixas de menor risco de lesão renal.</p>
   </section>
-  <section>
+  <section id="s3">
     <h2>Como isso funciona no corpo</h2>
 <p>O modelo lê, minuto a minuto, a pressão e outros sinais junto com as doses de remédio dadas. Com isso, reconstruiu curvas conhecidas de resposta a medicamentos, ou seja, o jeito como a pressão costuma reagir a cada droga, e projeta o que vem a seguir.</p>
 <p>A ideia dos autores é um apoio à decisão proativo e personalizado: o anestesista receberia o aviso antes da queda e agiria mais cedo. O estudo não testou esse uso em pacientes, só a capacidade de prever em dados antigos.</p>
   </section>
-  <section>
+  <section id="s4">
     <h2>O que o estudo não prova</h2>
 <p>O estudo é retrospectivo. O modelo não foi usado durante cirurgias reais, e nada do que ele sugeriu foi aplicado em paciente de verdade. Não há dado sobre menos complicações, menos tempo de internação ou melhor desfecho.</p>
 <p>As simulações de outra dose de remédio são hipotéticas: mostram o que o modelo estima, não o que aconteceria com pessoas. A comparação com os anestesistas foi em tarefas de previsão idênticas, e não em decisões ao vivo na sala de cirurgia.</p>
 <p>Os próprios autores dizem que o uso proativo depende de validação em ensaios randomizados. O estudo também não indica que a IA substitua o anestesista.</p>
   </section>
-  <section>
+  <section id="s5">
     <h2>O que fazer com isso</h2>
 <p>Para o paciente, não há ação a tomar. O dado ainda não permite concluir que o ORacle melhora a segurança da cirurgia, só que ele previu a pressão com menos erro em dados antigos.</p>
   </section>

@@ -62,6 +62,7 @@
   var b = document.getElementById("banner-news");
   if (!b || !/^\/artigos\/[^/]+\//.test(location.pathname)) return;
   if (guarda("twj_news") === "inscrito") return;
+  if (document.getElementById("calculadora")) return; // a calculadora já pede o e-mail
   var fechou = Number(guarda("twj_news_fechou") || 0);
   if (fechou && Date.now() - fechou < SILENCIO_DIAS * 864e5) return;
   var visto = 0, ultimo = Date.now();
