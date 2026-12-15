@@ -8,17 +8,17 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 137 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 138 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 97 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 98 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 73 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 53 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 54 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 111 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 19 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 20 artigo(s)
 
 ## Artigos recentes
+- [Protocolos do Ministério da Saúde separam asma de DPOC pela espirometria](https://thewelfjournal.com.br/artigos/asma-x-dpoc-aula-de-bolso-2026-12-15/): Os protocolos do Ministério da Saúde indicam que a espirometria, exame de sopro feito antes e depois de um broncodilatador, separa asma de DPOC. Na asma, o sopro melhora 12% ou mais e 200 ml ou mais em adultos. Na DPOC, a relação entre o ar expirado no primeiro segundo e o total fica abaixo de 0,7.
+- [Das 5 hepatites virais, só duas têm vacina no SUS, diz o Ministério](https://thewelfjournal.com.br/artigos/as-5-hepatites-aula-de-bolso-2026-12-15/): O Ministério da Saúde descreve cinco hepatites virais, de A a E. A e E entram pela boca e costumam passar em semanas. B, C e D circulam pelo sangue e podem durar décadas. No SUS há vacina contra a A e a B, e a da B também cobre a D.
+- [Projeto propõe piso de R$ 2 mil por plantão médico no SUS](https://thewelfjournal.com.br/artigos/piso-do-plantao-no-sus-2026-12-15/): O projeto de lei 6.257/2026, apresentado na Câmara dos Deputados em 14/12/2026, propõe criar o Piso Nacional do Plantão Médico: R$ 2.000 por plantão diurno de 12 horas, R$ 2.400 no noturno e R$ 3.600 por 24 horas, com reajuste anual pela inflação. O texto ainda não tem relator.
 - [Projeto na Câmara cria piso nacional de plantão médico no SUS](https://thewelfjournal.com.br/artigos/ap-piso-do-plantao-no-sus-2026-12-15/): O PL 6.257/2026, apresentado na Câmara dos Deputados em 14/12/2026, cria o Piso Nacional do Plantão Médico. Valeria em serviços bancados total ou parcialmente pelo SUS, com reajuste anual pela inflação. Dois plantões avulsos, de dia e de noite, somariam R$ 4.400, e o de 24 horas seguidas teria piso de R$ 3.600. O texto aguarda despacho.
 - [Cacique Raoni morre em Mato Grosso, confirmam família e Instituto Raoni](https://thewelfjournal.com.br/artigos/ap-morte-do-cacique-raoni-2026-12-15/): O cacique Raoni Metuktire morreu na segunda-feira, 14 de dezembro, no Hospital Regional de Peixoto de Azevedo, em Mato Grosso. Tinha sido internado no sábado, dia 12. Família e Instituto Raoni confirmaram a morte. Após cirurgia em junho e exame que apontou adenocarcinoma, os médicos indicaram cuidados paliativos.
 - [Espirometria ajuda a separar asma de DPOC, mas não decide sozinha](https://thewelfjournal.com.br/artigos/ap-asma-x-dpoc-aula-de-bolso-2026-12-15/): A espirometria é o exame que ajuda a separar asma de doença pulmonar obstrutiva crônica (DPOC). A pessoa sopra num tubo e repete depois de usar um broncodilatador. Um resultado normal não descarta asma, e as duas doenças podem existir juntas na mesma pessoa.
@@ -57,9 +60,6 @@
 - [Meia-vida explica por que anti-inflamatórios ficam tempos diferentes no sangue](https://thewelfjournal.com.br/artigos/ap-reel-anti-inflamatorios-no-sangue-2026-12-14/): A diferença está na meia-vida, o tempo que o corpo leva para que a quantidade do remédio no sangue caia pela metade. Cada anti-inflamatório tem a sua, informada na bula. Idade, fígado, rins, outros remédios e a forma do comprimido mudam esse ritmo, e o alívio da dor não acaba necessariamente junto.
 - [MEC dá nota 1 ou 2 a 107 cursos de Medicina](https://thewelfjournal.com.br/artigos/enamed-cursos-com-nota-1-ou-2-2026-12-13/): No Enamed de 2025, exame que avalia a formação médica, 107 de 350 cursos de Medicina com nota ficaram nas faixas 1 ou 2, que indicam menos de 60% dos formandos no nível esperado. Desses, 99 pertencem ao sistema federal e passaram a ser supervisionados pelo MEC, com medidas sobre vagas e ingresso.
 - [MEC supervisiona 99 cursos de Medicina com nota 1 ou 2](https://thewelfjournal.com.br/artigos/ap-enamed-cursos-com-nota-1-ou-2-2026-12-13/): O Ministério da Educação (MEC) passou a supervisionar 99 cursos de Medicina do sistema federal com nota 1 ou 2 no Enamed 2025, exame que avalia a formação médica. Ao todo, 107 cursos ficaram nessas faixas. As medidas vão do impedimento de abrir vagas à suspensão da entrada de novos alunos.
-- [Inclinar a cabeça para a frente não estanca sangramento nasal, segundo fontes de saúde](https://thewelfjournal.com.br/artigos/ap-reel-nariz-sangrando-2026-12-09/): Inclinar a cabeça para a frente não estanca o sangue do nariz. Só impede que ele desça pela garganta. Quem para o sangramento é a pressão firme na parte mole do nariz. Depois que parar, são 24 horas sem assoar nem cutucar. Procure o pronto atendimento se o sangramento não parar com a pressão.
-- [Levantamento do Medscape mostra burnout entre quase metade dos médicos nos EUA](https://thewelfjournal.com.br/artigos/ap-reel-burnout-por-especialidade-2026-12-08/): Em 2024, o Medscape recebeu 9.226 respostas de médicos dos Estados Unidos sobre burnout, o esgotamento ligado ao trabalho. Quase metade disse sentir isso, e a emergência ficou no topo. Os próprios médicos apontaram burocracia e horas de trabalho entre os principais motivos. É um levantamento de opinião, não um estudo revisado por outros cientistas.
-- [Ranking de faculdades particulares de Direito usa dados do 46º Exame](https://thewelfjournal.com.br/artigos/ap-reel-ranking-oab-direito-particulares-2026-12-13/): O ranking usa a tabela oficial do 46º Exame de Ordem, prova exigida para advogar, e considera faculdades particulares com 50 ou mais participantes. O corte deixa de fora a FGV Direito Rio, com 76,2% de aprovação, e a Faculdade de Direito de Vitória, com 63,8%.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
