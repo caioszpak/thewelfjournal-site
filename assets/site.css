@@ -76,6 +76,7 @@ h3{font-size:23px;margin:22px 0 4px}
 .resposta{background:var(--creme);border-radius:16px;padding:6px 22px 14px;margin:6px 0 10px;border-left:6px solid var(--marca)}
 .resposta h2{font-family:var(--sans);font-size:14px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;margin:16px 0 6px}
 .resposta mark{background:var(--marca);padding:2px 8px;border-radius:4px}
+.errata{border:1px solid var(--marca);border-radius:12px;padding:4px 18px;margin:10px 0 14px;font-size:16px}
 .resposta p{margin:0 0 6px;font-size:19px}
 .resposta .tipo{margin-top:8px}
 .fonte{border-top:1px solid var(--linha);margin-top:34px;padding-top:2px}
