@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 54 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 111 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 112 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 19 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 20 artigo(s)
 
 ## Artigos recentes
+- [Cacique Raoni morre aos 94 anos em hospital de Mato Grosso](https://thewelfjournal.com.br/artigos/morte-do-cacique-raoni-2026-12-15/): O cacique Raoni Metuktire morreu aos 94 anos, em 14 de dezembro de 2026, no Hospital Regional de Peixoto de Azevedo, em Mato Grosso. O boletim médico aponta choque séptico por infecção bacteriana no pulmão, com insuficiência renal aguda. Ele tinha um adenocarcinoma no aparelho digestivo e recebia cuidados paliativos desde setembro.
 - [Protocolos do Ministério da Saúde separam asma de DPOC pela espirometria](https://thewelfjournal.com.br/artigos/asma-x-dpoc-aula-de-bolso-2026-12-15/): Os protocolos do Ministério da Saúde indicam que a espirometria, exame de sopro feito antes e depois de um broncodilatador, separa asma de DPOC. Na asma, o sopro melhora 12% ou mais e 200 ml ou mais em adultos. Na DPOC, a relação entre o ar expirado no primeiro segundo e o total fica abaixo de 0,7.
 - [Das 5 hepatites virais, só duas têm vacina no SUS, diz o Ministério](https://thewelfjournal.com.br/artigos/as-5-hepatites-aula-de-bolso-2026-12-15/): O Ministério da Saúde descreve cinco hepatites virais, de A a E. A e E entram pela boca e costumam passar em semanas. B, C e D circulam pelo sangue e podem durar décadas. No SUS há vacina contra a A e a B, e a da B também cobre a D.
 - [Projeto propõe piso de R$ 2 mil por plantão médico no SUS](https://thewelfjournal.com.br/artigos/piso-do-plantao-no-sus-2026-12-15/): O projeto de lei 6.257/2026, apresentado na Câmara dos Deputados em 14/12/2026, propõe criar o Piso Nacional do Plantão Médico: R$ 2.000 por plantão diurno de 12 horas, R$ 2.400 no noturno e R$ 3.600 por 24 horas, com reajuste anual pela inflação. O texto ainda não tem relator.
@@ -59,7 +60,6 @@
 - [Gabarito da residência do SUS de São Paulo sai dia 15](https://thewelfjournal.com.br/artigos/gabarito-residencia-sus-sp-2026-12-14/): O gabarito oficial da prova de residência médica do SUS de São Paulo está previsto para terça, 15 de dezembro de 2026, a partir das 10h, no site da Fundação Vunesp. A prova objetiva foi no domingo, dia 13. A seleção teve 32.383 inscritos e passou a oferecer 1.418 vagas.
 - [Meia-vida explica por que anti-inflamatórios ficam tempos diferentes no sangue](https://thewelfjournal.com.br/artigos/ap-reel-anti-inflamatorios-no-sangue-2026-12-14/): A diferença está na meia-vida, o tempo que o corpo leva para que a quantidade do remédio no sangue caia pela metade. Cada anti-inflamatório tem a sua, informada na bula. Idade, fígado, rins, outros remédios e a forma do comprimido mudam esse ritmo, e o alívio da dor não acaba necessariamente junto.
 - [MEC dá nota 1 ou 2 a 107 cursos de Medicina](https://thewelfjournal.com.br/artigos/enamed-cursos-com-nota-1-ou-2-2026-12-13/): No Enamed de 2025, exame que avalia a formação médica, 107 de 350 cursos de Medicina com nota ficaram nas faixas 1 ou 2, que indicam menos de 60% dos formandos no nível esperado. Desses, 99 pertencem ao sistema federal e passaram a ser supervisionados pelo MEC, com medidas sobre vagas e ingresso.
-- [MEC supervisiona 99 cursos de Medicina com nota 1 ou 2](https://thewelfjournal.com.br/artigos/ap-enamed-cursos-com-nota-1-ou-2-2026-12-13/): O Ministério da Educação (MEC) passou a supervisionar 99 cursos de Medicina do sistema federal com nota 1 ou 2 no Enamed 2025, exame que avalia a formação médica. Ao todo, 107 cursos ficaram nessas faixas. As medidas vão do impedimento de abrir vagas à suspensão da entrada de novos alunos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
