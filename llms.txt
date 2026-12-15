@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 138 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 139 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 20 artigo(s)
 
 ## Artigos recentes
+- [Balançar a perna protegeu a artéria de quem ficou três horas sentado](https://thewelfjournal.com.br/artigos/balancar-a-perna-sentado-arteria-2026-12-15/): Balançar a perna ajuda o sangue a circular enquanto você está sentado. Em um experimento com 11 jovens, a perna que ficou parada por três horas inchou um pouco, e a artéria perdeu capacidade de dilatar. Na perna que balançou de tempos em tempos, a artéria dilatou melhor. Não substitui levantar e caminhar.
 - [Quase metade dos médicos não tem título de especialista, aponta CFM](https://thewelfjournal.com.br/artigos/ap-quase-metade-dos-medicos-sem-titulo-2026-12-15/): A Demografia Médica CFM 2026, divulgada em 15/12/2026, indica que quase metade dos médicos não tem título de especialista. Isso não significa atuação irregular: o diploma e o registro no CRM já permitem trabalhar. O que falta é o RQE, o registro de especialista, necessário para se anunciar assim. Sergipe tem 56% de especialistas.
 - [Estudo associa treino de resistência vitalício a mais placa coronária](https://thewelfjournal.com.br/artigos/nao-tenho-tempo-para-treinar-2026-12-15/): Estudo observacional com 558 homens, com mediana de 55 anos, associou esporte de resistência por toda a vida a mais placas nas artérias do coração, em comparação com homens saudáveis que não treinavam. A diferença valeu para placas calcificadas e não calcificadas. O desenho não mostra que o esporte gerou as placas.
 - [Meia hora de exercício por dia cumpre meta mundial de atividade física](https://thewelfjournal.com.br/artigos/ap-nao-tenho-tempo-para-treinar-2026-12-15/): Três horas por semana de exercício cabem na recomendação da Organização Mundial da Saúde: de 150 a 300 minutos de atividade moderada, mais treino de força. Uma revisão de 21 ensaios encontrou menos crises novas de dor lombar com exercício e orientação. O texto não é um estudo único e não prova que treinar garante saúde.
@@ -59,7 +60,6 @@
 - [Tipos de insulina diferem no início, no pico e na duração](https://thewelfjournal.com.br/artigos/ap-insulina-de-15-minutos-a-24-horas-2026-12-14/): As insulinas fazem o mesmo trabalho, levar o açúcar do sangue para dentro das células, mas mudam no tempo de ação. A rápida e a regular cobrem as refeições. A intermediária e a longa cobrem o restante do dia. A escolha do tipo, da dose e do horário cabe ao médico.
 - [Estudo associa risco mais à qualidade da dieta que ao processamento](https://thewelfjournal.com.br/artigos/ap-dieta-vegetal-x-ultraprocessado-2026-12-14/): Um estudo observacional publicado no European Heart Journal em 2026 cruzou qualidade da dieta vegetal e processamento industrial. A qualidade foi o fator mais associado ao risco. Nas mortes, o pior resultado apareceu no grupo que juntou alimentos de baixa qualidade e muito ultraprocessados. O desenho mostra associação, sem demonstrar causa.
 - [Pulso, respiração, temperatura e pressão abrem o atendimento de saúde](https://thewelfjournal.com.br/artigos/ap-4-sinais-vitais-e-a-faixa-normal-2026-12-14/): Os sinais vitais são pulso, respiração, temperatura e pressão, o primeiro exame de um atendimento. As faixas de referência consideram o adulto saudável em repouso. Um valor isolado fora da faixa não fecha diagnóstico, mas respiração rápida e curta pede atendimento na hora. Pressão abaixo de 90/60 também está fora do normal.
-- [Comissão do Senado aprova programa contra erro de medicação em hospitais](https://thewelfjournal.com.br/artigos/senado-erro-de-medicacao-2026-12-14/): A Comissão de Assuntos Sociais do Senado aprovou, em 2 de dezembro de 2026, um projeto que obriga todo hospital do país a manter um programa de prevenção de erros de medicação, com comissão própria. O texto ainda não é lei. Ele segue para a Câmara dos Deputados e pode mudar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
