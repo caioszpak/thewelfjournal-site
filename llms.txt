@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 135 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 137 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 53 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 110 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 111 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 19 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 21 artigo(s)
 
 ## Artigos recentes
+- [Cacique Raoni morre em Mato Grosso, confirmam família e Instituto Raoni](https://thewelfjournal.com.br/artigos/ap-morte-do-cacique-raoni-2026-12-15/): O cacique Raoni Metuktire morreu na segunda-feira, 14 de dezembro, no Hospital Regional de Peixoto de Azevedo, em Mato Grosso. Tinha sido internado no sábado, dia 12. Família e Instituto Raoni confirmaram a morte. Após cirurgia em junho e exame que apontou adenocarcinoma, os médicos indicaram cuidados paliativos.
+- [Espirometria ajuda a separar asma de DPOC, mas não decide sozinha](https://thewelfjournal.com.br/artigos/ap-asma-x-dpoc-aula-de-bolso-2026-12-15/): A espirometria é o exame que ajuda a separar asma de doença pulmonar obstrutiva crônica (DPOC). A pessoa sopra num tubo e repete depois de usar um broncodilatador. Um resultado normal não descarta asma, e as duas doenças podem existir juntas na mesma pessoa.
+- [Ministério da Saúde e OMS distinguem cinco vírus da hepatite](https://thewelfjournal.com.br/artigos/ap-as-5-hepatites-aula-de-bolso-2026-12-15/): Hepatite é inflamação do fígado, e cinco vírus podem estar por trás dela. Os tipos A e E entram pela boca e costumam passar em semanas. B, C e D circulam pelo sangue e podem ficar no corpo por décadas. A vacina da hepatite B também protege contra a D. Texto editorial, sem estudo único.
 - [Esponja e porta-escova lideram ranking de germes em 22 casas dos EUA](https://thewelfjournal.com.br/artigos/ranking-germes-da-casa-2026-12-15/): Relatório da NSF, entidade americana de saúde pública, mediu germes em 30 itens de 22 casas dos Estados Unidos. A esponja ou pano de pia teve a maior contagem, seguida pelo porta-escova, e o assento do vaso ficou em 11º lugar. O trabalho contou germes, não doenças, e não passou por revisão de pares.
 - [Estudo associa musculação a telômeros mais longos em 4.814 adultos dos EUA](https://thewelfjournal.com.br/artigos/cp-2026-12-14-musculacao-telomeros/): Um estudo transversal com 4.814 adultos dos Estados Unidos associou mais tempo de musculação a telômeros mais longos, as capas de proteção do DNA. Em média, 90 minutos por semana foram associados a 3,9 anos a menos de envelhecimento biológico. Por ser observacional, o trabalho não permite dizer que o treino é o motivo da diferença.
 - [Esponja de pia lidera ranking dos 10 pontos com mais germes da casa](https://thewelfjournal.com.br/artigos/ap-ranking-germes-da-casa-2026-12-15/): A esponja de pia é o item com mais germes da casa, segundo teste da NSF International em 22 residências dos Estados Unidos. Depois vêm o porta-escova de dentes, o pote do pet, o reservatório da cafeteira e a pia da cozinha. O assento do vaso ficou em 11º entre 30 itens.
@@ -57,9 +60,6 @@
 - [Inclinar a cabeça para a frente não estanca sangramento nasal, segundo fontes de saúde](https://thewelfjournal.com.br/artigos/ap-reel-nariz-sangrando-2026-12-09/): Inclinar a cabeça para a frente não estanca o sangue do nariz. Só impede que ele desça pela garganta. Quem para o sangramento é a pressão firme na parte mole do nariz. Depois que parar, são 24 horas sem assoar nem cutucar. Procure o pronto atendimento se o sangramento não parar com a pressão.
 - [Levantamento do Medscape mostra burnout entre quase metade dos médicos nos EUA](https://thewelfjournal.com.br/artigos/ap-reel-burnout-por-especialidade-2026-12-08/): Em 2024, o Medscape recebeu 9.226 respostas de médicos dos Estados Unidos sobre burnout, o esgotamento ligado ao trabalho. Quase metade disse sentir isso, e a emergência ficou no topo. Os próprios médicos apontaram burocracia e horas de trabalho entre os principais motivos. É um levantamento de opinião, não um estudo revisado por outros cientistas.
 - [Ranking de faculdades particulares de Direito usa dados do 46º Exame](https://thewelfjournal.com.br/artigos/ap-reel-ranking-oab-direito-particulares-2026-12-13/): O ranking usa a tabela oficial do 46º Exame de Ordem, prova exigida para advogar, e considera faculdades particulares com 50 ou mais participantes. O corte deixa de fora a FGV Direito Rio, com 76,2% de aprovação, e a Faculdade de Direito de Vitória, com 63,8%.
-- [Revisão encontra 23% menos quedas em idosos que fazem exercício](https://thewelfjournal.com.br/artigos/ap-escolha-o-seu-dificil-2026-12-13/): Uma revisão de 59 estudos com pessoas de 60 anos ou mais encontrou 23% menos quedas com a prática de exercício. O trabalho saiu em 2019 na base de revisões Cochrane. O resultado fala de quedas nessa faixa etária e não define um único treino ideal para todos.
-- [Choro de raiva envolve circuito cerebral de ameaça e sinal social](https://thewelfjournal.com.br/artigos/ap-reel-por-que-choramos-de-raiva-2026-12-09/): Na raiva, a amígdala, uma região do cérebro, atua em um circuito de ameaça com outras áreas. O corpo liga o sistema de alarme antes das lágrimas e o sistema que acalma sobe durante e depois. Uma hipótese é que a lágrima pede ajuda. O alívio ainda não está provado.
-- [Anafilaxia pode acontecer sem manchas na pele e exige socorro](https://thewelfjournal.com.br/artigos/ap-reel-anafilaxia-2026-12-09/): A anafilaxia, uma reação alérgica grave, nem sempre deixa manchas na pele. O sinal pode aparecer na respiração ou na pressão. O antialérgico sozinho não abre a passagem do ar nem levanta a pressão. Até o socorro chegar, a pessoa não deve ficar em pé nem andar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
