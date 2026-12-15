@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 54 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 113 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 114 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 19 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 20 artigo(s)
 
 ## Artigos recentes
+- [Quase metade dos médicos não tem título de especialista, aponta CFM](https://thewelfjournal.com.br/artigos/ap-quase-metade-dos-medicos-sem-titulo-2026-12-15/): A Demografia Médica CFM 2026, divulgada em 15/12/2026, indica que quase metade dos médicos não tem título de especialista. Isso não significa atuação irregular: o diploma e o registro no CRM já permitem trabalhar. O que falta é o RQE, o registro de especialista, necessário para se anunciar assim. Sergipe tem 56% de especialistas.
 - [Estudo associa treino de resistência vitalício a mais placa coronária](https://thewelfjournal.com.br/artigos/nao-tenho-tempo-para-treinar-2026-12-15/): Estudo observacional com 558 homens, com mediana de 55 anos, associou esporte de resistência por toda a vida a mais placas nas artérias do coração, em comparação com homens saudáveis que não treinavam. A diferença valeu para placas calcificadas e não calcificadas. O desenho não mostra que o esporte gerou as placas.
 - [Meia hora de exercício por dia cumpre meta mundial de atividade física](https://thewelfjournal.com.br/artigos/ap-nao-tenho-tempo-para-treinar-2026-12-15/): Três horas por semana de exercício cabem na recomendação da Organização Mundial da Saúde: de 150 a 300 minutos de atividade moderada, mais treino de força. Uma revisão de 21 ensaios encontrou menos crises novas de dor lombar com exercício e orientação. O texto não é um estudo único e não prova que treinar garante saúde.
 - [Demografia Médica do CFM põe especialidades cirúrgicas no topo dos vínculos](https://thewelfjournal.com.br/artigos/ap-especialidades-com-mais-vinculos-2026-12-15/): A Demografia Médica CFM 2026, divulgada em 15 de dezembro de 2026, conta quantos vínculos de trabalho ativos cada médico tem no cadastro nacional dos serviços de saúde. O topo da lista é quase todo de especialidades cirúrgicas. O levantamento não mede carga horária nem renda: vínculo não é sinônimo de hora trabalhada.
@@ -59,7 +60,6 @@
 - [Estudo associa risco mais à qualidade da dieta que ao processamento](https://thewelfjournal.com.br/artigos/ap-dieta-vegetal-x-ultraprocessado-2026-12-14/): Um estudo observacional publicado no European Heart Journal em 2026 cruzou qualidade da dieta vegetal e processamento industrial. A qualidade foi o fator mais associado ao risco. Nas mortes, o pior resultado apareceu no grupo que juntou alimentos de baixa qualidade e muito ultraprocessados. O desenho mostra associação, sem demonstrar causa.
 - [Pulso, respiração, temperatura e pressão abrem o atendimento de saúde](https://thewelfjournal.com.br/artigos/ap-4-sinais-vitais-e-a-faixa-normal-2026-12-14/): Os sinais vitais são pulso, respiração, temperatura e pressão, o primeiro exame de um atendimento. As faixas de referência consideram o adulto saudável em repouso. Um valor isolado fora da faixa não fecha diagnóstico, mas respiração rápida e curta pede atendimento na hora. Pressão abaixo de 90/60 também está fora do normal.
 - [Comissão do Senado aprova programa contra erro de medicação em hospitais](https://thewelfjournal.com.br/artigos/senado-erro-de-medicacao-2026-12-14/): A Comissão de Assuntos Sociais do Senado aprovou, em 2 de dezembro de 2026, um projeto que obriga todo hospital do país a manter um programa de prevenção de erros de medicação, com comissão própria. O texto ainda não é lei. Ele segue para a Câmara dos Deputados e pode mudar.
-- [Reforma tributária para médicos: o guia do que muda em 2027](https://thewelfjournal.com.br/artigos/reforma-tributaria-medico-pj-2026-12-14/): Em janeiro de 2027, a CBS entra no lugar de PIS e Cofins. Consultas e outros serviços de saúde da lista legal pagam 4,2%, somando CBS e IBS. No Simples, a guia segue a mesma tabela. No Lucro Presumido, o resultado depende das compras. O autônomo passa a precisar de CNPJ e nota fiscal.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
