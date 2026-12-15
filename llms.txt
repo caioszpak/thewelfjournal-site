@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 96 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 97 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 73 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 21 artigo(s)
 
 ## Artigos recentes
+- [Projeto na Câmara cria piso nacional de plantão médico no SUS](https://thewelfjournal.com.br/artigos/ap-piso-do-plantao-no-sus-2026-12-15/): O PL 6.257/2026, apresentado na Câmara dos Deputados em 14/12/2026, cria o Piso Nacional do Plantão Médico. Valeria em serviços bancados total ou parcialmente pelo SUS, com reajuste anual pela inflação. Dois plantões avulsos, de dia e de noite, somariam R$ 4.400, e o de 24 horas seguidas teria piso de R$ 3.600. O texto aguarda despacho.
 - [Cacique Raoni morre em Mato Grosso, confirmam família e Instituto Raoni](https://thewelfjournal.com.br/artigos/ap-morte-do-cacique-raoni-2026-12-15/): O cacique Raoni Metuktire morreu na segunda-feira, 14 de dezembro, no Hospital Regional de Peixoto de Azevedo, em Mato Grosso. Tinha sido internado no sábado, dia 12. Família e Instituto Raoni confirmaram a morte. Após cirurgia em junho e exame que apontou adenocarcinoma, os médicos indicaram cuidados paliativos.
 - [Espirometria ajuda a separar asma de DPOC, mas não decide sozinha](https://thewelfjournal.com.br/artigos/ap-asma-x-dpoc-aula-de-bolso-2026-12-15/): A espirometria é o exame que ajuda a separar asma de doença pulmonar obstrutiva crônica (DPOC). A pessoa sopra num tubo e repete depois de usar um broncodilatador. Um resultado normal não descarta asma, e as duas doenças podem existir juntas na mesma pessoa.
 - [Ministério da Saúde e OMS distinguem cinco vírus da hepatite](https://thewelfjournal.com.br/artigos/ap-as-5-hepatites-aula-de-bolso-2026-12-15/): Hepatite é inflamação do fígado, e cinco vírus podem estar por trás dela. Os tipos A e E entram pela boca e costumam passar em semanas. B, C e D circulam pelo sangue e podem ficar no corpo por décadas. A vacina da hepatite B também protege contra a D. Texto editorial, sem estudo único.
@@ -59,7 +60,6 @@
 - [MEC supervisiona 99 cursos de Medicina com nota 1 ou 2](https://thewelfjournal.com.br/artigos/ap-enamed-cursos-com-nota-1-ou-2-2026-12-13/): O Ministério da Educação (MEC) passou a supervisionar 99 cursos de Medicina do sistema federal com nota 1 ou 2 no Enamed 2025, exame que avalia a formação médica. Ao todo, 107 cursos ficaram nessas faixas. As medidas vão do impedimento de abrir vagas à suspensão da entrada de novos alunos.
 - [Inclinar a cabeça para a frente não estanca sangramento nasal, segundo fontes de saúde](https://thewelfjournal.com.br/artigos/ap-reel-nariz-sangrando-2026-12-09/): Inclinar a cabeça para a frente não estanca o sangue do nariz. Só impede que ele desça pela garganta. Quem para o sangramento é a pressão firme na parte mole do nariz. Depois que parar, são 24 horas sem assoar nem cutucar. Procure o pronto atendimento se o sangramento não parar com a pressão.
 - [Levantamento do Medscape mostra burnout entre quase metade dos médicos nos EUA](https://thewelfjournal.com.br/artigos/ap-reel-burnout-por-especialidade-2026-12-08/): Em 2024, o Medscape recebeu 9.226 respostas de médicos dos Estados Unidos sobre burnout, o esgotamento ligado ao trabalho. Quase metade disse sentir isso, e a emergência ficou no topo. Os próprios médicos apontaram burocracia e horas de trabalho entre os principais motivos. É um levantamento de opinião, não um estudo revisado por outros cientistas.
-- [Ranking de faculdades particulares de Direito usa dados do 46º Exame](https://thewelfjournal.com.br/artigos/ap-reel-ranking-oab-direito-particulares-2026-12-13/): O ranking usa a tabela oficial do 46º Exame de Ordem, prova exigida para advogar, e considera faculdades particulares com 50 ou mais participantes. O corte deixa de fora a FGV Direito Rio, com 76,2% de aprovação, e a Faculdade de Direito de Vitória, com 63,8%.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
