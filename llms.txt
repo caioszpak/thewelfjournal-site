@@ -12,7 +12,7 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 33 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 96 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 73 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 18 artigo(s)
@@ -27,9 +27,11 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 21 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 20 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 21 artigo(s)
 
 ## Artigos recentes
+- [Esponja e porta-escova lideram ranking de germes em 22 casas dos EUA](https://thewelfjournal.com.br/artigos/ranking-germes-da-casa-2026-12-15/): Relatório da NSF, entidade americana de saúde pública, mediu germes em 30 itens de 22 casas dos Estados Unidos. A esponja ou pano de pia teve a maior contagem, seguida pelo porta-escova, e o assento do vaso ficou em 11º lugar. O trabalho contou germes, não doenças, e não passou por revisão de pares.
+- [Estudo associa musculação a telômeros mais longos em 4.814 adultos dos EUA](https://thewelfjournal.com.br/artigos/cp-2026-12-14-musculacao-telomeros/): Um estudo transversal com 4.814 adultos dos Estados Unidos associou mais tempo de musculação a telômeros mais longos, as capas de proteção do DNA. Em média, 90 minutos por semana foram associados a 3,9 anos a menos de envelhecimento biológico. Por ser observacional, o trabalho não permite dizer que o treino é o motivo da diferença.
 - [Esponja de pia lidera ranking dos 10 pontos com mais germes da casa](https://thewelfjournal.com.br/artigos/ap-ranking-germes-da-casa-2026-12-15/): A esponja de pia é o item com mais germes da casa, segundo teste da NSF International em 22 residências dos Estados Unidos. Depois vêm o porta-escova de dentes, o pote do pet, o reservatório da cafeteira e a pia da cozinha. O assento do vaso ficou em 11º entre 30 itens.
 - [InfoGripe aponta covid em alta há seis semanas em casos graves](https://thewelfjournal.com.br/artigos/covid-em-alta-infogripe-2026-12-14/): O boletim InfoGripe, da Fiocruz, divulgado em 11 de dezembro de 2026, mostra a covid em alta entre os casos graves de síndrome respiratória há seis semanas. Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais estão em alerta. Nas últimas quatro semanas, a covid respondeu por 58% das mortes por síndrome respiratória grave.
 - [Orientação brasileira mantém exame de TSH para toda gestante](https://thewelfjournal.com.br/artigos/ap-tsh-na-gravidez-o-que-mudou-2026-12-14/): A orientação de 2026 da Sociedade Brasileira de Endocrinologia e da Febrasgo mantém o exame de TSH para toda gestante. Para resultados entre 4 e 10, o tratamento se concentra no primeiro trimestre. Gestantes com anticorpo antitireoide positivo e exame normal deixam de receber levotiroxina. A conduta cabe a quem acompanha o pré-natal.
@@ -58,8 +60,6 @@
 - [Revisão encontra 23% menos quedas em idosos que fazem exercício](https://thewelfjournal.com.br/artigos/ap-escolha-o-seu-dificil-2026-12-13/): Uma revisão de 59 estudos com pessoas de 60 anos ou mais encontrou 23% menos quedas com a prática de exercício. O trabalho saiu em 2019 na base de revisões Cochrane. O resultado fala de quedas nessa faixa etária e não define um único treino ideal para todos.
 - [Choro de raiva envolve circuito cerebral de ameaça e sinal social](https://thewelfjournal.com.br/artigos/ap-reel-por-que-choramos-de-raiva-2026-12-09/): Na raiva, a amígdala, uma região do cérebro, atua em um circuito de ameaça com outras áreas. O corpo liga o sistema de alarme antes das lágrimas e o sistema que acalma sobe durante e depois. Uma hipótese é que a lágrima pede ajuda. O alívio ainda não está provado.
 - [Anafilaxia pode acontecer sem manchas na pele e exige socorro](https://thewelfjournal.com.br/artigos/ap-reel-anafilaxia-2026-12-09/): A anafilaxia, uma reação alérgica grave, nem sempre deixa manchas na pele. O sinal pode aparecer na respiração ou na pressão. O antialérgico sozinho não abre a passagem do ar nem levanta a pressão. Até o socorro chegar, a pessoa não deve ficar em pé nem andar.
-- [Suspiro cíclico entra em estudo de Stanford sobre ansiedade e humor](https://thewelfjournal.com.br/artigos/ap-reel-respire-com-esta-linha-2026-12-08/): Suspiro cíclico é uma respiração com duas puxadas de ar pelo nariz e uma soltada longa pela boca. Em um estudo pequeno de Stanford, com estudantes, quem praticou 5 minutos por dia durante um mês relatou menos ansiedade depois da prática. O grupo que meditou também. Isso não substitui avaliação profissional.
-- [São Paulo não registra HIV de gestante para bebê, diz prefeitura](https://thewelfjournal.com.br/artigos/sao-paulo-zera-hiv-de-gestante-para-bebe-2026-12-13/): A Secretaria Municipal da Saúde de São Paulo informou em 11 de dezembro que a capital não registrou, em 2026, casos de HIV transmitido de mãe para filho. É a primeira vez desde 1985. A rede municipal acompanha cerca de 300 gestantes que vivem com o vírus todos os anos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
