@@ -1829,5 +1829,11 @@
   "fotografo": "AJ Ahamad",
   "pagina": "https://www.pexels.com/photo/dubai-property-28319174/",
   "fonte": "Pexels"
+ },
+ "artigos/medicos-sem-titulo-especialista.jpg": {
+  "fotografo": "Tima Miroshnichenko",
+  "pagina": "https://www.pexels.com/photo/team-of-doctors-having-a-diagnostic-discussion-5452193/",
+  "fonte": "Pexels",
+  "alt": "Três médicos de jaleco conversam em um corredor"
  }
 }
