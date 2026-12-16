@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 54 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 115 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 116 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 19 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 20 artigo(s)
 
 ## Artigos recentes
+- [Medicina é o terceiro maior curso presencial do Brasil](https://thewelfjournal.com.br/artigos/medicina-3o-maior-curso-do-brasil-2026-12-15/): Medicina foi o terceiro maior curso presencial do Brasil em 2025, com 300.953 alunos, atrás de Direito e Psicologia. Em 2014, ocupava a 14ª posição, com 118.510 estudantes. Os números são do Censo da Educação Superior, do Inep, que registrou 503 cursos no último ano, sendo 344 privados.
 - [Brasil ganha 96 cursos de Medicina em dois anos, 87 deles particulares](https://thewelfjournal.com.br/artigos/ap-medicina-3o-maior-curso-do-brasil-2026-12-15/): O Brasil ganhou 96 cursos de Medicina entre 2023 e 2025, 87 deles particulares, segundo o Censo da Educação Superior do Inep. Em 2025, 67.831 pessoas começaram o curso, contra 26.765 em 2014. Quase oito em cada dez entraram em faculdade privada. A análise é da redação, sem estudo único.
 - [25 repetições leves ou 10 pesadas: o músculo cresce parecido se a série for até o fim](https://thewelfjournal.com.br/artigos/25-repeticoes-leves-ou-10-pesadas-musculo-2026-12-15/): Para o músculo crescer, uma série de 25 repetições leves pode render o mesmo que uma de 10 pesadas, desde que as duas cheguem perto do limite. Em 12 semanas, um ensaio com 49 homens treinados não achou diferença de massa. Para ganhar força máxima, a carga alta ainda leva vantagem.
 - [Nariz sangrando: por que a cabeça vai para a frente, e não para trás](https://thewelfjournal.com.br/artigos/nariz-sangrando-cabeca-para-frente-o-que-fazer-2026-12-15/): Sente, incline o corpo para a frente e aperte a parte mole do nariz, logo acima das narinas, por 10 a 15 minutos, sem soltar para conferir. Respire pela boca. Cabeça para trás não estanca: o sangue só desce pela garganta. Se passar de 15 minutos ou começar com pancada, procure um pronto-socorro.
@@ -59,7 +60,6 @@
 - [Desenho da linha de fratura define o nome no raio-x](https://thewelfjournal.com.br/artigos/8-jeitos-de-um-osso-quebrar-2026-12-14/): O desenho da linha no osso ajuda a dar nome à fratura. Oito nomes usados são transversa, oblíqua, espiral, cominutiva, avulsão, impactada, tórus e galho verde. As duas últimas são fraturas da infância. A descrição vem do Manual MSD para profissionais, e o nome sozinho não decide o tratamento.
 - [Quatro sinais vitais têm faixas de referência para o adulto em repouso](https://thewelfjournal.com.br/artigos/4-sinais-vitais-e-a-faixa-normal-2026-12-14/): Em adultos saudáveis e em repouso, a pressão fica entre 90/60 e 120/80 mmHg, a respiração entre 12 e 18 por minuto, o pulso entre 60 e 100 por minuto e a temperatura entre 36,5 e 37,3 °C. As faixas variam conforme características de cada pessoa.
 - [Tipos de insulina diferem no início, no pico e na duração](https://thewelfjournal.com.br/artigos/insulina-de-15-minutos-a-24-horas-2026-12-14/): Os tipos de insulina diferem no início, no pico e na duração do efeito. A rápida começa em até 15 minutos e dura de 2 a 4 horas. A longa dura cerca de 24 horas. Os tempos são da Biblioteca Nacional de Medicina dos Estados Unidos, reunidos em texto editorial, sem estudo único.
-- [Estudo associa qualidade da dieta vegetal ao risco para o coração](https://thewelfjournal.com.br/artigos/dieta-vegetal-x-ultraprocessado-2026-12-14/): Um estudo observacional com 203.275 adultos associou a dieta vegetal saudável a menor risco de doença cardiovascular, diabetes tipo 2 e morte, com muito ou pouco ultraprocessado. A dieta vegetal de baixa qualidade foi associada a maior risco. No coração, a diferença chegou a 18% a menos e 21% a mais.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
