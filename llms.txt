@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 98 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 74 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 21 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 22 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 54 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 21 artigo(s)
 
 ## Artigos recentes
+- [Treino de força reduz sintomas de depressão e reforça osso, mostram estudos](https://thewelfjournal.com.br/artigos/treino-forca-acucar-osso-depressao-estudos-2026-12-16/): O treino de força usa o açúcar guardado no músculo, estimula o osso e reduz sintomas de depressão em ensaios clínicos. Em estudos de acompanhamento, quem treina teve 17% menos casos de diabetes. A maior redução no risco de morrer apareceu entre 30 e 60 minutos por semana, sem prova de causa.
 - [Cinco estados não têm médico registrado em algumas especialidades](https://thewelfjournal.com.br/artigos/ap-demografia-10-estados-sem-nenhum-medico-2026-12-16/): Em cinco estados, algumas das 55 especialidades aparecem sem médico registrado, segundo a Demografia Médica CFM 2026, com dados de 2025. Faltam, por exemplo, nutrólogo no Amapá e angiologista, cirurgião da mão e médico nuclear em Roraima. A ausência de registro nem sempre significa falta de atendimento.
 - [Relatório do CFM mostra diferenças entre médicos de capitais e interior](https://thewelfjournal.com.br/artigos/ap-demografia-09-capitais-e-interior-2026-12-16/): A distribuição de especialistas entre capital e interior varia conforme a área, segundo a Demografia Médica CFM 2026. Geriatria, infectologia e medicina nuclear têm 65% na capital. A endoscopia tem 46% fora dela. Na lista do post, só a medicina do tráfego tem mais médicos fora das capitais.
 - [Mulheres são maioria entre médicos especialistas com menos de 40 anos](https://thewelfjournal.com.br/artigos/ap-demografia-07-mulheres-com-menos-de-40-2026-12-16/): Há 62 mil mulheres e 44 mil homens com título de especialista antes dos 40 anos, segundo a Demografia Médica CFM 2026, com dados de 2025. A maioria feminina nessa faixa não significa igualdade: o relatório não compara salário nem cargo de chefia, e várias cirurgias seguem com predomínio masculino.
@@ -59,7 +60,6 @@
 - [Estudo associa musculação a telômeros mais longos em 4.814 adultos dos EUA](https://thewelfjournal.com.br/artigos/cp-2026-12-14-musculacao-telomeros/): Um estudo transversal com 4.814 adultos dos Estados Unidos associou mais tempo de musculação a telômeros mais longos, as capas de proteção do DNA. Em média, 90 minutos por semana foram associados a 3,9 anos a menos de envelhecimento biológico. Por ser observacional, o trabalho não permite dizer que o treino é o motivo da diferença.
 - [Esponja de pia lidera ranking dos 10 pontos com mais germes da casa](https://thewelfjournal.com.br/artigos/ap-ranking-germes-da-casa-2026-12-15/): A esponja de pia é o item com mais germes da casa, segundo teste da NSF International em 22 residências dos Estados Unidos. Depois vêm o porta-escova de dentes, o pote do pet, o reservatório da cafeteira e a pia da cozinha. O assento do vaso ficou em 11º entre 30 itens.
 - [InfoGripe aponta covid em alta há seis semanas em casos graves](https://thewelfjournal.com.br/artigos/covid-em-alta-infogripe-2026-12-14/): O boletim InfoGripe, da Fiocruz, divulgado em 11 de dezembro de 2026, mostra a covid em alta entre os casos graves de síndrome respiratória há seis semanas. Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais estão em alerta. Nas últimas quatro semanas, a covid respondeu por 58% das mortes por síndrome respiratória grave.
-- [Orientação brasileira mantém exame de TSH para toda gestante](https://thewelfjournal.com.br/artigos/ap-tsh-na-gravidez-o-que-mudou-2026-12-14/): A orientação de 2026 da Sociedade Brasileira de Endocrinologia e da Febrasgo mantém o exame de TSH para toda gestante. Para resultados entre 4 e 10, o tratamento se concentra no primeiro trimestre. Gestantes com anticorpo antitireoide positivo e exame normal deixam de receber levotiroxina. A conduta cabe a quem acompanha o pré-natal.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
