@@ -1,0 +1,51 @@
+/* Par do movimento.js. Só esconde algo quando html.mov existe (posto pelo script do <head>):
+   sem JavaScript, a página aparece inteira. */
+:root { --mola: cubic-bezier(.34, 1.4, .5, 1); --suave: cubic-bezier(.2, .7, .2, 1); }
+
+/* Topo */
+[data-topo] { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; isolation: isolate; }
+[data-topo="grudado"] { position: sticky; top: 0; z-index: 0; }
+[data-topo="grudado"] ~ * { position: relative; z-index: 1; } /* o resto passa por cima: precisa de cor de fundo */
+canvas[data-fundo] { position: absolute; inset: 0; width: 100%; height: 100%; display: block; z-index: -1; pointer-events: none; }
+:has(> canvas[data-fundo]) { isolation: isolate; }
+.sem-webgl > canvas[data-fundo] { display: none; } /* definir um fundo em CSS no pai */
+
+/* Entradas (a área vigiada é o elemento sem deslocamento grande, para nada ficar preso no fim da página) */
+.mov [data-sobe] { opacity: 0; translate: 0 30px; transition: opacity .9s ease var(--d, 0s), translate .9s var(--suave) var(--d, 0s); }
+.mov [data-sobe].on { opacity: 1; translate: none; }
+.mov-palavra { display: inline-block; white-space: nowrap; }
+.mov-letra { display: inline-block; }
+.mov .mov-letra { opacity: 0; translate: 0 90%; rotate: 8deg; transition: translate 1s var(--mola), rotate 1s var(--mola), opacity .6s; transition-delay: calc(var(--i) * 50ms + .1s); }
+.mov .on > span > .mov-palavra > .mov-letra { opacity: 1; translate: none; rotate: none; }
+.mov-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Traço que se desenha: <svg data-desenha><path pathLength="1"> */
+.mov [data-desenha] path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2.2s cubic-bezier(.6, 0, .2, 1); }
+.mov [data-desenha].on path { stroke-dashoffset: 0; }
+
+/* Frase */
+.mov-foco { opacity: .18; transition: opacity .5s ease; }
+.mov-foco.on { opacity: 1; }
+
+/* Faixa */
+[data-faixa] { overflow: hidden; }
+.mov-faixa__trilho { display: flex; width: max-content; will-change: translate; }
+.mov-faixa__grupo { display: flex; flex: none; white-space: nowrap; } /* espaço entre itens: padding no item, não gap */
+
+/* Cartão e foto */
+[data-inclina] { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s var(--suave); }
+.mov [data-inclina][data-sobe] { transition: opacity .9s ease var(--d, 0s), translate .9s var(--suave) var(--d, 0s), transform .5s var(--suave); }
+:has(> [data-paralaxe]) { overflow: hidden; }
+[data-paralaxe] { scale: 1.22; } /* sobra para a foto andar sem mostrar a borda */
+
+/* Enfeites */
+.mov-migalha { position: fixed; z-index: 99; width: 9px; height: 9px; border-radius: 45% 55% 50% 50%; pointer-events: none; }
+.mov-confeito { position: absolute; top: -20px; width: 8px; height: 8px; border-radius: 50%; opacity: .85; pointer-events: none; animation: mov-cai linear infinite; }
+@keyframes mov-cai { to { transform: translate3d(30px, var(--queda, 110vh), 0) rotate(540deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mov [data-sobe], .mov [data-letras] .mov-letra, .mov-foco { opacity: 1; translate: none; rotate: none; transition: none; }
+  .mov [data-desenha] path { stroke-dashoffset: 0; transition: none; }
+  [data-inclina] { transform: none; }
+  [data-paralaxe] { scale: none; }
+  [data-faixa] { overflow-x: auto; }
+}
