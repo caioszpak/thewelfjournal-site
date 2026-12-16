@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 98 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 99 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 75 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 22 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
@@ -31,6 +31,7 @@
 
 ## Artigos recentes
 - [Treino de força reduz sintomas de depressão e reforça osso, mostram estudos](https://thewelfjournal.com.br/artigos/treino-forca-acucar-osso-depressao-estudos-2026-12-16/): O treino de força usa o açúcar guardado no músculo, estimula o osso e reduz sintomas de depressão em ensaios clínicos. Em estudos de acompanhamento, quem treina teve 17% menos casos de diabetes. A maior redução no risco de morrer apareceu entre 30 e 60 minutos por semana, sem prova de causa.
+- [Cauê Gasparotto trouxe o modelo do MIT ao Brasil e hoje ensina médicos a empreender](https://thewelfjournal.com.br/artigos/caue-gasparotto-bueno-mbs/): Cauê Gasparotto Bueno é médico formado pela USP e fundador da MBS Educação, escola de negócios para a área da saúde. Antes, ele conheceu os hackathons do MIT durante um intercâmbio em Harvard, trouxe o modelo ao Brasil em 2020 e criou o HackMed, empresa de educação encerrada em 2024.
 - [Análise australiana vê propaganda sem aviso em perfis de nutrição](https://thewelfjournal.com.br/artigos/ap-influenciadores-de-nutricao-2026-12-16/): Pesquisadores da Universidade de Canberra, na Austrália, avaliaram publicações de influenciadores de nutrição e observaram que a maioria vendia algum produto, de suplemento a livro, quase sempre sem aviso de propaganda. Muitos usavam títulos de curso livre, sem conselho profissional. Perfis menores e stories ficaram fora da análise.
 - [Enamed 2026 dá nota 5 a 13 cursos particulares de Medicina](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-particulares-com-nota-5-2026-12-16/): O Enamed 2026 deu nota 5 a 13 cursos particulares de Medicina, em oito estados e no Distrito Federal. Minas Gerais e São Paulo têm três cada. No conjunto das particulares, 70,2% dos formandos chegaram ao nível esperado pelo Inep, o instituto federal de avaliação educacional.
 - [UFLA lidera públicas de Medicina no Enamed 2026 com 100%](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-melhores-publicas-2026-12-16/): A Universidade Federal de Lavras (UFLA) foi a única com 100% dos formandos de Medicina no nível esperado no Enamed 2026, em turma de 21 avaliados. Depois vem a Famerp, de São José do Rio Preto, onde só 2 dos 79 participantes não alcançaram esse nível.
@@ -59,7 +60,6 @@
 - [Projeto na Câmara cria piso nacional de plantão médico no SUS](https://thewelfjournal.com.br/artigos/ap-piso-do-plantao-no-sus-2026-12-15/): O PL 6.257/2026, apresentado na Câmara dos Deputados em 14/12/2026, cria o Piso Nacional do Plantão Médico. Valeria em serviços bancados total ou parcialmente pelo SUS, com reajuste anual pela inflação. Dois plantões avulsos, de dia e de noite, somariam R$ 4.400, e o de 24 horas seguidas teria piso de R$ 3.600. O texto aguarda despacho.
 - [Cacique Raoni morre em Mato Grosso, confirmam família e Instituto Raoni](https://thewelfjournal.com.br/artigos/ap-morte-do-cacique-raoni-2026-12-15/): O cacique Raoni Metuktire morreu na segunda-feira, 14 de dezembro, no Hospital Regional de Peixoto de Azevedo, em Mato Grosso. Tinha sido internado no sábado, dia 12. Família e Instituto Raoni confirmaram a morte. Após cirurgia em junho e exame que apontou adenocarcinoma, os médicos indicaram cuidados paliativos.
 - [Espirometria ajuda a separar asma de DPOC, mas não decide sozinha](https://thewelfjournal.com.br/artigos/ap-asma-x-dpoc-aula-de-bolso-2026-12-15/): A espirometria é o exame que ajuda a separar asma de doença pulmonar obstrutiva crônica (DPOC). A pessoa sopra num tubo e repete depois de usar um broncodilatador. Um resultado normal não descarta asma, e as duas doenças podem existir juntas na mesma pessoa.
-- [Ministério da Saúde e OMS distinguem cinco vírus da hepatite](https://thewelfjournal.com.br/artigos/ap-as-5-hepatites-aula-de-bolso-2026-12-15/): Hepatite é inflamação do fígado, e cinco vírus podem estar por trás dela. Os tipos A e E entram pela boca e costumam passar em semanas. B, C e D circulam pelo sangue e podem ficar no corpo por décadas. A vacina da hepatite B também protege contra a D. Texto editorial, sem estudo único.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
