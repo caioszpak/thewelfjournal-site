@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 149 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 150 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 27 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 50 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 23 artigo(s)
 
 ## Artigos recentes
+- [Halteres têm 362 vezes mais bactérias que assento de vaso?](https://thewelfjournal.com.br/artigos/ap-reel-halteres-e-bacterias-2026-12-17/): Segundo um teste de 2016 da FitRated, site americano que avalia aparelhos, pesos livres tinham 362 vezes mais bactérias que um assento de vaso. A amostra foi de 27 aparelhos em três academias. Um estudo de 2015 mostra que essas bactérias vêm, em geral, da pele de quem treina. Nenhum dos dois mediu se alguém adoeceu.
 - [CFM reúne nove especialidades para discutir o atendimento da dor](https://thewelfjournal.com.br/artigos/cfm-e-9-especialidades-da-dor-2026-12-17/): O Conselho Federal de Medicina reuniu nove especialidades médicas em um webinar sobre o atendimento da dor, em 15 de dezembro de 2026. O encontro foi uma conversa entre áreas e não criou resolução nova. Só pode se anunciar especialista em dor o médico com registro da área no conselho.
 - [Itapoá abre seleção para médico com salário acima de R$ 16 mil](https://thewelfjournal.com.br/artigos/vaga-para-medico-em-itapoa-2026-12-17/): A Prefeitura de Itapoá, em Santa Catarina, abriu processo seletivo para médico da Saúde da Família, com salário de R$ 16.757,77, mais R$ 700 de alimentação, por 40 horas semanais. Há uma vaga imediata e cadastro de reserva. As inscrições pela internet vão até 3 de janeiro.
 - [Amapá registra plantões de suplente de senador durante licença eleitoral](https://thewelfjournal.com.br/artigos/suplente-de-senador-e-plantoes-2026-12-17/): A Secretaria da Saúde do Amapá registra 92 plantões de sobreaviso do médico Paulo Albuquerque, suplente de senador, entre agosto e outubro, segundo o Metrópoles. Ele estava em licença eleitoral desde 4 de julho. A própria pasta havia pedido que atendesse em caráter excepcional. A reportagem não cita decisão judicial.
@@ -59,7 +60,6 @@
 - [Roer unha: o que vai para a boca e o que acontece com o dedo](https://thewelfjournal.com.br/artigos/roer-unha-o-que-vai-para-a-boca-2026-12-16/): Quem rói as unhas leva à boca parte do que fica embaixo delas: pele morta, sujeira, bactérias, leveduras e, às vezes, ovos de verme. Roer também abre a pele em volta da unha, o que pode causar uma infecção com pus, e o hábito por anos pode deformar a unha e gastar os dentes.
 - [Como os médicos tratam varizes: espuma, gancho e laser](https://thewelfjournal.com.br/artigos/como-os-medicos-tratam-varizes-2026-12-16/): Três procedimentos comuns são a escleroterapia, que injeta um produto e cola as paredes da veia; a flebectomia, que retira a veia por furos de poucos milímetros; e o laser endovenoso, que a fecha com calor. O sangue passa a correr pelas veias saudáveis. O médico escolhe depois de ver o ultrassom.
 - [Ministério da Saúde fecha acordo para levar receitas desenhadas ao SUS](https://thewelfjournal.com.br/artigos/receita-desenhada-sus-2026-12-16/): O Ministério da Saúde assinou em 16 de dezembro de 2026 um acordo para desenvolver receitas acessíveis no SUS. A plataforma Cuidado para Todos transforma prescrições em desenhos, fotos e vídeos. Haverá avaliação em municípios das cinco regiões, e a chegada não será simultânea em todo o país.
-- [Vogue Business aposta em consumidor de bem-estar mais desconfiado em 2027](https://thewelfjournal.com.br/artigos/ap-5-tendencias-de-bem-estar-2027-2026-12-16/): Para 2027, a Vogue Business aposta em um consumidor de bem-estar mais informado e desconfiado, que pergunta antes de comprar. A previsão indica para onde podem ir o interesse e o dinheiro, sem demonstrar o que funciona. Este é um texto editorial, sem estudo único por trás.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
