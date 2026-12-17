@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 144 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 145 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 27 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 22 artigo(s)
 
 ## Artigos recentes
+- [Como é feita a blefaroplastia, do risco de caneta ao ponto](https://thewelfjournal.com.br/artigos/como-e-feita-a-blefaroplastia-2026-12-17/): Na blefaroplastia superior, o cirurgião marca a dobra da pálpebra e a pele que sobra, aplica a anestesia, retira essa faixa e, se preciso, um pouco de gordura. Depois fecha o corte na dobra natural. O cuidado central é deixar pele suficiente para o olho fechar.
 - [Bolsistas do Prouni não ficam para trás no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-prouni-e-cotistas-no-enamed-2026-12-17/): O Enamed 2026, prova nacional que avalia a formação em medicina, indica que quem entrou na faculdade com bolsa não ficou para trás nesse exame. A comparação é entre grupos com trajetórias e faculdades diferentes, por isso o resultado não prova que a bolsa forma um médico melhor.
 - [Teste de inteligência artificial no diagnóstico expõe confiança alta em erros](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-2-editorial-2026-12-17/): Em um teste do RaDaR, modelo chinês de inteligência artificial aberto para download, 66% das respostas erradas de quem usou a ferramenta vinham com confiança alta, contra 27% no outro grupo. O tempo por caso foi parecido, perto de 4 minutos. O estudo não mediu o efeito no paciente.
 - [Estudo testa inteligência artificial gratuita que sugere diagnóstico a médicos](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-1-tweet-2026-12-17/): O RaDaR, inteligência artificial criada por pesquisadores da China, lê o relato de um caso e sugere o diagnóstico. No estudo comentado, concluído por 76 médicos, respostas erradas vieram com confiança alta em 66% das vezes no grupo com a ferramenta, contra 27% no outro grupo.
@@ -59,7 +60,6 @@
 - [Hábitos conhecidos têm mais estudos que novidades de saúde para 2027](https://thewelfjournal.com.br/artigos/ap-tendencias-de-saude-2027-2026-12-16/): Entre as tendências de saúde para 2027, dormir em horários parecidos, carregar peso, comer feijão, ir ao dentista e conviver com pessoas têm mais estudos por trás do que as novidades que ficaram com ressalva. A análise é editorial, e boa parte dessa ciência mostra associações, sem garantir resultados.
 - [São Paulo reúne mais cursos de Medicina nota 5 no Enamed](https://thewelfjournal.com.br/artigos/ap-reel-enamed-2026-estado-por-estado-2026-12-16/): São Paulo tem o maior número de cursos de Medicina com nota 5 no Enamed 2026, exame da formação médica, e também 66 faculdades avaliadas. Na porcentagem de formandos no nível esperado, o estado registra 73,1% e fica fora dos dez primeiros. Os dados são do Inep.
 - [Enamed 2026 tem 125 cursos de Medicina em alta e 49 em queda](https://thewelfjournal.com.br/artigos/ap-enamed-2026-os-que-mais-cairam-2026-12-16/): No Enamed, exame que avalia a formação médica, 125 cursos de Medicina subiram de nota e 49 caíram de 2025 para 2026. A comparação usa dados do Inep, órgão federal de avaliação do ensino. O resultado retrata uma turma em uma prova e não avalia individualmente alunos ou médicos.
-- [Treino de força reduz sintomas de depressão e reforça osso, mostram estudos](https://thewelfjournal.com.br/artigos/treino-forca-acucar-osso-depressao-estudos-2026-12-16/): O treino de força usa o açúcar guardado no músculo, estimula o osso e reduz sintomas de depressão em ensaios clínicos. Em estudos de acompanhamento, quem treina teve 17% menos casos de diabetes. A maior redução no risco de morrer apareceu entre 30 e 60 minutos por semana, sem prova de causa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
