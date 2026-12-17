@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 141 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 142 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 21 artigo(s)
 
 ## Artigos recentes
+- [O que a fumaça do cigarro faz no pulmão, da boca aos alvéolos](https://thewelfjournal.com.br/artigos/o-que-a-fumaca-do-cigarro-faz-no-pulmao-2026-12-16/): A fumaça passa pela garganta e pela traqueia, se espalha pelos brônquios e chega aos alvéolos, onde a nicotina entra no sangue. No caminho, os cílios que limpam o ar ficam mais curtos. Com os anos, as paredes dos alvéolos podem ser destruídas: é o enfisema, que não tem cura. Parar de fumar desacelera a doença.
 - [As especialidades com mais mulheres e as com mais homens na medicina](https://thewelfjournal.com.br/artigos/ap-demografia-01-mais-mulheres-e-mais-homens-2026-12-16/): Dermatologia é a especialidade com mais mulheres no Brasil, 81%, seguida de pediatria, com 76%. No outro extremo, a urologia tem 97% de homens e a ortopedia, 92%. Só a pneumologia está dividida ao meio. Os dados são da Demografia Médica CFM 2026, do Conselho Federal de Medicina.
 - [As especialidades médicas mais raras do Brasil](https://thewelfjournal.com.br/artigos/ap-demografia-05-as-mais-raras-2026-12-16/): Genética médica é a especialidade mais rara do Brasil, com 355 médicos no país inteiro. Depois vêm medicina nuclear, com 701, medicina física e reabilitação, com 720, e radioterapia, com 744. Os números são da Demografia Médica CFM 2026 e contam médicos com título registrado no conselho.
 - [As especialidades com os médicos mais jovens e as com os mais velhos](https://thewelfjournal.com.br/artigos/ap-demografia-04-mais-jovens-e-mais-velhas-2026-12-16/): A medicina de emergência tem os especialistas mais jovens do Brasil, com 39 anos de idade média. A patologia clínica, área dos exames de laboratório, tem os mais velhos, com 64,5 anos. A média de todas as especialidades é de 49 anos, segundo a Demografia Médica CFM 2026.
@@ -59,7 +60,6 @@
 - [Só 49 cursos de Medicina tiram nota 5 no Enamed 2026](https://thewelfjournal.com.br/artigos/enamed-2026-os-49-cursos-com-nota-5-2026-12-16/): O Inep publicou em 16 de dezembro de 2026 as notas do Enamed, prova aplicada a formandos de Medicina. Só 49 cursos receberam nota 5, a máxima, que exige 90% ou mais dos alunos no nível esperado. No país inteiro, 73% dos formandos avaliados chegaram a esse nível.
 - [Federal de Lavras tem 100% dos formandos no nível esperado no Enamed](https://thewelfjournal.com.br/artigos/ap-reel-enamed-2026-maiores-notas-2026-12-16/): A Universidade Federal de Lavras teve 100% de seus 21 formandos de Medicina no nível esperado no Enamed 2026, prova do Inep divulgada em 16 de dezembro. No país, o índice foi de 73%. Cursos com 90% ou mais recebem nota 5. Turmas pequenas pedem cautela, porque um aluno já muda a nota.
 - [Enamed 2026 registra 73% dos formandos de Medicina no nível esperado](https://thewelfjournal.com.br/artigos/ap-enamed-2026-os-49-cursos-com-nota-5-2026-12-16/): O Enamed 2026 apontou 73% dos formandos de Medicina do país no nível esperado, ante 66,9% em 2025, em comparação calculada pela redação com dados do Inep. Cursos com 90% ou mais dos alunos nesse patamar recebem nota 5. A definição de formando mudou entre os dois anos, o que pede cautela.
-- [Treinar o olhar para o positivo reduz sintomas leves de depressão, mostra ensaio](https://thewelfjournal.com.br/artigos/treinar-olhar-positivo-atencao-neuroplasticidade-2026-12-16/): Sim, dentro de limites. Um ensaio sorteou 41 mulheres jovens com sintomas leves de depressão entre um treino de atenção e um treino falso, por quatro semanas. Quem fez o verdadeiro deu mais atenção ao positivo e teve menos sintomas. Anotar três coisas boas por dia tem efeito pequeno nos estudos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
