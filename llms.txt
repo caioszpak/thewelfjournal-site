@@ -11,9 +11,9 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 145 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 27 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 50 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 102 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 103 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 75 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 22 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
@@ -27,10 +27,13 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 21 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 22 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 23 artigo(s)
 
 ## Artigos recentes
 - [Como é feita a blefaroplastia, do risco de caneta ao ponto](https://thewelfjournal.com.br/artigos/como-e-feita-a-blefaroplastia-2026-12-17/): Na blefaroplastia superior, o cirurgião marca a dobra da pálpebra e a pele que sobra, aplica a anestesia, retira essa faixa e, se preciso, um pouco de gordura. Depois fecha o corte na dobra natural. O cuidado central é deixar pele suficiente para o olho fechar.
+- [Entidades médicas do RN relatam até sete meses sem pagamento](https://thewelfjournal.com.br/artigos/ap-natal-medicos-sem-receber-2026-12-17/): Entidades médicas do Rio Grande do Norte relatam atrasos de pagamento, com até sete meses no caso mais longo citado pela categoria. O relato, publicado pela Tribuna do Norte, não informa quantos profissionais estão nessa situação nem o valor total devido. As entidades criticam o modelo atual de repasse.
+- [Emenda do fim da 6x1 prevê exceção que afeta médicos pela remuneração](https://thewelfjournal.com.br/artigos/ap-fim-da-6x1-para-medicos-2026-12-17/): A Emenda Constitucional 141, promulgada em outubro, traz no artigo 8º uma exceção ligada à remuneração. Pelo cálculo da redação, o corte é de R$ 21,2 mil, ou duas vezes e meia o teto do INSS deste ano. Quem tem mais de um emprego deve confirmar sua situação.
+- [Anvisa aprova medida de 270 dias para canetas manipuladas](https://thewelfjournal.com.br/artigos/ap-anvisa-canetas-manipuladas-270-dias-2026-12-17/): A Anvisa decidiu em 16/12/2026 uma medida que alcança semaglutida e tirzepatida usadas por farmácias de manipulação. O prazo de 270 dias só começa quando o ato entrar em vigor, e a agência pode rever a decisão antes. Quem já usa não deve mudar o tratamento sozinho.
 - [Bolsistas do Prouni não ficam para trás no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-prouni-e-cotistas-no-enamed-2026-12-17/): O Enamed 2026, prova nacional que avalia a formação em medicina, indica que quem entrou na faculdade com bolsa não ficou para trás nesse exame. A comparação é entre grupos com trajetórias e faculdades diferentes, por isso o resultado não prova que a bolsa forma um médico melhor.
 - [Teste de inteligência artificial no diagnóstico expõe confiança alta em erros](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-2-editorial-2026-12-17/): Em um teste do RaDaR, modelo chinês de inteligência artificial aberto para download, 66% das respostas erradas de quem usou a ferramenta vinham com confiança alta, contra 27% no outro grupo. O tempo por caso foi parecido, perto de 4 minutos. O estudo não mediu o efeito no paciente.
 - [Estudo testa inteligência artificial gratuita que sugere diagnóstico a médicos](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-1-tweet-2026-12-17/): O RaDaR, inteligência artificial criada por pesquisadores da China, lê o relato de um caso e sugere o diagnóstico. No estudo comentado, concluído por 76 médicos, respostas erradas vieram com confiança alta em 66% das vezes no grupo com a ferramenta, contra 27% no outro grupo.
@@ -57,9 +60,6 @@
 - [Amapá lidera ranking dos estados no Enamed 2026 de Medicina](https://thewelfjournal.com.br/artigos/ap-enamed-2026-ranking-dos-estados-2026-12-16/): No Enamed 2026, o Amapá teve 84,6% dos formandos de Medicina no nível esperado pelo Inep, e Rondônia, 55,6%. A conta soma todos os avaliados em cada estado. O estado considerado é o da faculdade, e unidades com poucos cursos oscilam mais, porque uma turma pesa bastante.
 - [Ganho de nota no Enamed 2026 não revela o motivo da melhora](https://thewelfjournal.com.br/artigos/ap-enamed-2026-os-que-mais-subiram-2026-12-16/): No comparativo do Enamed, o número com sinal de mais indica quantos pontos um curso de Medicina ganhou na porcentagem de formandos no nível esperado, de 2025 para 2026. O dado mostra que a nota subiu, mas não explica o motivo. Cursos com nota 1 ou 2 ficam sujeitos a medidas de supervisão.
 - [Universidades estaduais somam 17 notas 5 em Medicina no Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-estaduais-com-nota-5-2026-12-16/): No Conceito Enade de Medicina 2026, divulgado pelo Inep, as universidades estaduais têm 17 notas 5 em 33 cursos. As federais têm 19 em 70 cursos. São Paulo concentra sete das notas estaduais, o Paraná tem quatro e Pernambuco tem três, todas da Universidade de Pernambuco.
-- [Hábitos conhecidos têm mais estudos que novidades de saúde para 2027](https://thewelfjournal.com.br/artigos/ap-tendencias-de-saude-2027-2026-12-16/): Entre as tendências de saúde para 2027, dormir em horários parecidos, carregar peso, comer feijão, ir ao dentista e conviver com pessoas têm mais estudos por trás do que as novidades que ficaram com ressalva. A análise é editorial, e boa parte dessa ciência mostra associações, sem garantir resultados.
-- [São Paulo reúne mais cursos de Medicina nota 5 no Enamed](https://thewelfjournal.com.br/artigos/ap-reel-enamed-2026-estado-por-estado-2026-12-16/): São Paulo tem o maior número de cursos de Medicina com nota 5 no Enamed 2026, exame da formação médica, e também 66 faculdades avaliadas. Na porcentagem de formandos no nível esperado, o estado registra 73,1% e fica fora dos dez primeiros. Os dados são do Inep.
-- [Enamed 2026 tem 125 cursos de Medicina em alta e 49 em queda](https://thewelfjournal.com.br/artigos/ap-enamed-2026-os-que-mais-cairam-2026-12-16/): No Enamed, exame que avalia a formação médica, 125 cursos de Medicina subiram de nota e 49 caíram de 2025 para 2026. A comparação usa dados do Inep, órgão federal de avaliação do ensino. O resultado retrata uma turma em uma prova e não avalia individualmente alunos ou médicos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
