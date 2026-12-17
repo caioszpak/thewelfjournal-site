@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 100 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 101 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 75 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 22 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 21 artigo(s)
 
 ## Artigos recentes
+- [Brasil ocupa o 11º lugar no mercado mundial de bem-estar](https://thewelfjournal.com.br/artigos/dinheiro-do-bem-estar-2026-12-16/): O Brasil é o 11º mercado de bem-estar do mundo, com US$ 125 bilhões em 2024, segundo o Global Wellness Institute. Entre as novidades à venda, um programa de dieta personalizada reduziu triglicérides, um tipo de gordura do sangue, mas não o colesterol ruim, em ensaio com sorteio de 347 adultos.
 - [Mercado do bem-estar cresce com novidades que pedem checagem de evidência](https://thewelfjournal.com.br/artigos/ap-o-dinheiro-do-bem-estar-2026-12-16/): O mercado do bem-estar cresce vendendo novidade. Este texto editorial, sem estudo único por trás, recomenda perguntar quem fez a pesquisa e quem vende o produto antes de pagar. Às vezes é a mesma empresa. Árvore, companhia e um exercício prazeroso ficam no outro extremo, por serem difíceis de embalar para venda.
 - [O que a fumaça do cigarro faz no pulmão, da boca aos alvéolos](https://thewelfjournal.com.br/artigos/o-que-a-fumaca-do-cigarro-faz-no-pulmao-2026-12-16/): A fumaça passa pela garganta e pela traqueia, se espalha pelos brônquios e chega aos alvéolos, onde a nicotina entra no sangue. No caminho, os cílios que limpam o ar ficam mais curtos. Com os anos, as paredes dos alvéolos podem ser destruídas: é o enfisema, que não tem cura. Parar de fumar desacelera a doença.
 - [As especialidades com mais mulheres e as com mais homens na medicina](https://thewelfjournal.com.br/artigos/ap-demografia-01-mais-mulheres-e-mais-homens-2026-12-16/): Dermatologia é a especialidade com mais mulheres no Brasil, 81%, seguida de pediatria, com 76%. No outro extremo, a urologia tem 97% de homens e a ortopedia, 92%. Só a pneumologia está dividida ao meio. Os dados são da Demografia Médica CFM 2026, do Conselho Federal de Medicina.
@@ -59,7 +60,6 @@
 - [As especialidades que ficam nas capitais e as que chegam ao interior](https://thewelfjournal.com.br/artigos/ap-demografia-09-capitais-e-interior-2026-12-16/): Genética médica é a especialidade mais concentrada nas capitais, com 76% dos médicos. A medicina do tráfego é a única com mais gente fora delas: só 41% estão em capital. Na média, 57% dos especialistas trabalham nas capitais, segundo a Demografia Médica CFM 2026.
 - [Mulheres já são quase 6 em cada 10 especialistas com menos de 40 anos](https://thewelfjournal.com.br/artigos/ap-demografia-07-mulheres-com-menos-de-40-2026-12-16/): Entre os médicos especialistas com menos de 40 anos, 59% são mulheres: 62.297, contra 43.732 homens. A partir dos 45 anos, os homens são maioria em todas as faixas. No total, elas são 48% dos especialistas do Brasil, segundo a Demografia Médica CFM 2026.
 - [Só 49 cursos de Medicina tiram nota 5 no Enamed 2026](https://thewelfjournal.com.br/artigos/enamed-2026-os-49-cursos-com-nota-5-2026-12-16/): O Inep publicou em 16 de dezembro de 2026 as notas do Enamed, prova aplicada a formandos de Medicina. Só 49 cursos receberam nota 5, a máxima, que exige 90% ou mais dos alunos no nível esperado. No país inteiro, 73% dos formandos avaliados chegaram a esse nível.
-- [Federal de Lavras tem 100% dos formandos no nível esperado no Enamed](https://thewelfjournal.com.br/artigos/ap-reel-enamed-2026-maiores-notas-2026-12-16/): A Universidade Federal de Lavras teve 100% de seus 21 formandos de Medicina no nível esperado no Enamed 2026, prova do Inep divulgada em 16 de dezembro. No país, o índice foi de 73%. Cursos com 90% ou mais recebem nota 5. Turmas pequenas pedem cautela, porque um aluno já muda a nota.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
