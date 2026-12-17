@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 146 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 147 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 27 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 50 artigo(s)
@@ -22,7 +22,7 @@
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 145 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 20 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 21 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 23 artigo(s)
 
 ## Artigos recentes
+- [Halter mais pesado não prova mais força; entenda a conta do ombro](https://thewelfjournal.com.br/artigos/halter-mais-pesado-nao-prova-mais-forca-2026-12-17/): O ombro não sente só o peso do halter, sente o torque: a força vezes a distância até a articulação. Com 12 quilos de braços esticados, a conta dá cerca de 72 newtons-metro. Com 20 quilos e cotovelos dobrados, cerca de 60. O halter menor exige mais.
+- [Treino com carga alta melhora osso do quadril após a menopausa](https://thewelfjournal.com.br/artigos/ap-treinar-com-peso-aos-50-2026-12-17/): Treinar com carga alta duas vezes por semana, com supervisão, aumenta a densidade do osso da coluna e preserva a do colo do fêmur em mulheres após a menopausa. O dado vem de um ensaio com sorteio de 101 participantes, com oito meses de duração. O estudo não mediu se houve menos fraturas.
 - [Como é feita a blefaroplastia, do risco de caneta ao ponto](https://thewelfjournal.com.br/artigos/como-e-feita-a-blefaroplastia-2026-12-17/): Na blefaroplastia superior, o cirurgião marca a dobra da pálpebra e a pele que sobra, aplica a anestesia, retira essa faixa e, se preciso, um pouco de gordura. Depois fecha o corte na dobra natural. O cuidado central é deixar pele suficiente para o olho fechar.
 - [Preenchimento labial pode entupir uma artéria; saiba reconhecer](https://thewelfjournal.com.br/artigos/preenchimento-labial-pode-entupir-arteria-2026-12-17/): O risco mais grave do preenchimento labial é o gel entrar por acidente na artéria e barrar o sangue. Dor forte, pele branca ou mancha arroxeada em rede são sinais de alerta. Se o gel for de ácido hialurônico, uma enzima chamada hialuronidase consegue dissolver.
 - [STJ vai definir cálculo de gratificação de médicos federais](https://thewelfjournal.com.br/artigos/ap-stj-gratificacao-medico-federal-2026-12-17/): O Superior Tribunal de Justiça vai julgar, no Tema 1.489, o cálculo de gratificação de médicos do serviço público federal. Eles defendem que a carga de 40 horas, equivalente a duas de 20, siga a mesma conta no pagamento. O mérito ainda não foi decidido, e o resultado vai orientar processos iguais no país.
@@ -58,8 +60,6 @@
 - [As especialidades com mais médicos no Brasil](https://thewelfjournal.com.br/artigos/ap-demografia-06-as-maiores-do-brasil-2026-12-16/): Clínica médica é a maior especialidade do Brasil, com 42.278 médicos, seguida de pediatria, com 41.464, e ginecologia e obstetrícia, com 32.573. O país tem 607 mil médicos, e 53% deles têm algum título de especialista, segundo a Demografia Médica CFM 2026.
 - [Inep aponta que 73% dos formandos de Medicina atingem nota mínima](https://thewelfjournal.com.br/artigos/ap-enamed-2026-os-27-por-cento-abaixo-da-nota-minima-2026-12-16/): No Enamed 2026, a média geral de formandos em Medicina que chegaram à nota mínima foi de 73%. Entre alunos do Prouni, o índice foi de 89%, e entre os de ações afirmativas, de 84%. Ficar abaixo do corte não reprova na faculdade: quem cumpriu o curso recebe o diploma.
 - [Enamed 2026 dá nota 1 a seis cursos entre os 20 últimos](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-20-menores-notas-2026-12-16/): Entre as 20 menores notas do Enamed 2026, seis cursos de Medicina tiraram 1, e quatro deles já tinham essa nota em 2025. A nota 1 indica que menos de 40% dos formandos chegaram ao nível esperado pelo Inep. O resultado avalia o curso, não cada médico, e o diploma continua valendo.
-- [Enamed 2026 dá nota máxima a 19 cursos federais de Medicina](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-federais-com-nota-5-2026-12-16/): No Enamed 2026, 19 dos 70 cursos federais de Medicina com nota chegaram ao conceito 5, o máximo. Outros 38 tiraram 4, nove tiraram 3 e quatro ficaram com 2. Uma mesma universidade pode ter notas diferentes em cada cidade, por isso vale conferir o campus antes de escolher.
-- [Apenas 25 cursos de Medicina repetem nota 5 no Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-2026-os-25-com-nota-5-nos-dois-anos-2026-12-16/): Só 25 cursos de Medicina aparecem com nota 5 no Enamed tanto em 2025 quanto em 2026. Cada edição teve 49 cursos com a nota máxima, entre mais de 300 avaliados, segundo dados do Inep. A comparação pede cautela, porque mudou a definição de concluinte.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
