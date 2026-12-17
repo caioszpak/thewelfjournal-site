@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 50 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 106 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 107 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 75 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 22 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 24 artigo(s)
 
 ## Artigos recentes
+- [Médico que ajudou a criar o Whitebook discute residência e empresa](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-residencia-ou-empresa-2026-12-17/): Bruno Lagoeiro, médico que fez residência, ajudou a criar o Whitebook e virou investidor, não dá uma regra única sobre fazer especialização antes de abrir empresa. O texto editorial sugere uma pergunta: o que se quer construir depende de conhecer bem o paciente e o hospital? Se sim, a formação já faz parte do trabalho.
 - [Promessas de saúde que viralizam omitem limites dos estudos](https://thewelfjournal.com.br/artigos/a-verdade-perde-seguidor-2026-12-17/): Promessas de saúde que circulam nas redes costumam esconder para quem algo funciona, quanto funciona e de que depende. A redação comparou sete delas com revisões científicas e diretrizes. A creatina, por exemplo, rendeu 1,1 quilo de massa magra a mais, mas com treino de força. Sem exercício, não houve ganho claro.
 - [Hyrox sai quase do zero e bate recorde de buscas no Brasil](https://thewelfjournal.com.br/artigos/ap-google-trends-bem-estar-brasil-2026-12-17/): Hyrox saiu quase do zero para o recorde de buscas no Brasil em menos de três anos, segundo levantamento editorial no Google Trends. Cortisol e microplásticos também ganharam espaço. Os dados medem interesse de busca. Não mostram quantas pessoas praticam uma atividade nem se ela traz benefício.
 - [Quanto custam as 13 faculdades particulares nota 5 no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-ranking-de-preco-das-13-particulares-nota-5-no-enamed-2026-12-17/): A mensalidade das 13 faculdades particulares de Medicina com nota 5 no Enamed 2026 vai de R$ 8.200, na Escola Bahiana, a R$ 14.855,96, na Universidade de Caxias do Sul. Oito delas cobram mais de R$ 13 mil por mês, valor equivalente ao limite do Fies para o curso em 2026.
@@ -59,7 +60,6 @@
 - [Anvisa aprova medida de 270 dias para canetas manipuladas](https://thewelfjournal.com.br/artigos/ap-anvisa-canetas-manipuladas-270-dias-2026-12-17/): A Anvisa decidiu em 16/12/2026 uma medida que alcança semaglutida e tirzepatida usadas por farmácias de manipulação. O prazo de 270 dias só começa quando o ato entrar em vigor, e a agência pode rever a decisão antes. Quem já usa não deve mudar o tratamento sozinho.
 - [Bolsistas do Prouni não ficam para trás no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-prouni-e-cotistas-no-enamed-2026-12-17/): No Enamed 2026, 89 de cada 100 bolsistas do Prouni e 84 de cada 100 cotistas atingiram a nota mínima, contra 73 no total de formandos. A comparação é entre grupos com trajetórias e faculdades diferentes, por isso o resultado não prova que a bolsa ou a cota forma um médico melhor.
 - [Teste de inteligência artificial no diagnóstico expõe confiança alta em erros](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-2-editorial-2026-12-17/): Em um teste do RaDaR, modelo chinês de inteligência artificial aberto para download, 66% das respostas erradas de quem usou a ferramenta vinham com confiança alta, contra 27% no outro grupo. O tempo por caso foi parecido, perto de 4 minutos. O estudo não mediu o efeito no paciente.
-- [Estudo testa inteligência artificial gratuita que sugere diagnóstico a médicos](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-1-tweet-2026-12-17/): O RaDaR, inteligência artificial criada por pesquisadores da China, lê o relato de um caso e sugere o diagnóstico. No estudo comentado, concluído por 76 médicos, respostas erradas vieram com confiança alta em 66% das vezes no grupo com a ferramenta, contra 27% no outro grupo.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
