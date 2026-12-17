@@ -8,8 +8,8 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 142 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 24 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 144 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 25 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 22 artigo(s)
 
 ## Artigos recentes
+- [Roer unha: o que vai para a boca e o que acontece com o dedo](https://thewelfjournal.com.br/artigos/roer-unha-o-que-vai-para-a-boca-2026-12-16/): Quem rói as unhas leva à boca parte do que fica embaixo delas: pele morta, sujeira, bactérias, leveduras e, às vezes, ovos de verme. Roer também abre a pele em volta da unha, o que pode causar uma infecção com pus, e o hábito por anos pode deformar a unha e gastar os dentes.
+- [Como os médicos tratam varizes: espuma, gancho e laser](https://thewelfjournal.com.br/artigos/como-os-medicos-tratam-varizes-2026-12-16/): Três procedimentos comuns são a escleroterapia, que injeta um produto e cola as paredes da veia; a flebectomia, que retira a veia por furos de poucos milímetros; e o laser endovenoso, que a fecha com calor. O sangue passa a correr pelas veias saudáveis. O médico escolhe depois de ver o ultrassom.
+- [Ministério da Saúde fecha acordo para levar receitas desenhadas ao SUS](https://thewelfjournal.com.br/artigos/receita-desenhada-sus-2026-12-16/): O Ministério da Saúde assinou em 16 de dezembro de 2026 um acordo para desenvolver receitas acessíveis no SUS. A plataforma Cuidado para Todos transforma prescrições em desenhos, fotos e vídeos. Haverá avaliação em municípios das cinco regiões, e a chegada não será simultânea em todo o país.
 - [Vogue Business aposta em consumidor de bem-estar mais desconfiado em 2027](https://thewelfjournal.com.br/artigos/ap-5-tendencias-de-bem-estar-2027-2026-12-16/): Para 2027, a Vogue Business aposta em um consumidor de bem-estar mais informado e desconfiado, que pergunta antes de comprar. A previsão indica para onde podem ir o interesse e o dinheiro, sem demonstrar o que funciona. Este é um texto editorial, sem estudo único por trás.
 - [Brasil ocupa o 11º lugar no mercado mundial de bem-estar](https://thewelfjournal.com.br/artigos/dinheiro-do-bem-estar-2026-12-16/): O Brasil é o 11º mercado de bem-estar do mundo, com US$ 125 bilhões em 2024, segundo o Global Wellness Institute. Entre as novidades à venda, um programa de dieta personalizada reduziu triglicérides, um tipo de gordura do sangue, mas não o colesterol ruim, em ensaio com sorteio de 347 adultos.
 - [Mercado do bem-estar cresce com novidades que pedem checagem de evidência](https://thewelfjournal.com.br/artigos/ap-o-dinheiro-do-bem-estar-2026-12-16/): O mercado do bem-estar cresce vendendo novidade. Este texto editorial, sem estudo único por trás, recomenda perguntar quem fez a pesquisa e quem vende o produto antes de pagar. Às vezes é a mesma empresa. Árvore, companhia e um exercício prazeroso ficam no outro extremo, por serem difíceis de embalar para venda.
@@ -57,9 +60,6 @@
 - [Análise australiana vê propaganda sem aviso em perfis de nutrição](https://thewelfjournal.com.br/artigos/ap-influenciadores-de-nutricao-2026-12-16/): Pesquisadores da Universidade de Canberra, na Austrália, avaliaram publicações de influenciadores de nutrição e observaram que a maioria vendia algum produto, de suplemento a livro, quase sempre sem aviso de propaganda. Muitos usavam títulos de curso livre, sem conselho profissional. Perfis menores e stories ficaram fora da análise.
 - [Enamed 2026 dá nota 5 a 13 cursos particulares de Medicina](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-particulares-com-nota-5-2026-12-16/): O Enamed 2026 deu nota 5 a 13 cursos particulares de Medicina, em oito estados e no Distrito Federal. Minas Gerais e São Paulo têm três cada. No conjunto das particulares, 70,2% dos formandos chegaram ao nível esperado pelo Inep, o instituto federal de avaliação educacional.
 - [UFLA lidera públicas de Medicina no Enamed 2026 com 100%](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-melhores-publicas-2026-12-16/): A Universidade Federal de Lavras (UFLA) foi a única com 100% dos formandos de Medicina no nível esperado no Enamed 2026, em turma de 21 avaliados. Depois vem a Famerp, de São José do Rio Preto, onde só 2 dos 79 participantes não alcançaram esse nível.
-- [Cinco estados têm especialidades sem nenhum médico registrado](https://thewelfjournal.com.br/artigos/ap-demografia-10-estados-sem-nenhum-medico-2026-12-16/): Amapá, Roraima, Tocantins, Rondônia e Acre têm especialidades médicas sem nenhum médico registrado. O Amapá é o caso mais extremo, com 8 das 55 áreas vazias, entre elas radioterapia e genética. Os dados são da Demografia Médica CFM 2026, do Conselho Federal de Medicina.
-- [As especialidades que ficam nas capitais e as que chegam ao interior](https://thewelfjournal.com.br/artigos/ap-demografia-09-capitais-e-interior-2026-12-16/): Genética médica é a especialidade mais concentrada nas capitais, com 76% dos médicos. A medicina do tráfego é a única com mais gente fora delas: só 41% estão em capital. Na média, 57% dos especialistas trabalham nas capitais, segundo a Demografia Médica CFM 2026.
-- [Mulheres já são quase 6 em cada 10 especialistas com menos de 40 anos](https://thewelfjournal.com.br/artigos/ap-demografia-07-mulheres-com-menos-de-40-2026-12-16/): Entre os médicos especialistas com menos de 40 anos, 59% são mulheres: 62.297, contra 43.732 homens. A partir dos 45 anos, os homens são maioria em todas as faixas. No total, elas são 48% dos especialistas do Brasil, segundo a Demografia Médica CFM 2026.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
