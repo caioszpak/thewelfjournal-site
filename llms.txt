@@ -23,13 +23,14 @@
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 151 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 20 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
-- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 7 artigo(s)
+- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 8 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 22 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 24 artigo(s)
 
 ## Artigos recentes
+- [Promessas de saúde que viralizam omitem limites dos estudos](https://thewelfjournal.com.br/artigos/a-verdade-perde-seguidor-2026-12-17/): Promessas de saúde que circulam nas redes costumam esconder para quem algo funciona, quanto funciona e de que depende. A redação comparou sete delas com revisões científicas e diretrizes. A creatina, por exemplo, rendeu 1,1 quilo de massa magra a mais, mas com treino de força. Sem exercício, não houve ganho claro.
 - [Hyrox sai quase do zero e bate recorde de buscas no Brasil](https://thewelfjournal.com.br/artigos/ap-google-trends-bem-estar-brasil-2026-12-17/): Hyrox saiu quase do zero para o recorde de buscas no Brasil em menos de três anos, segundo levantamento editorial no Google Trends. Cortisol e microplásticos também ganharam espaço. Os dados medem interesse de busca. Não mostram quantas pessoas praticam uma atividade nem se ela traz benefício.
 - [Quanto custam as 13 faculdades particulares nota 5 no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-ranking-de-preco-das-13-particulares-nota-5-no-enamed-2026-12-17/): A mensalidade das 13 faculdades particulares de Medicina com nota 5 no Enamed 2026 vai de R$ 8.200, na Escola Bahiana, a R$ 14.855,96, na Universidade de Caxias do Sul. Oito delas cobram mais de R$ 13 mil por mês, valor equivalente ao limite do Fies para o curso em 2026.
 - [Mais Médicos tem satisfação de 86,7% entre gestores municipais](https://thewelfjournal.com.br/artigos/ap-mais-medicos-dobrou-2026-12-17/): Dados do Ministério da Saúde, divulgados em dezembro de 2026, mostram satisfação de 86,7% com o Mais Médicos entre gestores municipais, ante 88,2% em 2025. A especialização ligada ao programa é dada por 22 universidades federais. Os números não mostram o que mudou na saúde das pessoas atendidas.
@@ -59,7 +60,6 @@
 - [Bolsistas do Prouni não ficam para trás no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-prouni-e-cotistas-no-enamed-2026-12-17/): O Enamed 2026, prova nacional que avalia a formação em medicina, indica que quem entrou na faculdade com bolsa não ficou para trás nesse exame. A comparação é entre grupos com trajetórias e faculdades diferentes, por isso o resultado não prova que a bolsa forma um médico melhor.
 - [Teste de inteligência artificial no diagnóstico expõe confiança alta em erros](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-2-editorial-2026-12-17/): Em um teste do RaDaR, modelo chinês de inteligência artificial aberto para download, 66% das respostas erradas de quem usou a ferramenta vinham com confiança alta, contra 27% no outro grupo. O tempo por caso foi parecido, perto de 4 minutos. O estudo não mediu o efeito no paciente.
 - [Estudo testa inteligência artificial gratuita que sugere diagnóstico a médicos](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-gratuita-modelo-1-tweet-2026-12-17/): O RaDaR, inteligência artificial criada por pesquisadores da China, lê o relato de um caso e sugere o diagnóstico. No estudo comentado, concluído por 76 médicos, respostas erradas vieram com confiança alta em 66% das vezes no grupo com a ferramenta, contra 27% no outro grupo.
-- [FDA aprova exame de sangue que rastreia vários tipos de câncer](https://thewelfjournal.com.br/artigos/galleri-exame-sangue-2026-12-16/): A FDA, agência reguladora dos Estados Unidos, aprovou em 15 de dezembro de 2026 o Galleri, exame de sangue que procura sinais de vários cânceres em adultos a partir de 50 anos sem suspeita em investigação. No estudo PATHFINDER 2, o teste identificou 35% dos cânceres em 12 meses. Ele não substitui o rastreamento de rotina.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
