@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 145 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 146 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 27 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 50 artigo(s)
@@ -31,6 +31,7 @@
 
 ## Artigos recentes
 - [Como é feita a blefaroplastia, do risco de caneta ao ponto](https://thewelfjournal.com.br/artigos/como-e-feita-a-blefaroplastia-2026-12-17/): Na blefaroplastia superior, o cirurgião marca a dobra da pálpebra e a pele que sobra, aplica a anestesia, retira essa faixa e, se preciso, um pouco de gordura. Depois fecha o corte na dobra natural. O cuidado central é deixar pele suficiente para o olho fechar.
+- [Preenchimento labial pode entupir uma artéria; saiba reconhecer](https://thewelfjournal.com.br/artigos/preenchimento-labial-pode-entupir-arteria-2026-12-17/): O risco mais grave do preenchimento labial é o gel entrar por acidente na artéria e barrar o sangue. Dor forte, pele branca ou mancha arroxeada em rede são sinais de alerta. Se o gel for de ácido hialurônico, uma enzima chamada hialuronidase consegue dissolver.
 - [STJ vai definir cálculo de gratificação de médicos federais](https://thewelfjournal.com.br/artigos/ap-stj-gratificacao-medico-federal-2026-12-17/): O Superior Tribunal de Justiça vai julgar, no Tema 1.489, o cálculo de gratificação de médicos do serviço público federal. Eles defendem que a carga de 40 horas, equivalente a duas de 20, siga a mesma conta no pagamento. O mérito ainda não foi decidido, e o resultado vai orientar processos iguais no país.
 - [Lista de adesão à paralisação médica de 18 de dezembro segue aberta](https://thewelfjournal.com.br/artigos/ap-paralisacao-18-12-quem-adere-2026-12-17/): A lista de adesão à paralisação médica de sexta, 18 de dezembro, ainda pode mudar. O levantamento vai até a noite de quarta, 16. Estado ausente não significa adesão nem recusa. O sindicato de Mato Grosso diz não haver tempo para aderir. Quem tiver sintoma grave deve procurar uma UPA ou ligar 192.
 - [Enare 2026 prevê primeira escolha de vaga em 18 de janeiro](https://thewelfjournal.com.br/artigos/ap-enare-nota-preliminar-2026-12-17/): O cronograma do Enare 2026 prevê a primeira escolha de vaga em 18 e 19 de janeiro, a segunda em 25 e 26 de janeiro e a terceira em 1º e 2 de fevereiro. A matrícula vai de 10 de fevereiro, às 14h, até 31 de março. No acesso direto, a nota vem do Enamed.
@@ -59,7 +60,6 @@
 - [Enamed 2026 dá nota 1 a seis cursos entre os 20 últimos](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-20-menores-notas-2026-12-16/): Entre as 20 menores notas do Enamed 2026, seis cursos de Medicina tiraram 1, e quatro deles já tinham essa nota em 2025. A nota 1 indica que menos de 40% dos formandos chegaram ao nível esperado pelo Inep. O resultado avalia o curso, não cada médico, e o diploma continua valendo.
 - [Enamed 2026 dá nota máxima a 19 cursos federais de Medicina](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-federais-com-nota-5-2026-12-16/): No Enamed 2026, 19 dos 70 cursos federais de Medicina com nota chegaram ao conceito 5, o máximo. Outros 38 tiraram 4, nove tiraram 3 e quatro ficaram com 2. Uma mesma universidade pode ter notas diferentes em cada cidade, por isso vale conferir o campus antes de escolher.
 - [Apenas 25 cursos de Medicina repetem nota 5 no Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-2026-os-25-com-nota-5-nos-dois-anos-2026-12-16/): Só 25 cursos de Medicina aparecem com nota 5 no Enamed tanto em 2025 quanto em 2026. Cada edição teve 49 cursos com a nota máxima, entre mais de 300 avaliados, segundo dados do Inep. A comparação pede cautela, porque mudou a definição de concluinte.
-- [Einstein fica em segundo lugar geral no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-20-maiores-notas-2026-12-16/): A faculdade do Einstein é a melhor particular e a segunda no geral no Enamed 2026, exame do Inep que avalia formandos de Medicina. Dos 56 formandos, só 1 ficou abaixo do nível esperado. A Unifacisa, de Campina Grande, divide o quinto lugar com a Unicentro, do Paraná.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
