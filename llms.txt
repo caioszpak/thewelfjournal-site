@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 49 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 101 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 102 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 75 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 22 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 22 artigo(s)
 
 ## Artigos recentes
+- [FDA aprova exame de sangue que rastreia vários tipos de câncer](https://thewelfjournal.com.br/artigos/galleri-exame-sangue-2026-12-16/): A FDA, agência reguladora dos Estados Unidos, aprovou em 15 de dezembro de 2026 o Galleri, exame de sangue que procura sinais de vários cânceres em adultos a partir de 50 anos sem suspeita em investigação. No estudo PATHFINDER 2, o teste identificou 35% dos cânceres em 12 meses. Ele não substitui o rastreamento de rotina.
 - [Roer unha: o que vai para a boca e o que acontece com o dedo](https://thewelfjournal.com.br/artigos/roer-unha-o-que-vai-para-a-boca-2026-12-16/): Quem rói as unhas leva à boca parte do que fica embaixo delas: pele morta, sujeira, bactérias, leveduras e, às vezes, ovos de verme. Roer também abre a pele em volta da unha, o que pode causar uma infecção com pus, e o hábito por anos pode deformar a unha e gastar os dentes.
 - [Como os médicos tratam varizes: espuma, gancho e laser](https://thewelfjournal.com.br/artigos/como-os-medicos-tratam-varizes-2026-12-16/): Três procedimentos comuns são a escleroterapia, que injeta um produto e cola as paredes da veia; a flebectomia, que retira a veia por furos de poucos milímetros; e o laser endovenoso, que a fecha com calor. O sangue passa a correr pelas veias saudáveis. O médico escolhe depois de ver o ultrassom.
 - [Ministério da Saúde fecha acordo para levar receitas desenhadas ao SUS](https://thewelfjournal.com.br/artigos/receita-desenhada-sus-2026-12-16/): O Ministério da Saúde assinou em 16 de dezembro de 2026 um acordo para desenvolver receitas acessíveis no SUS. A plataforma Cuidado para Todos transforma prescrições em desenhos, fotos e vídeos. Haverá avaliação em municípios das cinco regiões, e a chegada não será simultânea em todo o país.
@@ -59,7 +60,6 @@
 - [Cauê Gasparotto trouxe o modelo do MIT ao Brasil e hoje ensina médicos a empreender](https://thewelfjournal.com.br/artigos/caue-gasparotto-bueno-mbs/): Cauê Gasparotto Bueno é médico formado pela USP e fundador da MBS Educação, escola de negócios para a área da saúde. Antes, ele conheceu os hackathons do MIT durante um intercâmbio em Harvard, trouxe o modelo ao Brasil em 2020 e criou o HackMed, empresa de educação encerrada em 2024.
 - [Análise australiana vê propaganda sem aviso em perfis de nutrição](https://thewelfjournal.com.br/artigos/ap-influenciadores-de-nutricao-2026-12-16/): Pesquisadores da Universidade de Canberra, na Austrália, avaliaram publicações de influenciadores de nutrição e observaram que a maioria vendia algum produto, de suplemento a livro, quase sempre sem aviso de propaganda. Muitos usavam títulos de curso livre, sem conselho profissional. Perfis menores e stories ficaram fora da análise.
 - [Enamed 2026 dá nota 5 a 13 cursos particulares de Medicina](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-particulares-com-nota-5-2026-12-16/): O Enamed 2026 deu nota 5 a 13 cursos particulares de Medicina, em oito estados e no Distrito Federal. Minas Gerais e São Paulo têm três cada. No conjunto das particulares, 70,2% dos formandos chegaram ao nível esperado pelo Inep, o instituto federal de avaliação educacional.
-- [UFLA lidera públicas de Medicina no Enamed 2026 com 100%](https://thewelfjournal.com.br/artigos/ap-enamed-2026-as-melhores-publicas-2026-12-16/): A Universidade Federal de Lavras (UFLA) foi a única com 100% dos formandos de Medicina no nível esperado no Enamed 2026, em turma de 21 avaliados. Depois vem a Famerp, de São José do Rio Preto, onde só 2 dos 79 participantes não alcançaram esse nível.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
