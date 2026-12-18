@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 23 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 58 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 59 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 151 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 24 artigo(s)
 
 ## Artigos recentes
+- [Diretriz da SBC define ordem de leitura do ECG em 6 passos](https://thewelfjournal.com.br/artigos/ap-ecg-em-6-passos-2026-12-18/): A Diretriz sobre a Análise e Emissão de Laudos Eletrocardiográficos, da Sociedade Brasileira de Cardiologia, publicada em 2022, define a ordem do laudo descritivo do ECG. O post da redação segue essa ordem em 6 passos. O QT muda com a frequência do coração, por isso se usa o QT corrigido.
 - [Agachamento e elevação pélvica fazem o glúteo crescer quase igual, diz estudo](https://thewelfjournal.com.br/artigos/agachamento-e-elevacao-pelvica-crescimento-do-gluteo-2026-12-17/): Em um ensaio com 34 iniciantes, elevação pélvica e agachamento deram crescimento parecido do glúteo depois de nove semanas de treino, medido por ressonância magnética. O agachamento aumentou mais a parte da frente e a parte interna da coxa. A elevação pélvica ativou mais o glúteo, mas isso não virou mais músculo.
 - [Caminhar aumenta em cerca de 60% as ideias criativas, mostram experimentos](https://thewelfjournal.com.br/artigos/caminhar-aumenta-as-ideias-criativas-2026-12-17/): Em quatro experimentos da Universidade Stanford com 176 pessoas, caminhar aumentou a produção de ideias criativas em cerca de 60%, em média, na comparação com ficar sentado. O efeito apareceu também na esteira, de frente para uma parede vazia, e continuou por um tempo depois que a pessoa se sentou.
 - [Como o DIU hormonal funciona para impedir a gravidez por até oito anos](https://thewelfjournal.com.br/artigos/como-o-diu-hormonal-evita-a-gravidez-2026-12-17/): O DIU hormonal é um dispositivo em forma de T que solta levonorgestrel, uma progesterona sintética, dentro do útero. O hormônio engrossa o muco do colo, o que dificulta a passagem dos espermatozoides, e afina a parede interna do útero. Dependendo da marca, funciona de três a oito anos, com eficácia acima de 99%.
@@ -59,7 +60,6 @@
 - [STJ vai definir cálculo de gratificação de médicos federais](https://thewelfjournal.com.br/artigos/ap-stj-gratificacao-medico-federal-2026-12-17/): O Superior Tribunal de Justiça vai julgar, no Tema 1.489, o cálculo de gratificação de médicos do serviço público federal. Eles defendem que a carga de 40 horas, equivalente a duas de 20, siga a mesma conta no pagamento. O mérito ainda não foi decidido, e o resultado vai orientar processos iguais no país.
 - [Lista de adesão à paralisação médica de 18 de dezembro segue aberta](https://thewelfjournal.com.br/artigos/ap-paralisacao-18-12-quem-adere-2026-12-17/): A lista de adesão à paralisação médica de sexta, 18 de dezembro, ainda pode mudar. O levantamento vai até a noite de quarta, 16. Estado ausente não significa adesão nem recusa. O sindicato de Mato Grosso diz não haver tempo para aderir. Quem tiver sintoma grave deve procurar uma UPA ou ligar 192.
 - [Enare 2026 prevê primeira escolha de vaga em 18 de janeiro](https://thewelfjournal.com.br/artigos/ap-enare-nota-preliminar-2026-12-17/): O cronograma do Enare 2026 prevê a primeira escolha de vaga em 18 e 19 de janeiro, a segunda em 25 e 26 de janeiro e a terceira em 1º e 2 de fevereiro. A matrícula vai de 10 de fevereiro, às 14h, até 31 de março. No acesso direto, a nota vem do Enamed.
-- [Entidades médicas do RN relatam até sete meses sem pagamento](https://thewelfjournal.com.br/artigos/ap-natal-medicos-sem-receber-2026-12-17/): Entidades médicas do Rio Grande do Norte relatam atrasos de pagamento, com até sete meses no caso mais longo citado pela categoria. O relato, publicado pela Tribuna do Norte, não informa quantos profissionais estão nessa situação nem o valor total devido. As entidades criticam o modelo atual de repasse.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
