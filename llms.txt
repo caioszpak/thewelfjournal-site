@@ -14,7 +14,7 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 50 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 107 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 75 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 76 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 23 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
@@ -31,6 +31,7 @@
 
 ## Artigos recentes
 - [Como o protetor solar funciona dentro da pele, e por que ele falha em duas horas](https://thewelfjournal.com.br/artigos/como-o-protetor-solar-funciona-2026-12-18/): O protetor solar forma uma camada sobre a pele. Os filtros absorvem a radiação ultravioleta e liberam a energia como calor, antes que ela atinja o DNA das células. Com suor, oleosidade e atrito, a camada se rompe em poucas horas, por isso a recomendação é reaplicar a cada duas horas, ou antes, depois de suar ou entrar na água.
+- [Cacau lidera cafeína por grama, mas pesa pouco no dia](https://thewelfjournal.com.br/artigos/ap-reel-cafeina-por-grama-2026-12-18/): A tabela de cafeína por grama mostra a concentração, não o quanto a pessoa consome. Uma colher de sopa de cacau em pó tem cerca de 5 g e perto de 11 mg de cafeína. Uma xícara de café coado de 200 ml chega a uns 80 mg. Por isso o cacau pesa pouco na soma do dia.
 - [Diretriz da SBC define ordem de leitura do ECG em 6 passos](https://thewelfjournal.com.br/artigos/ap-ecg-em-6-passos-2026-12-18/): A Diretriz sobre a Análise e Emissão de Laudos Eletrocardiográficos, da Sociedade Brasileira de Cardiologia, publicada em 2022, define a ordem do laudo descritivo do ECG. O post da redação segue essa ordem em 6 passos. O QT muda com a frequência do coração, por isso se usa o QT corrigido.
 - [Agachamento e elevação pélvica fazem o glúteo crescer quase igual, diz estudo](https://thewelfjournal.com.br/artigos/agachamento-e-elevacao-pelvica-crescimento-do-gluteo-2026-12-17/): Em um ensaio com 34 iniciantes, elevação pélvica e agachamento deram crescimento parecido do glúteo depois de nove semanas de treino, medido por ressonância magnética. O agachamento aumentou mais a parte da frente e a parte interna da coxa. A elevação pélvica ativou mais o glúteo, mas isso não virou mais músculo.
 - [Caminhar aumenta em cerca de 60% as ideias criativas, mostram experimentos](https://thewelfjournal.com.br/artigos/caminhar-aumenta-as-ideias-criativas-2026-12-17/): Em quatro experimentos da Universidade Stanford com 176 pessoas, caminhar aumentou a produção de ideias criativas em cerca de 60%, em média, na comparação com ficar sentado. O efeito apareceu também na esteira, de frente para uma parede vazia, e continuou por um tempo depois que a pessoa se sentou.
@@ -59,7 +60,6 @@
 - [Como é feita a blefaroplastia, do risco de caneta ao ponto](https://thewelfjournal.com.br/artigos/como-e-feita-a-blefaroplastia-2026-12-17/): Na blefaroplastia superior, o cirurgião marca a dobra da pálpebra e a pele que sobra, aplica a anestesia, retira essa faixa e, se preciso, um pouco de gordura. Depois fecha o corte na dobra natural. O cuidado central é deixar pele suficiente para o olho fechar.
 - [Preenchimento labial pode entupir uma artéria; saiba reconhecer](https://thewelfjournal.com.br/artigos/preenchimento-labial-pode-entupir-arteria-2026-12-17/): O risco mais grave do preenchimento labial é o gel entrar por acidente na artéria e barrar o sangue. Dor forte, pele branca ou mancha arroxeada em rede são sinais de alerta. Se o gel for de ácido hialurônico, uma enzima chamada hialuronidase consegue dissolver.
 - [STJ vai definir cálculo de gratificação de médicos federais](https://thewelfjournal.com.br/artigos/ap-stj-gratificacao-medico-federal-2026-12-17/): O Superior Tribunal de Justiça vai julgar, no Tema 1.489, o cálculo de gratificação de médicos do serviço público federal. Eles defendem que a carga de 40 horas, equivalente a duas de 20, siga a mesma conta no pagamento. O mérito ainda não foi decidido, e o resultado vai orientar processos iguais no país.
-- [Lista de adesão à paralisação médica de 18 de dezembro segue aberta](https://thewelfjournal.com.br/artigos/ap-paralisacao-18-12-quem-adere-2026-12-17/): A lista de adesão à paralisação médica de sexta, 18 de dezembro, ainda pode mudar. O levantamento vai até a noite de quarta, 16. Estado ausente não significa adesão nem recusa. O sindicato de Mato Grosso diz não haver tempo para aderir. Quem tiver sintoma grave deve procurar uma UPA ou ligar 192.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
