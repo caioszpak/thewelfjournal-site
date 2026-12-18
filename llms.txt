@@ -18,8 +18,8 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 23 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 46 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 59 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 38 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 60 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 39 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 151 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
@@ -27,9 +27,12 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 22 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 24 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 25 artigo(s)
 
 ## Artigos recentes
+- [Paracetamol, dipirona e ibuprofeno agem de jeitos diferentes no corpo](https://thewelfjournal.com.br/artigos/3-analgesicos-de-farmacia-2026-12-18/): Paracetamol, dipirona e ibuprofeno tiram dor e baixam febre, mas por caminhos distintos. O ibuprofeno é um anti-inflamatório: freia as enzimas que fabricam os sinais de dor e inflamação. O paracetamol age mais no sistema nervoso central e pesa no fígado. O mecanismo da dipirona não é totalmente conhecido.
+- [Tamiflu não melhora sobrevida de gripe grave na UTI, mostra ensaio](https://thewelfjournal.com.br/artigos/tamiflu-na-uti-2026-12-18/): Ensaio randomizado com 442 pacientes de gripe grave na UTI, publicado na The Lancet em 2026, comparou Tamiflu por 5 ou 10 dias com nenhum antiviral. Em 90 dias, morreram 20% e 19% nos grupos do remédio e 14% sem ele. Os autores veem sinal de dano, mas os grupos chegaram desiguais.
+- [Elizabeth Palheta diz que paciente pesquisa o médico antes de agendar](https://thewelfjournal.com.br/artigos/presenca-digital-medico/): Elizabeth Palheta, head de conteúdo do grupo Plenitude Educação, defende que o médico repense a presença digital por três motivos: o paciente pesquisa o nome do médico antes de agendar, competência não é autoridade percebida e há disputa pela atenção do paciente. É opinião dela, sem estudo por trás, e não exige virar influenciador.
 - [Como o protetor solar funciona dentro da pele, e por que ele falha em duas horas](https://thewelfjournal.com.br/artigos/como-o-protetor-solar-funciona-2026-12-18/): O protetor solar forma uma camada sobre a pele. Os filtros absorvem a radiação ultravioleta e liberam a energia como calor, antes que ela atinja o DNA das células. Com suor, oleosidade e atrito, a camada se rompe em poucas horas, por isso a recomendação é reaplicar a cada duas horas, ou antes, depois de suar ou entrar na água.
 - [Cacau lidera cafeína por grama, mas pesa pouco no dia](https://thewelfjournal.com.br/artigos/ap-reel-cafeina-por-grama-2026-12-18/): A tabela de cafeína por grama mostra a concentração, não o quanto a pessoa consome. Uma colher de sopa de cacau em pó tem cerca de 5 g e perto de 11 mg de cafeína. Uma xícara de café coado de 200 ml chega a uns 80 mg. Por isso o cacau pesa pouco na soma do dia.
 - [Diretriz da SBC define ordem de leitura do ECG em 6 passos](https://thewelfjournal.com.br/artigos/ap-ecg-em-6-passos-2026-12-18/): A Diretriz sobre a Análise e Emissão de Laudos Eletrocardiográficos, da Sociedade Brasileira de Cardiologia, publicada em 2022, define a ordem do laudo descritivo do ECG. O post da redação segue essa ordem em 6 passos. O QT muda com a frequência do coração, por isso se usa o QT corrigido.
@@ -57,9 +60,6 @@
 - [Comparar os dois lados do tórax orienta a ausculta dos pulmões](https://thewelfjournal.com.br/artigos/ap-5-sons-do-pulmao-2026-12-17/): Na ausculta dos pulmões, o principal recurso é comparar o mesmo ponto nos dois lados do tórax. Um som presente de um lado só chama mais atenção. O estertor pode ser fino ou grosso, e o tempo da saída do ar também informa. Nenhum ruído fecha o diagnóstico sozinho.
 - [Halter mais pesado não prova mais força; entenda a conta do ombro](https://thewelfjournal.com.br/artigos/halter-mais-pesado-nao-prova-mais-forca-2026-12-17/): O ombro não sente só o peso do halter, sente o torque: a força vezes a distância até a articulação. Com 12 quilos de braços esticados, a conta dá cerca de 72 newtons-metro. Com 20 quilos e cotovelos dobrados, cerca de 60. O halter menor exige mais.
 - [Treino com carga alta melhora osso do quadril após a menopausa](https://thewelfjournal.com.br/artigos/ap-treinar-com-peso-aos-50-2026-12-17/): Treinar com carga alta duas vezes por semana, com supervisão, aumenta a densidade do osso da coluna e preserva a do colo do fêmur em mulheres após a menopausa. O dado vem de um ensaio com sorteio de 101 participantes, com oito meses de duração. O estudo não mediu se houve menos fraturas.
-- [Como é feita a blefaroplastia, do risco de caneta ao ponto](https://thewelfjournal.com.br/artigos/como-e-feita-a-blefaroplastia-2026-12-17/): Na blefaroplastia superior, o cirurgião marca a dobra da pálpebra e a pele que sobra, aplica a anestesia, retira essa faixa e, se preciso, um pouco de gordura. Depois fecha o corte na dobra natural. O cuidado central é deixar pele suficiente para o olho fechar.
-- [Preenchimento labial pode entupir uma artéria; saiba reconhecer](https://thewelfjournal.com.br/artigos/preenchimento-labial-pode-entupir-arteria-2026-12-17/): O risco mais grave do preenchimento labial é o gel entrar por acidente na artéria e barrar o sangue. Dor forte, pele branca ou mancha arroxeada em rede são sinais de alerta. Se o gel for de ácido hialurônico, uma enzima chamada hialuronidase consegue dissolver.
-- [STJ vai definir cálculo de gratificação de médicos federais](https://thewelfjournal.com.br/artigos/ap-stj-gratificacao-medico-federal-2026-12-17/): O Superior Tribunal de Justiça vai julgar, no Tema 1.489, o cálculo de gratificação de médicos do serviço público federal. Eles defendem que a carga de 40 horas, equivalente a duas de 20, siga a mesma conta no pagamento. O mérito ainda não foi decidido, e o resultado vai orientar processos iguais no país.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
