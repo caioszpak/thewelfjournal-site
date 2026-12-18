@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 62 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 39 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 153 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 154 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 8 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 25 artigo(s)
 
 ## Artigos recentes
+- [Notas de corte do Enare 2025/26 vão de 540 a 990 pontos](https://thewelfjournal.com.br/artigos/notas-de-corte-do-enare-2025-26-2026-12-18/): A tabela oficial da 1ª chamada do Enare 2025/2026, da Ebserh e da FGV, mostra notas de corte de 540 a 990 pontos na residência médica de acesso direto. Dermatologia tem a maior média de corte, 921. Medicina de Emergência tem a menor, 726. O cálculo é da redação sobre 1.072 programas.
 - [Prounistas e cotistas ficam acima de 73% no Enamed 2026, mostra o Inep](https://thewelfjournal.com.br/artigos/ap-prouni-e-cotistas-no-enamed-2026-12-18/): O Inep separou o resultado do Enamed 2026, prova nacional de medicina que avaliou 125.966 pessoas, por forma de entrada no curso. Bolsistas do Prouni, cotistas, alunos de federais e financiados pelo Fies ficaram acima de 73% do total. O dado compara grupos e não explica o motivo.
 - [Gânglio inchado pode ser reação a infecção por perto, diz Manual MSD](https://thewelfjournal.com.br/artigos/ganglio-inchado-sistema-linfatico-2026-12-18/): Linfonodos, os gânglios, filtram a linfa, o líquido que escapa dos vasos e volta ao sangue. Segundo o Manual MSD, infecção ou inflamação próxima pode aumentá-los, e a maioria dos casos passa sozinha ou tem causa local aparente. Considera-se aumentado o gânglio acima de 1 cm, e de 2 cm na virilha.
 - [Anvisa aponta morango e maracujá no topo de irregularidades de agrotóxico](https://thewelfjournal.com.br/artigos/ranking-agrotoxico-anvisa-2026-12-18/): A Anvisa divulgou em 16 de dezembro de 2026 o relatório do ciclo 2025 do programa que analisa resíduos de agrotóxicos em alimentos. De 3.213 amostras, 18,6% ficaram irregulares, o menor índice desde 2013. Morango (67,5%) e maracujá (51,6%) lideram entre os 13 alimentos. A porcentagem por alimento é cálculo da redação.
@@ -59,7 +60,6 @@
 - [Deputado pede ao CFM apuração sobre suposta venda de atestados](https://thewelfjournal.com.br/artigos/atestado-a-venda-e-cfm-2026-12-17/): O deputado Gustavo Gayer pediu ao Conselho Federal de Medicina e a dois ministérios que apurem uma suposta venda de atestados. O pedido cita um empresário que diz ter obtido 10 documentos em 30 minutos, por R$ 39,90 a R$ 49. A denúncia ainda não foi confirmada por apuração oficial.
 - [USP Bauru abre seleção com 77 vagas de residência médica](https://thewelfjournal.com.br/artigos/residencia-usp-bauru-2026-12-17/): A Faculdade de Medicina de Bauru da USP abriu seleção com 77 vagas de residência médica em 20 programas. A inscrição vai até 15 de janeiro, às 12h, no site da Fuvest, e custa R$ 330. Há 10 programas de acesso direto que ainda aguardam credenciamento e bolsas.
 - [Faculdades de Medicina apostam em cursinhos para melhorar no Enamed](https://thewelfjournal.com.br/artigos/cursinho-de-30-mil-no-enamed-2026-12-17/): Faculdades de Medicina contratam cursinhos para preparar alunos para o Enamed, a prova nacional de avaliação da formação médica. O preço de R$ 30 mil citado é o do plano anual individual para o aluno, não o valor pago pelas instituições. Em 2026, 62 cursos saíram da faixa de nota baixa.
-- [Lei do Enamed limita quais notas podem punir cursos de Medicina](https://thewelfjournal.com.br/artigos/nova-lei-do-enamed-2026-12-17/): A Lei 15.527, de 6 de novembro de 2026, criou o Exame Nacional de Avaliação da Formação Médica e definiu que só resultados obtidos a partir de sua publicação servem para abrir supervisão contra cursos de Medicina. Em 17 de dezembro, o Ministério da Educação colocou 52 cursos em supervisão, com base na edição de 2026.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
