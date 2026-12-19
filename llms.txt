@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 63 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 40 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 158 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 159 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 8 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 25 artigo(s)
 
 ## Artigos recentes
+- [Lista preliminar do Enare traz 60.840 aprovados e 44 notas 100](https://thewelfjournal.com.br/artigos/ap-enare-notas-maximas-2026-12-18/): A lista preliminar do acesso direto do Enare 2026/2027 traz 60.840 candidatos aprovados na prova. A nota 100 aparece 44 vezes, e as outras três maiores notas se repetem em 44, 83 e 114 candidatos. Há muito empate no topo, e o resultado ainda passa por recurso.
 - [Enare 2026/2027 tem 978 bonificados entre 60.840 aprovados na lista preliminar](https://thewelfjournal.com.br/artigos/ap-enare-bonificados-por-vaga-2026-12-18/): A lista preliminar do acesso direto do Enare 2026/2027 traz 60.840 candidatos aprovados na prova, e 978 deles têm o bônus de 10%. Segundo cruzamento da redação com as vagas, Dermatologia e Psiquiatria são as únicas com mais bonificados do que vagas, ou perto disso. O resultado é preliminar, com recursos até 23/12.
 - [Tamiflu não reduz mortes de gripe grave na UTI, mostra ensaio](https://thewelfjournal.com.br/artigos/ap-tamiflu-na-uti-2026-12-18/): Ensaio sorteou 442 pacientes com gripe grave em UTI, em 139 centros de 18 países, para receber Tamiflu por 5 dias, por 10 dias ou nenhum antiviral. Em 90 dias, morreram 14% sem antiviral, 20% com 5 dias de remédio e 19% com 10 dias. O Tamiflu não ajudou e houve sinal de dano.
 - [Tabela SUS Paulista paga por volume, e não por resultado, aponta análise](https://thewelfjournal.com.br/artigos/ap-tabela-sus-paulista-2026-12-18/): O governo de São Paulo paga um complemento à tabela do SUS para aproximar os valores do preço de mercado. A regra mede volume: o hospital recebe pelo procedimento registrado e aprovado, até um teto mensal, sem ligar o valor a mortalidade ou reinternação. Uma análise na Saúde Business propõe vincular parte ao resultado.
@@ -59,7 +60,6 @@
 - [Hyrox sai quase do zero e bate recorde de buscas no Brasil](https://thewelfjournal.com.br/artigos/ap-google-trends-bem-estar-brasil-2026-12-17/): Hyrox saiu quase do zero para o recorde de buscas no Brasil em menos de três anos, segundo levantamento editorial no Google Trends. Cortisol e microplásticos também ganharam espaço. Os dados medem interesse de busca. Não mostram quantas pessoas praticam uma atividade nem se ela traz benefício.
 - [Quanto custam as 13 faculdades particulares nota 5 no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-ranking-de-preco-das-13-particulares-nota-5-no-enamed-2026-12-17/): A mensalidade das 13 faculdades particulares de Medicina com nota 5 no Enamed 2026 vai de R$ 8.200, na Escola Bahiana, a R$ 14.855,96, na Universidade de Caxias do Sul. Oito delas cobram mais de R$ 13 mil por mês, valor equivalente ao limite do Fies para o curso em 2026.
 - [Mais Médicos tem satisfação de 86,7% entre gestores municipais](https://thewelfjournal.com.br/artigos/ap-mais-medicos-dobrou-2026-12-17/): Dados do Ministério da Saúde, divulgados em dezembro de 2026, mostram satisfação de 86,7% com o Mais Médicos entre gestores municipais, ante 88,2% em 2025. A especialização ligada ao programa é dada por 22 universidades federais. Os números não mostram o que mudou na saúde das pessoas atendidas.
-- [Halteres têm 362 vezes mais bactérias que assento de vaso?](https://thewelfjournal.com.br/artigos/ap-reel-halteres-e-bacterias-2026-12-17/): Segundo um teste de 2016 da FitRated, site americano que avalia aparelhos, pesos livres tinham 362 vezes mais bactérias que um assento de vaso. A amostra foi de 27 aparelhos em três academias. Um estudo de 2015 mostra que essas bactérias vêm, em geral, da pele de quem treina. Nenhum dos dois mediu se alguém adoeceu.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
