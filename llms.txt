@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 155 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 156 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 31 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 53 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 24 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 65 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 66 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 41 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 165 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
@@ -27,9 +27,12 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 5 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 22 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 25 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Tempo de substâncias no sangue varia conforme a via e o organismo](https://thewelfjournal.com.br/artigos/ap-reel-quanto-tempo-no-sangue-2026-12-21/): Há substâncias que chegam ao sangue em minutos e outras que levam duas horas. A saída também varia. A nicotina do cigarro entra pelo pulmão, o comprimido passa pelo estômago e intestino, e o álcool é eliminado pelo fígado em quantidade quase fixa por hora. Comida, dose e fórmula mudam os horários.
+- [Acidentes e violência lideram as mortes de jovens no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-o-que-mata-em-cada-idade-2026-12-21/): Entre os 15 e os 30 anos, acidentes e violência são o que mais mata no Brasil. Depois dos 40, ganham peso problemas ligados a fatores acumulados sem sinal, como pressão alta, colesterol e cigarro. Os dados de 2023 mostram a fatia de cada causa, e não a chance de morrer.
+- [Tempo com amigos atinge o auge perto dos 20 anos nos EUA](https://thewelfjournal.com.br/artigos/ap-reel-com-quem-voce-passa-a-vida-2026-12-21/): Nos Estados Unidos, o tempo com amigos tem o auge por volta dos 20 anos e não volta àquele nível. Já o tempo sozinho termina no topo. Os dados são médias de um levantamento sobre o uso do tempo, com pessoas de idades diferentes, e não acompanham ninguém pela vida inteira.
 - [Hormônios seguem ritmo diário nele e ciclo de semanas nela](https://thewelfjournal.com.br/artigos/ap-reel-ciclo-hormonal-dele-e-dela-2026-12-21/): Em homens de 30 a 40 anos, a testosterona está de 20% a 25% mais baixa às quatro da tarde que às oito da manhã. Nas mulheres, o ciclo menstrual leva semanas, com ovulação por volta do dia 14 num ciclo de 28 dias. É um texto editorial, sem estudo único.
 - [Código de Ética permite ao médico recusar trabalho sem condições dignas](https://thewelfjournal.com.br/artigos/medico-pode-se-recusar-2026-12-21/): O Código de Ética Médica, aprovado pelo Conselho Federal de Medicina na Resolução 2.217/2018, garante ao médico o direito de se recusar a trabalhar em instituição sem condições dignas ou que ponham em risco a saúde. A decisão precisa ser comunicada e justificada, e urgências e emergências têm proteção própria.
 - [Estudo associa falha no teste de um pé a maior risco de morte](https://thewelfjournal.com.br/artigos/10-segundos-num-pe-so-2026-12-21/): Um estudo observacional com 1.702 pessoas de 51 a 75 anos associou não conseguir ficar 10 segundos num pé só a um risco de morte 84% maior, já descontados idade, sexo, índice de massa corporal e doenças. O resultado não prova que a falta de equilíbrio seja a causa.
@@ -57,9 +60,6 @@
 - [Justiça manda SUS pagar Zolgensma a bebê com AME na Paraíba](https://thewelfjournal.com.br/artigos/zolgensma-na-justica-2026-12-21/): O Tribunal Regional Federal da 5ª Região decidiu em liminar que o SUS deve pagar o Zolgensma a um bebê de 10 meses com atrofia muscular espinhal na Paraíba. Segundo reportagem, a União tem 20 dias. A dose depende de a equipe médica confirmar a condição.
 - [Orçamento de 2027 reserva verba para reajuste da bolsa de residência](https://thewelfjournal.com.br/artigos/aumento-da-bolsa-de-residencia-2026-12-21/): O Orçamento de 2027, aprovado em 17 de dezembro, tem recurso para reajustar a bolsa de residência, hoje em R$ 4.106,09. Segundo a Folha de S.Paulo, são mais de R$ 800 milhões reservados pelo Ministério da Saúde. O novo valor ainda não saiu e depende de sanção presidencial e portaria.
 - [Enare retifica resultado preliminar do acesso direto à residência médica](https://thewelfjournal.com.br/artigos/enare-corrige-lista-2026-12-21/): A HU Brasil e a FGV retificaram em 19 de dezembro o resultado preliminar do acesso direto do Enare 2026/2027. A lista passou a informar qual edição do Enamed foi considerada, valendo a melhor nota. O recurso pode ser feito até as 23h59 de 23 de dezembro, na página oficial.
-- [FGV cancela prova de residência médica do HUEM em Curitiba](https://thewelfjournal.com.br/artigos/fgv-cancela-prova-do-huem-2026-12-21/): A FGV, banca organizadora, cancelou a prova objetiva de acesso direto à residência médica do Hospital Universitário Evangélico Mackenzie, em Curitiba. Ela era a única fase da seleção. A banca diz que vai bancar a nova aplicação, mas não falou em ressarcir outras despesas. A nova data sairá no site da FGV.
-- [Médica questiona a cobrança por profissionais humanos, mas sempre disponíveis](https://thewelfjournal.com.br/artigos/querem-um-medico-humano-2026-12-21/): A Dra. Giorgia Simon, médica da neurologia, chama atenção para uma contradição: a sociedade cobra do médico escuta, paciência e presença, mas estranha quando ele tira férias, adoece, erra ou diz que não pode atender naquele momento. Segundo o post, ela não pede que médicos fiquem imunes a críticas.
-- [Agência dos Estados Unidos aprova Glemway, que une semaglutida e cagrilintida](https://thewelfjournal.com.br/artigos/glemway-aprovado-nos-eua-2026-12-21/): Os Estados Unidos aprovaram em 17 de dezembro o Glemway, que combina semaglutida e cagrilintida. Em ensaio com 3.417 adultos sorteados, a combinação reduziu o peso em média 20,4% em 68 semanas, contra 3,0% com placebo, uma substância sem efeito. Os dois grupos também receberam orientação de estilo de vida.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
