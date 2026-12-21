@@ -2001,5 +2001,35 @@
     "pagina": "https://www.metropoles.com/saude/dar-gole-de-alcool-a-criancas-eleva-chance-de-consumo-precoce-futuramente",
     "tipo": "fonte",
     "imagem_original": "https://i.metroimg.com/Ow1qDpuQIW6BW_aLKwRQALQWCIHppBY6Lt_DmQC6NDU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/22981117-bebida-alcoolica_7.jpg"
+  },
+  "artigos/agachamento-com-barra-academia.jpg": {
+    "fotografo": "Ketut Subiyanto",
+    "pagina": "https://www.pexels.com/photo/a-woman-lifting-a-barbell-with-plates-4853705/",
+    "fonte": "Pexels",
+    "alt": "Mulher agacha com barra nas costas enquanto um treinador acompanha, em uma academia"
+  },
+  "artigos/whey-proteina-em-po-dosador.jpg": {
+    "fotografo": "Towfiqu barbhuiya",
+    "pagina": "https://www.pexels.com/photo/photo-of-a-white-powder-and-a-scoop-lying-on-the-blue-background-12625114/",
+    "fonte": "Pexels",
+    "alt": "Dosador derramando proteína em pó sobre um fundo azul"
+  },
+  "artigos/descanso-entre-series-academia.jpg": {
+    "fotografo": "Tima Miroshnichenko",
+    "pagina": "https://www.pexels.com/photo/a-man-holding-a-protein-shaker-5327559/",
+    "fonte": "Pexels",
+    "alt": "Homem de regata descansa sentado em um banco de academia com uma toalha no ombro"
+  },
+  "artigos/agachamento-na-gaiola-academia.jpg": {
+    "fotografo": "Tima Miroshnichenko",
+    "pagina": "https://www.pexels.com/photo/a-man-working-out-at-the-gym-5327534/",
+    "fonte": "Pexels",
+    "alt": "Homem de regata se prepara para agachar com a barra em uma gaiola de academia"
+  },
+  "artigos/corrida-pista-atletismo.jpg": {
+    "fotografo": "Ansey Photography",
+    "pagina": "https://www.pexels.com/photo/athletes-competing-in-outdoor-track-race-30144519/",
+    "fonte": "Pexels",
+    "alt": "Grupo de corredores em uma curva de pista de atletismo vermelha"
   }
 }

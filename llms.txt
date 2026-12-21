@@ -8,19 +8,19 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 165 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 166 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 32 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 42 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 36 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 115 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 116 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 78 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 25 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 66 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 43 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 165 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 166 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 8 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Criadores de receita com desenhos planejam doar código ao Ministério da Saúde](https://thewelfjournal.com.br/artigos/ap-receita-com-desenho-no-sus-editorial-2026-12-21/): Os criadores de uma receita com desenhos planejam doar o código ao Ministério da Saúde, que vai adaptá-lo ao prontuário eletrônico da atenção básica. A ferramenta não chega a todos os postos de uma vez. Enquanto isso, o post sugere desenhar sol e lua na caixa e pedir que o paciente repita como vai tomar o remédio.
+- [Estudo associa gole permitido pelos pais a beber sem permissão depois](https://thewelfjournal.com.br/artigos/ap-gole-de-alcool-dos-pais-2026-12-21/): Estudo da Universidade de Buffalo, de 2026, acompanhou 342 crianças em seis avaliações anuais. Provar álcool com permissão dos pais antes dos 13 anos foi associado a beber depois sem permissão. Por ser observacional, o estudo não permite concluir que o gole explica sozinho o consumo.
+- [Médico cofundador do Whitebook defende fazer residência antes de empreender](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-nao-pule-a-residencia-2026-12-21/): Bruno Lagoeiro, médico e cofundador do Whitebook, defende que quem quer empreender na saúde faça a residência antes. Para ele, a residência não são anos perdidos: se formar bem vem primeiro, no consultório ou na empresa. Ele fala da própria experiência e do que viu em outros fundadores, não de uma regra para todos.
 - [Marisco, ostra e fígado lideram em B12, zinco e vitamina A em tabela dos EUA](https://thewelfjournal.com.br/artigos/alimentos-com-mais-nutrientes-tabela-usda/): Na tabela oficial de alimentos dos Estados Unidos, 100 g de marisco cozido têm 99 µg de vitamina B12, a mesma porção de ostra tem 61 mg de zinco e a de fígado bovino, 7.728 µg de vitamina A pronta. Essa quantidade de fígado passa do limite diário para adultos, que é de 3.000 µg.
 - [Gole dado pelos pais é associado a beber sem permissão depois](https://thewelfjournal.com.br/artigos/gole-de-alcool-dos-pais-2026-12-21/): Um estudo com 342 crianças e adolescentes de Nova York, acompanhadas por seis avaliações anuais, associou o gole de álcool permitido pelos pais antes dos 13 anos a beber sem permissão mais tarde. É um estudo observacional, então não prova que um levou ao outro. Parte da ligação passou pelo que os jovens esperavam do álcool.
 - [Governo planeja trocar Tabela SUS por pacotes de cuidados integrados](https://thewelfjournal.com.br/artigos/ap-tabela-sus-por-pacote-2026-12-21/): O governo planeja substituir a Tabela SUS, que paga consultas e exames separadamente, por pacotes chamados Ofertas de Cuidados Integrados, segundo reportagem do Brasil em Folhas de 21/12/2026. É um plano: a reportagem não traz prazo, instrumento legal nem a forma de calcular os valores, e as revisões citadas avaliaram outros sistemas de saúde.
@@ -57,9 +60,6 @@
 - [Estudo associa falha no teste de um pé a maior risco de morte](https://thewelfjournal.com.br/artigos/10-segundos-num-pe-so-2026-12-21/): Um estudo observacional com 1.702 pessoas de 51 a 75 anos associou não conseguir ficar 10 segundos num pé só a um risco de morte 84% maior, já descontados idade, sexo, índice de massa corporal e doenças. O resultado não prova que a falta de equilíbrio seja a causa.
 - [Mais Médicos abre cerca de 700 vagas com inscrição até 26 de dezembro](https://thewelfjournal.com.br/artigos/mais-medicos-46-ciclo-2026-12-21/): O Ministério da Saúde abriu o 46º ciclo do Mais Médicos, com cerca de 700 vagas em 588 municípios e 19 distritos de saúde indígena. A bolsa é de R$ 14.121,63 brutos por mês, sem vínculo de emprego. Médicos podem se inscrever até 26 de dezembro.
 - [Mercado de bem-estar movimenta US$ 7,5 trilhões, aponta instituto](https://thewelfjournal.com.br/artigos/o-proximo-trilhao-do-bem-estar-2026-12-21/): O mundo gastou US$ 7,5 trilhões com bem-estar em 2025, quase quatro vezes o faturamento da indústria farmacêutica, segundo o Global Wellness Institute. A conta usa uma definição ampla, que inclui cosméticos, alimentação, spas e parte da construção civil. O gasto maior não demonstra que as pessoas estejam mais saudáveis.
-- [Vacina contra mpox tem 25 mil doses e pedido de mais 127 mil](https://thewelfjournal.com.br/artigos/mpox-25-mil-doses-2026-12-21/): Há 25 mil doses de vacina contra mpox e um pedido de mais 127 mil. A vacina não é aplicada em todo mundo porque as doses são poucas no planeta e a maioria dos casos é leve. O esquema completo tem duas doses, com 28 dias de intervalo.
-- [Treino de força ganha outro objetivo além do tanquinho](https://thewelfjournal.com.br/artigos/o-fim-da-era-do-tanquinho-2026-12-21/): O treino de força pode ser visto como reserva para envelhecer, além da estética. A recomendação da Organização Mundial da Saúde é treinar os grandes músculos duas vezes por semana. Os dados sobre hábitos citados vêm de usuários de um aplicativo de treino, grupo que já gosta de se exercitar e não representa toda a população.
-- [Apoio de IA à ressonância aumenta acerto no diagnóstico de Parkinson](https://thewelfjournal.com.br/artigos/ia-e-o-falso-parkinson-2026-12-21/): Neurologistas sorteados para receber a análise de ressonância feita por inteligência artificial acertaram 95,8% dos diagnósticos, contra 81,5% sem a ajuda. O experimento usou dados de 75 pacientes com Parkinson ou doenças parecidas. Há uma ressalva central: as previsões do programa mostradas aos médicos concordavam com o diagnóstico de referência.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
