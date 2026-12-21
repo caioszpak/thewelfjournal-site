@@ -1995,5 +1995,11 @@
     "pagina": "https://www.pexels.com/photo/a-man-working-out-at-the-gym-5327467/",
     "fonte": "Pexels",
     "alt": "Homem de regata escura faz rosca direta com barra em uma academia"
+  },
+  "artigos/gole-de-alcool-dos-pais-2026-12-21-fonte.jpg": {
+    "fonte": "Metrópoles",
+    "pagina": "https://www.metropoles.com/saude/dar-gole-de-alcool-a-criancas-eleva-chance-de-consumo-precoce-futuramente",
+    "tipo": "fonte",
+    "imagem_original": "https://i.metroimg.com/Ow1qDpuQIW6BW_aLKwRQALQWCIHppBY6Lt_DmQC6NDU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/22981117-bebida-alcoolica_7.jpg"
   }
 }
