@@ -1959,5 +1959,41 @@
     "pagina": "https://exame.com/negocios/startup-que-usa-dados-para-reduzir-despesas-de-planos-de-saude-capta-r-3-milhoes/",
     "tipo": "fonte",
     "imagem_original": "https://classic.exame.com/wp-content/uploads/2026/12/suridata.jpg"
+  },
+  "artigos/leg-press-45-graus.jpg": {
+    "fotografo": "Jonathan Borba",
+    "pagina": "https://www.pexels.com/photo/woman-wearing-orange-leggings-3076512/",
+    "fonte": "Pexels",
+    "alt": "Mulher de calça laranja empurra a plataforma de um leg press inclinado com anilhas"
+  },
+  "artigos/triceps-na-polia.jpg": {
+    "fotografo": "Mohammad  Ubaid",
+    "pagina": "https://www.pexels.com/photo/man-in-tank-top-practicing-at-gym-17559311/",
+    "fonte": "Pexels",
+    "alt": "Homem de regata amarela faz tríceps na polia com corda, de braço para baixo"
+  },
+  "artigos/polia-maquina-academia.jpg": {
+    "fotografo": "大 董",
+    "pagina": "https://www.pexels.com/photo/close-up-of-gym-equipment-with-weight-plates-40371833/",
+    "fonte": "Pexels",
+    "alt": "Detalhe de duas polias e cabos em uma máquina de academia"
+  },
+  "artigos/aparelhos-de-perna-academia.jpg": {
+    "fotografo": "大 董",
+    "pagina": "https://www.pexels.com/photo/modern-gym-interior-with-exercise-machines-40371849/",
+    "fonte": "Pexels",
+    "alt": "Fileira de aparelhos de musculação em uma academia clara"
+  },
+  "artigos/flexao-pe-elevado-banco.jpg": {
+    "fotografo": "RDNE Stock project",
+    "pagina": "https://www.pexels.com/photo/woman-doing-push-ups-8401198/",
+    "fonte": "Pexels",
+    "alt": "Mulher de calça roxa faz flexão com os pés apoiados em um banco de madeira"
+  },
+  "artigos/rosca-direta-barra.jpg": {
+    "fotografo": "Tima Miroshnichenko",
+    "pagina": "https://www.pexels.com/photo/a-man-working-out-at-the-gym-5327467/",
+    "fonte": "Pexels",
+    "alt": "Homem de regata escura faz rosca direta com barra em uma academia"
   }
 }
