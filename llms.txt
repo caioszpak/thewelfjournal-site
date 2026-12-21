@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 156 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 157 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 31 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 53 artigo(s)
@@ -19,7 +19,7 @@
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 66 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 41 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 42 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 165 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa placa no pescoço e na perna à placa coronária](https://thewelfjournal.com.br/artigos/ultrassom-do-pescoco-e-placa-no-coracao-2026-12-21/): Em 374 adultos sem sintomas, ter placa nas artérias do pescoço ou da virilha foi associado a uma chance quase três vezes maior de ter placa nas artérias do coração. O estudo observacional comparou ultrassom e tomografia. Ele não mostrou que fazer o ultrassom diminui o número de infartos.
+- [Diretriz dos Estados Unidos leva prevenção do coração à infância](https://thewelfjournal.com.br/artigos/nova-diretriz-do-coracao-2026-12-21/): A nova diretriz americana de prevenção cardiovascular, publicada em 2026 na revista Circulation, substitui a de 2019. O documento orienta o cuidado desde a infância, com pressão medida todo ano a partir dos 3 anos, e inclui na consulta perguntas sobre pré-eclâmpsia, diabetes na gravidez, parto prematuro e idade da menopausa.
 - [Tempo de substâncias no sangue varia conforme a via e o organismo](https://thewelfjournal.com.br/artigos/ap-reel-quanto-tempo-no-sangue-2026-12-21/): Há substâncias que chegam ao sangue em minutos e outras que levam duas horas. A saída também varia. A nicotina do cigarro entra pelo pulmão, o comprimido passa pelo estômago e intestino, e o álcool é eliminado pelo fígado em quantidade quase fixa por hora. Comida, dose e fórmula mudam os horários.
 - [Acidentes e violência lideram as mortes de jovens no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-o-que-mata-em-cada-idade-2026-12-21/): Entre os 15 e os 30 anos, acidentes e violência são o que mais mata no Brasil. Depois dos 40, ganham peso problemas ligados a fatores acumulados sem sinal, como pressão alta, colesterol e cigarro. Os dados de 2023 mostram a fatia de cada causa, e não a chance de morrer.
 - [Tempo com amigos atinge o auge perto dos 20 anos nos EUA](https://thewelfjournal.com.br/artigos/ap-reel-com-quem-voce-passa-a-vida-2026-12-21/): Nos Estados Unidos, o tempo com amigos tem o auge por volta dos 20 anos e não volta àquele nível. Já o tempo sozinho termina no topo. Os dados são médias de um levantamento sobre o uso do tempo, com pessoas de idades diferentes, e não acompanham ninguém pela vida inteira.
@@ -58,8 +60,6 @@
 - [Inteligência artificial lê a retina e estima risco de infarto](https://thewelfjournal.com.br/artigos/ia-na-retina-e-risco-de-infarto-2026-12-21/): Uma ferramenta de inteligência artificial usa fotos da retina para estimar o risco de infarto, sem agulha nem jejum. O acerto foi moderado, perto de 0,70 em uma escala em que 0,5 é cara ou coroa. Serve para levantar suspeita, não para dar diagnóstico.
 - [Anvisa suspende por 270 dias importação de insumos para canetas manipuladas](https://thewelfjournal.com.br/artigos/anvisa-suspende-insumos-de-canetas-2026-12-21/): A Anvisa suspendeu em 16 de dezembro de 2026, por 270 dias e de forma cautelar, a importação de insumos para farmácias que manipulam remédios da classe do GLP-1, as canetas emagrecedoras. A pausa vale enquanto as regras de manipulação são revistas.
 - [Justiça manda SUS pagar Zolgensma a bebê com AME na Paraíba](https://thewelfjournal.com.br/artigos/zolgensma-na-justica-2026-12-21/): O Tribunal Regional Federal da 5ª Região decidiu em liminar que o SUS deve pagar o Zolgensma a um bebê de 10 meses com atrofia muscular espinhal na Paraíba. Segundo reportagem, a União tem 20 dias. A dose depende de a equipe médica confirmar a condição.
-- [Orçamento de 2027 reserva verba para reajuste da bolsa de residência](https://thewelfjournal.com.br/artigos/aumento-da-bolsa-de-residencia-2026-12-21/): O Orçamento de 2027, aprovado em 17 de dezembro, tem recurso para reajustar a bolsa de residência, hoje em R$ 4.106,09. Segundo a Folha de S.Paulo, são mais de R$ 800 milhões reservados pelo Ministério da Saúde. O novo valor ainda não saiu e depende de sanção presidencial e portaria.
-- [Enare retifica resultado preliminar do acesso direto à residência médica](https://thewelfjournal.com.br/artigos/enare-corrige-lista-2026-12-21/): A HU Brasil e a FGV retificaram em 19 de dezembro o resultado preliminar do acesso direto do Enare 2026/2027. A lista passou a informar qual edição do Enamed foi considerada, valendo a melhor nota. O recurso pode ser feito até as 23h59 de 23 de dezembro, na página oficial.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
