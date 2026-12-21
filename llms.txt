@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 152 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 153 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 29 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 52 artigo(s)
@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 111 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 77 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 23 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 47 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 64 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 40 artigo(s)
@@ -24,12 +24,15 @@
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 8 artigo(s)
-- [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 4 artigo(s)
+- [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 5 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 22 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 25 artigo(s)
 
 ## Artigos recentes
+- [Verde da sala de cirurgia tem relação com o conforto dos olhos](https://thewelfjournal.com.br/artigos/ap-sala-de-cirurgia-verde-2026-12-21/): O branco parecia a cor natural da cirurgia, mas refletia o foco de luz em quem precisava enxergar detalhes por horas. O verde também conversa com a pós-imagem, mancha da cor contrária que aparece depois de olhar muito o vermelho. A troca demorou, e não dá para atribuir sua difusão só aos olhos.
+- [Banco de leite humano recebe doações e orienta mães que amamentam](https://thewelfjournal.com.br/artigos/ap-bancos-de-leite-humano-2026-12-21/): O banco de leite humano recebe doações, pasteuriza o leite e também orienta quem amamenta, mesmo sem doar. Para o bebê que nasceu cedo demais, esse leite funciona como alimento e proteção. O modelo brasileiro nasceu no Instituto Fernandes Figueira, da Fiocruz, hospital público do Rio que hoje ajuda outros países.
+- [Saúde mental dos jovens piora mais rápido que a da meia-idade](https://thewelfjournal.com.br/artigos/ap-a-crise-dos-40-acabou-2026-12-21/): A meia-idade não ficou mais leve, mas os mais novos pioraram muito mais rápido e passaram na frente, segundo trabalho de Blanchflower, Bryson e Xu na PLOS One, em 2025. O Brasil está entre os países analisados. Os questionários mostram o retrato de cada idade, sem provar o motivo.
 - [Relato descreve descolamento de retina após rolha de champanhe no olho](https://thewelfjournal.com.br/artigos/rolha-de-champanhe-2026-12-21/): Um homem na faixa dos 80 anos teve descolamento de retina com um grande rasgo depois de ser atingido por uma rolha de champanhe. O relato, de um único paciente, saiu no BMJ Case Reports. Após cirurgia, a retina seguia no lugar aos 3 meses. A rolha pode chegar a 54 km/h.
 - [Carf mantém cobrança sobre médicos sócios de hospital em Manaus](https://thewelfjournal.com.br/artigos/carf-socio-no-papel-2026-12-21/): O Conselho Administrativo de Recursos Fiscais (Carf) manteve, em 5 de março de 2026, a cobrança de contribuições sobre médicos registrados como sócios do Hospital Santa Júlia, em Manaus. O placar foi de 5 a 1. O voto vencedor viu subordinação, enquanto o hospital defendeu que o planejamento era lícito.
 - [Sete especialidades concentram quase metade dos títulos médicos em São Paulo](https://thewelfjournal.com.br/artigos/7-especialidades-em-sp-2026-12-21/): Sete especialidades somam 49,3% dos títulos de especialista no estado de São Paulo, segundo a Demografia Médica do Estado de São Paulo 2026. Clínica Médica lidera, com 18.660, seguida de Pediatria, com 15.238, e Cirurgia Geral, com 12.264. A conta é de títulos, não de pessoas, e usa dados de 2025.
@@ -57,9 +60,6 @@
 - [Notas de corte do Enare 2025/26 vão de 540 a 990 pontos](https://thewelfjournal.com.br/artigos/notas-de-corte-do-enare-2025-26-2026-12-18/): A tabela oficial da 1ª chamada do Enare 2025/2026, da Ebserh e da FGV, mostra notas de corte de 540 a 990 pontos na residência médica de acesso direto. Dermatologia tem a maior média de corte, 921. Medicina de Emergência tem a menor, 726. O cálculo é da redação sobre 1.072 programas.
 - [Prounistas e cotistas ficam acima de 73% no Enamed 2026, mostra o Inep](https://thewelfjournal.com.br/artigos/ap-prouni-e-cotistas-no-enamed-2026-12-18/): O Inep separou o resultado do Enamed 2026, prova nacional de medicina que avaliou 125.966 pessoas, por forma de entrada no curso. Bolsistas do Prouni, cotistas, alunos de federais e financiados pelo Fies ficaram acima de 73% do total. O dado compara grupos e não explica o motivo.
 - [Gânglio inchado pode ser reação a infecção por perto, diz Manual MSD](https://thewelfjournal.com.br/artigos/ganglio-inchado-sistema-linfatico-2026-12-18/): Linfonodos, os gânglios, filtram a linfa, o líquido que escapa dos vasos e volta ao sangue. Segundo o Manual MSD, infecção ou inflamação próxima pode aumentá-los, e a maioria dos casos passa sozinha ou tem causa local aparente. Considera-se aumentado o gânglio acima de 1 cm, e de 2 cm na virilha.
-- [Anvisa aponta morango e maracujá no topo de irregularidades de agrotóxico](https://thewelfjournal.com.br/artigos/ranking-agrotoxico-anvisa-2026-12-18/): A Anvisa divulgou em 16 de dezembro de 2026 o relatório do ciclo 2025 do programa que analisa resíduos de agrotóxicos em alimentos. De 3.213 amostras, 18,6% ficaram irregulares, o menor índice desde 2013. Morango (67,5%) e maracujá (51,6%) lideram entre os 13 alimentos. A porcentagem por alimento é cálculo da redação.
-- [No ECG, fibrilação atrial, taquicardia e extrassístole têm traçados distintos](https://thewelfjournal.com.br/artigos/3-arritmias-no-ecg-2026-12-18/): Segundo o Manual MSD, o ECG mostra de forma distinta três arritmias: a fibrilação atrial tem ritmo irregularmente irregular e sem onda P, a taquicardia supraventricular é regular, de 120 a 250 batimentos por minuto, e a extrassístole ventricular é um batimento precoce de QRS largo. O diagnóstico exige ECG de 12 derivações.
-- [Tabela SUS Paulista paga complemento por produção, sem indicador de resultado clínico](https://thewelfjournal.com.br/artigos/tabela-sus-paulista-2026-12-18/): A Tabela SUS Paulista, criada pelo governo de São Paulo, complementa com dinheiro do estado o que o SUS federal paga a hospitais. A Resolução SS 198 liga o valor à produção aprovada, até um teto mensal, e não a indicadores de resultado clínico. Reajuste médio nas internações: 318%. O governo cita cerca de R$ 12 bilhões em repasses.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
