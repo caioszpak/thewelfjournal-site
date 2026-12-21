@@ -1953,5 +1953,11 @@
     "pagina": "https://www.saudebusiness.com/gestao/tabela-sus-paulista-pagar-mais-nao-e-pagar-melhor/",
     "tipo": "fonte",
     "imagem_original": "https://d2yghbees9788u.cloudfront.net/saudebusiness/2026/12/Tabela-SUS-Paulista-pagar-mais-nao-e-pagar-melhor.jpg"
+  },
+  "artigos/suridata-2026-12-21-fonte.jpg": {
+    "fonte": "Exame",
+    "pagina": "https://exame.com/negocios/startup-que-usa-dados-para-reduzir-despesas-de-planos-de-saude-capta-r-3-milhoes/",
+    "tipo": "fonte",
+    "imagem_original": "https://classic.exame.com/wp-content/uploads/2026/12/suridata.jpg"
   }
 }
