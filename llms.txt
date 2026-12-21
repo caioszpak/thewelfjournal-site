@@ -12,13 +12,13 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 31 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 41 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 53 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 34 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 112 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 35 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 113 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 77 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 24 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 64 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 65 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 41 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 165 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 25 artigo(s)
 
 ## Artigos recentes
+- [Hormônios seguem ritmo diário nele e ciclo de semanas nela](https://thewelfjournal.com.br/artigos/ap-reel-ciclo-hormonal-dele-e-dela-2026-12-21/): Em homens de 30 a 40 anos, a testosterona está de 20% a 25% mais baixa às quatro da tarde que às oito da manhã. Nas mulheres, o ciclo menstrual leva semanas, com ovulação por volta do dia 14 num ciclo de 28 dias. É um texto editorial, sem estudo único.
+- [Código de Ética permite ao médico recusar trabalho sem condições dignas](https://thewelfjournal.com.br/artigos/medico-pode-se-recusar-2026-12-21/): O Código de Ética Médica, aprovado pelo Conselho Federal de Medicina na Resolução 2.217/2018, garante ao médico o direito de se recusar a trabalhar em instituição sem condições dignas ou que ponham em risco a saúde. A decisão precisa ser comunicada e justificada, e urgências e emergências têm proteção própria.
+- [Estudo associa falha no teste de um pé a maior risco de morte](https://thewelfjournal.com.br/artigos/10-segundos-num-pe-so-2026-12-21/): Um estudo observacional com 1.702 pessoas de 51 a 75 anos associou não conseguir ficar 10 segundos num pé só a um risco de morte 84% maior, já descontados idade, sexo, índice de massa corporal e doenças. O resultado não prova que a falta de equilíbrio seja a causa.
 - [Mais Médicos abre cerca de 700 vagas com inscrição até 26 de dezembro](https://thewelfjournal.com.br/artigos/mais-medicos-46-ciclo-2026-12-21/): O Ministério da Saúde abriu o 46º ciclo do Mais Médicos, com cerca de 700 vagas em 588 municípios e 19 distritos de saúde indígena. A bolsa é de R$ 14.121,63 brutos por mês, sem vínculo de emprego. Médicos podem se inscrever até 26 de dezembro.
 - [Mercado de bem-estar movimenta US$ 7,5 trilhões, aponta instituto](https://thewelfjournal.com.br/artigos/o-proximo-trilhao-do-bem-estar-2026-12-21/): O mundo gastou US$ 7,5 trilhões com bem-estar em 2025, quase quatro vezes o faturamento da indústria farmacêutica, segundo o Global Wellness Institute. A conta usa uma definição ampla, que inclui cosméticos, alimentação, spas e parte da construção civil. O gasto maior não demonstra que as pessoas estejam mais saudáveis.
 - [Vacina contra mpox tem 25 mil doses e pedido de mais 127 mil](https://thewelfjournal.com.br/artigos/mpox-25-mil-doses-2026-12-21/): Há 25 mil doses de vacina contra mpox e um pedido de mais 127 mil. A vacina não é aplicada em todo mundo porque as doses são poucas no planeta e a maioria dos casos é leve. O esquema completo tem duas doses, com 28 dias de intervalo.
@@ -57,9 +60,6 @@
 - [FGV cancela prova de residência médica do HUEM em Curitiba](https://thewelfjournal.com.br/artigos/fgv-cancela-prova-do-huem-2026-12-21/): A FGV, banca organizadora, cancelou a prova objetiva de acesso direto à residência médica do Hospital Universitário Evangélico Mackenzie, em Curitiba. Ela era a única fase da seleção. A banca diz que vai bancar a nova aplicação, mas não falou em ressarcir outras despesas. A nova data sairá no site da FGV.
 - [Médica questiona a cobrança por profissionais humanos, mas sempre disponíveis](https://thewelfjournal.com.br/artigos/querem-um-medico-humano-2026-12-21/): A Dra. Giorgia Simon, médica da neurologia, chama atenção para uma contradição: a sociedade cobra do médico escuta, paciência e presença, mas estranha quando ele tira férias, adoece, erra ou diz que não pode atender naquele momento. Segundo o post, ela não pede que médicos fiquem imunes a críticas.
 - [Agência dos Estados Unidos aprova Glemway, que une semaglutida e cagrilintida](https://thewelfjournal.com.br/artigos/glemway-aprovado-nos-eua-2026-12-21/): Os Estados Unidos aprovaram em 17 de dezembro o Glemway, que combina semaglutida e cagrilintida. Em ensaio com 3.417 adultos sorteados, a combinação reduziu o peso em média 20,4% em 68 semanas, contra 3,0% com placebo, uma substância sem efeito. Os dois grupos também receberam orientação de estilo de vida.
-- [Bulas mostram que insulinas levam tempos diferentes para atingir o pico](https://thewelfjournal.com.br/artigos/ap-reel-insulinas-2026-12-19/): As bulas de cinco insulinas descrevem tempos de ação bem diferentes. A lispro chega ao efeito máximo em cerca de 2,4 horas. A NPH, em perto de 6,5. A degludeca teve pico mediano em 12 horas e efeito de pelo menos 42 horas. Cada dado vem de um estudo diferente, então não dá para comparar direto.
-- [Lista retificada do Enare traz 67.540 candidatos e 44 notas 100](https://thewelfjournal.com.br/artigos/ap-enare-notas-maximas-2026-12-18/): A lista preliminar do acesso direto do Enare 2026/2027, retificada em 19/12, traz 67.540 candidatos. A nota 100 aparece 44 vezes, e as cinco maiores notas somam 184 candidatos. Há muito empate no topo, e o resultado ainda passa por recurso.
-- [Enare 2026/2027 tem 1.042 candidatos com bônus de 10% na lista retificada](https://thewelfjournal.com.br/artigos/ap-enare-bonificados-por-vaga-2026-12-18/): A lista preliminar do acesso direto do Enare 2026/2027, retificada em 19/12, traz 67.540 candidatos, e 1.042 deles têm o bônus de 10%. Segundo cruzamento da redação com as vagas, Dermatologia e Psiquiatria são as únicas com mais bonificados do que vagas. O resultado é preliminar, com recursos até 23/12.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
