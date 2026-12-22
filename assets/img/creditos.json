@@ -2049,5 +2049,53 @@
     "tipo": "fonte",
     "pagina": "",
     "alt": "Desenho em pixel art da pele nova crescendo por baixo da casquinha de um ralado"
+  },
+  "artigos/treino-em-grupo-remo.jpg": {
+    "fotografo": "Patrick Case",
+    "pagina": "https://www.pexels.com/photo/boys-rowing-competition-3754647/",
+    "fonte": "Pexels",
+    "alt": "Duas equipes de remo treinam em ritmo sincronizado em um rio"
+  },
+  "artigos/panturrilha-ponta-dos-pes.jpg": {
+    "fotografo": "Vitaly Gariev",
+    "pagina": "https://www.pexels.com/photo/athlete-jumping-rope-in-gym-interior-action-shot-39219648/",
+    "fonte": "Pexels",
+    "alt": "Pernas de uma pessoa na ponta dos pés em uma academia"
+  },
+  "artigos/tendao-arrancada-na-pista.jpg": {
+    "fotografo": "RUN 4 FFWPU",
+    "pagina": "https://www.pexels.com/photo/sprinter-on-track-12698200/",
+    "fonte": "Pexels",
+    "alt": "Atleta em posição de largada na pista, com o pé apoiado no bloco"
+  },
+  "artigos/supino-com-barra-e-apoio.jpg": {
+    "fotografo": "Ketut Subiyanto",
+    "pagina": "https://www.pexels.com/photo/photo-of-a-woman-standing-near-a-man-doing-a-bench-press-4853339/",
+    "fonte": "Pexels",
+    "alt": "Homem faz supino com barra enquanto uma parceira acompanha"
+  },
+  "artigos/braco-esticado-no-cabo.jpg": {
+    "fotografo": "Asso Myron",
+    "pagina": "https://www.pexels.com/photo/focused-man-exercising-in-gym-with-cable-machine-32695896/",
+    "fonte": "Pexels",
+    "alt": "Homem segura o cabo da polia com o braço esticado em uma academia"
+  },
+  "artigos/pernas-na-esteira.jpg": {
+    "fotografo": "Andrea Piacquadio",
+    "pagina": "https://www.pexels.com/photo/photo-of-person-using-treadmill-3757957/",
+    "fonte": "Pexels",
+    "alt": "Pernas de uma pessoa sobre a esteira em uma academia"
+  },
+  "artigos/rosca-com-halter-de-perto.jpg": {
+    "fotografo": "Andres  Ayrton",
+    "pagina": "https://www.pexels.com/photo/crop-man-doing-weightlifting-workout-in-gym-6550846/",
+    "fonte": "Pexels",
+    "alt": "Homem faz rosca com um halter, visto de perto"
+  },
+  "artigos/flecha-por-dentro-2026-12-22.jpg": {
+    "fonte": "The Welf Journal",
+    "tipo": "fonte",
+    "pagina": "",
+    "alt": "Desenho em pixel art de uma ponta de flecha cravada na pele, na gordura e no músculo"
   }
 }
