@@ -15,14 +15,14 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 39 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 119 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 81 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 34 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 73 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 44 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 166 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 13 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 9 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 5 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 23 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 27 artigo(s)
 
 ## Artigos recentes
+- [Treino de força segue indicado contra perda de músculo na idade](https://thewelfjournal.com.br/artigos/ap-ja-passei-da-idade-de-puxar-peso-2026-12-22/): A idade, sozinha, não torna a musculação coisa só de gente nova. O músculo diminui com os anos, e o treino de força é o jeito mais direto de frear essa perda. O começo pede carga leve, movimento bem feito e um profissional por perto, principalmente para quem tem osteoporose, problema no coração ou dor.
+- [Treino de força pode começar em casa, sem gostar de academia](https://thewelfjournal.com.br/artigos/ap-detesto-exercicio-2026-12-22/): Não é preciso gostar de academia para começar. Agachamento com o próprio peso, elástico e halter já contam como treino de força, segundo texto editorial do The Welf Journal. Ainda não existe atalho que entregue ao músculo os ganhos do exercício sem fazer exercício. Quem tem osteoporose, problema cardíaco ou dor deve começar com orientação.
 - [Idosos em dieta só com cardio perdem mais músculo que com musculação](https://thewelfjournal.com.br/artigos/ap-so-cardio-ja-resolve-2026-12-22/): Só o número da balança não mostra o que o corpo perdeu. Em um ensaio com 160 idosos com obesidade, em dieta por seis meses, o grupo que fez apenas exercício aeróbico perdeu mais músculo e osso do quadril que o grupo da musculação. A combinação dos dois teve o melhor ganho de função.
 - [Efeito sanfona não significa que o metabolismo travou, indica revisão](https://thewelfjournal.com.br/artigos/ap-seu-corpo-nao-esta-quebrado-2026-12-22/): Uma revisão de 2024 não encontrou, na maior parte dos estudos, piora do gasto de energia em repouso ligada ao efeito sanfona. Esse gasto pode cair durante o emagrecimento, e a queda tende a diminuir quando o peso estabiliza. O tema integra um texto editorial que também trata de musculação e saúde dos ossos.
 - [Fratura de quadril em idosos exige recuperação longa e prevenção de quedas](https://thewelfjournal.com.br/artigos/ap-quadril-aos-75-2026-12-22/): A fratura de quadril em idade avançada tem recuperação longa, e parte das pessoas não volta a andar como antes. Na soma de 12 estudos irlandeses, 24% dos idosos morreram no ano seguinte. O número varia entre lugares. Este é um texto editorial, que também aborda treino supervisionado e prevenção de quedas.
@@ -58,8 +60,6 @@
 - [O leg press fez crescer 3 dos 4 músculos da frente da coxa](https://thewelfjournal.com.br/artigos/leg-press-quadriceps-2026-12-22/): Em um estudo com 17 iniciantes, cada pessoa treinou uma perna no leg press e a outra na cadeira extensora por 12 semanas. O reto femoral cresceu 13,2% na extensora e 1,1% no leg press. Os outros três músculos da frente da coxa cresceram de forma parecida.
 - [No supino, mulheres fizeram o dobro de séries dos homens](https://thewelfjournal.com.br/artigos/mulheres-mais-series-2026-12-22/): Em um experimento com 42 pessoas que já treinavam supino, cada uma usou 75% do próprio máximo em séries de 5, com 90 segundos de descanso. As mulheres completaram em média 10,9 séries e os homens, 5,2. Em uma única série até o limite, houve empate.
 - [Repetição lenta não constrói mais músculo do que a rápida](https://thewelfjournal.com.br/artigos/repeticao-lenta-ou-rapida-2026-12-22/): Uma análise de 14 estudos comparou repetições de cerca de 3,5 segundos por fase com repetições de cerca de 1 segundo, mantendo o resto do treino igual. O ganho de músculo foi parecido. Dá para escolher a velocidade preferida, desde que o peso desça sob controle.
-- [O fôlego é cerca de 12% menor a cada década, até em mulheres que treinam](https://thewelfjournal.com.br/artigos/folego-por-decada-2026-12-22/): Uma análise de 69 estudos, com 1.903 mulheres atletas de resistência a partir dos 40 anos, achou o fôlego máximo cerca de 12% menor a cada década de idade. Ainda assim, o grupo de 70 anos ou mais empatou com a mulher típica de 30 e poucos anos nos Estados Unidos.
-- [Por que a rosca no cabo pesa mais no começo, e o que isso muda no músculo](https://thewelfjournal.com.br/artigos/rosca-comeco-pesado-2026-12-22/): Na rosca no cabo, o peso da pilha é o mesmo, mas a direção do puxão muda quanto dele gira o cotovelo. Se o cabo cruza bem o antebraço já no início, o começo pesa mais. Para o músculo crescer, os estudos mostram resultados parecidos ou mistos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
