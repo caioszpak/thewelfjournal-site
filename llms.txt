@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 172 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 173 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 33 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 42 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Caminhar 30 minutos por dia: o que os estudos mostram nas costas, no cérebro, no humor e na vida](https://thewelfjournal.com.br/artigos/caminhar-30-minutos-por-dia-costas-cerebro-humor-vida-2026-12-21/): Caminhar cerca de 30 minutos por dia aparece ligado a mais tempo sem dor lombar (208 dias, contra 112), a um risco 25% menor de depressão e a cerca de 3 anos a mais de vida. Só o resultado das costas e o do cérebro vêm de testes com sorteio. Os outros dois são associações, que não provam causa.
 - [Meta-análise associa 60 minutos semanais de exercício intenso a menor mortalidade](https://thewelfjournal.com.br/artigos/ap-uma-hora-de-exercicio-intenso-por-semana-2026-12-21/): Meta-análise de 25 estudos de coorte, com 3,36 milhões de adultos em 17 países, associou ao menos 60 minutos semanais de exercício intenso, ou 100 minutos de moderado, no tempo livre a um risco de morte 10% a 15% menor do que o de adultos inativos. Estudo observacional não prova causa.
 - [Ianalumabe reduz atividade de Sjögren em dois ensaios, sem diferença nos sintomas](https://thewelfjournal.com.br/artigos/ap-primeiro-remedio-para-sjogren-2026-12-21/): Em dois ensaios sorteados e com placebo, 275 e 504 pacientes com doença de Sjögren receberam ianalumabe ou placebo por 52 semanas. A dose mensal reduziu a atividade da doença na semana 48, com diferença de 1,3 ponto e 1,0 ponto. Não houve diferença significativa nos sintomas relatados pelos pacientes.
 - [Programa de inteligência artificial eleva acerto de neurologistas em diagnóstico](https://thewelfjournal.com.br/artigos/ap-ia-e-o-falso-parkinson-2026-12-21/): Em experimento randomizado, neurologistas que receberam as previsões do programa AIDP, que analisa ressonância magnética com aprendizado de máquina, acertaram 95,8% dos diagnósticos de parkinsonismo, contra 81,5% do grupo sem ajuda. O estudo usou 75 pacientes. As previsões do programa eram concordantes com o diagnóstico de referência, o que limita a conclusão.
@@ -59,7 +60,6 @@
 - [Cafeína tomada no fim do dia pode alcançar a noite](https://thewelfjournal.com.br/artigos/ap-reel-quanto-tempo-fica-no-corpo-2026-12-21/): A cafeína pode atravessar a noite. Num ensaio clínico pequeno, com 12 pessoas que tomaram 400 mg seis horas antes de deitar, o aparelho mediu mais de uma hora de sono perdida. Os participantes não registraram a perda no diário. O tempo no corpo varia entre pessoas.
 - [Código de Ética Médica reúne direitos do médico no trabalho](https://thewelfjournal.com.br/artigos/ap-medico-pode-se-recusar-2026-12-21/): O Código de Ética Médica, na Resolução CFM nº 2.217/2018, tem um capítulo de direitos do médico com a mesma força das proibições. Ele garante apontar falhas em contratos e normas internas e pedir desagravo público. Na prática, o registro por escrito protege o profissional. Antes de suspender atendimento, consulte o conselho ou um advogado.
 - [Equilíbrio num pé só depende de força, visão, ouvido e cérebro](https://thewelfjournal.com.br/artigos/ap-10-segundos-num-pe-so-2026-12-21/): Ficar num pé só exige força na perna, visão, ouvido interno e cérebro trabalhando juntos. Este é um texto editorial da redação, sem estudo único. Para treinar em casa, comece com apoio. Tontura, queda recente ou piora rápida do equilíbrio pedem consulta antes do treino.
-- [Estudo associa placa no pescoço e na perna à placa coronária](https://thewelfjournal.com.br/artigos/ultrassom-do-pescoco-e-placa-no-coracao-2026-12-21/): Em 374 adultos sem sintomas, ter placa nas artérias do pescoço ou da virilha foi associado a uma chance quase três vezes maior de ter placa nas artérias do coração. O estudo observacional comparou ultrassom e tomografia. Ele não mostrou que fazer o ultrassom diminui o número de infartos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
