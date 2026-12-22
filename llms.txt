@@ -9,7 +9,7 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 177 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 34 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 35 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 43 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 38 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Esmalte, mão fria e cor da pele podem enganar o oxímetro](https://thewelfjournal.com.br/artigos/oximetro-de-dedo-2026-12-21/): Esmalte ou unha postiça, temperatura da pele, má circulação e cor da pele podem afetar a leitura do oxímetro de dedo. Segundo o NIH, instituto de saúde dos Estados Unidos, quando um aparelho liberado pela agência americana marca 90%, o oxigênio real no sangue geralmente está entre 86% e 94%.
 - [Rio registra 903 mortes por síndrome respiratória grave em 2026](https://thewelfjournal.com.br/artigos/ap-h1n1-no-rio-e-vacina-da-gripe-2026-12-21/): O estado do Rio registrou 903 mortes por síndrome respiratória aguda grave em 2026, somando todos os vírus e outros agentes ligados ao quadro, não só a gripe. A vacina usada no Sistema Único de Saúde protege contra H1N1, H3N2 e influenza B. Falta de ar pede atendimento médico.
 - [Brasil supera a França em proporção de adultos com obesidade](https://thewelfjournal.com.br/artigos/ap-reel-obesidade-brasil-passou-a-franca-2026-12-21/): O Brasil tinha, em 1990, proporcionalmente menos adultos com obesidade que a França. Em 2024, estava muito à frente, e a curva brasileira continuava subindo. Os dados são estimativas da Organização Mundial da Saúde, sem ajuste por idade. Eles indicam a direção de cada país, mas comparações detalhadas pedem cuidado.
 - [Revisão associa mais passos diários a melhores resultados de saúde](https://thewelfjournal.com.br/artigos/ap-passos-7-mil-por-dia-2026-12-21/): Quem anda pouco não precisa começar pela meta de 10 mil passos. Uma revisão publicada em 2025 na Lancet Public Health observou que cada aumento na contagem diária já vem acompanhado de melhores resultados de saúde, principalmente entre quem parte de níveis baixos. O dado mostra associação e não prova que os passos sejam a explicação.
@@ -59,7 +60,6 @@
 - [Governo planeja trocar Tabela SUS por pacotes de cuidados integrados](https://thewelfjournal.com.br/artigos/ap-tabela-sus-por-pacote-2026-12-21/): O governo planeja substituir a Tabela SUS, que paga consultas e exames separadamente, por pacotes chamados Ofertas de Cuidados Integrados, segundo reportagem do Brasil em Folhas de 21/12/2026. É um plano: a reportagem não traz prazo, instrumento legal nem a forma de calcular os valores, e as revisões citadas avaliaram outros sistemas de saúde.
 - [Reforma Tributária dá 60% de desconto a serviços de saúde](https://thewelfjournal.com.br/artigos/ap-reforma-tributaria-imposto-do-medico-2026-12-21/): A Reforma Tributária dá 60% de desconto nos dois impostos novos para serviços de saúde, mas o desconto incide sobre uma alíquota muito maior que a atual. Uma empresa médica no lucro presumido paga hoje 3,65% de impostos federais, mais 2% a 5% do município. Em 2033, com o desconto, os impostos novos devem somar perto de 10,6%.
 - [Estudo compara quatro pulseiras ao eletrocardiograma durante exercício](https://thewelfjournal.com.br/artigos/ap-4-pulseiras-contra-o-eletro-2026-12-21/): Estudo com 29 adultos jovens e saudáveis comparou quatro pulseiras com o eletrocardiograma durante bicicleta e esteira. O erro médio ficou abaixo de 10% em todos os aparelhos e fases, exceto a Amazfit na esteira em ritmo constante (11,83%). O estudo é pequeno e de laboratório, e as pulseiras mediram para menos na esteira.
-- [Flexão no joelho, normal ou com o pé elevado: quanto do peso as mãos seguram](https://thewelfjournal.com.br/artigos/flexao-no-joelho-normal-ou-pe-elevado-quanto-peso-2026-12-21/): Na flexão com o joelho no chão, as mãos seguram, no pico, cerca de 49% do peso do corpo. Na flexão normal, 64%. Com os pés em uma caixa de 60 centímetros, 74%. Os números vêm de um estudo com 23 pessoas e ajudam a progredir sem usar halteres.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
