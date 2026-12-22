@@ -9,17 +9,17 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 172 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 32 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 33 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 42 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 36 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 116 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 78 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 25 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 26 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 66 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 43 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 44 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 166 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Meta-análise associa 60 minutos semanais de exercício intenso a menor mortalidade](https://thewelfjournal.com.br/artigos/ap-uma-hora-de-exercicio-intenso-por-semana-2026-12-21/): Meta-análise de 25 estudos de coorte, com 3,36 milhões de adultos em 17 países, associou ao menos 60 minutos semanais de exercício intenso, ou 100 minutos de moderado, no tempo livre a um risco de morte 10% a 15% menor do que o de adultos inativos. Estudo observacional não prova causa.
+- [Ianalumabe reduz atividade de Sjögren em dois ensaios, sem diferença nos sintomas](https://thewelfjournal.com.br/artigos/ap-primeiro-remedio-para-sjogren-2026-12-21/): Em dois ensaios sorteados e com placebo, 275 e 504 pacientes com doença de Sjögren receberam ianalumabe ou placebo por 52 semanas. A dose mensal reduziu a atividade da doença na semana 48, com diferença de 1,3 ponto e 1,0 ponto. Não houve diferença significativa nos sintomas relatados pelos pacientes.
+- [Programa de inteligência artificial eleva acerto de neurologistas em diagnóstico](https://thewelfjournal.com.br/artigos/ap-ia-e-o-falso-parkinson-2026-12-21/): Em experimento randomizado, neurologistas que receberam as previsões do programa AIDP, que analisa ressonância magnética com aprendizado de máquina, acertaram 95,8% dos diagnósticos de parkinsonismo, contra 81,5% do grupo sem ajuda. O estudo usou 75 pacientes. As previsões do programa eram concordantes com o diagnóstico de referência, o que limita a conclusão.
 - [Um minuto de prancha por dia: o que muda na barriga](https://thewelfjournal.com.br/artigos/prancha-um-minuto-por-dia-barriga-2026-12-21/): A prancha fortalece os músculos que seguram o abdome, mas não queima a gordura da barriga. Em um estudo pequeno, o músculo mais profundo ficou mais espesso depois de 8 semanas, com bem mais de um minuto por treino. Para a gordura, ensaios com exercícios abdominais não acharam efeito sem outras mudanças.
 - [Agachamento até o fundo fez o glúteo crescer três vezes mais, mostra estudo](https://thewelfjournal.com.br/artigos/agachamento-fundo-ou-metade-gluteo-cresce-mais-2026-12-21/): Em um estudo com 17 homens, quem treinou agachamento até o fundo por 10 semanas aumentou o glúteo em 6,7%, contra 2,2% de quem descia só até a metade. A frente da coxa cresceu de forma parecida nos dois grupos, perto de 5%.
 - [Corrida leve ou tiros: com o mesmo gasto, os tiros deram mais fôlego](https://thewelfjournal.com.br/artigos/corrida-leve-ou-tiros-folego-coracao-2026-12-21/): Em um estudo com 40 homens, 4 tiros de 4 minutos quase no limite aumentaram o fôlego máximo em 7,2% em 8 semanas, mais do que a corrida leve com o mesmo gasto de oxigênio. O coração passou a bombear cerca de 10% mais sangue por batida.
@@ -57,9 +60,6 @@
 - [Código de Ética Médica reúne direitos do médico no trabalho](https://thewelfjournal.com.br/artigos/ap-medico-pode-se-recusar-2026-12-21/): O Código de Ética Médica, na Resolução CFM nº 2.217/2018, tem um capítulo de direitos do médico com a mesma força das proibições. Ele garante apontar falhas em contratos e normas internas e pedir desagravo público. Na prática, o registro por escrito protege o profissional. Antes de suspender atendimento, consulte o conselho ou um advogado.
 - [Equilíbrio num pé só depende de força, visão, ouvido e cérebro](https://thewelfjournal.com.br/artigos/ap-10-segundos-num-pe-so-2026-12-21/): Ficar num pé só exige força na perna, visão, ouvido interno e cérebro trabalhando juntos. Este é um texto editorial da redação, sem estudo único. Para treinar em casa, comece com apoio. Tontura, queda recente ou piora rápida do equilíbrio pedem consulta antes do treino.
 - [Estudo associa placa no pescoço e na perna à placa coronária](https://thewelfjournal.com.br/artigos/ultrassom-do-pescoco-e-placa-no-coracao-2026-12-21/): Em 374 adultos sem sintomas, ter placa nas artérias do pescoço ou da virilha foi associado a uma chance quase três vezes maior de ter placa nas artérias do coração. O estudo observacional comparou ultrassom e tomografia. Ele não mostrou que fazer o ultrassom diminui o número de infartos.
-- [Diretriz dos Estados Unidos leva prevenção do coração à infância](https://thewelfjournal.com.br/artigos/nova-diretriz-do-coracao-2026-12-21/): A nova diretriz americana de prevenção cardiovascular, publicada em 2026 na revista Circulation, substitui a de 2019. O documento orienta o cuidado desde a infância, com pressão medida todo ano a partir dos 3 anos, e inclui na consulta perguntas sobre pré-eclâmpsia, diabetes na gravidez, parto prematuro e idade da menopausa.
-- [Tempo de substâncias no sangue varia conforme a via e o organismo](https://thewelfjournal.com.br/artigos/ap-reel-quanto-tempo-no-sangue-2026-12-21/): Há substâncias que chegam ao sangue em minutos e outras que levam duas horas. A saída também varia. A nicotina do cigarro entra pelo pulmão, o comprimido passa pelo estômago e intestino, e o álcool é eliminado pelo fígado em quantidade quase fixa por hora. Comida, dose e fórmula mudam os horários.
-- [Acidentes e violência lideram as mortes de jovens no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-o-que-mata-em-cada-idade-2026-12-21/): Entre os 15 e os 30 anos, acidentes e violência são o que mais mata no Brasil. Depois dos 40, ganham peso problemas ligados a fatores acumulados sem sinal, como pressão alta, colesterol e cigarro. Os dados de 2023 mostram a fatia de cada causa, e não a chance de morrer.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
