@@ -8,12 +8,12 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 187 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 188 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 35 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 43 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 38 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 117 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 118 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 80 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 31 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Café tarde pode acompanhar noite pior mesmo quando o sono vem](https://thewelfjournal.com.br/artigos/ap-ultimo-cafe-9-horas-antes-2026-12-21/): A cafeína mexe em mais do que a hora de pegar no sono. Na análise publicada em 2023 na Sleep Medicine Reviews, quem tomou também passou mais tempo acordado no meio da noite, ficou mais tempo no sono leve e aproveitou pior as horas na cama.
+- [Valores de pressão alta mudam conforme a diretriz consultada](https://thewelfjournal.com.br/artigos/ap-tabela-de-pressao-arterial-2026-12-21/): Categorias e metas de pressão arterial variam entre as diretrizes brasileira (2025), europeia (2024) e americana (2025). A americana já chama de hipertensão a pressão a partir de 130 por 80. A forma de medir também interfere no resultado, por isso vale anotar onde e como o número foi obtido.
+- [Envelhecimento, saúde mental, peso e câncer mexem com a carreira médica](https://thewelfjournal.com.br/artigos/ap-7-areas-da-medicina-em-alta-2026-12-21/): A idade da população, a saúde mental, o peso e o câncer são os temas que devem mudar o mercado médico nos próximos anos, segundo leitura editorial do The Welf Journal. Área em alta, porém, não garante vaga nem salário maior. A lista não é uma previsão oficial.
 - [Osteossarcoma: o que é o câncer que nasce no osso e quais sinais levar ao médico](https://thewelfjournal.com.br/artigos/ap-reel-osteossarcoma-por-dentro-2026-12-22/): Osteossarcoma é um câncer raro que nasce no osso, mais comum na adolescência e muitas vezes perto do joelho. Os sinais são dor em um osso que não passa ou piora, inchaço, caroço e mancar. A confirmação é por biópsia. O tratamento junta quimioterapia e cirurgia, muitas vezes sem amputação.
 - [Fogos de artifício: 363 internações no SUS em 2025 e o que o rojão faz por dentro](https://thewelfjournal.com.br/artigos/ap-reel-rojao-por-dentro-2026-12-22/): O SUS internou 363 pessoas por acidente com fogos de artifício em 2025, e seis morreram no hospital, segundo o DATASUS. O rojão fere pela pressão e pelo fogo ao mesmo tempo. Ferida funda costuma precisar de cirurgia. Nos primeiros minutos, comprima o sangramento e ligue para o 192 ou o 193.
 - [Por que o roxo muda de cor, e por que a cor não diz quando foi a batida](https://thewelfjournal.com.br/artigos/ap-reel-hematoma-por-dentro-2026-12-22/): O roxo muda de cor porque o corpo desmonta o sangue que vazou sob a pele. As células de defesa quebram o pigmento vermelho e sobra bilirrubina, que é amarela. A cor não serve para datar a batida: em uma revisão, médicos acertaram a idade em menos de 40% das vezes.
@@ -57,9 +60,6 @@
 - [Revisão associa mais passos diários a melhores resultados de saúde](https://thewelfjournal.com.br/artigos/ap-passos-7-mil-por-dia-2026-12-21/): Quem anda pouco não precisa começar pela meta de 10 mil passos. Uma revisão publicada em 2025 na Lancet Public Health observou que cada aumento na contagem diária já vem acompanhado de melhores resultados de saúde, principalmente entre quem parte de níveis baixos. O dado mostra associação e não prova que os passos sejam a explicação.
 - [Joelho ralado: a pele nova cresce por baixo da casca e também nasce nas glândulas de suor](https://thewelfjournal.com.br/artigos/ap-reel-joelho-ralado-por-dentro-2026-12-22/): A pele nova de um ralado cresce por baixo da casca, a partir das bordas e das glândulas de suor, segundo estudo com voluntários da Universidade de Michigan. Ralado pequeno costuma fechar em até uma semana. Em casa, dermatologistas recomendam lavar com água e sabão, passar vaselina e cobrir.
 - [Análise indica último café quase 9 horas antes de dormir](https://thewelfjournal.com.br/artigos/ultimo-cafe-9-horas-antes-2026-12-21/): Uma meta-análise de 24 estudos concluiu que a cafeína reduz o sono total em 45 minutos, em média. Para evitar essa perda, uma xícara de café de 250 ml, com cerca de 107 mg de cafeína, deve ser tomada pelo menos 8,8 horas antes de deitar.
-- [Whoop calcula idade de 28,9 anos para Cristiano Ronaldo, de 41](https://thewelfjournal.com.br/artigos/cristiano-ronaldo-na-whoop-2026-12-21/): A Whoop, fabricante de uma pulseira de monitoramento, diz que Cristiano Ronaldo, de 41 anos, tem idade calculada de 28,9. O número é uma estimativa de bem-estar baseada em hábitos como sono e exercício, sem uso médico. Os dados foram publicados pela própria empresa, da qual o jogador é investidor.
-- [Diretriz brasileira prefere medir glicose 1 hora após a sobrecarga](https://thewelfjournal.com.br/artigos/tabela-de-diagnostico-de-diabetes-2026-12-21/): A Sociedade Brasileira de Diabetes define diabetes por glicose em jejum a partir de 126, hemoglobina glicada a partir de 6,5% ou, no teste com sobrecarga, a partir de 209 em 1 hora ou 200 em 2 horas. Em geral, um único exame alterado não basta para confirmar.
-- [Diretriz brasileira classifica pressão 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/tabela-de-pressao-arterial-2026-12-21/): Pela Diretriz Brasileira de Hipertensão Arterial 2025, pressão de 12 por 8 já não é normal em adultos: entra em pré-hipertensão. Normal é abaixo de 120 por 80. No consultório, a hipertensão começa em 140 por 90. Em casa, com protocolo, o corte é 130 por 80. Os valores vêm de uma diretriz, não de um estudo novo.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
