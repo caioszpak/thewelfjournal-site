@@ -12,10 +12,10 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 36 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 38 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 39 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 119 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 81 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 33 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 34 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 73 artigo(s)
@@ -23,13 +23,16 @@
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 166 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 13 artigo(s)
-- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 8 artigo(s)
+- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 9 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 5 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 23 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 27 artigo(s)
 
 ## Artigos recentes
+- [Idosos em dieta só com cardio perdem mais músculo que com musculação](https://thewelfjournal.com.br/artigos/ap-so-cardio-ja-resolve-2026-12-22/): Só o número da balança não mostra o que o corpo perdeu. Em um ensaio com 160 idosos com obesidade, em dieta por seis meses, o grupo que fez apenas exercício aeróbico perdeu mais músculo e osso do quadril que o grupo da musculação. A combinação dos dois teve o melhor ganho de função.
+- [Efeito sanfona não significa que o metabolismo travou, indica revisão](https://thewelfjournal.com.br/artigos/ap-seu-corpo-nao-esta-quebrado-2026-12-22/): Uma revisão de 2024 não encontrou, na maior parte dos estudos, piora do gasto de energia em repouso ligada ao efeito sanfona. Esse gasto pode cair durante o emagrecimento, e a queda tende a diminuir quando o peso estabiliza. O tema integra um texto editorial que também trata de musculação e saúde dos ossos.
+- [Fratura de quadril em idosos exige recuperação longa e prevenção de quedas](https://thewelfjournal.com.br/artigos/ap-quadril-aos-75-2026-12-22/): A fratura de quadril em idade avançada tem recuperação longa, e parte das pessoas não volta a andar como antes. Na soma de 12 estudos irlandeses, 24% dos idosos morreram no ano seguinte. O número varia entre lugares. Este é um texto editorial, que também aborda treino supervisionado e prevenção de quedas.
 - [Revisão aponta 24% de mortes no ano após fratura de quadril](https://thewelfjournal.com.br/artigos/quadril-aos-75-2026-12-22/): Uma revisão de pesquisas da Irlanda calculou que 24,2% dos pacientes com fratura de quadril morreram no ano seguinte, cerca de 1 em cada 4. O número vem da soma de 12 estudos, com 4220 pessoas. Em 30 dias, a taxa foi de 4,7%. O dado não mostra que a fratura seja a única causa.
 - [OMS recomenda fortalecimento muscular regular para pessoas de todas as idades](https://thewelfjournal.com.br/artigos/detesto-exercicio-2026-12-22/): A Organização Mundial da Saúde recomendou, em diretriz de 2020, fortalecimento muscular regular em todas as idades. Para adultos, pede também de 150 a 300 minutos semanais de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade intensa. Quem detesta academia pode começar agachando com o próprio peso ou usando elástico.
 - [Como um osso quebrado volta a ser um só, passo a passo](https://thewelfjournal.com.br/artigos/como-um-osso-quebrado-volta-a-ser-um-so-2026-12-22/): O corpo não cola o osso, ele fabrica um pedaço novo. Primeiro forma um coágulo, depois uma ponte de fibra e cartilagem, que vira osso. Por fim, células desgastam a sobra. A união leva de poucas semanas a vários meses, conforme o osso, e o acabamento pode levar anos.
@@ -57,9 +60,6 @@
 - [Repetição lenta não constrói mais músculo do que a rápida](https://thewelfjournal.com.br/artigos/repeticao-lenta-ou-rapida-2026-12-22/): Uma análise de 14 estudos comparou repetições de cerca de 3,5 segundos por fase com repetições de cerca de 1 segundo, mantendo o resto do treino igual. O ganho de músculo foi parecido. Dá para escolher a velocidade preferida, desde que o peso desça sob controle.
 - [O fôlego é cerca de 12% menor a cada década, até em mulheres que treinam](https://thewelfjournal.com.br/artigos/folego-por-decada-2026-12-22/): Uma análise de 69 estudos, com 1.903 mulheres atletas de resistência a partir dos 40 anos, achou o fôlego máximo cerca de 12% menor a cada década de idade. Ainda assim, o grupo de 70 anos ou mais empatou com a mulher típica de 30 e poucos anos nos Estados Unidos.
 - [Por que a rosca no cabo pesa mais no começo, e o que isso muda no músculo](https://thewelfjournal.com.br/artigos/rosca-comeco-pesado-2026-12-22/): Na rosca no cabo, o peso da pilha é o mesmo, mas a direção do puxão muda quanto dele gira o cotovelo. Se o cabo cruza bem o antebraço já no início, o começo pesa mais. Para o músculo crescer, os estudos mostram resultados parecidos ou mistos.
-- [90 quilos por 5 ou 100 por 3: como comparar duas séries de musculação](https://thewelfjournal.com.br/artigos/qual-serie-foi-melhor-2026-12-22/): Para comparar duas séries, dá para estimar a carga máxima de uma repetição em cada uma. Pela fórmula de Epley, 90 quilos por 5 valem cerca de 105, e 100 quilos por 3, cerca de 110. A segunda indica mais força, mas é só uma estimativa.
-- [Como o tendão de Aquiles se rompe: o que os vídeos das lesões mostram](https://thewelfjournal.com.br/artigos/tendao-de-aquiles-2026-12-22/): A ruptura do tendão de Aquiles em atletas costuma acontecer sem pancada, quando a pessoa dá um passo para trás ou está quase parada e empurra o chão para arrancar. Vídeos mostram o mecanismo, mas não a causa, e ainda não há treino comprovado contra a ruptura.
-- [Panturrilha sentado ou em pé: o que fez o músculo crescer mais](https://thewelfjournal.com.br/artigos/panturrilha-sentado-ou-em-pe-2026-12-22/): Em um estudo com 14 adultos sem treino, a elevação de panturrilha em pé fez as duas partes visíveis do músculo crescerem 12,4% e 9,2% em 12 semanas. Sentado, o ganho ficou em 1,7% e 0,6%. O músculo mais fundo cresceu de forma parecida nas duas posições.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
