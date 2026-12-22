@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 38 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 118 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 119 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 81 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 31 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Estados Unidos liberam Khondaya para casos graves da doença de Sjögren](https://thewelfjournal.com.br/artigos/ap-eua-aprovam-remedio-para-sjogren-2026-12-21/): Os Estados Unidos liberaram em 15 de dezembro de 2026 o Khondaya (ianalumabe), apenas para adultos com a forma grave da doença de Sjögren. Nos casos graves, a diferença para o placebo só ficou clara quando dois estudos foram somados. A bula traz alertas sobre infecção e câncer.
 - [Teste com sorvete registra mais hormônios de saciedade ao comer devagar](https://thewelfjournal.com.br/artigos/ap-comer-rapido-ou-devagar-2026-12-21/): Em um teste com o mesmo sorvete, os hormônios de saciedade subiram mais em quem tomou devagar do que em quem tomou às pressas. A sensação de barriga cheia mudou pouco. Comer rápido também aparece associado a mais obesidade em pesquisas de população, mas ainda falta saber se desacelerar emagrece a longo prazo.
 - [Café tarde pode acompanhar noite pior mesmo quando o sono vem](https://thewelfjournal.com.br/artigos/ap-ultimo-cafe-9-horas-antes-2026-12-21/): A cafeína mexe em mais do que a hora de pegar no sono. Na análise publicada em 2023 na Sleep Medicine Reviews, quem tomou também passou mais tempo acordado no meio da noite, ficou mais tempo no sono leve e aproveitou pior as horas na cama.
 - [Valores de pressão alta mudam conforme a diretriz consultada](https://thewelfjournal.com.br/artigos/ap-tabela-de-pressao-arterial-2026-12-21/): Categorias e metas de pressão arterial variam entre as diretrizes brasileira (2025), europeia (2024) e americana (2025). A americana já chama de hipertensão a pressão a partir de 130 por 80. A forma de medir também interfere no resultado, por isso vale anotar onde e como o número foi obtido.
@@ -59,7 +60,6 @@
 - [Rio registra 903 mortes por síndrome respiratória grave em 2026](https://thewelfjournal.com.br/artigos/ap-h1n1-no-rio-e-vacina-da-gripe-2026-12-21/): O estado do Rio registrou 903 mortes por síndrome respiratória aguda grave em 2026, somando todos os vírus e outros agentes ligados ao quadro, não só a gripe. A vacina usada no Sistema Único de Saúde protege contra H1N1, H3N2 e influenza B. Falta de ar pede atendimento médico.
 - [Brasil supera a França em proporção de adultos com obesidade](https://thewelfjournal.com.br/artigos/ap-reel-obesidade-brasil-passou-a-franca-2026-12-21/): O Brasil tinha, em 1990, proporcionalmente menos adultos com obesidade que a França. Em 2024, estava muito à frente, e a curva brasileira continuava subindo. Os dados são estimativas da Organização Mundial da Saúde, sem ajuste por idade. Eles indicam a direção de cada país, mas comparações detalhadas pedem cuidado.
 - [Revisão associa mais passos diários a melhores resultados de saúde](https://thewelfjournal.com.br/artigos/ap-passos-7-mil-por-dia-2026-12-21/): Quem anda pouco não precisa começar pela meta de 10 mil passos. Uma revisão publicada em 2025 na Lancet Public Health observou que cada aumento na contagem diária já vem acompanhado de melhores resultados de saúde, principalmente entre quem parte de níveis baixos. O dado mostra associação e não prova que os passos sejam a explicação.
-- [Joelho ralado: a pele nova cresce por baixo da casca e também nasce nas glândulas de suor](https://thewelfjournal.com.br/artigos/ap-reel-joelho-ralado-por-dentro-2026-12-22/): A pele nova de um ralado cresce por baixo da casca, a partir das bordas e das glândulas de suor, segundo estudo com voluntários da Universidade de Michigan. Ralado pequeno costuma fechar em até uma semana. Em casa, dermatologistas recomendam lavar com água e sabão, passar vaselina e cobrir.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
