@@ -14,7 +14,7 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 38 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 118 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 80 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 81 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 31 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Teste com sorvete registra mais hormônios de saciedade ao comer devagar](https://thewelfjournal.com.br/artigos/ap-comer-rapido-ou-devagar-2026-12-21/): Em um teste com o mesmo sorvete, os hormônios de saciedade subiram mais em quem tomou devagar do que em quem tomou às pressas. A sensação de barriga cheia mudou pouco. Comer rápido também aparece associado a mais obesidade em pesquisas de população, mas ainda falta saber se desacelerar emagrece a longo prazo.
 - [Café tarde pode acompanhar noite pior mesmo quando o sono vem](https://thewelfjournal.com.br/artigos/ap-ultimo-cafe-9-horas-antes-2026-12-21/): A cafeína mexe em mais do que a hora de pegar no sono. Na análise publicada em 2023 na Sleep Medicine Reviews, quem tomou também passou mais tempo acordado no meio da noite, ficou mais tempo no sono leve e aproveitou pior as horas na cama.
 - [Valores de pressão alta mudam conforme a diretriz consultada](https://thewelfjournal.com.br/artigos/ap-tabela-de-pressao-arterial-2026-12-21/): Categorias e metas de pressão arterial variam entre as diretrizes brasileira (2025), europeia (2024) e americana (2025). A americana já chama de hipertensão a pressão a partir de 130 por 80. A forma de medir também interfere no resultado, por isso vale anotar onde e como o número foi obtido.
 - [Envelhecimento, saúde mental, peso e câncer mexem com a carreira médica](https://thewelfjournal.com.br/artigos/ap-7-areas-da-medicina-em-alta-2026-12-21/): A idade da população, a saúde mental, o peso e o câncer são os temas que devem mudar o mercado médico nos próximos anos, segundo leitura editorial do The Welf Journal. Área em alta, porém, não garante vaga nem salário maior. A lista não é uma previsão oficial.
@@ -59,7 +60,6 @@
 - [Brasil supera a França em proporção de adultos com obesidade](https://thewelfjournal.com.br/artigos/ap-reel-obesidade-brasil-passou-a-franca-2026-12-21/): O Brasil tinha, em 1990, proporcionalmente menos adultos com obesidade que a França. Em 2024, estava muito à frente, e a curva brasileira continuava subindo. Os dados são estimativas da Organização Mundial da Saúde, sem ajuste por idade. Eles indicam a direção de cada país, mas comparações detalhadas pedem cuidado.
 - [Revisão associa mais passos diários a melhores resultados de saúde](https://thewelfjournal.com.br/artigos/ap-passos-7-mil-por-dia-2026-12-21/): Quem anda pouco não precisa começar pela meta de 10 mil passos. Uma revisão publicada em 2025 na Lancet Public Health observou que cada aumento na contagem diária já vem acompanhado de melhores resultados de saúde, principalmente entre quem parte de níveis baixos. O dado mostra associação e não prova que os passos sejam a explicação.
 - [Joelho ralado: a pele nova cresce por baixo da casca e também nasce nas glândulas de suor](https://thewelfjournal.com.br/artigos/ap-reel-joelho-ralado-por-dentro-2026-12-22/): A pele nova de um ralado cresce por baixo da casca, a partir das bordas e das glândulas de suor, segundo estudo com voluntários da Universidade de Michigan. Ralado pequeno costuma fechar em até uma semana. Em casa, dermatologistas recomendam lavar com água e sabão, passar vaselina e cobrir.
-- [Análise indica último café quase 9 horas antes de dormir](https://thewelfjournal.com.br/artigos/ultimo-cafe-9-horas-antes-2026-12-21/): Uma meta-análise de 24 estudos concluiu que a cafeína reduz o sono total em 45 minutos, em média. Para evitar essa perda, uma xícara de café de 250 ml, com cerca de 107 mg de cafeína, deve ser tomada pelo menos 8,8 horas antes de deitar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
