@@ -2037,5 +2037,11 @@
     "pagina": "https://www.pexels.com/photo/three-women-walking-together-11823080/",
     "fonte": "Pexels",
     "alt": "Três mulheres caminhando juntas em um parque durante o dia"
+  },
+  "artigos/comer-rapido-ou-devagar-2026-12-21-fonte.jpg": {
+    "fonte": "NIH",
+    "pagina": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+    "tipo": "fonte",
+    "imagem_original": "https://www.niddk.nih.gov/-/media/Images/Components/Default-Social-Media-Images/Health-Information-Card-ALT3.png"
   }
 }
