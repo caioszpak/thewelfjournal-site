@@ -22,7 +22,7 @@
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 44 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 166 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 12 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 13 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 8 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 5 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 23 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 27 artigo(s)
 
 ## Artigos recentes
+- [Revisão aponta 24% de mortes no ano após fratura de quadril](https://thewelfjournal.com.br/artigos/quadril-aos-75-2026-12-22/): Uma revisão de pesquisas da Irlanda calculou que 24,2% dos pacientes com fratura de quadril morreram no ano seguinte, cerca de 1 em cada 4. O número vem da soma de 12 estudos, com 4220 pessoas. Em 30 dias, a taxa foi de 4,7%. O dado não mostra que a fratura seja a única causa.
 - [OMS recomenda fortalecimento muscular regular para pessoas de todas as idades](https://thewelfjournal.com.br/artigos/detesto-exercicio-2026-12-22/): A Organização Mundial da Saúde recomendou, em diretriz de 2020, fortalecimento muscular regular em todas as idades. Para adultos, pede também de 150 a 300 minutos semanais de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade intensa. Quem detesta academia pode começar agachando com o próprio peso ou usando elástico.
 - [Como um osso quebrado volta a ser um só, passo a passo](https://thewelfjournal.com.br/artigos/como-um-osso-quebrado-volta-a-ser-um-so-2026-12-22/): O corpo não cola o osso, ele fabrica um pedaço novo. Primeiro forma um coágulo, depois uma ponte de fibra e cartilagem, que vira osso. Por fim, células desgastam a sobra. A união leva de poucas semanas a vários meses, conforme o osso, e o acabamento pode levar anos.
 - [Estudo associa perda de músculo a mais doenças do coração](https://thewelfjournal.com.br/artigos/ja-passei-da-idade-de-puxar-peso-2026-12-22/): Um estudo observacional publicado em 2025 no European Journal of Preventive Cardiology acompanhou 6608 adultos na China e 4316 em outra pesquisa. A passagem para perda muscular, possível ou confirmada, foi associada a mais doença do coração ou derrame. Quem se recuperou teve menos casos que quem permaneceu com o problema.
@@ -59,7 +60,6 @@
 - [90 quilos por 5 ou 100 por 3: como comparar duas séries de musculação](https://thewelfjournal.com.br/artigos/qual-serie-foi-melhor-2026-12-22/): Para comparar duas séries, dá para estimar a carga máxima de uma repetição em cada uma. Pela fórmula de Epley, 90 quilos por 5 valem cerca de 105, e 100 quilos por 3, cerca de 110. A segunda indica mais força, mas é só uma estimativa.
 - [Como o tendão de Aquiles se rompe: o que os vídeos das lesões mostram](https://thewelfjournal.com.br/artigos/tendao-de-aquiles-2026-12-22/): A ruptura do tendão de Aquiles em atletas costuma acontecer sem pancada, quando a pessoa dá um passo para trás ou está quase parada e empurra o chão para arrancar. Vídeos mostram o mecanismo, mas não a causa, e ainda não há treino comprovado contra a ruptura.
 - [Panturrilha sentado ou em pé: o que fez o músculo crescer mais](https://thewelfjournal.com.br/artigos/panturrilha-sentado-ou-em-pe-2026-12-22/): Em um estudo com 14 adultos sem treino, a elevação de panturrilha em pé fez as duas partes visíveis do músculo crescerem 12,4% e 9,2% em 12 semanas. Sentado, o ganho ficou em 1,7% e 0,6%. O músculo mais fundo cresceu de forma parecida nas duas posições.
-- [Treinar junto muda a resposta do cérebro? O que os estudos mediram](https://thewelfjournal.com.br/artigos/exercitar-junto-2026-12-22/): Há sinais de que se exercitar com outras pessoas soma algo ao humor e à tolerância à dor. Em um teste com 12 remadores, o ganho depois do treino em grupo foi cerca do dobro do treino sozinho. São estudos pequenos ou observacionais, e treinar sozinho continua valendo.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
