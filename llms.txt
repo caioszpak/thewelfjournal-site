@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 31 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 71 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 72 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 44 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 166 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Osteossarcoma: o que é o câncer que nasce no osso e quais sinais levar ao médico](https://thewelfjournal.com.br/artigos/ap-reel-osteossarcoma-por-dentro-2026-12-22/): Osteossarcoma é um câncer raro que nasce no osso, mais comum na adolescência e muitas vezes perto do joelho. Os sinais são dor em um osso que não passa ou piora, inchaço, caroço e mancar. A confirmação é por biópsia. O tratamento junta quimioterapia e cirurgia, muitas vezes sem amputação.
 - [Fogos de artifício: 363 internações no SUS em 2025 e o que o rojão faz por dentro](https://thewelfjournal.com.br/artigos/ap-reel-rojao-por-dentro-2026-12-22/): O SUS internou 363 pessoas por acidente com fogos de artifício em 2025, e seis morreram no hospital, segundo o DATASUS. O rojão fere pela pressão e pelo fogo ao mesmo tempo. Ferida funda costuma precisar de cirurgia. Nos primeiros minutos, comprima o sangramento e ligue para o 192 ou o 193.
 - [Por que o roxo muda de cor, e por que a cor não diz quando foi a batida](https://thewelfjournal.com.br/artigos/ap-reel-hematoma-por-dentro-2026-12-22/): O roxo muda de cor porque o corpo desmonta o sangue que vazou sob a pele. As células de defesa quebram o pigmento vermelho e sobra bilirrubina, que é amarela. A cor não serve para datar a batida: em uma revisão, médicos acertaram a idade em menos de 40% das vezes.
 - [O dente de leite cai porque o corpo desmonta a raiz dele, célula por célula](https://thewelfjournal.com.br/artigos/ap-reel-dente-de-leite-por-dentro-2026-12-22/): O dente de leite amolece porque o próprio corpo desmonta a raiz dele. Células chamadas odontoclastos escavam a raiz enquanto o dente permanente se forma embaixo. No fim, quase só a gengiva segura o dente. A troca costuma começar por volta dos 6 anos, segundo o Ministério da Saúde.
@@ -59,7 +60,6 @@
 - [Whoop calcula idade de 28,9 anos para Cristiano Ronaldo, de 41](https://thewelfjournal.com.br/artigos/cristiano-ronaldo-na-whoop-2026-12-21/): A Whoop, fabricante de uma pulseira de monitoramento, diz que Cristiano Ronaldo, de 41 anos, tem idade calculada de 28,9. O número é uma estimativa de bem-estar baseada em hábitos como sono e exercício, sem uso médico. Os dados foram publicados pela própria empresa, da qual o jogador é investidor.
 - [Diretriz brasileira prefere medir glicose 1 hora após a sobrecarga](https://thewelfjournal.com.br/artigos/tabela-de-diagnostico-de-diabetes-2026-12-21/): A Sociedade Brasileira de Diabetes define diabetes por glicose em jejum a partir de 126, hemoglobina glicada a partir de 6,5% ou, no teste com sobrecarga, a partir de 209 em 1 hora ou 200 em 2 horas. Em geral, um único exame alterado não basta para confirmar.
 - [Diretriz brasileira classifica pressão 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/tabela-de-pressao-arterial-2026-12-21/): Pela Diretriz Brasileira de Hipertensão Arterial 2025, pressão de 12 por 8 já não é normal em adultos: entra em pré-hipertensão. Normal é abaixo de 120 por 80. No consultório, a hipertensão começa em 140 por 90. Em casa, com protocolo, o corte é 130 por 80. Os valores vêm de uma diretriz, não de um estudo novo.
-- [Órgão americano indica guardar sobras na geladeira por até 4 dias](https://thewelfjournal.com.br/artigos/sobra-da-ceia-3-a-4-dias-2026-12-21/): Sobras da ceia podem ficar de 3 a 4 dias na geladeira, a 4 °C ou menos, segundo o serviço de inspeção de alimentos dos Estados Unidos. A comida deve ser guardada em até 2 horas depois de pronta. O que for ficar para depois deve ir ao congelador.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
