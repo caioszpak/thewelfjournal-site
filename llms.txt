@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 73 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 167 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 9 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Justiça argentina define quem responde pela morte de Maradona](https://thewelfjournal.com.br/artigos/ap-maradona-condenacao-2026-12-22/): A Justiça argentina decidiu quem responde pela morte de Maradona, seis anos depois. O julgamento começou em abril, teve 51 audiências e ouviu 76 testemunhas. Segundo os juízes, o que separa as penas é o que cada um sabia do risco, o dever assumido e o que podia fazer para intervir.
 - [OMS vê quase nenhuma mudança na atividade de adolescentes em 15 anos](https://thewelfjournal.com.br/artigos/ap-adolescente-parado-2026-12-21/): A quantidade de movimento dos adolescentes quase não mudou em 15 anos, segundo comparação da Organização Mundial da Saúde publicada em novembro de 2026. Os dados vêm de relatos dos próprios jovens sobre os dias em que se mexeram, colhidos em sua maioria em escolas, e a memória pode falhar.
 - [Um em quatro adolescentes não teve dia ativo na semana, diz OMS](https://thewelfjournal.com.br/artigos/adolescente-parado-2026-12-21/): Um em cada quatro adolescentes de 11 a 17 anos disse não ter feito 60 minutos de atividade física em nenhum dia da semana anterior. A Organização Mundial da Saúde divulgou a estimativa em 9 de novembro de 2026, com base em 389 pesquisas de 140 países e mais de 3,2 milhões de jovens.
 - [Fila da UPA: quem define quantos médicos atendem e quem monta a escala](https://thewelfjournal.com.br/artigos/fila-da-upa-quem-monta-a-escala-2026-12-22/): O gestor público define o tamanho da equipe da UPA, e o diretor técnico, que é médico, organiza a escala do plantão. O Conselho Federal de Medicina usa até 3 pacientes por hora por médico como base para o cálculo. O dinheiro vem da União, do estado e do município.
@@ -59,7 +60,6 @@
 - [O dente de leite cai porque o corpo desmonta a raiz dele, célula por célula](https://thewelfjournal.com.br/artigos/ap-reel-dente-de-leite-por-dentro-2026-12-22/): O dente de leite amolece porque o próprio corpo desmonta a raiz dele. Células chamadas odontoclastos escavam a raiz enquanto o dente permanente se forma embaixo. No fim, quase só a gengiva segura o dente. A troca costuma começar por volta dos 6 anos, segundo o Ministério da Saúde.
 - [Flecha, faca ou galho cravado no corpo: por que não se puxa e como o tecido se refaz](https://thewelfjournal.com.br/artigos/ap-reel-flecha-por-dentro-2026-12-22/): Não se puxa um objeto cravado no corpo, segundo o protocolo do SAMU. Ele pode estar tampando o vaso que cortou. A orientação é fixar o objeto, pressionar ao redor se houver sangramento e ligar para o 192. A retirada fica para o hospital, onde dá para controlar a hemorragia.
 - [Musculação, cardio ou os dois: o que foi associado a viver mais](https://thewelfjournal.com.br/artigos/musculacao-e-cardio-2026-12-22/): Em um estudo com 479.856 adultos, cumprir só a meta de musculação foi associado a um risco de morrer 11% menor. Só a de cardio, a 29% menor. Quem cumpria as duas teve risco 40% menor. É associação, não prova de causa.
-- [Exercício ou dieta: qual foi associado a um risco menor de morrer?](https://thewelfjournal.com.br/artigos/exercicio-ou-dieta-2026-12-22/): Em um estudo com 85.545 adultos da Austrália, comer bem foi associado a um risco de morrer 17% menor. Se exercitar de 150 a 300 minutos por semana, mesmo com dieta ruim, a um risco 34% menor. Quem fazia os dois teve quase metade do risco.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
