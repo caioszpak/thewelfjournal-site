@@ -12,9 +12,9 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 33 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 42 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 36 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 37 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 116 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 79 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 80 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 26 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Órgão americano indica guardar sobras na geladeira por até 4 dias](https://thewelfjournal.com.br/artigos/sobra-da-ceia-3-a-4-dias-2026-12-21/): Sobras da ceia podem ficar de 3 a 4 dias na geladeira, a 4 °C ou menos, segundo o serviço de inspeção de alimentos dos Estados Unidos. A comida deve ser guardada em até 2 horas depois de pronta. O que for ficar para depois deve ir ao congelador.
+- [Estudo associa 7 mil passos por dia a menor risco de morte](https://thewelfjournal.com.br/artigos/passos-7-mil-por-dia-2026-12-21/): Caminhar 7 mil passos por dia foi associado a um risco de morte 47% menor, na comparação com 2 mil passos. O dado vem de uma metanálise, a soma estatística de estudos, com 14 pesquisas observacionais nesse resultado. Esse desenho mostra uma relação, mas não demonstra que os passos sejam responsáveis pela diferença.
 - [Comer devagar reduz a quantidade de comida ingerida na refeição](https://thewelfjournal.com.br/artigos/comer-rapido-ou-devagar-2026-12-21/): Comer mais devagar reduz a quantidade de energia ingerida na refeição, segundo uma meta-análise de 22 estudos publicada em 2014 no American Journal of Clinical Nutrition. Os trabalhos alteraram de propósito a velocidade ao comer. A fome no fim da refeição, ou até 3,5 horas depois, não mostrou relação significativa com o ritmo.
 - [Caminhar 30 minutos por dia: o que os estudos mostram nas costas, no cérebro, no humor e na vida](https://thewelfjournal.com.br/artigos/caminhar-30-minutos-por-dia-costas-cerebro-humor-vida-2026-12-21/): Caminhar cerca de 30 minutos por dia aparece ligado a mais tempo sem dor lombar (208 dias, contra 112), a um risco 25% menor de depressão e a cerca de 3 anos a mais de vida. Só o resultado das costas e o do cérebro vêm de testes com sorteio. Os outros dois são associações, que não provam causa.
 - [Meta-análise associa 60 minutos semanais de exercício intenso a menor mortalidade](https://thewelfjournal.com.br/artigos/ap-uma-hora-de-exercicio-intenso-por-semana-2026-12-21/): Meta-análise de 25 estudos de coorte, com 3,36 milhões de adultos em 17 países, associou ao menos 60 minutos semanais de exercício intenso, ou 100 minutos de moderado, no tempo livre a um risco de morte 10% a 15% menor do que o de adultos inativos. Estudo observacional não prova causa.
@@ -58,8 +60,6 @@
 - [Anvisa suspende por 270 dias a entrada do insumo da caneta manipulada](https://thewelfjournal.com.br/artigos/ap-caneta-manipulada-ou-industrializada-2026-12-21/): A Anvisa decidiu em 16 de dezembro suspender por 270 dias a entrada do insumo importado usado na caneta manipulada, feita em farmácia de manipulação. A caneta industrializada, de fabricante autorizado pela agência, segue à venda. Segundo a imprensa, a medida não manda recolher estoque nem proíbe o que já foi preparado.
 - [Diretriz médica vê pouca diferença entre água e isotônico em treino curto](https://thewelfjournal.com.br/artigos/ap-agua-ou-isotonico-2026-12-21/): A diretriz do Colégio Americano de Medicina do Esporte, de 1996, diz haver pouca evidência de diferença entre água e bebida com carboidrato e eletrólitos em exercício de menos de uma hora. Acima disso, recomenda a bebida com carboidrato e sódio, com 30 a 60 gramas de carboidrato por hora. São documentos de sociedade médica, não ensaios.
 - [Leg press ou agachamento: por que 80 kg na barra podem exigir mais que 200 na máquina](https://thewelfjournal.com.br/artigos/leg-press-ou-agachamento-quem-faz-mais-forca-2026-12-21/): Em um leg press de 45 graus, o trilho sustenta parte da carga. De 200 quilos, cerca de 141 chegam aos pés, sem contar o atrito. No agachamento com 80 quilos na barra, uma pessoa de 80 quilos empurra cerca de 160. Os números dos dois exercícios não se comparam.
-- [Cafeína tomada no fim do dia pode alcançar a noite](https://thewelfjournal.com.br/artigos/ap-reel-quanto-tempo-fica-no-corpo-2026-12-21/): A cafeína pode atravessar a noite. Num ensaio clínico pequeno, com 12 pessoas que tomaram 400 mg seis horas antes de deitar, o aparelho mediu mais de uma hora de sono perdida. Os participantes não registraram a perda no diário. O tempo no corpo varia entre pessoas.
-- [Código de Ética Médica reúne direitos do médico no trabalho](https://thewelfjournal.com.br/artigos/ap-medico-pode-se-recusar-2026-12-21/): O Código de Ética Médica, na Resolução CFM nº 2.217/2018, tem um capítulo de direitos do médico com a mesma força das proibições. Ele garante apontar falhas em contratos e normas internas e pedir desagravo público. Na prática, o registro por escrito protege o profissional. Antes de suspender atendimento, consulte o conselho ou um advogado.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
