@@ -8,11 +8,11 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 175 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 177 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 34 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 43 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 37 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 38 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 116 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 80 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 26 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 26 artigo(s)
 
 ## Artigos recentes
+- [Rio registra 903 mortes por síndrome respiratória grave em 2026](https://thewelfjournal.com.br/artigos/ap-h1n1-no-rio-e-vacina-da-gripe-2026-12-21/): O estado do Rio registrou 903 mortes por síndrome respiratória aguda grave em 2026, somando todos os vírus e outros agentes ligados ao quadro, não só a gripe. A vacina usada no Sistema Único de Saúde protege contra H1N1, H3N2 e influenza B. Falta de ar pede atendimento médico.
+- [Brasil supera a França em proporção de adultos com obesidade](https://thewelfjournal.com.br/artigos/ap-reel-obesidade-brasil-passou-a-franca-2026-12-21/): O Brasil tinha, em 1990, proporcionalmente menos adultos com obesidade que a França. Em 2024, estava muito à frente, e a curva brasileira continuava subindo. Os dados são estimativas da Organização Mundial da Saúde, sem ajuste por idade. Eles indicam a direção de cada país, mas comparações detalhadas pedem cuidado.
+- [Revisão associa mais passos diários a melhores resultados de saúde](https://thewelfjournal.com.br/artigos/ap-passos-7-mil-por-dia-2026-12-21/): Quem anda pouco não precisa começar pela meta de 10 mil passos. Uma revisão publicada em 2025 na Lancet Public Health observou que cada aumento na contagem diária já vem acompanhado de melhores resultados de saúde, principalmente entre quem parte de níveis baixos. O dado mostra associação e não prova que os passos sejam a explicação.
 - [Joelho ralado: a pele nova cresce por baixo da casca e também nasce nas glândulas de suor](https://thewelfjournal.com.br/artigos/ap-reel-joelho-ralado-por-dentro-2026-12-22/): A pele nova de um ralado cresce por baixo da casca, a partir das bordas e das glândulas de suor, segundo estudo com voluntários da Universidade de Michigan. Ralado pequeno costuma fechar em até uma semana. Em casa, dermatologistas recomendam lavar com água e sabão, passar vaselina e cobrir.
 - [Análise indica último café quase 9 horas antes de dormir](https://thewelfjournal.com.br/artigos/ultimo-cafe-9-horas-antes-2026-12-21/): Uma meta-análise de 24 estudos concluiu que a cafeína reduz o sono total em 45 minutos, em média. Para evitar essa perda, uma xícara de café de 250 ml, com cerca de 107 mg de cafeína, deve ser tomada pelo menos 8,8 horas antes de deitar.
 - [Whoop calcula idade de 28,9 anos para Cristiano Ronaldo, de 41](https://thewelfjournal.com.br/artigos/cristiano-ronaldo-na-whoop-2026-12-21/): A Whoop, fabricante de uma pulseira de monitoramento, diz que Cristiano Ronaldo, de 41 anos, tem idade calculada de 28,9. O número é uma estimativa de bem-estar baseada em hábitos como sono e exercício, sem uso médico. Os dados foram publicados pela própria empresa, da qual o jogador é investidor.
@@ -57,9 +60,6 @@
 - [Reforma Tributária dá 60% de desconto a serviços de saúde](https://thewelfjournal.com.br/artigos/ap-reforma-tributaria-imposto-do-medico-2026-12-21/): A Reforma Tributária dá 60% de desconto nos dois impostos novos para serviços de saúde, mas o desconto incide sobre uma alíquota muito maior que a atual. Uma empresa médica no lucro presumido paga hoje 3,65% de impostos federais, mais 2% a 5% do município. Em 2033, com o desconto, os impostos novos devem somar perto de 10,6%.
 - [Estudo compara quatro pulseiras ao eletrocardiograma durante exercício](https://thewelfjournal.com.br/artigos/ap-4-pulseiras-contra-o-eletro-2026-12-21/): Estudo com 29 adultos jovens e saudáveis comparou quatro pulseiras com o eletrocardiograma durante bicicleta e esteira. O erro médio ficou abaixo de 10% em todos os aparelhos e fases, exceto a Amazfit na esteira em ritmo constante (11,83%). O estudo é pequeno e de laboratório, e as pulseiras mediram para menos na esteira.
 - [Flexão no joelho, normal ou com o pé elevado: quanto do peso as mãos seguram](https://thewelfjournal.com.br/artigos/flexao-no-joelho-normal-ou-pe-elevado-quanto-peso-2026-12-21/): Na flexão com o joelho no chão, as mãos seguram, no pico, cerca de 49% do peso do corpo. Na flexão normal, 64%. Com os pés em uma caixa de 60 centímetros, 74%. Os números vêm de um estudo com 23 pessoas e ajudam a progredir sem usar halteres.
-- [Cadeira flexora fez o posterior da coxa crescer mais que a mesa, mostra estudo](https://thewelfjournal.com.br/artigos/mesa-ou-cadeira-flexora-posterior-da-coxa-estudo-2026-12-21/): Em um estudo com 20 adultos, o posterior da coxa cresceu 14% na perna treinada na cadeira flexora, sentada, e 9% na treinada na mesa, deitada, depois de 12 semanas. As duas ganharam músculo. Sentado, o quadril dobra e o músculo trabalha mais esticado.
-- [Mesma placa, peso diferente: a polia pode cortar a carga pela metade](https://thewelfjournal.com.br/artigos/mesma-placa-peso-diferente-polia-academia-2026-12-21/): A placa de uma máquina de cabo nem sempre mostra o peso que chega à mão. Com polia fixa, 40 quilos na placa são cerca de 40 na mão. Com uma polia móvel presa ao peso, dois trechos de cabo dividem a carga, e a mão puxa cerca de 20.
-- [Por que a rosca direta trava no meio: a conta do cotovelo](https://thewelfjournal.com.br/artigos/rosca-direta-por-que-trava-no-meio-2026-12-21/): Na rosca, o halter não muda, mas o esforço no cotovelo muda. Com o antebraço na horizontal, a distância entre o cotovelo e a linha do peso é a maior possível. Um halter de 10 quilos exige ali quase o triplo de torque do que com o braço quase esticado.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
