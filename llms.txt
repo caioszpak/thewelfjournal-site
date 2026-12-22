@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 38 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 119 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 81 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 31 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 32 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 72 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 27 artigo(s)
 
 ## Artigos recentes
+- [Escada ou esteira: qual gasta mais calorias por minuto na academia](https://thewelfjournal.com.br/artigos/escada-ou-esteira-calorias-por-minuto-2026-12-22/): A esteira, por pouco. Em um estudo com 30 homens, no mesmo esforço, ela gastou 15,2 calorias por minuto, contra 13,4 da escada. Em 12 minutos, são cerca de 22 calorias de diferença. O estudo não informa a velocidade nem a inclinação da esteira.
 - [OMS estima que quase um terço dos adultos se movimenta pouco](https://thewelfjournal.com.br/artigos/ap-5-sinais-do-sedentarismo-2026-12-21/): Quase um terço dos adultos do mundo se movimenta menos do que o recomendado, segundo a Organização Mundial da Saúde (OMS). A meta para adultos é de pelo menos 150 minutos de atividade moderada por semana. Para a organização, qualquer quantidade é melhor do que nenhuma. Este é um texto editorial, sem estudo único.
 - [Risco para o coração não acompanha na mesma proporção os cigarros](https://thewelfjournal.com.br/artigos/ap-eu-so-fumo-de-vez-em-quando-2026-12-22/): Fumar só de vez em quando não deve ser visto como inofensivo. Uma análise de 141 estudos que observaram pessoas mostrou que o risco para o coração não cai na mesma proporção do número de cigarros. Por isso, cortar pela metade ajuda menos do que parece, e a meta indicada é parar de fumar.
 - [Estudo associa uso intenso de celular a dor forte nas costas](https://thewelfjournal.com.br/artigos/ap-celular-e-dor-nas-costas-2026-12-21/): Um estudo japonês publicado em 2026 associou a faixa mais alta de uso do celular a dor forte nas costas. Entre 2 e 3 horas por dia, só a dor leve era mais frequente. Os participantes informaram pela internet o tempo de tela e a dor, o que limita as conclusões.
@@ -59,7 +60,6 @@
 - [Esteira inclinada ou corrida: quem ganha em gordura, músculo, fôlego e impacto](https://thewelfjournal.com.br/artigos/esteira-inclinada-ou-corrida-2026-12-22/): Depende do objetivo. Correndo, gasta-se mais energia por minuto: 13,1 calorias contra 10,2 na esteira a 12%. Na perda de gordura e no músculo não há vencedor provado. No fôlego, o treino intenso leva vantagem. No impacto, a caminhada na subida pesa menos nas pernas.
 - [Envelhecimento, câncer e peso colocam 7 áreas médicas no radar](https://thewelfjournal.com.br/artigos/7-areas-da-medicina-em-alta-2026-12-21/): Geriatria, psiquiatria, endocrinologia, ortopedia, oncologia, genética médica e medicina paliativa são sete áreas para acompanhar na próxima década, segundo leitura do The Welf Journal sobre dados públicos. O Brasil tinha 33 milhões de idosos em 2023 e deve ter 75,3 milhões em 2070. A lista não é previsão oficial.
 - [Queimadura pede 20 minutos de água corrente, indica manual brasileiro](https://thewelfjournal.com.br/artigos/queimadura-20-minutos-de-agua-2026-12-22/): Diante de uma queimadura por calor, a orientação é pôr a área em água corrente fria, nunca gelo. O manual da Sociedade Brasileira de Queimaduras indica 20 minutos. O Ministério da Saúde cita cerca de 10. Anéis e relógio saem antes do inchaço, e casos graves vão ao pronto-socorro.
-- [Esmalte, mão fria e cor da pele podem enganar o oxímetro](https://thewelfjournal.com.br/artigos/oximetro-de-dedo-2026-12-21/): Esmalte ou unha postiça, temperatura da pele, má circulação e cor da pele podem afetar a leitura do oxímetro de dedo. Segundo o NIH, instituto de saúde dos Estados Unidos, quando um aparelho liberado pela agência americana marca 90%, o oxigênio real no sangue geralmente está entre 86% e 94%.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
