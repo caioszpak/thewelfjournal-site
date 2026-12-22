@@ -19,7 +19,7 @@
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 73 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 44 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 166 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 27 artigo(s)
 
 ## Artigos recentes
+- [Um em quatro adolescentes não teve dia ativo na semana, diz OMS](https://thewelfjournal.com.br/artigos/adolescente-parado-2026-12-21/): Um em cada quatro adolescentes de 11 a 17 anos disse não ter feito 60 minutos de atividade física em nenhum dia da semana anterior. A Organização Mundial da Saúde divulgou a estimativa em 9 de novembro de 2026, com base em 389 pesquisas de 140 países e mais de 3,2 milhões de jovens.
 - [Treino de força segue indicado contra perda de músculo na idade](https://thewelfjournal.com.br/artigos/ap-ja-passei-da-idade-de-puxar-peso-2026-12-22/): A idade, sozinha, não torna a musculação coisa só de gente nova. O músculo diminui com os anos, e o treino de força é o jeito mais direto de frear essa perda. O começo pede carga leve, movimento bem feito e um profissional por perto, principalmente para quem tem osteoporose, problema no coração ou dor.
 - [Treino de força pode começar em casa, sem gostar de academia](https://thewelfjournal.com.br/artigos/ap-detesto-exercicio-2026-12-22/): Não é preciso gostar de academia para começar. Agachamento com o próprio peso, elástico e halter já contam como treino de força, segundo texto editorial do The Welf Journal. Ainda não existe atalho que entregue ao músculo os ganhos do exercício sem fazer exercício. Quem tem osteoporose, problema cardíaco ou dor deve começar com orientação.
 - [Idosos em dieta só com cardio perdem mais músculo que com musculação](https://thewelfjournal.com.br/artigos/ap-so-cardio-ja-resolve-2026-12-22/): Só o número da balança não mostra o que o corpo perdeu. Em um ensaio com 160 idosos com obesidade, em dieta por seis meses, o grupo que fez apenas exercício aeróbico perdeu mais músculo e osso do quadril que o grupo da musculação. A combinação dos dois teve o melhor ganho de função.
@@ -59,7 +60,6 @@
 - [Rosca inclinada ou rosca Scott? Cada uma favoreceu um músculo](https://thewelfjournal.com.br/artigos/rosca-inclinada-ou-scott-2026-12-22/): Em um estudo com 21 iniciantes, um braço fez rosca inclinada e o outro, rosca Scott, por 12 semanas. O bíceps cresceu 22,1% com a inclinada e 18,9% com a Scott. Os outros dois músculos que dobram o cotovelo cresceram mais com a Scott.
 - [O leg press fez crescer 3 dos 4 músculos da frente da coxa](https://thewelfjournal.com.br/artigos/leg-press-quadriceps-2026-12-22/): Em um estudo com 17 iniciantes, cada pessoa treinou uma perna no leg press e a outra na cadeira extensora por 12 semanas. O reto femoral cresceu 13,2% na extensora e 1,1% no leg press. Os outros três músculos da frente da coxa cresceram de forma parecida.
 - [No supino, mulheres fizeram o dobro de séries dos homens](https://thewelfjournal.com.br/artigos/mulheres-mais-series-2026-12-22/): Em um experimento com 42 pessoas que já treinavam supino, cada uma usou 75% do próprio máximo em séries de 5, com 90 segundos de descanso. As mulheres completaram em média 10,9 séries e os homens, 5,2. Em uma única série até o limite, houve empate.
-- [Repetição lenta não constrói mais músculo do que a rápida](https://thewelfjournal.com.br/artigos/repeticao-lenta-ou-rapida-2026-12-22/): Uma análise de 14 estudos comparou repetições de cerca de 3,5 segundos por fase com repetições de cerca de 1 segundo, mantendo o resto do treino igual. O ganho de músculo foi parecido. Dá para escolher a velocidade preferida, desde que o peso desça sob controle.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
