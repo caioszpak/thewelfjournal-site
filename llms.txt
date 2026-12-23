@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 99 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 100 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Lagarta que queima: o que ela faz na pele e quando ir ao hospital](https://thewelfjournal.com.br/artigos/ap-reel-lagarta-que-queima-por-dentro-2026-12-23/): A lagarta que queima tem cerdas com veneno, que furam a pele ao toque. Na maioria dos casos a dor passa em cerca de 24 horas. A exceção é a Lonomia, que pode levar a sangramento horas depois. Suspeita dela pede serviço de saúde, mesmo com a pele já melhor.
 - [Mordeu a língua? O que acontece por dentro e quando precisa de ponto](https://thewelfjournal.com.br/artigos/ap-reel-mordida-na-lingua-por-dentro-2026-12-23/): A maioria dos cortes na língua fecha sem ponto. Na hora, aperte com gaze ou pano limpo por 10 minutos, sem ficar olhando, e enxágue com água fria. Procure atendimento se o sangue não parar em 10 minutos, se o corte for fundo, maior que 2 cm ou atravessar a borda da língua.
 - [Unha arrancada: como nasce uma nova e o que fazer na hora do acidente](https://thewelfjournal.com.br/artigos/ap-reel-unha-arrancada-por-dentro-2026-12-23/): A unha costuma voltar a crescer, porque ela nasce na base do dedo, sob a pele, e não na ponta. Na mão, a troca completa leva cerca de 6 meses; no pé, de 12 a 18. Na hora, lave, passe vaselina, cubra com gaze e procure pronto atendimento.
 - [Espremer espinha: o que acontece dentro da pele e por que pode piorar](https://thewelfjournal.com.br/artigos/ap-reel-espinha-espremida-por-dentro-2026-12-23/): Espremer pode piorar porque parte do conteúdo do poro pode ir para o fundo da pele, em vez de sair. A defesa do corpo responde, a área incha e pode formar pus. Depois pode ficar mancha ou cicatriz. A orientação é não espremer e, na espinha funda, usar pano limpo com água morna.
@@ -59,7 +60,6 @@
 - [Cãibra na panturrilha: o que acontece dentro do músculo até ele soltar](https://thewelfjournal.com.br/artigos/ap-reel-caibra-por-dentro-2026-12-22/): Na cãibra, o nervo dispara sem comando e a fibra do músculo se enche de cálcio. Ela encurta, endurece e aperta os vasos ao redor. Quando o sinal para, o cálcio volta para a bolsa e a fibra solta. Alongar devagar é o alívio com melhor respaldo. A origem do disparo ainda é discutida.
 - [Medicina de Família lidera ganho de vagas ocupadas na residência](https://thewelfjournal.com.br/artigos/ap-medico-demais-no-brasil-2026-12-22/): O Brasil passou de 607 mil médicos, mas a situação varia conforme a especialidade e o lugar. Entre 2018 e 2024, Medicina de Família e Comunidade foi a área que mais ganhou vagas ocupadas no 1º ano de residência, com 751 a mais. Cirurgia Oncológica e Radioterapia encolheram.
 - [Justiça argentina define quem responde pela morte de Maradona](https://thewelfjournal.com.br/artigos/ap-maradona-condenacao-2026-12-22/): A Justiça argentina decidiu quem responde pela morte de Maradona, seis anos depois. O julgamento começou em abril, teve 51 audiências e ouviu 76 testemunhas. Segundo os juízes, o que separa as penas é o que cada um sabia do risco, o dever assumido e o que podia fazer para intervir.
-- [OMS vê quase nenhuma mudança na atividade de adolescentes em 15 anos](https://thewelfjournal.com.br/artigos/ap-adolescente-parado-2026-12-21/): A quantidade de movimento dos adolescentes quase não mudou em 15 anos, segundo comparação da Organização Mundial da Saúde publicada em novembro de 2026. Os dados vêm de relatos dos próprios jovens sobre os dias em que se mexeram, colhidos em sua maioria em escolas, e a memória pode falhar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
