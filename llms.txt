@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 84 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 85 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [O que tem dentro da bolha de queimadura](https://thewelfjournal.com.br/artigos/ap-reel-bolha-de-queimadura-por-dentro-2026-12-22/): A bolha de queimadura tem um líquido que escapa dos vasos de sangue. O calor solta a camada de cima da pele da camada de baixo, e esse líquido ocupa o espaço. Enquanto isso, uma pele nova cresce por baixo. A orientação é resfriar com água corrente e não furar.
 - [O que o frio extremo faz com os seus dedos, por dentro](https://thewelfjournal.com.br/artigos/ap-reel-congelamento-da-pele-por-dentro-2026-12-22/): No frio extremo, os vasos dos dedos se fecham e, se o tecido congela, formam-se cristais de gelo que ferem as células. Ao descongelar, o sangue pode coagular e surgem bolhas. Não esfregue, não use calor direto e procure atendimento. Sem dano aos vasos, a recuperação completa é possível.
 - [Protetor solar: o que ele faz na pele e por que precisa ser reaplicado](https://thewelfjournal.com.br/artigos/ap-reel-protetor-solar-por-dentro-2026-12-22/): O protetor solar absorve boa parte da radiação ultravioleta antes que ela chegue às células da pele. Isso vale também para o filtro mineral. A camada se desfaz com suor, óleo e atrito, e por isso o Ministério da Saúde orienta reaplicar a cada duas horas de exposição ao sol.
 - [Levou bolada no dedo? Veja o que rasga](https://thewelfjournal.com.br/artigos/ap-reel-bolada-no-dedo-por-dentro-2026-12-22/): Na bolada, a junta do meio do dedo dobra para trás e o ligamento pode esticar ou rasgar, mesmo sem fratura. O dedo incha e fica roxo. Tire os anéis logo, ponha gelo enrolado em pano e procure atendimento se a dor e o inchaço passarem de 48 horas. Dedo torto, azulado ou dormente é caso de pronto-socorro.
@@ -59,7 +60,6 @@
 - [Nova direção da Medicina da USP quer preparar alunos para inteligência artificial](https://thewelfjournal.com.br/artigos/nova-direcao-da-fmusp-e-a-ia-2026-12-21/): A nova direção da Faculdade de Medicina da USP pretende preparar os estudantes para usar a inteligência artificial e aproximar os cinco cursos da instituição. A vice-diretora, Ana Claudia Latrônico, diz que a tecnologia veio para somar e não substituir a intuição do médico. A entrevista não detalha como o tema entrará nas aulas.
 - [Escada ou esteira: qual gasta mais calorias por minuto na academia](https://thewelfjournal.com.br/artigos/escada-ou-esteira-calorias-por-minuto-2026-12-22/): A esteira, por pouco. Em um estudo com 30 homens, no mesmo esforço, ela gastou 15,2 calorias por minuto, contra 13,4 da escada. Em 12 minutos, são cerca de 22 calorias de diferença. O estudo não informa a velocidade nem a inclinação da esteira.
 - [OMS estima que quase um terço dos adultos se movimenta pouco](https://thewelfjournal.com.br/artigos/ap-5-sinais-do-sedentarismo-2026-12-21/): Quase um terço dos adultos do mundo se movimenta menos do que o recomendado, segundo a Organização Mundial da Saúde (OMS). A meta para adultos é de pelo menos 150 minutos de atividade moderada por semana. Para a organização, qualquer quantidade é melhor do que nenhuma. Este é um texto editorial, sem estudo único.
-- [Risco para o coração não acompanha na mesma proporção os cigarros](https://thewelfjournal.com.br/artigos/ap-eu-so-fumo-de-vez-em-quando-2026-12-22/): Fumar só de vez em quando não deve ser visto como inofensivo. Uma análise de 141 estudos que observaram pessoas mostrou que o risco para o coração não cai na mesma proporção do número de cigarros. Por isso, cortar pela metade ajuda menos do que parece, e a meta indicada é parar de fumar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
