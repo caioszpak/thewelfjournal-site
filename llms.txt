@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 85 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 86 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Por que o ouvido apita depois de um estouro](https://thewelfjournal.com.br/artigos/ap-reel-zumbido-no-ouvido-por-dentro-2026-12-22/): O som muito forte machuca as células do ouvido interno que transformam vibração em sinal para o cérebro. A explicação mais aceita, ainda em estudo, é que o ouvido passa a mandar menos sinal e o cérebro reage aumentando o volume. O resultado é um som que não vem de fora: o zumbido.
 - [O que tem dentro da bolha de queimadura](https://thewelfjournal.com.br/artigos/ap-reel-bolha-de-queimadura-por-dentro-2026-12-22/): A bolha de queimadura tem um líquido que escapa dos vasos de sangue. O calor solta a camada de cima da pele da camada de baixo, e esse líquido ocupa o espaço. Enquanto isso, uma pele nova cresce por baixo. A orientação é resfriar com água corrente e não furar.
 - [O que o frio extremo faz com os seus dedos, por dentro](https://thewelfjournal.com.br/artigos/ap-reel-congelamento-da-pele-por-dentro-2026-12-22/): No frio extremo, os vasos dos dedos se fecham e, se o tecido congela, formam-se cristais de gelo que ferem as células. Ao descongelar, o sangue pode coagular e surgem bolhas. Não esfregue, não use calor direto e procure atendimento. Sem dano aos vasos, a recuperação completa é possível.
 - [Protetor solar: o que ele faz na pele e por que precisa ser reaplicado](https://thewelfjournal.com.br/artigos/ap-reel-protetor-solar-por-dentro-2026-12-22/): O protetor solar absorve boa parte da radiação ultravioleta antes que ela chegue às células da pele. Isso vale também para o filtro mineral. A camada se desfaz com suor, óleo e atrito, e por isso o Ministério da Saúde orienta reaplicar a cada duas horas de exposição ao sol.
@@ -59,7 +60,6 @@
 - [Estudo associa perda de músculo a mais doenças do coração](https://thewelfjournal.com.br/artigos/ja-passei-da-idade-de-puxar-peso-2026-12-22/): Um estudo observacional publicado em 2025 no European Journal of Preventive Cardiology acompanhou 6608 adultos na China e 4316 em outra pesquisa. A passagem para perda muscular, possível ou confirmada, foi associada a mais doença do coração ou derrame. Quem se recuperou teve menos casos que quem permaneceu com o problema.
 - [Nova direção da Medicina da USP quer preparar alunos para inteligência artificial](https://thewelfjournal.com.br/artigos/nova-direcao-da-fmusp-e-a-ia-2026-12-21/): A nova direção da Faculdade de Medicina da USP pretende preparar os estudantes para usar a inteligência artificial e aproximar os cinco cursos da instituição. A vice-diretora, Ana Claudia Latrônico, diz que a tecnologia veio para somar e não substituir a intuição do médico. A entrevista não detalha como o tema entrará nas aulas.
 - [Escada ou esteira: qual gasta mais calorias por minuto na academia](https://thewelfjournal.com.br/artigos/escada-ou-esteira-calorias-por-minuto-2026-12-22/): A esteira, por pouco. Em um estudo com 30 homens, no mesmo esforço, ela gastou 15,2 calorias por minuto, contra 13,4 da escada. Em 12 minutos, são cerca de 22 calorias de diferença. O estudo não informa a velocidade nem a inclinação da esteira.
-- [OMS estima que quase um terço dos adultos se movimenta pouco](https://thewelfjournal.com.br/artigos/ap-5-sinais-do-sedentarismo-2026-12-21/): Quase um terço dos adultos do mundo se movimenta menos do que o recomendado, segundo a Organização Mundial da Saúde (OMS). A meta para adultos é de pelo menos 150 minutos de atividade moderada por semana. Para a organização, qualquer quantidade é melhor do que nenhuma. Este é um texto editorial, sem estudo único.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
