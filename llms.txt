@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 80 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 81 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Mordida de sanguessuga: por que sangra por horas e como tirar o bicho sem machucar](https://thewelfjournal.com.br/artigos/ap-reel-sanguessuga-por-dentro-2026-12-22/): A mordida de sanguessuga sangra por horas porque a saliva do bicho atrapalha a coagulação. Num estudo com 7 voluntários, a média foi de 10 horas. Para tirar, não puxe à força: passe um objeto plano, como um cartão, rente à pele até a ventosa soltar. Depois, comprima com pano limpo.
 - [Por que a afta dói, o que é a camada branca e quanto tempo ela dura](https://thewelfjournal.com.br/artigos/ap-reel-afta-por-dentro-2026-12-22/): A afta é uma ferida rasa na parte macia da boca. A explicação mais aceita é que a defesa do corpo ataca a própria mucosa, às vezes depois de uma mordida. A camada branca é fibrina, não pus. A comum some sozinha em 10 a 14 dias. Ferida que passa de 3 semanas precisa ser examinada.
 - [Por que bater a canela no pedal dói tanto](https://thewelfjournal.com.br/artigos/ap-reel-canela-por-dentro-2026-12-22/): Bater a canela dói tanto porque o osso é coberto por uma capa cheia de nervos, o periósteo, e na frente da canela há pouco tecido para amortecer a pancada. Em estudo com ossos humanos, essa capa teve mais fibras nervosas do que a medula e o osso duro. O estudo ajuda a explicar a dor, mas não mediu pancadas.
 - [O que a água-viva faz na sua pele, e por que água doce pode piorar](https://thewelfjournal.com.br/artigos/ap-reel-agua-viva-por-dentro-2026-12-22/): O tentáculo da água-viva e da caravela tem cápsulas microscópicas que disparam tubos com veneno quando encostam na pele. Água doce pode disparar as que sobraram. O Ministério da Saúde orienta compressa com água do mar gelada, retirada dos tentáculos, vinagre sem esfregar e avaliação médica.
@@ -59,7 +60,6 @@
 - [Estudo associa uso intenso de celular a dor forte nas costas](https://thewelfjournal.com.br/artigos/ap-celular-e-dor-nas-costas-2026-12-21/): Um estudo japonês publicado em 2026 associou a faixa mais alta de uso do celular a dor forte nas costas. Entre 2 e 3 horas por dia, só a dor leve era mais frequente. Os participantes informaram pela internet o tempo de tela e a dor, o que limita as conclusões.
 - [Estados Unidos liberam Khondaya para casos graves da doença de Sjögren](https://thewelfjournal.com.br/artigos/ap-eua-aprovam-remedio-para-sjogren-2026-12-21/): Os Estados Unidos liberaram em 15 de dezembro de 2026 o Khondaya (ianalumabe), apenas para adultos com a forma grave da doença de Sjögren. Nos casos graves, a diferença para o placebo só ficou clara quando dois estudos foram somados. A bula traz alertas sobre infecção e câncer.
 - [Teste com sorvete registra mais hormônios de saciedade ao comer devagar](https://thewelfjournal.com.br/artigos/ap-comer-rapido-ou-devagar-2026-12-21/): Em um teste com o mesmo sorvete, os hormônios de saciedade subiram mais em quem tomou devagar do que em quem tomou às pressas. A sensação de barriga cheia mudou pouco. Comer rápido também aparece associado a mais obesidade em pesquisas de população, mas ainda falta saber se desacelerar emagrece a longo prazo.
-- [Café tarde pode acompanhar noite pior mesmo quando o sono vem](https://thewelfjournal.com.br/artigos/ap-ultimo-cafe-9-horas-antes-2026-12-21/): A cafeína mexe em mais do que a hora de pegar no sono. Na análise publicada em 2023 na Sleep Medicine Reviews, quem tomou também passou mais tempo acordado no meio da noite, ficou mais tempo no sono leve e aproveitou pior as horas na cama.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
