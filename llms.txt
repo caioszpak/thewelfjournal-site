@@ -8,12 +8,12 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 189 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 190 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 36 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 120 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 121 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 81 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [MEC renova autorização para bônus de vagas do Prouni em Medicina](https://thewelfjournal.com.br/artigos/ap-mec-renova-atalho-do-prouni-para-medicina-2026-12-22/): O Ministério da Educação renovou a autorização para o bônus de vagas do Prouni em Medicina e Direito. A Portaria nº 669, publicada em 21 de dezembro de 2026, atende instituições sem autonomia universitária. Só contam as bolsas obrigatórias, integrais ou parciais, que estejam ocupadas.
+- [Calculadora de risco de infarto compara números com adultos dos EUA](https://thewelfjournal.com.br/artigos/ap-calculadora-de-risco-de-infarto-2026-12-23/): A calculadora PREVENT não adivinha o futuro. Ela compara os dados de uma pessoa com o que aconteceu com muita gente parecida, a partir de um estudo com mais de 6 milhões de adultos dos Estados Unidos. A diretriz brasileira de colesterol de 2025 passou a usar essa ferramenta.
 - [AgSUS não devolve taxa de inscrição em seleção de médico de família](https://thewelfjournal.com.br/artigos/ap-500-vagas-medico-de-familia-agsus-2026-12-22/): A AgSUS, agência de apoio à gestão do Sistema Único de Saúde, informa em edital que a taxa da seleção para médico de família não é devolvida, salvo se todo o processo for anulado. Das vagas imediatas, 325 são de ampla concorrência e as demais são reservadas. O resultado final está previsto para 5 de março.
 - [Amputação da ponta do dedo: como o corpo cicatriza e o que fazer num acidente](https://thewelfjournal.com.br/artigos/ap-reel-amputacao-do-dedo-por-dentro-2026-12-23/): Depois da amputação, o sangue coagula, as células de defesa limpam a área e a pele nova dá a volta na ponta. O dedo fica mais curto e não cresce de novo. Em acidente, aperte o ferimento, ligue 192 e guarde a parte cortada sem encostar no gelo.
 - [O que a formiga lava-pés faz na sua pele, e por que não estourar a bolinha](https://thewelfjournal.com.br/artigos/ap-reel-formiga-lava-pes-por-dentro-2026-12-23/): A formiga lava-pés prende a pele com a mandíbula e ferroa em volta, com um veneno oleoso que mata células. Em cerca de 24 horas surge uma bolinha de pus sem bactéria. O cuidado é sair do formigueiro, fazer compressa fria e não coçar nem estourar. Falta de ar ou desmaio é emergência: 192.
@@ -58,8 +60,6 @@
 - [Mordida de sanguessuga: por que sangra por horas e como tirar o bicho sem machucar](https://thewelfjournal.com.br/artigos/ap-reel-sanguessuga-por-dentro-2026-12-22/): A mordida de sanguessuga sangra por horas porque a saliva do bicho atrapalha a coagulação. Num estudo com 7 voluntários, a média foi de 10 horas. Para tirar, não puxe à força: passe um objeto plano, como um cartão, rente à pele até a ventosa soltar. Depois, comprima com pano limpo.
 - [Por que a afta dói, o que é a camada branca e quanto tempo ela dura](https://thewelfjournal.com.br/artigos/ap-reel-afta-por-dentro-2026-12-22/): A afta é uma ferida rasa na parte macia da boca. A explicação mais aceita é que a defesa do corpo ataca a própria mucosa, às vezes depois de uma mordida. A camada branca é fibrina, não pus. A comum some sozinha em 10 a 14 dias. Ferida que passa de 3 semanas precisa ser examinada.
 - [Por que bater a canela no pedal dói tanto](https://thewelfjournal.com.br/artigos/ap-reel-canela-por-dentro-2026-12-22/): Bater a canela dói tanto porque o osso é coberto por uma capa cheia de nervos, o periósteo, e na frente da canela há pouco tecido para amortecer a pancada. Em estudo com ossos humanos, essa capa teve mais fibras nervosas do que a medula e o osso duro. O estudo ajuda a explicar a dor, mas não mediu pancadas.
-- [O que a água-viva faz na sua pele, e por que água doce pode piorar](https://thewelfjournal.com.br/artigos/ap-reel-agua-viva-por-dentro-2026-12-22/): O tentáculo da água-viva e da caravela tem cápsulas microscópicas que disparam tubos com veneno quando encostam na pele. Água doce pode disparar as que sobraram. O Ministério da Saúde orienta compressa com água do mar gelada, retirada dos tentáculos, vinagre sem esfregar e avaliação médica.
-- [Unha encravada: o que acontece dentro do dedo e por que só melhora quando a ponta sai](https://thewelfjournal.com.br/artigos/ap-reel-unha-encravada-por-dentro-2026-12-22/): A unha encrava quando a borda entra na pele ao redor, em geral no dedão. O corpo reage como se fosse uma farpa, e a área pode infeccionar. A melhora vem quando a ponta deixa de machucar. Se houver pus, dor forte ou febre, o caso é de consultório, não de alicate em casa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
