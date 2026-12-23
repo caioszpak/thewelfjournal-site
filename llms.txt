@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 90 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 91 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Por que o braço formiga quando você acorda em cima dele](https://thewelfjournal.com.br/artigos/ap-reel-braco-dormente-por-dentro-2026-12-22/): O braço formiga porque o peso do corpo apertou os vasos e o nervo passou a receber menos sangue. Quando você tira o peso, o sangue volta e as fibras do nervo disparam sozinhas por um tempo. Costuma passar em minutos. Se volta sempre, demora a passar ou vem com fraqueza, procure avaliação.
 - [Estresse deixa o cabelo branco? O que foi visto em camundongo e em gente](https://thewelfjournal.com.br/artigos/ap-reel-cabelo-branco-por-dentro-2026-12-22/): Em camundongos, sim: o estresse forte esgotou as células que repõem a cor do pelo, e a perda foi permanente. Em gente, um estudo com 14 pessoas viu alguns fios brancos escurecerem de novo, às vezes em fases mais calmas. Idade e família pesam mais.
 - [Relógio de um dia coloca os 40 anos ao meio-dia](https://thewelfjournal.com.br/artigos/ap-vida-em-24-horas-2026-12-22/): Quando uma vida de 80 anos é comparada a um único dia, cada década vale 3 horas e cada ano, 18 minutos. Nessa conta, os 20 anos caem às 6h, os 40 ao meio-dia e os 60 às 18h. É uma comparação editorial, sem estudo próprio, e não prevê quanto alguém vai viver.
 - [Por que a vista escurece quando você levanta rápido](https://thewelfjournal.com.br/artigos/ap-reel-vista-escura-por-dentro-2026-12-22/): Quando você levanta de uma vez, a pressão cai por alguns segundos e chega menos sangue ao cérebro. A vista escurece. Sensores no pescoço percebem a queda, o coração acelera, os vasos apertam e a vista volta. Vista escura não é desmaio, mas vale sentar ou deitar na hora.
@@ -59,7 +60,6 @@
 - [Idosos em dieta só com cardio perdem mais músculo que com musculação](https://thewelfjournal.com.br/artigos/ap-so-cardio-ja-resolve-2026-12-22/): Só o número da balança não mostra o que o corpo perdeu. Em um ensaio com 160 idosos com obesidade, em dieta por seis meses, o grupo que fez apenas exercício aeróbico perdeu mais músculo e osso do quadril que o grupo da musculação. A combinação dos dois teve o melhor ganho de função.
 - [Efeito sanfona não significa que o metabolismo travou, indica revisão](https://thewelfjournal.com.br/artigos/ap-seu-corpo-nao-esta-quebrado-2026-12-22/): Uma revisão de 2024 não encontrou, na maior parte dos estudos, piora do gasto de energia em repouso ligada ao efeito sanfona. Esse gasto pode cair durante o emagrecimento, e a queda tende a diminuir quando o peso estabiliza. O tema integra um texto editorial que também trata de musculação e saúde dos ossos.
 - [Fratura de quadril em idosos exige recuperação longa e prevenção de quedas](https://thewelfjournal.com.br/artigos/ap-quadril-aos-75-2026-12-22/): A fratura de quadril em idade avançada tem recuperação longa, e parte das pessoas não volta a andar como antes. Na soma de 12 estudos irlandeses, 24% dos idosos morreram no ano seguinte. O número varia entre lugares. Este é um texto editorial, que também aborda treino supervisionado e prevenção de quedas.
-- [Revisão aponta 24% de mortes no ano após fratura de quadril](https://thewelfjournal.com.br/artigos/quadril-aos-75-2026-12-22/): Uma revisão de pesquisas da Irlanda calculou que 24,2% dos pacientes com fratura de quadril morreram no ano seguinte, cerca de 1 em cada 4. O número vem da soma de 12 estudos, com 4220 pessoas. Em 30 dias, a taxa foi de 4,7%. O dado não mostra que a fratura seja a única causa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
