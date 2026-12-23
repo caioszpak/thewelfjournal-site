@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 88 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 89 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Por que a vista escurece quando você levanta rápido](https://thewelfjournal.com.br/artigos/ap-reel-vista-escura-por-dentro-2026-12-22/): Quando você levanta de uma vez, a pressão cai por alguns segundos e chega menos sangue ao cérebro. A vista escurece. Sensores no pescoço percebem a queda, o coração acelera, os vasos apertam e a vista volta. Vista escura não é desmaio, mas vale sentar ou deitar na hora.
 - [Pisar num prego: o perigo não é a ferrugem, é a bactéria que entra no furo](https://thewelfjournal.com.br/artigos/ap-reel-prego-no-pe-por-dentro-2026-12-22/): A ferrugem não causa tétano. A doença vem de uma bactéria que pode estar no prego limpo ou no enferrujado, e o furo fundo e estreito é o tipo de ferida em que ela se desenvolve. Se o prego está preso, não puxe. Se já saiu, lave e procure o serviço de saúde para avaliar vacina ou soro.
 - [O que a cera faz com a raiz do pelo, e como ele volta a crescer](https://thewelfjournal.com.br/artigos/ap-reel-depilacao-com-cera-por-dentro-2026-12-22/): A cera arranca o pelo inteiro, muitas vezes com pedaços da raiz, e deixa o canal vazio e irritado. O canal se refaz e um pelo novo cresce em algumas semanas. Quem toma isotretinoína, ou parou há menos de 6 meses, não deve usar cera, porque a pele pode rasgar.
 - [Por que o ouvido apita depois de um estouro](https://thewelfjournal.com.br/artigos/ap-reel-zumbido-no-ouvido-por-dentro-2026-12-22/): O som muito forte machuca as células do ouvido interno que transformam vibração em sinal para o cérebro. A explicação mais aceita, ainda em estudo, é que o ouvido passa a mandar menos sinal e o cérebro reage aumentando o volume. O resultado é um som que não vem de fora: o zumbido.
@@ -59,7 +60,6 @@
 - [Revisão aponta 24% de mortes no ano após fratura de quadril](https://thewelfjournal.com.br/artigos/quadril-aos-75-2026-12-22/): Uma revisão de pesquisas da Irlanda calculou que 24,2% dos pacientes com fratura de quadril morreram no ano seguinte, cerca de 1 em cada 4. O número vem da soma de 12 estudos, com 4220 pessoas. Em 30 dias, a taxa foi de 4,7%. O dado não mostra que a fratura seja a única causa.
 - [OMS recomenda fortalecimento muscular regular para pessoas de todas as idades](https://thewelfjournal.com.br/artigos/detesto-exercicio-2026-12-22/): A Organização Mundial da Saúde recomendou, em diretriz de 2020, fortalecimento muscular regular em todas as idades. Para adultos, pede também de 150 a 300 minutos semanais de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade intensa. Quem detesta academia pode começar agachando com o próprio peso ou usando elástico.
 - [Como um osso quebrado volta a ser um só, passo a passo](https://thewelfjournal.com.br/artigos/como-um-osso-quebrado-volta-a-ser-um-so-2026-12-22/): O corpo não cola o osso, ele fabrica um pedaço novo. Primeiro forma um coágulo, depois uma ponte de fibra e cartilagem, que vira osso. Por fim, células desgastam a sobra. A união leva de poucas semanas a vários meses, conforme o osso, e o acabamento pode levar anos.
-- [Estudo associa perda de músculo a mais doenças do coração](https://thewelfjournal.com.br/artigos/ja-passei-da-idade-de-puxar-peso-2026-12-22/): Um estudo observacional publicado em 2025 no European Journal of Preventive Cardiology acompanhou 6608 adultos na China e 4316 em outra pesquisa. A passagem para perda muscular, possível ou confirmada, foi associada a mais doença do coração ou derrame. Quem se recuperou teve menos casos que quem permaneceu com o problema.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
