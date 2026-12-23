@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 87 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 88 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Pisar num prego: o perigo não é a ferrugem, é a bactéria que entra no furo](https://thewelfjournal.com.br/artigos/ap-reel-prego-no-pe-por-dentro-2026-12-22/): A ferrugem não causa tétano. A doença vem de uma bactéria que pode estar no prego limpo ou no enferrujado, e o furo fundo e estreito é o tipo de ferida em que ela se desenvolve. Se o prego está preso, não puxe. Se já saiu, lave e procure o serviço de saúde para avaliar vacina ou soro.
 - [O que a cera faz com a raiz do pelo, e como ele volta a crescer](https://thewelfjournal.com.br/artigos/ap-reel-depilacao-com-cera-por-dentro-2026-12-22/): A cera arranca o pelo inteiro, muitas vezes com pedaços da raiz, e deixa o canal vazio e irritado. O canal se refaz e um pelo novo cresce em algumas semanas. Quem toma isotretinoína, ou parou há menos de 6 meses, não deve usar cera, porque a pele pode rasgar.
 - [Por que o ouvido apita depois de um estouro](https://thewelfjournal.com.br/artigos/ap-reel-zumbido-no-ouvido-por-dentro-2026-12-22/): O som muito forte machuca as células do ouvido interno que transformam vibração em sinal para o cérebro. A explicação mais aceita, ainda em estudo, é que o ouvido passa a mandar menos sinal e o cérebro reage aumentando o volume. O resultado é um som que não vem de fora: o zumbido.
 - [O que tem dentro da bolha de queimadura](https://thewelfjournal.com.br/artigos/ap-reel-bolha-de-queimadura-por-dentro-2026-12-22/): A bolha de queimadura tem um líquido que escapa dos vasos de sangue. O calor solta a camada de cima da pele da camada de baixo, e esse líquido ocupa o espaço. Enquanto isso, uma pele nova cresce por baixo. A orientação é resfriar com água corrente e não furar.
@@ -59,7 +60,6 @@
 - [OMS recomenda fortalecimento muscular regular para pessoas de todas as idades](https://thewelfjournal.com.br/artigos/detesto-exercicio-2026-12-22/): A Organização Mundial da Saúde recomendou, em diretriz de 2020, fortalecimento muscular regular em todas as idades. Para adultos, pede também de 150 a 300 minutos semanais de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade intensa. Quem detesta academia pode começar agachando com o próprio peso ou usando elástico.
 - [Como um osso quebrado volta a ser um só, passo a passo](https://thewelfjournal.com.br/artigos/como-um-osso-quebrado-volta-a-ser-um-so-2026-12-22/): O corpo não cola o osso, ele fabrica um pedaço novo. Primeiro forma um coágulo, depois uma ponte de fibra e cartilagem, que vira osso. Por fim, células desgastam a sobra. A união leva de poucas semanas a vários meses, conforme o osso, e o acabamento pode levar anos.
 - [Estudo associa perda de músculo a mais doenças do coração](https://thewelfjournal.com.br/artigos/ja-passei-da-idade-de-puxar-peso-2026-12-22/): Um estudo observacional publicado em 2025 no European Journal of Preventive Cardiology acompanhou 6608 adultos na China e 4316 em outra pesquisa. A passagem para perda muscular, possível ou confirmada, foi associada a mais doença do coração ou derrame. Quem se recuperou teve menos casos que quem permaneceu com o problema.
-- [Nova direção da Medicina da USP quer preparar alunos para inteligência artificial](https://thewelfjournal.com.br/artigos/nova-direcao-da-fmusp-e-a-ia-2026-12-21/): A nova direção da Faculdade de Medicina da USP pretende preparar os estudantes para usar a inteligência artificial e aproximar os cinco cursos da instituição. A vice-diretora, Ana Claudia Latrônico, diz que a tecnologia veio para somar e não substituir a intuição do médico. A entrevista não detalha como o tema entrará nas aulas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
