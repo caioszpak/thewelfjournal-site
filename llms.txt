@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 121 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 122 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 82 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 36 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Atraso em pagamentos leva médicos a parar parcialmente em Salvador](https://thewelfjournal.com.br/artigos/ap-medicos-sem-salario-no-natal-2026-12-23/): Médicos de sete unidades estaduais de Salvador pararam parcialmente por 24 horas, entre 18 e 19 de dezembro de 2026, diante de atrasos nos pagamentos. No Amazonas, dirigentes do Conselho Federal de Medicina pediram que o Ministério Público assuma a defesa dos médicos e demais profissionais de saúde.
 - [Residência no Distrito Federal recebe recursos até 23 de dezembro](https://thewelfjournal.com.br/artigos/ap-residencia-ses-df-notas-2026-12-23/): O resultado da prova objetiva de residência médica 2027 da Secretaria de Saúde do Distrito Federal ainda é preliminar. O prazo para recorrer vai até as 22h de 23 de dezembro, pelo Ambiente do Candidato, no site do IADES. Cada pessoa pode enviar um recurso, apenas sobre a contagem dos pontos.
 - [Disputa sobre harmonização facial feita por dentistas chega ao STJ](https://thewelfjournal.com.br/artigos/ap-harmonizacao-facial-no-stj-2026-12-23/): A disputa sobre harmonização facial por dentistas chegou ao Superior Tribunal de Justiça (STJ). A ação, aberta por entidades médicas, foi rejeitada na primeira instância, e o resultado mudou no recurso. O Conselho Federal de Odontologia disse ao STJ que a decisão afetaria a análise de 580 pedidos de registro de especialista.
 - [Aviso do CFM sobre ozonioterapia cita limites legais de cada profissão](https://thewelfjournal.com.br/artigos/ap-cfm-e-ozonioterapia-2026-12-23/): O Conselho Federal de Medicina (CFM) afirma, em esclarecimento de 2026, que cada profissão deve respeitar suas competências legais na ozonioterapia, tratamento complementar com ozônio. A lei exige aparelho regularizado na Anvisa e paciente informado. A regra de que só médico pode indicar o procedimento é discutida na Justiça Federal.
@@ -59,7 +60,6 @@
 - [Por que a vista escurece quando você levanta rápido](https://thewelfjournal.com.br/artigos/ap-reel-vista-escura-por-dentro-2026-12-22/): Quando você levanta de uma vez, a pressão cai por alguns segundos e chega menos sangue ao cérebro. A vista escurece. Sensores no pescoço percebem a queda, o coração acelera, os vasos apertam e a vista volta. Vista escura não é desmaio, mas vale sentar ou deitar na hora.
 - [Pisar num prego: o perigo não é a ferrugem, é a bactéria que entra no furo](https://thewelfjournal.com.br/artigos/ap-reel-prego-no-pe-por-dentro-2026-12-22/): A ferrugem não causa tétano. A doença vem de uma bactéria que pode estar no prego limpo ou no enferrujado, e o furo fundo e estreito é o tipo de ferida em que ela se desenvolve. Se o prego está preso, não puxe. Se já saiu, lave e procure o serviço de saúde para avaliar vacina ou soro.
 - [O que a cera faz com a raiz do pelo, e como ele volta a crescer](https://thewelfjournal.com.br/artigos/ap-reel-depilacao-com-cera-por-dentro-2026-12-22/): A cera arranca o pelo inteiro, muitas vezes com pedaços da raiz, e deixa o canal vazio e irritado. O canal se refaz e um pelo novo cresce em algumas semanas. Quem toma isotretinoína, ou parou há menos de 6 meses, não deve usar cera, porque a pele pode rasgar.
-- [Por que o ouvido apita depois de um estouro](https://thewelfjournal.com.br/artigos/ap-reel-zumbido-no-ouvido-por-dentro-2026-12-22/): O som muito forte machuca as células do ouvido interno que transformam vibração em sinal para o cérebro. A explicação mais aceita, ainda em estudo, é que o ouvido passa a mandar menos sinal e o cérebro reage aumentando o volume. O resultado é um som que não vem de fora: o zumbido.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
