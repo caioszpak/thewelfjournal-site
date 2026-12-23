@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 97 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 98 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Unha arrancada: como nasce uma nova e o que fazer na hora do acidente](https://thewelfjournal.com.br/artigos/ap-reel-unha-arrancada-por-dentro-2026-12-23/): A unha costuma voltar a crescer, porque ela nasce na base do dedo, sob a pele, e não na ponta. Na mão, a troca completa leva cerca de 6 meses; no pé, de 12 a 18. Na hora, lave, passe vaselina, cubra com gaze e procure pronto atendimento.
 - [Espremer espinha: o que acontece dentro da pele e por que pode piorar](https://thewelfjournal.com.br/artigos/ap-reel-espinha-espremida-por-dentro-2026-12-23/): Espremer pode piorar porque parte do conteúdo do poro pode ir para o fundo da pele, em vez de sair. A defesa do corpo responde, a área incha e pode formar pus. Depois pode ficar mancha ou cicatriz. A orientação é não espremer e, na espinha funda, usar pano limpo com água morna.
 - [Pelinha do dedo: o que acontece na pele quando você puxa e como tirar sem machucar](https://thewelfjournal.com.br/artigos/ap-reel-pelinha-do-dedo-por-dentro-2026-12-23/): A pelinha solta ao lado da unha é pele, e a raiz dela continua presa em pele viva. Puxar rasga essa parte, dói, sangra um pouco e abre uma porta para bactérias. Nem sempre infecciona, mas pode. O melhor é amolecer em água morna e cortar rente, com cortador limpo.
 - [Berne: como a larva entra na pele, por que não espremer e como é a retirada](https://thewelfjournal.com.br/artigos/ap-reel-berne-por-dentro-2026-12-23/): Berne é a larva da mosca Dermatobia hominis, que cresce por semanas dentro da pele e respira por um furinho. Parece uma espinha que não some, com líquido e sensação de algo se mexendo. Não esprema: a larva pode se romper lá dentro. A retirada é feita no serviço de saúde, em geral com anestesia local e pinça.
@@ -59,7 +60,6 @@
 - [Justiça argentina define quem responde pela morte de Maradona](https://thewelfjournal.com.br/artigos/ap-maradona-condenacao-2026-12-22/): A Justiça argentina decidiu quem responde pela morte de Maradona, seis anos depois. O julgamento começou em abril, teve 51 audiências e ouviu 76 testemunhas. Segundo os juízes, o que separa as penas é o que cada um sabia do risco, o dever assumido e o que podia fazer para intervir.
 - [OMS vê quase nenhuma mudança na atividade de adolescentes em 15 anos](https://thewelfjournal.com.br/artigos/ap-adolescente-parado-2026-12-21/): A quantidade de movimento dos adolescentes quase não mudou em 15 anos, segundo comparação da Organização Mundial da Saúde publicada em novembro de 2026. Os dados vêm de relatos dos próprios jovens sobre os dias em que se mexeram, colhidos em sua maioria em escolas, e a memória pode falhar.
 - [Um em quatro adolescentes não teve dia ativo na semana, diz OMS](https://thewelfjournal.com.br/artigos/adolescente-parado-2026-12-21/): Um em cada quatro adolescentes de 11 a 17 anos disse não ter feito 60 minutos de atividade física em nenhum dia da semana anterior. A Organização Mundial da Saúde divulgou a estimativa em 9 de novembro de 2026, com base em 389 pesquisas de 140 países e mais de 3,2 milhões de jovens.
-- [Fila da UPA: quem define quantos médicos atendem e quem monta a escala](https://thewelfjournal.com.br/artigos/fila-da-upa-quem-monta-a-escala-2026-12-22/): O gestor público define o tamanho da equipe da UPA, e o diretor técnico, que é médico, organiza a escala do plantão. O Conselho Federal de Medicina usa até 3 pacientes por hora por médico como base para o cálculo. O dinheiro vem da União, do estado e do município.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
