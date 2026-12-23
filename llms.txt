@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 82 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 83 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Protetor solar: o que ele faz na pele e por que precisa ser reaplicado](https://thewelfjournal.com.br/artigos/ap-reel-protetor-solar-por-dentro-2026-12-22/): O protetor solar absorve boa parte da radiação ultravioleta antes que ela chegue às células da pele. Isso vale também para o filtro mineral. A camada se desfaz com suor, óleo e atrito, e por isso o Ministério da Saúde orienta reaplicar a cada duas horas de exposição ao sol.
 - [Levou bolada no dedo? Veja o que rasga](https://thewelfjournal.com.br/artigos/ap-reel-bolada-no-dedo-por-dentro-2026-12-22/): Na bolada, a junta do meio do dedo dobra para trás e o ligamento pode esticar ou rasgar, mesmo sem fratura. O dedo incha e fica roxo. Tire os anéis logo, ponha gelo enrolado em pano e procure atendimento se a dor e o inchaço passarem de 48 horas. Dedo torto, azulado ou dormente é caso de pronto-socorro.
 - [Mordida de sanguessuga: por que sangra por horas e como tirar o bicho sem machucar](https://thewelfjournal.com.br/artigos/ap-reel-sanguessuga-por-dentro-2026-12-22/): A mordida de sanguessuga sangra por horas porque a saliva do bicho atrapalha a coagulação. Num estudo com 7 voluntários, a média foi de 10 horas. Para tirar, não puxe à força: passe um objeto plano, como um cartão, rente à pele até a ventosa soltar. Depois, comprima com pano limpo.
 - [Por que a afta dói, o que é a camada branca e quanto tempo ela dura](https://thewelfjournal.com.br/artigos/ap-reel-afta-por-dentro-2026-12-22/): A afta é uma ferida rasa na parte macia da boca. A explicação mais aceita é que a defesa do corpo ataca a própria mucosa, às vezes depois de uma mordida. A camada branca é fibrina, não pus. A comum some sozinha em 10 a 14 dias. Ferida que passa de 3 semanas precisa ser examinada.
@@ -59,7 +60,6 @@
 - [OMS estima que quase um terço dos adultos se movimenta pouco](https://thewelfjournal.com.br/artigos/ap-5-sinais-do-sedentarismo-2026-12-21/): Quase um terço dos adultos do mundo se movimenta menos do que o recomendado, segundo a Organização Mundial da Saúde (OMS). A meta para adultos é de pelo menos 150 minutos de atividade moderada por semana. Para a organização, qualquer quantidade é melhor do que nenhuma. Este é um texto editorial, sem estudo único.
 - [Risco para o coração não acompanha na mesma proporção os cigarros](https://thewelfjournal.com.br/artigos/ap-eu-so-fumo-de-vez-em-quando-2026-12-22/): Fumar só de vez em quando não deve ser visto como inofensivo. Uma análise de 141 estudos que observaram pessoas mostrou que o risco para o coração não cai na mesma proporção do número de cigarros. Por isso, cortar pela metade ajuda menos do que parece, e a meta indicada é parar de fumar.
 - [Estudo associa uso intenso de celular a dor forte nas costas](https://thewelfjournal.com.br/artigos/ap-celular-e-dor-nas-costas-2026-12-21/): Um estudo japonês publicado em 2026 associou a faixa mais alta de uso do celular a dor forte nas costas. Entre 2 e 3 horas por dia, só a dor leve era mais frequente. Os participantes informaram pela internet o tempo de tela e a dor, o que limita as conclusões.
-- [Estados Unidos liberam Khondaya para casos graves da doença de Sjögren](https://thewelfjournal.com.br/artigos/ap-eua-aprovam-remedio-para-sjogren-2026-12-21/): Os Estados Unidos liberaram em 15 de dezembro de 2026 o Khondaya (ianalumabe), apenas para adultos com a forma grave da doença de Sjögren. Nos casos graves, a diferença para o placebo só ficou clara quando dois estudos foram somados. A bula traz alertas sobre infecção e câncer.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
