@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 190 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 191 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 36 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
@@ -26,10 +26,12 @@
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 9 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 5 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 23 artigo(s)
-- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 9 artigo(s)
+- [Estética](https://thewelfjournal.com.br/editoria/estetica/): 10 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Disputa sobre harmonização facial feita por dentistas chega ao STJ](https://thewelfjournal.com.br/artigos/ap-harmonizacao-facial-no-stj-2026-12-23/): A disputa sobre harmonização facial por dentistas chegou ao Superior Tribunal de Justiça (STJ). A ação, aberta por entidades médicas, foi rejeitada na primeira instância, e o resultado mudou no recurso. O Conselho Federal de Odontologia disse ao STJ que a decisão afetaria a análise de 580 pedidos de registro de especialista.
+- [Aviso do CFM sobre ozonioterapia cita limites legais de cada profissão](https://thewelfjournal.com.br/artigos/ap-cfm-e-ozonioterapia-2026-12-23/): O Conselho Federal de Medicina (CFM) afirma, em esclarecimento de 2026, que cada profissão deve respeitar suas competências legais na ozonioterapia, tratamento complementar com ozônio. A lei exige aparelho regularizado na Anvisa e paciente informado. A regra de que só médico pode indicar o procedimento é discutida na Justiça Federal.
 - [3.000 flexões em 30 dias: o que se sabe sobre o que muda no músculo](https://thewelfjournal.com.br/artigos/ap-reel-flexao-por-dentro-2026-12-23/): Não encontramos estudo que tenha testado 100 flexões por dia durante 30 dias. Pesquisas com outros treinos de força indicam uma sequência: pequenas lesões e dor no começo, depois ganho de força com ajuda do nervo e, por último, crescimento do músculo. Começar com poucas repetições e subir aos poucos é mais seguro.
 - [Colágeno não substitui proteína completa para quem busca ganhar músculo](https://thewelfjournal.com.br/artigos/ap-whey-ou-colageno-2026-12-22/): Em um teste entre os dois pós, o músculo cresceu mais com whey do que com colágeno reforçado com leucina. Já uma revisão de 19 estudos com adultos saudáveis achou ganho de massa magra com colágeno, com certeza moderada. Para ganhar músculo, vale somar proteína de boa qualidade, em quantidade suficiente, com musculação.
 - [Presidente do Tribunal de Mato Grosso muda quadro da insalubridade em Cuiabá](https://thewelfjournal.com.br/artigos/ap-insalubridade-medicos-cuiaba-2026-12-22/): O presidente do Tribunal de Justiça de Mato Grosso, José Zuquim Nogueira, considerou que manter os percentuais antigos do adicional de insalubridade compromete recursos da rede municipal de saúde de Cuiabá. Servidores que contestaram o novo cálculo na prefeitura continuam com o pagamento protegido. O processo ainda aguarda manifestação do sindicato e parecer.
@@ -58,8 +60,6 @@
 - [O que a cera faz com a raiz do pelo, e como ele volta a crescer](https://thewelfjournal.com.br/artigos/ap-reel-depilacao-com-cera-por-dentro-2026-12-22/): A cera arranca o pelo inteiro, muitas vezes com pedaços da raiz, e deixa o canal vazio e irritado. O canal se refaz e um pelo novo cresce em algumas semanas. Quem toma isotretinoína, ou parou há menos de 6 meses, não deve usar cera, porque a pele pode rasgar.
 - [Por que o ouvido apita depois de um estouro](https://thewelfjournal.com.br/artigos/ap-reel-zumbido-no-ouvido-por-dentro-2026-12-22/): O som muito forte machuca as células do ouvido interno que transformam vibração em sinal para o cérebro. A explicação mais aceita, ainda em estudo, é que o ouvido passa a mandar menos sinal e o cérebro reage aumentando o volume. O resultado é um som que não vem de fora: o zumbido.
 - [O que tem dentro da bolha de queimadura](https://thewelfjournal.com.br/artigos/ap-reel-bolha-de-queimadura-por-dentro-2026-12-22/): A bolha de queimadura tem um líquido que escapa dos vasos de sangue. O calor solta a camada de cima da pele da camada de baixo, e esse líquido ocupa o espaço. Enquanto isso, uma pele nova cresce por baixo. A orientação é resfriar com água corrente e não furar.
-- [O que o frio extremo faz com os seus dedos, por dentro](https://thewelfjournal.com.br/artigos/ap-reel-congelamento-da-pele-por-dentro-2026-12-22/): No frio extremo, os vasos dos dedos se fecham e, se o tecido congela, formam-se cristais de gelo que ferem as células. Ao descongelar, o sangue pode coagular e surgem bolhas. Não esfregue, não use calor direto e procure atendimento. Sem dano aos vasos, a recuperação completa é possível.
-- [Protetor solar: o que ele faz na pele e por que precisa ser reaplicado](https://thewelfjournal.com.br/artigos/ap-reel-protetor-solar-por-dentro-2026-12-22/): O protetor solar absorve boa parte da radiação ultravioleta antes que ela chegue às células da pele. Isso vale também para o filtro mineral. A camada se desfaz com suor, óleo e atrito, e por isso o Ministério da Saúde orienta reaplicar a cada duas horas de exposição ao sol.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
