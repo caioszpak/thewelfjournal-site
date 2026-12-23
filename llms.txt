@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 77 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 78 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [O que a água-viva faz na sua pele, e por que água doce pode piorar](https://thewelfjournal.com.br/artigos/ap-reel-agua-viva-por-dentro-2026-12-22/): O tentáculo da água-viva e da caravela tem cápsulas microscópicas que disparam tubos com veneno quando encostam na pele. Água doce pode disparar as que sobraram. O Ministério da Saúde orienta compressa com água do mar gelada, retirada dos tentáculos, vinagre sem esfregar e avaliação médica.
 - [Unha encravada: o que acontece dentro do dedo e por que só melhora quando a ponta sai](https://thewelfjournal.com.br/artigos/ap-reel-unha-encravada-por-dentro-2026-12-22/): A unha encrava quando a borda entra na pele ao redor, em geral no dedão. O corpo reage como se fosse uma farpa, e a área pode infeccionar. A melhora vem quando a ponta deixa de machucar. Se houver pus, dor forte ou febre, o caso é de consultório, não de alicate em casa.
 - [Tiro na coxa: o que a bala faz por dentro e por que muitas vezes ela fica no corpo](https://thewelfjournal.com.br/artigos/ap-reel-tiro-por-dentro-2026-12-22/): A bala abre um túnel e, por um instante, empurra o tecido em volta, que também se machuca. Nem toda bala é retirada, porque tirar pode causar mais dano. Fora do hospital, a orientação é ligar para o 192, apertar a ferida com pano limpo e não tentar remover nada.
 - [Facada na coxa: por que não se puxa a faca e como o corpo fecha o caminho dela](https://thewelfjournal.com.br/artigos/ap-reel-facada-por-dentro-2026-12-22/): Não se puxa a faca, segundo o protocolo do SAMU. Ela pode estar tampando o vaso que cortou. A orientação é não mexer nela, apertar ao lado se houver sangramento e ligar para o 192. A retirada fica para o hospital, onde a equipe consegue controlar a hemorragia.
@@ -59,7 +60,6 @@
 - [Café tarde pode acompanhar noite pior mesmo quando o sono vem](https://thewelfjournal.com.br/artigos/ap-ultimo-cafe-9-horas-antes-2026-12-21/): A cafeína mexe em mais do que a hora de pegar no sono. Na análise publicada em 2023 na Sleep Medicine Reviews, quem tomou também passou mais tempo acordado no meio da noite, ficou mais tempo no sono leve e aproveitou pior as horas na cama.
 - [Valores de pressão alta mudam conforme a diretriz consultada](https://thewelfjournal.com.br/artigos/ap-tabela-de-pressao-arterial-2026-12-21/): Categorias e metas de pressão arterial variam entre as diretrizes brasileira (2025), europeia (2024) e americana (2025). A americana já chama de hipertensão a pressão a partir de 130 por 80. A forma de medir também interfere no resultado, por isso vale anotar onde e como o número foi obtido.
 - [Envelhecimento, saúde mental, peso e câncer mexem com a carreira médica](https://thewelfjournal.com.br/artigos/ap-7-areas-da-medicina-em-alta-2026-12-21/): A idade da população, a saúde mental, o peso e o câncer são os temas que devem mudar o mercado médico nos próximos anos, segundo leitura editorial do The Welf Journal. Área em alta, porém, não garante vaga nem salário maior. A lista não é uma previsão oficial.
-- [Osteossarcoma: o que é o câncer que nasce no osso e quais sinais levar ao médico](https://thewelfjournal.com.br/artigos/ap-reel-osteossarcoma-por-dentro-2026-12-22/): Osteossarcoma é um câncer raro que nasce no osso, mais comum na adolescência e muitas vezes perto do joelho. Os sinais são dor em um osso que não passa ou piora, inchaço, caroço e mancar. A confirmação é por biópsia. O tratamento junta quimioterapia e cirurgia, muitas vezes sem amputação.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
