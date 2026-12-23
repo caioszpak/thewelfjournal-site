@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 35 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 101 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 102 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 168 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Por que a pele arrepia no frio, e o músculo que levanta cada pelo](https://thewelfjournal.com.br/artigos/ap-reel-arrepio-por-dentro-2026-12-23/): A pele arrepia porque um músculo minúsculo, preso a cada pelo, encurta e puxa o pelo para cima. A pele em volta forma a bolinha. Quem manda é um nervo automático, acionado por frio, toque ou emoção. Quase sempre é normal e passa sozinho.
 - [O que o gelo seco faz com a pele em segundos](https://thewelfjournal.com.br/artigos/ap-reel-gelo-seco-na-pele-por-dentro-2026-12-23/): O gelo seco está a cerca de 79 graus negativos e pode congelar a pele em poucos segundos. As células de cima morrem e, quando o calor volta, sobe uma bolha. Afaste do gelo, não esfregue, não use calor direto, não estoure a bolha em casa e procure atendimento.
 - [Lagarta que queima: o que ela faz na pele e quando ir ao hospital](https://thewelfjournal.com.br/artigos/ap-reel-lagarta-que-queima-por-dentro-2026-12-23/): A lagarta que queima tem cerdas com veneno, que furam a pele ao toque. Na maioria dos casos a dor passa em cerca de 24 horas. A exceção é a Lonomia, que pode levar a sangramento horas depois. Suspeita dela pede serviço de saúde, mesmo com a pele já melhor.
 - [Mordeu a língua? O que acontece por dentro e quando precisa de ponto](https://thewelfjournal.com.br/artigos/ap-reel-mordida-na-lingua-por-dentro-2026-12-23/): A maioria dos cortes na língua fecha sem ponto. Na hora, aperte com gaze ou pano limpo por 10 minutos, sem ficar olhando, e enxágue com água fria. Procure atendimento se o sangue não parar em 10 minutos, se o corte for fundo, maior que 2 cm ou atravessar a borda da língua.
@@ -59,7 +60,6 @@
 - [Tiro na coxa: o que a bala faz por dentro e por que muitas vezes ela fica no corpo](https://thewelfjournal.com.br/artigos/ap-reel-tiro-por-dentro-2026-12-22/): A bala abre um túnel e, por um instante, empurra o tecido em volta, que também se machuca. Nem toda bala é retirada, porque tirar pode causar mais dano. Fora do hospital, a orientação é ligar para o 192, apertar a ferida com pano limpo e não tentar remover nada.
 - [Facada na coxa: por que não se puxa a faca e como o corpo fecha o caminho dela](https://thewelfjournal.com.br/artigos/ap-reel-facada-por-dentro-2026-12-22/): Não se puxa a faca, segundo o protocolo do SAMU. Ela pode estar tampando o vaso que cortou. A orientação é não mexer nela, apertar ao lado se houver sangramento e ligar para o 192. A retirada fica para o hospital, onde a equipe consegue controlar a hemorragia.
 - [Cãibra na panturrilha: o que acontece dentro do músculo até ele soltar](https://thewelfjournal.com.br/artigos/ap-reel-caibra-por-dentro-2026-12-22/): Na cãibra, o nervo dispara sem comando e a fibra do músculo se enche de cálcio. Ela encurta, endurece e aperta os vasos ao redor. Quando o sinal para, o cálcio volta para a bolsa e a fibra solta. Alongar devagar é o alívio com melhor respaldo. A origem do disparo ainda é discutida.
-- [Medicina de Família lidera ganho de vagas ocupadas na residência](https://thewelfjournal.com.br/artigos/ap-medico-demais-no-brasil-2026-12-22/): O Brasil passou de 607 mil médicos, mas a situação varia conforme a especialidade e o lugar. Entre 2018 e 2024, Medicina de Família e Comunidade foi a área que mais ganhou vagas ocupadas no 1º ano de residência, com 751 a mais. Cirurgia Oncológica e Radioterapia encolheram.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
