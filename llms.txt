@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 105 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 170 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 171 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 9 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Residência no Distrito Federal recebe recursos até 23 de dezembro](https://thewelfjournal.com.br/artigos/ap-residencia-ses-df-notas-2026-12-23/): O resultado da prova objetiva de residência médica 2027 da Secretaria de Saúde do Distrito Federal ainda é preliminar. O prazo para recorrer vai até as 22h de 23 de dezembro, pelo Ambiente do Candidato, no site do IADES. Cada pessoa pode enviar um recurso, apenas sobre a contagem dos pontos.
 - [Disputa sobre harmonização facial feita por dentistas chega ao STJ](https://thewelfjournal.com.br/artigos/ap-harmonizacao-facial-no-stj-2026-12-23/): A disputa sobre harmonização facial por dentistas chegou ao Superior Tribunal de Justiça (STJ). A ação, aberta por entidades médicas, foi rejeitada na primeira instância, e o resultado mudou no recurso. O Conselho Federal de Odontologia disse ao STJ que a decisão afetaria a análise de 580 pedidos de registro de especialista.
 - [Aviso do CFM sobre ozonioterapia cita limites legais de cada profissão](https://thewelfjournal.com.br/artigos/ap-cfm-e-ozonioterapia-2026-12-23/): O Conselho Federal de Medicina (CFM) afirma, em esclarecimento de 2026, que cada profissão deve respeitar suas competências legais na ozonioterapia, tratamento complementar com ozônio. A lei exige aparelho regularizado na Anvisa e paciente informado. A regra de que só médico pode indicar o procedimento é discutida na Justiça Federal.
 - [3.000 flexões em 30 dias: o que se sabe sobre o que muda no músculo](https://thewelfjournal.com.br/artigos/ap-reel-flexao-por-dentro-2026-12-23/): Não encontramos estudo que tenha testado 100 flexões por dia durante 30 dias. Pesquisas com outros treinos de força indicam uma sequência: pequenas lesões e dor no começo, depois ganho de força com ajuda do nervo e, por último, crescimento do músculo. Começar com poucas repetições e subir aos poucos é mais seguro.
@@ -59,7 +60,6 @@
 - [Pisar num prego: o perigo não é a ferrugem, é a bactéria que entra no furo](https://thewelfjournal.com.br/artigos/ap-reel-prego-no-pe-por-dentro-2026-12-22/): A ferrugem não causa tétano. A doença vem de uma bactéria que pode estar no prego limpo ou no enferrujado, e o furo fundo e estreito é o tipo de ferida em que ela se desenvolve. Se o prego está preso, não puxe. Se já saiu, lave e procure o serviço de saúde para avaliar vacina ou soro.
 - [O que a cera faz com a raiz do pelo, e como ele volta a crescer](https://thewelfjournal.com.br/artigos/ap-reel-depilacao-com-cera-por-dentro-2026-12-22/): A cera arranca o pelo inteiro, muitas vezes com pedaços da raiz, e deixa o canal vazio e irritado. O canal se refaz e um pelo novo cresce em algumas semanas. Quem toma isotretinoína, ou parou há menos de 6 meses, não deve usar cera, porque a pele pode rasgar.
 - [Por que o ouvido apita depois de um estouro](https://thewelfjournal.com.br/artigos/ap-reel-zumbido-no-ouvido-por-dentro-2026-12-22/): O som muito forte machuca as células do ouvido interno que transformam vibração em sinal para o cérebro. A explicação mais aceita, ainda em estudo, é que o ouvido passa a mandar menos sinal e o cérebro reage aumentando o volume. O resultado é um som que não vem de fora: o zumbido.
-- [O que tem dentro da bolha de queimadura](https://thewelfjournal.com.br/artigos/ap-reel-bolha-de-queimadura-por-dentro-2026-12-22/): A bolha de queimadura tem um líquido que escapa dos vasos de sangue. O calor solta a camada de cima da pele da camada de baixo, e esse líquido ocupa o espaço. Enquanto isso, uma pele nova cresce por baixo. A orientação é resfriar com água corrente e não furar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
