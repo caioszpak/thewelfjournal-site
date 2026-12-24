@@ -9,7 +9,7 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 193 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 36 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 37 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 55 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Tomógrafo de mama dispensa o aperto, mas não substitui a mamografia](https://thewelfjournal.com.br/artigos/mamografia-sem-apertar-2026-12-24/): O tomógrafo de mama examina sem apertar, com a mulher deitada de bruços, em 10 segundos. A FDA, agência que regula aparelhos nos Estados Unidos, aprovou o uso em 2015 só para investigar sintoma ou exame alterado, junto com a mamografia. Ele não foi liberado para rastrear câncer em quem não tem queixa.
 - [Estudo associa turno longo de anestesista a um pouco mais de mortes no hospital](https://thewelfjournal.com.br/artigos/anestesista-ha-16-horas-em-sala-2026-12-24/): Cirurgias com anestesista há 16 horas ou mais em sala foram associadas a 1,3% de mortes no hospital, contra 1,0% nos outros turnos. O estudo observou 1,6 milhão de cirurgias nos Estados Unidos. No resultado principal, que somava morte e complicação grave, a diferença pode ser acaso. Ele não prova causa.
 - [Fevereiro de 2026 trouxe regra sobre inteligência artificial na medicina](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-fevereiro-2026-12-26/): Em fevereiro de 2026, o Conselho Federal de Medicina criou regras para o uso de inteligência artificial por médicos. O mês também teve proteção contra bronquiolite para prematuros no SUS, início da troca de insulina e alerta da Anvisa sobre pancreatite e canetas emagrecedoras. Este é um texto editorial, sem estudo único.
 - [Patente do Ozempic expira no Brasil e abre espaço a concorrentes](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-marco-2026-12-27/): A patente da semaglutida, princípio ativo do Ozempic, expirou no Brasil em 20 de março de 2026. Isso abre caminho para versões mais baratas, que só chegam às farmácias após registro na Anvisa. O mês teve ainda alerta sobre cúrcuma concentrada. O texto é editorial, baseado em fontes oficiais e jornalísticas.
@@ -59,7 +60,6 @@
 - [Fratura na canela: como o osso se refaz e quanto tempo leva para firmar](https://thewelfjournal.com.br/artigos/ap-reel-fratura-na-canela-por-dentro-2026-12-23/): O sangue da fratura vira coágulo, depois uma ponte de cartilagem e, por fim, osso novo. A canela costuma levar alguns meses para firmar, e a reforma do osso pode seguir por anos. Na hora do acidente, não mexa a perna nem apoie o peso.
 - [MEC renova autorização para bônus de vagas do Prouni em Medicina](https://thewelfjournal.com.br/artigos/ap-mec-renova-atalho-do-prouni-para-medicina-2026-12-22/): O Ministério da Educação renovou a autorização para o bônus de vagas do Prouni em Medicina e Direito. A Portaria nº 669, publicada em 21 de dezembro de 2026, atende instituições sem autonomia universitária. Só contam as bolsas obrigatórias, integrais ou parciais, que estejam ocupadas.
 - [Calculadora de risco de infarto compara números com adultos dos EUA](https://thewelfjournal.com.br/artigos/ap-calculadora-de-risco-de-infarto-2026-12-23/): A calculadora PREVENT não adivinha o futuro. Ela compara os dados de uma pessoa com o que aconteceu com muita gente parecida, a partir de um estudo com mais de 6 milhões de adultos dos Estados Unidos. A diretriz brasileira de colesterol de 2025 passou a usar essa ferramenta.
-- [AgSUS não devolve taxa de inscrição em seleção de médico de família](https://thewelfjournal.com.br/artigos/ap-500-vagas-medico-de-familia-agsus-2026-12-22/): A AgSUS, agência de apoio à gestão do Sistema Único de Saúde, informa em edital que a taxa da seleção para médico de família não é devolvida, salvo se todo o processo for anulado. Das vagas imediatas, 325 são de ampla concorrência e as demais são reservadas. O resultado final está previsto para 5 de março.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
