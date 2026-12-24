@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 192 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 193 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 36 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
@@ -23,13 +23,15 @@
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 171 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
-- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 9 artigo(s)
+- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 5 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 23 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 11 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Inglaterra mantém metformina em destaque no início do tratamento do diabetes](https://thewelfjournal.com.br/artigos/ap-metformina-diretriz-2026-12-22/): A diretriz da rede pública da Inglaterra, atualizada em fevereiro de 2026, manteve a metformina em destaque desde o início do tratamento do diabetes tipo 2. Para a maioria dos adultos, a indicação é combiná-la com uma gliflozina, outra classe de remédio. O uso pede acompanhamento dos rins.
+- [Macacos não transmitem mpox a pessoas, apesar do antigo nome da doença](https://thewelfjournal.com.br/artigos/ap-5-boatos-sobre-mpox-2026-12-23/): Macacos não passam mpox para as pessoas. O nome antigo surgiu porque o vírus foi visto primeiro em macacos de pesquisa. Os sinais mais comuns são feridas na pele, febre, ínguas, dor de cabeça e cansaço. A maioria dos casos é leve ou moderada. A camisinha não protege por completo.
 - [Plantão médico em SP: quanto ele compra hoje e em 2008](https://thewelfjournal.com.br/artigos/ap-o-plantao-medico-em-sp-medido-em-big-mac-2026-12-24/): O Estado de São Paulo pagava R$ 660 por 12 horas de plantão extra em 2008 e hoje paga R$ 1.194 no pronto-socorro geral. O valor subiu, mas compra menos: eram 88 Big Macs e agora são menos de 50. Para empatar com a inflação, teria que ser de R$ 1.795.
 - [Médicos de UPAs do Rio param contra corte no valor do plantão](https://thewelfjournal.com.br/artigos/ap-greve-medicos-upas-rio-2026-12-23/): Médicos de UPAs do Rio começaram uma paralisação em 30 de novembro, quando novos contratos passaram a pagar menos pelo plantão. O sindicato da categoria aponta corte entre 18% e 28%, conforme a escala. Urgências e emergências seguem atendidas. Governo do estado e Fundação Saúde dizem que continuam negociando.
 - [Câncer de pele é o tumor mais comum registrado no Brasil](https://thewelfjournal.com.br/artigos/ap-rafael-portugal-cancer-de-pele-2026-12-23/): O câncer de pele é o tumor mais comum no Brasil, com cerca de 30% dos casos registrados, segundo o Instituto Nacional de Câncer. A maioria tem altas chances de controle e cura quando achada cedo. Ferida que não cicatriza deve ser mostrada a um dermatologista.
@@ -58,8 +60,6 @@
 - [Picada de jararaca: o que o veneno faz no pé e o que fazer até o hospital](https://thewelfjournal.com.br/artigos/ap-reel-picada-de-jararaca-por-dentro-2026-12-23/): O veneno da jararaca lesa vasos pequenos, causa inchaço e mancha roxa e, em parte dos casos, morte de tecido. O tratamento específico é o soro, no hospital, o mais cedo possível. Até lá: repouso, perna ou braço elevado, sem torniquete, sem corte e sem sugar o local.
 - [Por que o sorvete dói na testa](https://thewelfjournal.com.br/artigos/ap-reel-dor-do-sorvete-por-dentro-2026-12-22/): O cérebro não congela. Quando algo muito gelado encosta no céu da boca, os nervos da região disparam e a dor aparece longe dali, em geral na testa ou dos lados da cabeça. Ela é real, mas curta: em um estudo com 618 pessoas, quase sempre passou em menos de 30 segundos.
 - [Verruga na sola do pé: o que são os pontos pretos e por que ela não é um calo](https://thewelfjournal.com.br/artigos/ap-reel-verruga-na-sola-do-pe-por-dentro-2026-12-22/): Os pontos pretos são vasinhos de sangue entupidos dentro da casca, e ajudam a separar a verruga do calo. A verruga na sola do pé vem de um vírus que entra por uma falha na pele. Muitas somem sozinhas, em meses ou até anos, e podem voltar. Não corte nem queime em casa.
-- [Por que o braço formiga quando você acorda em cima dele](https://thewelfjournal.com.br/artigos/ap-reel-braco-dormente-por-dentro-2026-12-22/): O braço formiga porque o peso do corpo apertou os vasos e o nervo passou a receber menos sangue. Quando você tira o peso, o sangue volta e as fibras do nervo disparam sozinhas por um tempo. Costuma passar em minutos. Se volta sempre, demora a passar ou vem com fraqueza, procure avaliação.
-- [Estresse deixa o cabelo branco? O que foi visto em camundongo e em gente](https://thewelfjournal.com.br/artigos/ap-reel-cabelo-branco-por-dentro-2026-12-22/): Em camundongos, sim: o estresse forte esgotou as células que repõem a cor do pelo, e a perda foi permanente. Em gente, um estudo com 14 pessoas viu alguns fios brancos escurecerem de novo, às vezes em fases mais calmas. Idade e família pesam mais.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
