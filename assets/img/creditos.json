@@ -2402,5 +2402,11 @@
     "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-03/patente-da-semaglutida-cai-nesta-sexta-feira-entenda",
     "tipo": "fonte",
     "imagem_original": "https://imagens.ebc.com.br/WWEe1_RaolsURh8H4dUB0TRFO8w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/16/2025-04-07t154806z_253065729_rc2kh6a5tq46_rtrmadp_3_novo-nordisk-brazil-investment.jpg?itok=U9cwnJ-C"
+  },
+  "artigos/ap-retrospectiva-2026-fevereiro-2026-12-26-fonte.jpg": {
+    "fonte": "OMS",
+    "pagina": "https://www.who.int/news/item/03-02-2026-four-in-ten-cancer-cases-could-be-prevented-globally",
+    "tipo": "fonte",
+    "imagem_original": "https://cdn.who.int/media/images/default-source/topics/diseases-and-conditions/cancer/cancer-campaign-launch_pr_who-_-gilles-reboux.tmb-1200v.jpg?sfvrsn=4ce7dc5f_5"
   }
 }

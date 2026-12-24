@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 105 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 181 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 182 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Fevereiro de 2026 trouxe regra sobre inteligência artificial na medicina](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-fevereiro-2026-12-26/): Em fevereiro de 2026, o Conselho Federal de Medicina criou regras para o uso de inteligência artificial por médicos. O mês também teve proteção contra bronquiolite para prematuros no SUS, início da troca de insulina e alerta da Anvisa sobre pancreatite e canetas emagrecedoras. Este é um texto editorial, sem estudo único.
 - [Patente do Ozempic expira no Brasil e abre espaço a concorrentes](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-marco-2026-12-27/): A patente da semaglutida, princípio ativo do Ozempic, expirou no Brasil em 20 de março de 2026. Isso abre caminho para versões mais baratas, que só chegam às farmácias após registro na Anvisa. O mês teve ainda alerta sobre cúrcuma concentrada. O texto é editorial, baseado em fontes oficiais e jornalísticas.
 - [SUS adota teste de fezes para rastrear câncer de intestino](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-maio-2026-12-28/): Em maio de 2026, o SUS adotou um teste de fezes feito em casa como exame de referência para rastrear câncer de intestino em pessoas de 50 a 75 anos sem sintomas. No mesmo mês, a Organização Mundial da Saúde declarou emergência por ebola. O texto é editorial, baseado em fontes oficiais e jornalísticas.
 - [Estatuto do Paciente garante prontuário médico gratuito nas redes pública e privada](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-abril-2026-12-27/): Em abril de 2026, o Estatuto dos Direitos do Paciente virou lei e garantiu ver e copiar o prontuário sem pagar nem justificar, na rede pública e privada. No mês, os casos prováveis de dengue acumulados no ano apareceram 75% abaixo dos de 2025. O texto é editorial, baseado em fontes oficiais e jornalísticas.
@@ -59,7 +60,6 @@
 - [Calculadora de risco de infarto compara números com adultos dos EUA](https://thewelfjournal.com.br/artigos/ap-calculadora-de-risco-de-infarto-2026-12-23/): A calculadora PREVENT não adivinha o futuro. Ela compara os dados de uma pessoa com o que aconteceu com muita gente parecida, a partir de um estudo com mais de 6 milhões de adultos dos Estados Unidos. A diretriz brasileira de colesterol de 2025 passou a usar essa ferramenta.
 - [AgSUS não devolve taxa de inscrição em seleção de médico de família](https://thewelfjournal.com.br/artigos/ap-500-vagas-medico-de-familia-agsus-2026-12-22/): A AgSUS, agência de apoio à gestão do Sistema Único de Saúde, informa em edital que a taxa da seleção para médico de família não é devolvida, salvo se todo o processo for anulado. Das vagas imediatas, 325 são de ampla concorrência e as demais são reservadas. O resultado final está previsto para 5 de março.
 - [Amputação da ponta do dedo: como o corpo cicatriza e o que fazer num acidente](https://thewelfjournal.com.br/artigos/ap-reel-amputacao-do-dedo-por-dentro-2026-12-23/): Depois da amputação, o sangue coagula, as células de defesa limpam a área e a pele nova dá a volta na ponta. O dedo fica mais curto e não cresce de novo. Em acidente, aperte o ferimento, ligue 192 e guarde a parte cortada sem encostar no gelo.
-- [O que a formiga lava-pés faz na sua pele, e por que não estourar a bolinha](https://thewelfjournal.com.br/artigos/ap-reel-formiga-lava-pes-por-dentro-2026-12-23/): A formiga lava-pés prende a pele com a mandíbula e ferroa em volta, com um veneno oleoso que mata células. Em cerca de 24 horas surge uma bolinha de pus sem bactéria. O cuidado é sair do formigueiro, fazer compressa fria e não coçar nem estourar. Falta de ar ou desmaio é emergência: 192.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
