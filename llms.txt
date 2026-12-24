@@ -11,7 +11,7 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 193 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 36 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 55 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 124 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 82 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 105 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 45 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 179 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 181 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Patente do Ozempic expira no Brasil e abre espaço a concorrentes](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-marco-2026-12-27/): A patente da semaglutida, princípio ativo do Ozempic, expirou no Brasil em 20 de março de 2026. Isso abre caminho para versões mais baratas, que só chegam às farmácias após registro na Anvisa. O mês teve ainda alerta sobre cúrcuma concentrada. O texto é editorial, baseado em fontes oficiais e jornalísticas.
+- [SUS adota teste de fezes para rastrear câncer de intestino](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-maio-2026-12-28/): Em maio de 2026, o SUS adotou um teste de fezes feito em casa como exame de referência para rastrear câncer de intestino em pessoas de 50 a 75 anos sem sintomas. No mesmo mês, a Organização Mundial da Saúde declarou emergência por ebola. O texto é editorial, baseado em fontes oficiais e jornalísticas.
+- [Estatuto do Paciente garante prontuário médico gratuito nas redes pública e privada](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-abril-2026-12-27/): Em abril de 2026, o Estatuto dos Direitos do Paciente virou lei e garantiu ver e copiar o prontuário sem pagar nem justificar, na rede pública e privada. No mês, os casos prováveis de dengue acumulados no ano apareceram 75% abaixo dos de 2025. O texto é editorial, baseado em fontes oficiais e jornalísticas.
 - [Ministério da Saúde pede canetas para obesidade no SUS](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-setembro-2026-12-30/): Em setembro de 2026, o Ministério da Saúde pediu a análise das canetas emagrecedoras para obesidade no Sistema Único de Saúde. A rede pública ainda não oferecia o tratamento. Segundo a pasta, a parcela com obesidade passou de 11,8% em 2006 para 25,7% em 2024. Até a apuração, não havia parecer localizado.
 - [Brasil pede certificado por eliminar hepatite B de mãe para filho](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-julho-2026-12-29/): Em julho de 2026, o Brasil pediu à Organização Pan-Americana da Saúde o certificado de eliminação da hepatite B transmitida de mãe para filho. Segundo o Ministério da Saúde, a taxa foi de 0,0111% em 2025, abaixo do limite internacional de 0,1%. Até a apuração do post, a certificação não havia sido localizada.
 - [Justiça anula norma de harmonização facial para dentistas em agosto](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-agosto-2026-12-29/): Em agosto de 2026, a Justiça anulou a norma que reconhecia a harmonização facial como especialidade de dentistas e suspendeu a regra da sedação profunda. O conselho de odontologia recorreu. Em dezembro, o Superior Tribunal de Justiça rejeitou o pedido para suspender a decisão sobre harmonização, que segue em vigor.
@@ -57,9 +60,6 @@
 - [AgSUS não devolve taxa de inscrição em seleção de médico de família](https://thewelfjournal.com.br/artigos/ap-500-vagas-medico-de-familia-agsus-2026-12-22/): A AgSUS, agência de apoio à gestão do Sistema Único de Saúde, informa em edital que a taxa da seleção para médico de família não é devolvida, salvo se todo o processo for anulado. Das vagas imediatas, 325 são de ampla concorrência e as demais são reservadas. O resultado final está previsto para 5 de março.
 - [Amputação da ponta do dedo: como o corpo cicatriza e o que fazer num acidente](https://thewelfjournal.com.br/artigos/ap-reel-amputacao-do-dedo-por-dentro-2026-12-23/): Depois da amputação, o sangue coagula, as células de defesa limpam a área e a pele nova dá a volta na ponta. O dedo fica mais curto e não cresce de novo. Em acidente, aperte o ferimento, ligue 192 e guarde a parte cortada sem encostar no gelo.
 - [O que a formiga lava-pés faz na sua pele, e por que não estourar a bolinha](https://thewelfjournal.com.br/artigos/ap-reel-formiga-lava-pes-por-dentro-2026-12-23/): A formiga lava-pés prende a pele com a mandíbula e ferroa em volta, com um veneno oleoso que mata células. Em cerca de 24 horas surge uma bolinha de pus sem bactéria. O cuidado é sair do formigueiro, fazer compressa fria e não coçar nem estourar. Falta de ar ou desmaio é emergência: 192.
-- [Por que a pele arrepia no frio, e o músculo que levanta cada pelo](https://thewelfjournal.com.br/artigos/ap-reel-arrepio-por-dentro-2026-12-23/): A pele arrepia porque um músculo minúsculo, preso a cada pelo, encurta e puxa o pelo para cima. A pele em volta forma a bolinha. Quem manda é um nervo automático, acionado por frio, toque ou emoção. Quase sempre é normal e passa sozinho.
-- [O que o gelo seco faz com a pele em segundos](https://thewelfjournal.com.br/artigos/ap-reel-gelo-seco-na-pele-por-dentro-2026-12-23/): O gelo seco está a cerca de 79 graus negativos e pode congelar a pele em poucos segundos. As células de cima morrem e, quando o calor volta, sobe uma bolha. Afaste do gelo, não esfregue, não use calor direto, não estoure a bolha em casa e procure atendimento.
-- [Lagarta que queima: o que ela faz na pele e quando ir ao hospital](https://thewelfjournal.com.br/artigos/ap-reel-lagarta-que-queima-por-dentro-2026-12-23/): A lagarta que queima tem cerdas com veneno, que furam a pele ao toque. Na maioria dos casos a dor passa em cerca de 24 horas. A exceção é a Lonomia, que pode levar a sangramento horas depois. Suspeita dela pede serviço de saúde, mesmo com a pele já melhor.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
