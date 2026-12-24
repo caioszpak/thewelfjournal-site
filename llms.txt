@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 55 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 124 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 125 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 82 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 36 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Saúde tem vacina suspensa e novas regras médicas em junho de 2026](https://thewelfjournal.com.br/artigos/retrospectiva-2026-junho-2026-12-28/): Em junho de 2026, a vacina do Butantan contra a dengue foi suspensa por precaução, o Conselho Federal de Medicina proibiu vantagens econômicas ligadas à contratação de médicos e vetou o preenchedor PMMA, uma comissão do Senado aprovou novo piso salarial e o SUS começou a trocar uma vacina infantil.
 - [Parecer recomenda adiar lipoaspiração e prótese estética até os 18 anos](https://thewelfjournal.com.br/artigos/plastica-antes-dos-18-2026-12-22/): A Sociedade Brasileira de Cirurgia Plástica recomenda adiar, até os 18 anos, a lipoaspiração de contorno corporal e a prótese de mama feitas só por estética. O parecer foi pedido pelo Conselho Federal de Medicina, que ainda o analisa. Por enquanto é recomendação, não regra. Cirurgias com indicação clínica podem ser avaliadas caso a caso.
 - [Tomografia de mama sem compressão não substitui a mamografia](https://thewelfjournal.com.br/artigos/ap-mamografia-sem-apertar-2026-12-24/): Existe um tomógrafo que examina a mama sem apertar, aprovado nos Estados Unidos em 2015. Ele serve para investigar sintomas ou exames alterados, junto com a mamografia, e não para rastrear câncer em quem não sente nada. No Brasil, a mamografia segue sendo o exame de referência para rastreamento.
 - [Estudos ligam escovação diária a menos pneumonia em adultos internados](https://thewelfjournal.com.br/artigos/ap-escova-de-dentes-e-pneumonia-2026-12-24/): Uma análise de 15 estudos com adultos internados encontrou 33% menos pneumonia no hospital com escovação diária. O ganho ficou claro apenas em quem usava respirador. Este texto é editorial, reúne pesquisas já publicadas e também aborda gengiva, diabetes e coração, temas em que o nível de certeza varia.
@@ -59,7 +60,6 @@
 - [Residência no Distrito Federal recebe recursos até 23 de dezembro](https://thewelfjournal.com.br/artigos/ap-residencia-ses-df-notas-2026-12-23/): O resultado da prova objetiva de residência médica 2027 da Secretaria de Saúde do Distrito Federal ainda é preliminar. O prazo para recorrer vai até as 22h de 23 de dezembro, pelo Ambiente do Candidato, no site do IADES. Cada pessoa pode enviar um recurso, apenas sobre a contagem dos pontos.
 - [Disputa sobre harmonização facial feita por dentistas chega ao STJ](https://thewelfjournal.com.br/artigos/ap-harmonizacao-facial-no-stj-2026-12-23/): A disputa sobre harmonização facial por dentistas chegou ao Superior Tribunal de Justiça (STJ). A ação, aberta por entidades médicas, foi rejeitada na primeira instância, e o resultado mudou no recurso. O Conselho Federal de Odontologia disse ao STJ que a decisão afetaria a análise de 580 pedidos de registro de especialista.
 - [Aviso do CFM sobre ozonioterapia cita limites legais de cada profissão](https://thewelfjournal.com.br/artigos/ap-cfm-e-ozonioterapia-2026-12-23/): O Conselho Federal de Medicina (CFM) afirma, em esclarecimento de 2026, que cada profissão deve respeitar suas competências legais na ozonioterapia, tratamento complementar com ozônio. A lei exige aparelho regularizado na Anvisa e paciente informado. A regra de que só médico pode indicar o procedimento é discutida na Justiça Federal.
-- [3.000 flexões em 30 dias: o que se sabe sobre o que muda no músculo](https://thewelfjournal.com.br/artigos/ap-reel-flexao-por-dentro-2026-12-23/): Não encontramos estudo que tenha testado 100 flexões por dia durante 30 dias. Pesquisas com outros treinos de força indicam uma sequência: pequenas lesões e dor no começo, depois ganho de força com ajuda do nervo e, por último, crescimento do músculo. Começar com poucas repetições e subir aos poucos é mais seguro.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
