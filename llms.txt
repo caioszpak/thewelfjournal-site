@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 54 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 123 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 124 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 82 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 36 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Plantão médico em SP: quanto ele compra hoje e em 2008](https://thewelfjournal.com.br/artigos/ap-o-plantao-medico-em-sp-medido-em-big-mac-2026-12-24/): O Estado de São Paulo pagava R$ 660 por 12 horas de plantão extra em 2008 e hoje paga R$ 1.194 no pronto-socorro geral. O valor subiu, mas compra menos: eram 88 Big Macs e agora são menos de 50. Para empatar com a inflação, teria que ser de R$ 1.795.
 - [Médicos de UPAs do Rio param contra corte no valor do plantão](https://thewelfjournal.com.br/artigos/ap-greve-medicos-upas-rio-2026-12-23/): Médicos de UPAs do Rio começaram uma paralisação em 30 de novembro, quando novos contratos passaram a pagar menos pelo plantão. O sindicato da categoria aponta corte entre 18% e 28%, conforme a escala. Urgências e emergências seguem atendidas. Governo do estado e Fundação Saúde dizem que continuam negociando.
 - [Câncer de pele é o tumor mais comum registrado no Brasil](https://thewelfjournal.com.br/artigos/ap-rafael-portugal-cancer-de-pele-2026-12-23/): O câncer de pele é o tumor mais comum no Brasil, com cerca de 30% dos casos registrados, segundo o Instituto Nacional de Câncer. A maioria tem altas chances de controle e cura quando achada cedo. Ferida que não cicatriza deve ser mostrada a um dermatologista.
 - [Segurança do estrogênio vaginal não vale para uso prolongado no rosto](https://thewelfjournal.com.br/artigos/ap-estrogenio-no-rosto-ou-retinol-2026-12-23/): O creme de estrogênio para o rosto ganhou as redes, mas a segurança do uso ginecológico em dose baixa não pode ser transferida para o uso prolongado na face. A absorção pelo corpo continua possível, e há risco de o melasma, um tipo de mancha escura na pele, surgir ou piorar.
@@ -59,7 +60,6 @@
 - [Verruga na sola do pé: o que são os pontos pretos e por que ela não é um calo](https://thewelfjournal.com.br/artigos/ap-reel-verruga-na-sola-do-pe-por-dentro-2026-12-22/): Os pontos pretos são vasinhos de sangue entupidos dentro da casca, e ajudam a separar a verruga do calo. A verruga na sola do pé vem de um vírus que entra por uma falha na pele. Muitas somem sozinhas, em meses ou até anos, e podem voltar. Não corte nem queime em casa.
 - [Por que o braço formiga quando você acorda em cima dele](https://thewelfjournal.com.br/artigos/ap-reel-braco-dormente-por-dentro-2026-12-22/): O braço formiga porque o peso do corpo apertou os vasos e o nervo passou a receber menos sangue. Quando você tira o peso, o sangue volta e as fibras do nervo disparam sozinhas por um tempo. Costuma passar em minutos. Se volta sempre, demora a passar ou vem com fraqueza, procure avaliação.
 - [Estresse deixa o cabelo branco? O que foi visto em camundongo e em gente](https://thewelfjournal.com.br/artigos/ap-reel-cabelo-branco-por-dentro-2026-12-22/): Em camundongos, sim: o estresse forte esgotou as células que repõem a cor do pelo, e a perda foi permanente. Em gente, um estudo com 14 pessoas viu alguns fios brancos escurecerem de novo, às vezes em fases mais calmas. Idade e família pesam mais.
-- [Relógio de um dia coloca os 40 anos ao meio-dia](https://thewelfjournal.com.br/artigos/ap-vida-em-24-horas-2026-12-22/): Quando uma vida de 80 anos é comparada a um único dia, cada década vale 3 horas e cada ano, 18 minutos. Nessa conta, os 20 anos caem às 6h, os 40 ao meio-dia e os 60 às 18h. É uma comparação editorial, sem estudo próprio, e não prevê quanto alguém vai viver.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
