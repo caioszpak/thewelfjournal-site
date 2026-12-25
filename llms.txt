@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 199 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 200 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 38 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 56 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 106 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 46 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 183 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 184 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Rio chega ao nível máximo de calor pela primeira vez](https://thewelfjournal.com.br/artigos/ap-calor-5-no-rio-2026-12-25/): O Rio entrou em 23 de dezembro de 2026 no Calor 5, topo da escala da prefeitura, pela primeira vez. A recomendação é beber água mesmo sem sede, fugir do sol direto das 10h às 16h e procurar atendimento diante de tontura, fraqueza ou dor de cabeça forte.
+- [MEC autoriza curso federal de Medicina em Ituiutaba, em Minas](https://thewelfjournal.com.br/artigos/ap-medicina-ufu-ituiutaba-2026-12-24/): O Ministério da Educação autorizou o curso de Medicina da Universidade Federal de Uberlândia em Ituiutaba, Minas Gerais, com 60 vagas anuais. A autorização foi publicada em 23 de dezembro de 2026. A oferta começa com 30 vagas, a primeira turma entra no segundo semestre de 2027 e as 60 vagas valem a partir de 2030.
 - [Congresso derruba norma do Conanda sobre aborto legal em crianças](https://thewelfjournal.com.br/artigos/ap-congresso-norma-conanda-2026-12-24/): O Congresso suspendeu por inteiro a Resolução 258 do Conanda, que orientava o atendimento a crianças e adolescentes vítimas de violência sexual, inclusive para o aborto legal. O Decreto Legislativo 105/2026 saiu em 23 de dezembro. O aborto segue permitido em caso de estupro, risco à vida da gestante e anencefalia do feto.
 - [O que a massagem cardíaca faz dentro do peito](https://thewelfjournal.com.br/artigos/ap-reel-massagem-cardiaca-por-dentro-2026-12-25/): Na parada cardíaca, o coração deixa de bombear e o sangue para. A compressão do peito empurra o sangue para o corpo, e a volta do peito deixa o coração encher de novo. O fluxo é só uma parte do normal, mas mantém algum sangue chegando ao cérebro até o choque e a ajuda médica.
 - [Concorrência por residência médica no Enare muda muito entre especialidades](https://thewelfjournal.com.br/artigos/ap-reel-vagas-de-residencia-no-enare-2026-12-25/): A disputa por residência médica no Enare, exame nacional de seleção, muda muito de uma especialidade para outra. A comparação considera a entrada direta, que não exige residência anterior. O número de vagas precisa ser lido junto, e a relação de candidatos por vaga não informa a nota de corte.
@@ -58,8 +60,6 @@
 - [Projeto quer tornar permanente a perícia do INSS por vídeo](https://thewelfjournal.com.br/artigos/ap-pericia-do-inss-por-video-2026-12-22/): Um projeto de lei da deputada Rogéria Santos (Republicanos-BA) quer tornar permanente a perícia do INSS por vídeo. Os locais credenciados teriam de garantir conexão, equipamento adequado, apoio ao segurado e sigilo. Enquanto a proposta tramita, o atendimento remoto continua dentro das agências do INSS, com servidores como intermediários.
 - [Inglaterra mantém metformina em destaque no início do tratamento do diabetes](https://thewelfjournal.com.br/artigos/ap-metformina-diretriz-2026-12-22/): A diretriz da rede pública da Inglaterra, atualizada em fevereiro de 2026, manteve a metformina em destaque desde o início do tratamento do diabetes tipo 2. Para a maioria dos adultos, a indicação é combiná-la com uma gliflozina, outra classe de remédio. O uso pede acompanhamento dos rins.
 - [Macacos não transmitem mpox a pessoas, apesar do antigo nome da doença](https://thewelfjournal.com.br/artigos/ap-5-boatos-sobre-mpox-2026-12-23/): Macacos não passam mpox para as pessoas. O nome antigo surgiu porque o vírus foi visto primeiro em macacos de pesquisa. Os sinais mais comuns são feridas na pele, febre, ínguas, dor de cabeça e cansaço. A maioria dos casos é leve ou moderada. A camisinha não protege por completo.
-- [Plantão médico em SP: quanto ele compra hoje e em 2008](https://thewelfjournal.com.br/artigos/ap-o-plantao-medico-em-sp-medido-em-big-mac-2026-12-24/): O Estado de São Paulo pagava R$ 660 por 12 horas de plantão extra em 2008 e hoje paga R$ 1.194 no pronto-socorro geral. O valor subiu, mas compra menos: eram 88 Big Macs e agora são menos de 50. Para empatar com a inflação, teria que ser de R$ 1.795.
-- [Médicos de UPAs do Rio param contra corte no valor do plantão](https://thewelfjournal.com.br/artigos/ap-greve-medicos-upas-rio-2026-12-23/): Médicos de UPAs do Rio começaram uma paralisação em 30 de novembro, quando novos contratos passaram a pagar menos pelo plantão. O sindicato da categoria aponta corte entre 18% e 28%, conforme a escala. Urgências e emergências seguem atendidas. Governo do estado e Fundação Saúde dizem que continuam negociando.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
