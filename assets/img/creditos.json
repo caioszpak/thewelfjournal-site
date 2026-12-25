@@ -2432,5 +2432,11 @@
     "tipo": "fonte",
     "pagina": "",
     "alt": "Ilustração em pixel art do peito em corte durante a massagem cardíaca, com as mãos sobre o osso do peito e o coração logo abaixo"
+  },
+  "artigos/ap-congresso-norma-conanda-2026-12-24-fonte.jpg": {
+    "fonte": "Agência Brasil",
+    "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+    "tipo": "fonte",
+    "imagem_original": "https://imagens.ebc.com.br/RwkCxg5kyPyd4TJfvhzPlnjqIgE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/palacio_do_congresso_nacional_250620213592.jpg?itok=cKlnSdt5"
   }
 }
