@@ -13,14 +13,14 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 125 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 82 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 126 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 83 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 36 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 106 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 46 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 184 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 185 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 14 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Rio registra 41°C e aciona nível máximo de calor](https://thewelfjournal.com.br/artigos/ap-rio-41-graus-alerta-maximo-2026-12-25/): O Rio de Janeiro registrou 41°C em 23 de dezembro de 2026 e entrou pela primeira vez no Calor 5, o nível mais crítico da escala da prefeitura. Pele quente e seca, confusão mental, tontura e náusea são sinais de insolação, que pode ser fatal e exige atendimento imediato.
+- [Presunto curado lidera em sódio entre cinco carnes de ceia](https://thewelfjournal.com.br/artigos/ap-ranking-do-sal-na-ceia-2026-12-24/): Na tabela de alimentos dos Estados Unidos, 100 g de presunto curado assado têm 1.385 mg de sódio, 69% do limite diário de 2.000 mg da Organização Mundial da Saúde. O peito de peru temperado tem 397 mg, o peru ao natural, 103 mg, e o lombo de porco fresco, 59 mg.
+- [SUS fecha preço sigiloso de imunoterapia para quatro tipos de câncer](https://thewelfjournal.com.br/artigos/ap-pembrolizumabe-no-sus-2026-12-25/): O Ministério da Saúde fechou em 23 de dezembro um preço sigiloso para o pembrolizumabe, uma imunoterapia, em câncer de mama, pulmão, esôfago e colo do útero. Os novos usos ainda dependem da Conitec, comissão que avalia o que entra no SUS. O ministério estima até 18 mil beneficiados em três anos.
 - [Anvisa apura gravidez em usuárias de canetas emagrecedoras no Brasil](https://thewelfjournal.com.br/artigos/ap-canetas-e-gravidez-2026-12-24/): A Anvisa, agência que regula remédios no Brasil, acompanha seis notificações de gravidez em usuárias de canetas emagrecedoras, todas em São Paulo. Quatro envolvem tirzepatida e duas, semaglutida. Há relatos de uso de pílula ou implante. As notificações são um sinal a investigar e não mostram que a caneta teve papel nas gestações.
 - [Rio chega ao nível máximo de calor pela primeira vez](https://thewelfjournal.com.br/artigos/ap-calor-5-no-rio-2026-12-25/): O Rio entrou em 23 de dezembro de 2026 no Calor 5, topo da escala da prefeitura, pela primeira vez. A recomendação é beber água mesmo sem sede, fugir do sol direto das 10h às 16h e procurar atendimento diante de tontura, fraqueza ou dor de cabeça forte.
 - [MEC autoriza curso federal de Medicina em Ituiutaba, em Minas](https://thewelfjournal.com.br/artigos/ap-medicina-ufu-ituiutaba-2026-12-24/): O Ministério da Educação autorizou o curso de Medicina da Universidade Federal de Uberlândia em Ituiutaba, Minas Gerais, com 60 vagas anuais. A autorização foi publicada em 23 de dezembro de 2026. A oferta começa com 30 vagas, a primeira turma entra no segundo semestre de 2027 e as 60 vagas valem a partir de 2030.
@@ -57,9 +60,6 @@
 - [Nobel de Medicina premia cientistas que controlam neurônios com luz](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-outubro-2026-12-30/): Karl Deisseroth, Peter Hegemann e Georg Nagel ganharam o Nobel de Medicina de 2026 por descobertas sobre canais celulares acionados por luz e pela optogenética, técnica que permite controlar neurônios. A retrospectiva de outubro também reúne notícias sobre remédios contra o câncer, melanoma e dengue.
 - [Lei torna o Enamed requisito para exercer a medicina no Brasil](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-novembro-2026-12-31/): Uma lei sancionada em novembro de 2026 tornou o Enamed, prova nacional de avaliação da formação médica, requisito para exercer a medicina. A regra vale para quem ingressou no curso a partir de 19 de junho de 2026. Quem não atingir a nota mínima poderá refazer a prova.
 - [Brasil registra queda na mortalidade por aids em dez anos](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-dezembro-2026-12-31/): A taxa de mortalidade por aids no Brasil passou de 5,3 para 3,4 mortes por 100 mil habitantes entre 2015 e 2025, queda de 35%, segundo o Ministério da Saúde. A retrospectiva de dezembro também reúne dados sobre médicos especialistas, cursos de medicina, canetas manipuladas, mpox e bolsa de residência.
-- [Mais de 13 mil formandos vêm de cursos de medicina mal avaliados](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-janeiro-2026-12-26/): Mais de 13 mil formandos em medicina são de faculdades com notas 1 e 2 no Enamed, prova do MEC para a área. Dos 351 cursos avaliados, 107 receberam essas notas. O resultado, divulgado em janeiro de 2026, abre a retrospectiva do ano na saúde feita pela redação.
-- [Projeto quer tornar permanente a perícia do INSS por vídeo](https://thewelfjournal.com.br/artigos/ap-pericia-do-inss-por-video-2026-12-22/): Um projeto de lei da deputada Rogéria Santos (Republicanos-BA) quer tornar permanente a perícia do INSS por vídeo. Os locais credenciados teriam de garantir conexão, equipamento adequado, apoio ao segurado e sigilo. Enquanto a proposta tramita, o atendimento remoto continua dentro das agências do INSS, com servidores como intermediários.
-- [Inglaterra mantém metformina em destaque no início do tratamento do diabetes](https://thewelfjournal.com.br/artigos/ap-metformina-diretriz-2026-12-22/): A diretriz da rede pública da Inglaterra, atualizada em fevereiro de 2026, manteve a metformina em destaque desde o início do tratamento do diabetes tipo 2. Para a maioria dos adultos, a indicação é combiná-la com uma gliflozina, outra classe de remédio. O uso pede acompanhamento dos rins.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
