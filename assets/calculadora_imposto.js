@@ -120,7 +120,7 @@
         linha(tb, "CBS e IBS a pagar", reais(r.em2027), true);
         if (r.regular.sobra > 0.5) frases.push("Suas compras geram mais crédito do que o imposto do mês. A sobra, de cerca de " + reais(r.regular.sobra) + ", não é descontada desta conta.");
         if (d.empresas > 0) frases.push("O hospital ou a empresa que contrata você poderia aproveitar até " + reais(r.creditoFora) + " por mês de crédito com as suas notas.");
-        if (d.regime === "autonomo") frases.push("Como autônomo, você também passa a precisar de CNPJ e de nota fiscal em janeiro. O imposto de renda continua no CPF.");
+        if (d.regime === "autonomo") frases.push("Como autônomo, você também passa a precisar de CNPJ e de nota fiscal. A Receita deu até 28 de fevereiro para regularizar o CNPJ. O imposto de renda continua no CPF.");
       }
       t.appendChild(tb); corpo.appendChild(t);
       frases.forEach(function (x) { corpo.appendChild(el("p", x)); });
