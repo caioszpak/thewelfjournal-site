@@ -11,7 +11,7 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 200 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 38 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 56 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 125 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 82 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Anvisa apura gravidez em usuárias de canetas emagrecedoras no Brasil](https://thewelfjournal.com.br/artigos/ap-canetas-e-gravidez-2026-12-24/): A Anvisa, agência que regula remédios no Brasil, acompanha seis notificações de gravidez em usuárias de canetas emagrecedoras, todas em São Paulo. Quatro envolvem tirzepatida e duas, semaglutida. Há relatos de uso de pílula ou implante. As notificações são um sinal a investigar e não mostram que a caneta teve papel nas gestações.
 - [Rio chega ao nível máximo de calor pela primeira vez](https://thewelfjournal.com.br/artigos/ap-calor-5-no-rio-2026-12-25/): O Rio entrou em 23 de dezembro de 2026 no Calor 5, topo da escala da prefeitura, pela primeira vez. A recomendação é beber água mesmo sem sede, fugir do sol direto das 10h às 16h e procurar atendimento diante de tontura, fraqueza ou dor de cabeça forte.
 - [MEC autoriza curso federal de Medicina em Ituiutaba, em Minas](https://thewelfjournal.com.br/artigos/ap-medicina-ufu-ituiutaba-2026-12-24/): O Ministério da Educação autorizou o curso de Medicina da Universidade Federal de Uberlândia em Ituiutaba, Minas Gerais, com 60 vagas anuais. A autorização foi publicada em 23 de dezembro de 2026. A oferta começa com 30 vagas, a primeira turma entra no segundo semestre de 2027 e as 60 vagas valem a partir de 2030.
 - [Congresso derruba norma do Conanda sobre aborto legal em crianças](https://thewelfjournal.com.br/artigos/ap-congresso-norma-conanda-2026-12-24/): O Congresso suspendeu por inteiro a Resolução 258 do Conanda, que orientava o atendimento a crianças e adolescentes vítimas de violência sexual, inclusive para o aborto legal. O Decreto Legislativo 105/2026 saiu em 23 de dezembro. O aborto segue permitido em caso de estupro, risco à vida da gestante e anencefalia do feto.
@@ -59,7 +60,6 @@
 - [Mais de 13 mil formandos vêm de cursos de medicina mal avaliados](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-janeiro-2026-12-26/): Mais de 13 mil formandos em medicina são de faculdades com notas 1 e 2 no Enamed, prova do MEC para a área. Dos 351 cursos avaliados, 107 receberam essas notas. O resultado, divulgado em janeiro de 2026, abre a retrospectiva do ano na saúde feita pela redação.
 - [Projeto quer tornar permanente a perícia do INSS por vídeo](https://thewelfjournal.com.br/artigos/ap-pericia-do-inss-por-video-2026-12-22/): Um projeto de lei da deputada Rogéria Santos (Republicanos-BA) quer tornar permanente a perícia do INSS por vídeo. Os locais credenciados teriam de garantir conexão, equipamento adequado, apoio ao segurado e sigilo. Enquanto a proposta tramita, o atendimento remoto continua dentro das agências do INSS, com servidores como intermediários.
 - [Inglaterra mantém metformina em destaque no início do tratamento do diabetes](https://thewelfjournal.com.br/artigos/ap-metformina-diretriz-2026-12-22/): A diretriz da rede pública da Inglaterra, atualizada em fevereiro de 2026, manteve a metformina em destaque desde o início do tratamento do diabetes tipo 2. Para a maioria dos adultos, a indicação é combiná-la com uma gliflozina, outra classe de remédio. O uso pede acompanhamento dos rins.
-- [Macacos não transmitem mpox a pessoas, apesar do antigo nome da doença](https://thewelfjournal.com.br/artigos/ap-5-boatos-sobre-mpox-2026-12-23/): Macacos não passam mpox para as pessoas. O nome antigo surgiu porque o vírus foi visto primeiro em macacos de pesquisa. Os sinais mais comuns são feridas na pele, febre, ínguas, dor de cabeça e cansaço. A maioria dos casos é leve ou moderada. A camisinha não protege por completo.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
