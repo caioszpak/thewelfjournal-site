@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 36 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 105 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 106 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 46 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 182 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [O que a massagem cardíaca faz dentro do peito](https://thewelfjournal.com.br/artigos/ap-reel-massagem-cardiaca-por-dentro-2026-12-25/): Na parada cardíaca, o coração deixa de bombear e o sangue para. A compressão do peito empurra o sangue para o corpo, e a volta do peito deixa o coração encher de novo. O fluxo é só uma parte do normal, mas mantém algum sangue chegando ao cérebro até o choque e a ajuda médica.
 - [Concorrência por residência médica no Enare muda muito entre especialidades](https://thewelfjournal.com.br/artigos/ap-reel-vagas-de-residencia-no-enare-2026-12-25/): A disputa por residência médica no Enare, exame nacional de seleção, muda muito de uma especialidade para outra. A comparação considera a entrada direta, que não exige residência anterior. O número de vagas precisa ser lido junto, e a relação de candidatos por vaga não informa a nota de corte.
 - [Clínica médica e cirurgia geral aparecem no alto dos títulos de especialista](https://thewelfjournal.com.br/artigos/ap-reel-dez-maiores-especialidades-2026-12-25/): A medicina brasileira tem 55 especialidades reconhecidas, e uma parte pequena delas concentra a maior fatia dos títulos de especialista. Clínica médica e cirurgia geral aparecem no alto, também por servirem de porta de entrada para outras residências. O texto é editorial e usa a Demografia Médica 2026, do Conselho Federal de Medicina.
 - [Mesmo colesterol aos 80 anos pode esconder históricos diferentes de exposição](https://thewelfjournal.com.br/artigos/ap-reel-colesterol-aos-30-50-ou-70-2026-12-24/): Três pessoas hipotéticas chegam aos 80 anos com LDL, o colesterol "ruim", de 100 mg/dL. Todas começaram com 150, mas baixaram aos 30, 50 ou 70. A terceira acumulou 40% mais LDL nesses 50 anos que a primeira. O número descreve exposição e não prevê infarto.
@@ -59,7 +60,6 @@
 - [Plantão médico em SP: quanto ele compra hoje e em 2008](https://thewelfjournal.com.br/artigos/ap-o-plantao-medico-em-sp-medido-em-big-mac-2026-12-24/): O Estado de São Paulo pagava R$ 660 por 12 horas de plantão extra em 2008 e hoje paga R$ 1.194 no pronto-socorro geral. O valor subiu, mas compra menos: eram 88 Big Macs e agora são menos de 50. Para empatar com a inflação, teria que ser de R$ 1.795.
 - [Médicos de UPAs do Rio param contra corte no valor do plantão](https://thewelfjournal.com.br/artigos/ap-greve-medicos-upas-rio-2026-12-23/): Médicos de UPAs do Rio começaram uma paralisação em 30 de novembro, quando novos contratos passaram a pagar menos pelo plantão. O sindicato da categoria aponta corte entre 18% e 28%, conforme a escala. Urgências e emergências seguem atendidas. Governo do estado e Fundação Saúde dizem que continuam negociando.
 - [Câncer de pele é o tumor mais comum registrado no Brasil](https://thewelfjournal.com.br/artigos/ap-rafael-portugal-cancer-de-pele-2026-12-23/): O câncer de pele é o tumor mais comum no Brasil, com cerca de 30% dos casos registrados, segundo o Instituto Nacional de Câncer. A maioria tem altas chances de controle e cura quando achada cedo. Ferida que não cicatriza deve ser mostrada a um dermatologista.
-- [Segurança do estrogênio vaginal não vale para uso prolongado no rosto](https://thewelfjournal.com.br/artigos/ap-estrogenio-no-rosto-ou-retinol-2026-12-23/): O creme de estrogênio para o rosto ganhou as redes, mas a segurança do uso ginecológico em dose baixa não pode ser transferida para o uso prolongado na face. A absorção pelo corpo continua possível, e há risco de o melasma, um tipo de mancha escura na pele, surgir ou piorar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
