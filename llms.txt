@@ -8,12 +8,12 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 200 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 202 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 38 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 126 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 127 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 83 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 36 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Lei do diabetes tipo 1 entra em vigor em 26 de dezembro](https://thewelfjournal.com.br/artigos/ap-lei-do-diabetes-tipo-1-2026-12-25/): A Lei 15.439/2026, que vale a partir de 26 de dezembro, garante a pessoas com diabetes tipo 1 o porte e uso de insulina, bomba e sensores na escola e no trabalho. Também prevê pausas para medir a glicose, aplicar insulina e comer, e dá validade indeterminada ao laudo.
+- [Registro, foto e especialidade ajudam a conferir se alguém é médico](https://thewelfjournal.com.br/artigos/ap-como-conferir-se-e-medico-2026-12-25/): Para saber se alguém é médico, confira no site do Conselho Federal de Medicina se o registro aparece como ativo, compare a fotografia com quem oferece o atendimento e, se a pessoa se apresentar como especialista, peça o número do Registro de Qualificação de Especialista. A busca é gratuita.
+- [Anuidade do CRM para 2027 é de R$ 989, com descontos antecipados](https://thewelfjournal.com.br/artigos/ap-anuidade-do-crm-2027-2026-12-25/): A anuidade do Conselho Regional de Medicina (CRM) para pessoa física em 2027 é de R$ 989, com vencimento em 31 de março. Quem paga até 31 de janeiro desembolsa R$ 939,55. Até 28 de fevereiro, R$ 959,33. Há condições especiais para residentes, primeira inscrição e algumas empresas.
 - [Rio registra 41°C e aciona nível máximo de calor](https://thewelfjournal.com.br/artigos/ap-rio-41-graus-alerta-maximo-2026-12-25/): O Rio de Janeiro registrou 41°C em 23 de dezembro de 2026 e entrou pela primeira vez no Calor 5, o nível mais crítico da escala da prefeitura. Pele quente e seca, confusão mental, tontura e náusea são sinais de insolação, que pode ser fatal e exige atendimento imediato.
 - [Presunto curado lidera em sódio entre cinco carnes de ceia](https://thewelfjournal.com.br/artigos/ap-ranking-do-sal-na-ceia-2026-12-24/): Na tabela de alimentos dos Estados Unidos, 100 g de presunto curado assado têm 1.385 mg de sódio, 69% do limite diário de 2.000 mg da Organização Mundial da Saúde. O peito de peru temperado tem 397 mg, o peru ao natural, 103 mg, e o lombo de porco fresco, 59 mg.
 - [SUS fecha preço sigiloso de imunoterapia para quatro tipos de câncer](https://thewelfjournal.com.br/artigos/ap-pembrolizumabe-no-sus-2026-12-25/): O Ministério da Saúde fechou em 23 de dezembro um preço sigiloso para o pembrolizumabe, uma imunoterapia, em câncer de mama, pulmão, esôfago e colo do útero. Os novos usos ainda dependem da Conitec, comissão que avalia o que entra no SUS. O ministério estima até 18 mil beneficiados em três anos.
@@ -57,9 +60,6 @@
 - [Ministério da Saúde pede canetas para obesidade no SUS](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-setembro-2026-12-30/): Em setembro de 2026, o Ministério da Saúde pediu a análise das canetas emagrecedoras para obesidade no Sistema Único de Saúde. A rede pública ainda não oferecia o tratamento. Segundo a pasta, a parcela com obesidade passou de 11,8% em 2006 para 25,7% em 2024. Até a apuração, não havia parecer localizado.
 - [Brasil pede certificado por eliminar hepatite B de mãe para filho](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-julho-2026-12-29/): Em julho de 2026, o Brasil pediu à Organização Pan-Americana da Saúde o certificado de eliminação da hepatite B transmitida de mãe para filho. Segundo o Ministério da Saúde, a taxa foi de 0,0111% em 2025, abaixo do limite internacional de 0,1%. Até a apuração do post, a certificação não havia sido localizada.
 - [Justiça anula norma de harmonização facial para dentistas em agosto](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-agosto-2026-12-29/): Em agosto de 2026, a Justiça anulou a norma que reconhecia a harmonização facial como especialidade de dentistas e suspendeu a regra da sedação profunda. O conselho de odontologia recorreu. Em dezembro, o Superior Tribunal de Justiça rejeitou o pedido para suspender a decisão sobre harmonização, que segue em vigor.
-- [Nobel de Medicina premia cientistas que controlam neurônios com luz](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-outubro-2026-12-30/): Karl Deisseroth, Peter Hegemann e Georg Nagel ganharam o Nobel de Medicina de 2026 por descobertas sobre canais celulares acionados por luz e pela optogenética, técnica que permite controlar neurônios. A retrospectiva de outubro também reúne notícias sobre remédios contra o câncer, melanoma e dengue.
-- [Lei torna o Enamed requisito para exercer a medicina no Brasil](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-novembro-2026-12-31/): Uma lei sancionada em novembro de 2026 tornou o Enamed, prova nacional de avaliação da formação médica, requisito para exercer a medicina. A regra vale para quem ingressou no curso a partir de 19 de junho de 2026. Quem não atingir a nota mínima poderá refazer a prova.
-- [Brasil registra queda na mortalidade por aids em dez anos](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-dezembro-2026-12-31/): A taxa de mortalidade por aids no Brasil passou de 5,3 para 3,4 mortes por 100 mil habitantes entre 2015 e 2025, queda de 35%, segundo o Ministério da Saúde. A retrospectiva de dezembro também reúne dados sobre médicos especialistas, cursos de medicina, canetas manipuladas, mpox e bolsa de residência.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
