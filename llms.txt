@@ -8,12 +8,12 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 202 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 203 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 39 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 56 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 130 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 84 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 37 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [FPS 50 bloqueia só um pouco mais de raios que FPS 30](https://thewelfjournal.com.br/artigos/ap-fps-30-ou-fps-50-2026-12-26/): Um protetor com fator de proteção solar (FPS) 30 bloqueia cerca de 97% dos raios ultravioleta B, os que queimam a pele, e um FPS 50, cerca de 98%. A Sociedade Brasileira de Dermatologia recomenda no mínimo FPS 30. Fatores mais altos servem a situações específicas, como pele muito sensível.
+- [Economia do bem-estar chega a US$ 7,5 trilhões em 2025](https://thewelfjournal.com.br/artigos/ap-a-economia-do-bem-estar-em-graficos-2026-12-26/): A economia do bem-estar movimentou US$ 7,5 trilhões em 2025, 8,9% acima de 2024, segundo relatório divulgado pelo Global Wellness Institute em novembro de 2026. O valor equivale a 6,36% do PIB mundial. A entidade projeta US$ 10,9 trilhões em 2030, puxados principalmente por imóveis de bem-estar e bem-estar mental.
 - [Guilherme Garlipp criou uma escola para ensinar gestão a médicos](https://thewelfjournal.com.br/artigos/guilherme-garlipp-medicina-executiva/): Guilherme Garlipp é médico, gestor em uma operadora de saúde e fundador da Medicina Executiva, escola de gestão voltada à medicina. Ele acompanha a operação médica da operadora em 8 hospitais da região de Campinas. Antes da medicina, foi fisioterapeuta.
 - [Revisão conclui que agachamento fundo não aumenta risco de lesão](https://thewelfjournal.com.br/artigos/agachamento-e-joelho-2026-12-26/): Uma revisão de mais de 164 estudos concluiu que o agachamento fundo, com técnica aprendida sob supervisão e carga progressiva, não aumenta o risco de lesão nas estruturas do joelho. Pelos cálculos analisados, a maior pressão atrás da patela aparece com o joelho dobrado a 90 graus. O trabalho não sorteou pessoas.
 - [Treino pesado supervisionado aumenta densidade óssea da lombar após a menopausa](https://thewelfjournal.com.br/artigos/ap-musculacao-e-ossos-em-mulheres-2026-12-26/): Um ensaio randomizado, com sorteio de 101 mulheres na pós-menopausa e com baixa massa óssea, mostrou que 8 meses de treino pesado e de impacto, com supervisão, aumentaram em 2,9% a densidade óssea da lombar. No grupo de exercícios leves em casa, ela caiu 1,2%. O estudo não mediu fraturas.
@@ -58,8 +60,6 @@
 - [Tomografia de mama sem compressão não substitui a mamografia](https://thewelfjournal.com.br/artigos/ap-mamografia-sem-apertar-2026-12-24/): Existe um tomógrafo que examina a mama sem apertar, aprovado nos Estados Unidos em 2015. Ele serve para investigar sintomas ou exames alterados, junto com a mamografia, e não para rastrear câncer em quem não sente nada. No Brasil, a mamografia segue sendo o exame de referência para rastreamento.
 - [Estudos ligam escovação diária a menos pneumonia em adultos internados](https://thewelfjournal.com.br/artigos/ap-escova-de-dentes-e-pneumonia-2026-12-24/): Uma análise de 15 estudos com adultos internados encontrou 33% menos pneumonia no hospital com escovação diária. O ganho ficou claro apenas em quem usava respirador. Este texto é editorial, reúne pesquisas já publicadas e também aborda gengiva, diabetes e coração, temas em que o nível de certeza varia.
 - [Estudo associa anestesista há 16 horas em sala a mais mortes](https://thewelfjournal.com.br/artigos/ap-anestesista-ha-16-horas-em-sala-2026-12-24/): Um estudo observacional com 1,6 milhão de cirurgias nos Estados Unidos associou turnos de 16 horas ou mais do anestesista a mortalidade hospitalar de 1,3%, contra 1,0% nos demais. O resultado principal, que juntava morte e complicação grave, ficou praticamente igual: 12,1% contra 12,0%. O desenho não demonstra que o cansaço foi responsável.
-- [Escovar os dentes de pacientes internados reduz pneumonia, mostra revisão](https://thewelfjournal.com.br/artigos/escova-de-dentes-e-pneumonia-2026-12-24/): Escovar os dentes de adultos internados reduz a pneumonia adquirida no hospital em 33%, segundo revisão de 15 ensaios publicada na JAMA Internal Medicine. O ganho ficou claro em quem respirava por aparelho. Na UTI, houve 19% menos mortes. Fora do respirador, o resultado não foi conclusivo.
-- [Tomógrafo de mama dispensa o aperto, mas não substitui a mamografia](https://thewelfjournal.com.br/artigos/mamografia-sem-apertar-2026-12-24/): O tomógrafo de mama examina sem apertar, com a mulher deitada de bruços, em 10 segundos. A FDA, agência que regula aparelhos nos Estados Unidos, aprovou o uso em 2015 só para investigar sintoma ou exame alterado, junto com a mamografia. Ele não foi liberado para rastrear câncer em quem não tem queixa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
