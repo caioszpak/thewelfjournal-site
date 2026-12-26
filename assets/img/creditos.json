@@ -2369,9 +2369,9 @@
   },
   "artigos/ap-retrospectiva-2026-agosto-2026-12-29-fonte.jpg": {
     "fonte": "Agência Brasil",
-    "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-08/capital-paulista-vacinou-1-milhao-de-pessoas-contra-o-sarampo",
+    "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-08/anvisa-aprova-novas-canetas-de-semaglutida-incluindo-1a-generica",
     "tipo": "fonte",
-    "imagem_original": "https://imagens.ebc.com.br/MZzaWxgPVRRrQJZjyUywrLCHYU8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/18/_int1308.jpg?itok=iU1gAjis"
+    "imagem_original": "https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_"
   },
   "artigos/ap-retrospectiva-2026-julho-2026-12-29-fonte.jpg": {
     "fonte": "Agência Brasil",
@@ -2498,5 +2498,17 @@
     "pagina": "https://www.opb.org/article/2026/12/21/what-doctors-say-about-using-estrogen-cream-for-aging-skin/",
     "tipo": "fonte",
     "imagem_original": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/RXXHI7GDPJPRLMCQPEZPQJEUXA.png?auth=2545f43175b8354e070c76562737aeb7f978e9a683efb586bc1fb0783572bc33&width=1200&height=675&smart=true"
+  },
+  "artigos/ap-harmonizacao-facial-no-stj-2026-12-23-fonte.jpg": {
+    "fonte": "Migalhas",
+    "pagina": "https://www.migalhas.com.br/quentes/471160/stj-salomao-rejeita-pedido-para-restabelecer-norma-sobre-harmonizacao-por-dentistas",
+    "tipo": "fonte",
+    "imagem_original": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__23__SL__cropped_y1y1i3nm.eb2.png._PROC_CP75CCH31622400.png?v=20261223115431"
+  },
+  "artigos/ap-rafael-portugal-cancer-de-pele-2026-12-23-fonte.jpg": {
+    "fonte": "Veja Saúde",
+    "pagina": "https://saude.abril.com.br/medicina/rafael-portugal-cancer-de-pele/",
+    "tipo": "fonte",
+    "imagem_original": "https://saude.abril.com.br/wp-content/uploads/2026/12/Rafael-Portugal-1-e1705351825682-960x1000-1-e1797952569906.webp?quality=85&strip=info&resize=1200,630&crop=1"
   }
 }
