@@ -1,235 +1,365 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Caio Rezende Szpak</title>
-<meta name="description" content="Caio Rezende Szpak, fundador do The Welf Journal. Ciência da saúde em linguagem de gente. Parcerias e projetos.">
+<meta name="description" content="Caio Rezende Szpak, fundador do The Welf Journal e estudante de Medicina em Curitiba. Contato, números e links para parcerias.">
+<link rel="canonical" href="https://thewelfjournal.com.br/caio/">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://thewelfjournal.com.br/caio/">
 <meta property="og:title" content="Caio Rezende Szpak">
-<meta property="og:description" content="Fundador do The Welf Journal. Parcerias e projetos.">
-<meta property="og:image" content="https://thewelfjournal.com.br/caio/foto.jpg">
+<meta property="og:description" content="Fundador do The Welf Journal. Contato, números e links.">
+<meta property="og:image" content="https://thewelfjournal.com.br/caio/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F7F0EA">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="f/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Instrument Serif";src:url(f/InstrumentSerif-Regular.ttf) format("truetype");font-display:swap}
-@font-face{font-family:"Instrument Sans";src:url(f/InstrumentSans-Variable.ttf) format("truetype");font-weight:400 700;font-display:swap}
-:root{--creme:#F7F0EA;--grafite:#2E2A27;--suave:#7C736C;--fraca:#A79E96;--mark:#FFE680;--branco:#fff;--linha:rgba(46,42,39,.14)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--creme);color:var(--grafite);font-family:"Instrument Sans",system-ui,sans-serif;line-height:1.45;min-height:100vh}
-main{max-width:480px;margin:0 auto;padding:40px 16px 40px}
-.topo{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
-.topo img{height:22px}
-.topo span{font-family:"Instrument Serif",serif;font-size:19px}
-.perfil{text-align:center}
-.foto{width:136px;height:136px;border-radius:50%;object-fit:cover;background:#efe6dd;border:1px solid var(--linha)}
-h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:42px;line-height:1.05;margin-top:14px}
-.cargo{font-size:15px;color:var(--suave);margin-top:6px}
-.frase{display:inline-block;margin-top:14px;font-size:16px;background:var(--mark);padding:3px 10px}
-.numeros{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
-.numeros span{font-size:13px;border:1px solid var(--linha);border-radius:999px;padding:6px 12px;background:rgba(255,255,255,.55)}
-.salvar{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:22px;padding:16px;border-radius:14px;background:var(--grafite);color:var(--creme);font-size:16px;font-weight:600;text-decoration:none}
-.salvar svg{width:20px;height:20px}
-.links{list-style:none;margin-top:12px;display:grid;gap:10px}
-.links a{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:center;padding:13px 16px;border-radius:14px;background:var(--branco);border:1px solid var(--linha);color:inherit;text-decoration:none;transition:transform .15s}
-.links a:active{transform:scale(.98)}
-.links strong,.links small{grid-column:2}
-.links .ic{grid-row:1/span 2;width:40px;height:40px;border-radius:12px;background:var(--creme);display:flex;align-items:center;justify-content:center}
-.links .ic svg{width:22px;height:22px}
-.links .ic img{width:20px;height:auto}
-.links strong{display:block;font-size:16px;font-weight:600}
-.links small{display:block;font-size:13px;color:var(--suave);margin-top:2px}
-section.form{margin-top:36px;padding:22px 18px;border-radius:18px;background:var(--branco);border:1px solid var(--linha)}
-h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:30px;line-height:1.1}
-.form p.sub{font-size:14px;color:var(--suave);margin-top:6px}
-form{margin-top:16px;display:grid;gap:10px}
-label{font-size:13px;font-weight:600;display:grid;gap:4px}
-input,textarea{font:inherit;font-size:16px;font-weight:400;padding:12px;border:1px solid var(--linha);border-radius:10px;background:var(--creme);color:var(--grafite);width:100%}
-textarea{min-height:80px;resize:vertical}
-input:focus,textarea:focus{outline:2px solid var(--grafite);outline-offset:1px}
-.dupla{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media(max-width:380px){.dupla{grid-template-columns:1fr}}
-.aceite{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--suave)}
-.aceite input{width:18px;height:18px;margin-top:1px;flex:none}
+@font-face{font-family:"Instrument Serif";src:url(f/InstrumentSerif-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(f/InstrumentSans-Variable.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--creme:#F7F0EA;--creme2:#EFE6DC;--tinta:#2E2A27;--suave:#6E655D;--mark:#FFE680;--fio:rgba(46,42,39,.18);--laranja:#A9683C;
+--serif:"Instrument Serif",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--creme);color:var(--tinta);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--laranja);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.previa{background:var(--mark);font-size:14px;padding:9px 0}
+
+.cab .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+.cab a{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-family:var(--serif);font-size:21px;white-space:nowrap}
+.cab img{height:17px;width:auto}
+.cab .ir{font:500 15px var(--sans);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* apresentação */
+.topo{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:0 14px;padding-top:14px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(50px,15.6vw,68px);line-height:.92;letter-spacing:-.02em;align-self:end}
+h1 span{display:block}
+.foto{width:128px;height:166px;object-fit:cover;object-position:28% 30%;background:var(--creme2);align-self:end;display:block}
+.dados{grid-column:1/-1;margin-top:20px}
+.cargo{font-size:17px;font-weight:600}
+.frase{display:inline-block;background:var(--mark);padding:3px 9px;margin-top:10px;font-size:17px}
+.acoes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.bt{display:flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:10px 12px;border:1px solid var(--tinta);font:600 16px/1.2 var(--sans);text-decoration:none;background:transparent;color:var(--tinta);cursor:pointer;transition:background .2s,color .2s}
+.bt.cheio{background:var(--tinta);color:var(--creme)}
+.bt:hover{background:var(--mark);color:var(--tinta)}
+.bt svg{width:20px;height:20px;flex:none}
+.dica{font-size:14px;color:var(--suave);margin-top:10px}
+
+/* números, como no mídia kit */
+.placar{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--tinta);margin-top:28px}
+.placar div{padding:13px 10px 13px 0}
+.placar div+div{padding-left:14px;border-left:1px solid var(--fio)}
+.placar div:nth-child(3){grid-column:1/-1;padding-left:0;border-left:0;border-top:1px solid var(--fio);display:flex;align-items:baseline;gap:10px}
+.placar b{display:block;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;white-space:nowrap}
+.placar span{font-size:14px;color:var(--suave)}
+
+/* links */
+.meio{border-top:1px solid var(--tinta)}
+.links{list-style:none}
+.links a{display:grid;grid-template-columns:26px minmax(0,1fr) 20px;gap:0 14px;align-items:center;min-height:74px;padding:12px 0;border-bottom:1px solid var(--fio);text-decoration:none;transition:padding .25s,background .25s}
+.links a:hover{background:var(--creme2);padding-left:10px;padding-right:10px}
+.links svg,.links img{width:24px;height:24px;object-fit:contain}
+.links strong{display:block;font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.1}
+.links small{display:block;font-size:14px;color:var(--suave);margin-top:2px;overflow-wrap:anywhere}
+.links .seta{width:18px;height:18px;color:var(--suave)}
+.sobre{padding:34px 0 40px}
+.sobre h2{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.02;letter-spacing:-.01em}
+.sobre p{margin-top:14px;max-width:60ch}
+
+/* conversa */
+.contato{background:var(--tinta);color:var(--creme);padding:44px 0 40px}
+.contato h2{font-family:var(--serif);font-weight:400;font-size:clamp(50px,14vw,92px);line-height:.95;letter-spacing:-.015em}
+.contato .sub{margin-top:12px;max-width:42ch;color:rgba(247,240,234,.82)}
+form{display:grid;gap:18px;margin-top:28px}
+.campo{display:grid;gap:5px}
+label,legend{font-size:15px;font-weight:600}
+label i,legend i{font-style:normal;font-weight:400;color:rgba(247,240,234,.66)}
+input[type=text],textarea{font:400 17px/1.4 var(--sans);width:100%;min-height:50px;padding:11px 0;border:0;border-bottom:1px solid rgba(247,240,234,.5);border-radius:0;background:transparent;color:var(--creme)}
+textarea{min-height:84px;resize:vertical}
+input[type=text]:focus,textarea:focus{outline:0;border-color:var(--mark);box-shadow:0 1px 0 var(--mark)}
+.contato :focus-visible{outline-color:var(--mark)}
+[aria-invalid=true]{border-color:#FFB59A!important}
+.erro{color:#FFC4AE;font-size:14px}
+fieldset{border:0}
+.temas{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+.temas label{position:relative;font-weight:500}
+.temas input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.temas span{display:flex;align-items:center;min-height:44px;padding:0 15px;border:1px solid rgba(247,240,234,.45)}
+.temas input:checked+span{background:var(--mark);border-color:var(--mark);color:var(--tinta)}
+.temas input:focus-visible+span{outline:2px solid var(--mark);outline-offset:2px}
+.aceite{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;font-weight:400;font-size:15px;color:rgba(247,240,234,.86);cursor:pointer;padding:4px 0}
+.aceite input{width:24px;height:24px;accent-color:#FFE680}
 .hp{position:absolute;left:-9999px}
-button{font:inherit;font-size:16px;font-weight:600;padding:14px;border:0;border-radius:12px;background:var(--grafite);color:var(--creme);cursor:pointer}
-button:disabled{opacity:.6}
-.status{font-size:14px;padding:10px 12px;border-radius:10px}
-.status.ok{background:var(--mark)}
-.status.erro{background:#f6d9cf}
-footer{text-align:center;margin-top:30px;font-size:12px;color:var(--fraca)}
-footer a{color:inherit}
+.contato .bt{background:var(--creme);border-color:var(--creme);width:100%}
+.contato .bt:hover{background:var(--mark);border-color:var(--mark)}
+.contato .bt:disabled{opacity:.6;cursor:wait}
+.pronto h3{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.05;color:var(--mark)}
+.pronto{margin-top:28px;border-top:1px solid rgba(247,240,234,.4);padding-top:20px}
+.pronto p{margin-top:8px}
+footer{background:var(--tinta);color:rgba(247,240,234,.66);font-size:14px;padding-bottom:30px}
+footer .wrap>div{border-top:1px solid rgba(247,240,234,.2);padding-top:8px;display:flex;flex-wrap:wrap;gap:0 22px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+[hidden]{display:none!important}
+
+@media(max-width:350px){.acoes{grid-template-columns:1fr}.topo{grid-template-columns:minmax(0,1fr) 104px}.foto{width:104px;height:140px}h1{font-size:46px}.placar b{font-size:36px}}
+@media(min-width:820px){
+  .wrap{padding:0 40px}
+  .topo{grid-template-columns:minmax(0,1fr) 400px;grid-template-rows:1fr auto;gap:0 56px;padding-top:26px}
+  h1{font-size:clamp(92px,11.4vw,142px)}
+  .foto{width:400px;height:100%;min-height:480px;object-position:46% 50%;grid-column:2;grid-row:1/3}
+  .dados{grid-column:1;grid-row:2;margin-top:26px}
+  .cargo{font-size:19px}.frase{font-size:19px}
+  .acoes{grid-template-columns:auto auto;justify-content:start}
+  .acoes .bt{padding:0 26px}
+  .placar{grid-template-columns:repeat(3,1fr);margin-top:40px}
+  .placar div,.placar div+div{padding:18px 14px 22px 22px}
+  .placar div:first-child{padding-left:0}
+  .placar div:nth-child(3){grid-column:auto;display:block;border-top:0;border-left:1px solid var(--fio);padding-left:22px}
+  .placar b{font-size:68px}.placar span{font-size:15px}
+  .meio .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 72px}
+  .links strong{font-size:31px}.links a{min-height:82px}
+  .links li:last-child a{border-bottom:0}
+  .sobre{padding:30px 0 56px}.sobre h2{font-size:46px}.sobre p{font-size:17px}
+  .contato{padding:72px 0 64px}
+  .contato .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:72px}
+  form,.pronto{margin-top:8px}
+  .par{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .contato .bt{width:auto;justify-self:start;padding:0 34px}
+}
+@media(max-width:819px){.par{display:grid;gap:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div class="previa" id="previa" hidden><div class="wrap">Prévia. O formulário não envia nada e os contadores não contam.</div></div>
+
+<header class="cab"><div class="wrap">
+  <a href="https://thewelfjournal.com.br/?utm_source=caio"><img src="marca.svg" alt="" width="27" height="17">The Welf Journal</a>
+  <a class="ir" href="#conversar">Conversar</a>
+</div></header>
+
 <main>
-  <div class="perfil">
-    <img class="foto" src="foto.jpg" alt="Caio Rezende Szpak" width="136" height="136">
-    <h1 id="p-nome">Caio Rezende Szpak</h1>
-    <p class="cargo" id="p-cargo">Fundador · The Welf Journal</p>
+<div class="wrap topo">
+  <h1 id="p-nome" aria-label="Caio Rezende Szpak"><span>Caio</span><span>Rezende</span><span>Szpak</span></h1>
+  <img class="foto" src="foto.jpg" alt="Caio, de jaleco branco" width="600" height="600" fetchpriority="high">
+  <div class="dados">
+    <p class="cargo" id="p-cargo">Fundador do The Welf Journal</p>
     <p class="frase" id="p-frase">Ciência da saúde em linguagem de gente.</p>
+    <div class="acoes">
+      <a class="bt cheio" href="caio-szpak.vcf" download id="salvar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>Salvar contato</a>
+      <a class="bt" href="https://wa.me/5541988909815" target="_blank" rel="noopener" id="zap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 3.1 3z"/><path d="M9 8.3c0 3.6 3 6.7 6.6 6.7l1-1.4-2-1-1 .7a5 5 0 0 1-2.6-2.6l.7-1-1-2z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+    </div>
+    <p class="dica" id="dica" role="status" hidden></p>
   </div>
+  <div class="placar">
+    <div><b id="n-seg">40.916</b><span>seguidores no Instagram</span></div>
+    <div><b id="n-total">+22 mi</b><span>visualizações desde julho</span></div>
+    <div><b id="n-mes">7,1 mi</b><span>visualizações em 30 dias</span></div>
+  </div>
+</div>
 
-  <a class="salvar" href="caio-szpak.vcf" download id="salvar">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
-    Salvar meu contato
-  </a>
-  <div class="numeros" id="p-numeros"><span>Desde julho de 2026</span><span>Mais de 22 milhões de visualizações</span><span>Mais de 40 mil seguidores no @thewelfjournal</span></div>
-
+<div class="meio"><div class="wrap">
   <ul class="links" id="links">
-    <li><a href="https://instagram.com/caioszpak" data-t="Meu Instagram @caioszpak"><strong>Meu Instagram @caioszpak</strong><small>Pessoal</small></a></li>
-    <li><a href="https://www.linkedin.com/in/caio-szpak-b67585372" data-t="LinkedIn"><strong>LinkedIn</strong><small>Caio Rezende Szpak</small></a></li>
-    <li><a href="https://instagram.com/thewelfjournal" data-t="Instagram @thewelfjournal"><strong>Instagram @thewelfjournal</strong><small>Ciência da saúde em linguagem de gente</small></a></li>
-    <li><a href="https://wa.me/5541988909815" data-t="Falar no WhatsApp"><strong>Falar no WhatsApp</strong><small>Parcerias e projetos</small></a></li>
-    <li><a href="https://thewelfjournal.com.br/caio/midia-kit/" data-t="Media Kit"><strong>Media Kit</strong><small>Números e público do @thewelfjournal</small></a></li>
-    <li><a href="https://thewelfjournal.com.br/newsletter/?utm_source=caio" data-t="Newsletter The Welf Journal"><strong>Newsletter The Welf Journal</strong><small>Ciência da saúde direto no seu e-mail</small></a></li>
-    <li><a href="https://thewelfjournal.com.br/?utm_source=caio" data-t="Blog The Welf Journal"><strong>Blog The Welf Journal</strong><small>Artigos com a fonte de cada dado</small></a></li>
-    <li><a href="mailto:caio@thewelfjournal.com.br" data-t="E-mail"><strong>E-mail</strong><small>caio@thewelfjournal.com.br</small></a></li>
+    <li><a href="https://instagram.com/thewelfjournal"><strong>Instagram do TWJ</strong><small>Notícias de saúde com a fonte, no @thewelfjournal</small></a></li>
+    <li><a href="https://thewelfjournal.com.br/caio/midia-kit/"><strong>Mídia kit</strong><small>Números, público e formatos para marcas</small></a></li>
+    <li><a href="https://www.linkedin.com/in/caio-szpak-b67585372"><strong>LinkedIn</strong><small>Caio Rezende Szpak</small></a></li>
+    <li><a href="https://thewelfjournal.com.br/?utm_source=caio"><strong>Blog</strong><small>Artigos com a fonte de cada dado</small></a></li>
+    <li><a href="https://thewelfjournal.com.br/newsletter/?utm_source=caio"><strong>Newsletter</strong><small>Estreia em 2027. Dá para entrar na lista agora</small></a></li>
+    <li><a href="https://instagram.com/caioszpak"><strong>Meu Instagram</strong><small>Pessoal, @caioszpak</small></a></li>
+    <li><a href="mailto:caio@thewelfjournal.com.br"><strong>E-mail</strong><small>caio@thewelfjournal.com.br</small></a></li>
   </ul>
-
-  <section class="form" id="conversar">
-    <h2 id="p-ftitulo">Vamos conversar?</h2>
-    <p class="sub" id="p-ftexto">Deixa seu contato e o nome da sua empresa que eu te chamo.</p>
-    <form id="form" novalidate>
-      <label>Seu nome<input name="nome" autocomplete="name" required></label>
-      <div class="dupla">
-        <label>Empresa<input name="empresa" autocomplete="organization"></label>
-        <label>Cargo<input name="cargo" autocomplete="organization-title"></label>
-      </div>
-      <div class="dupla">
-        <label>WhatsApp<input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 99999-9999"></label>
-        <label>E-mail<input name="email" type="email" autocomplete="email"></label>
-      </div>
-      <label>Sobre o que quer falar? (opcional)<textarea name="mensagem"></textarea></label>
-      <input class="hp" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="aceite"><input type="checkbox" name="aceite" value="sim"> Autorizo o Caio a me chamar por WhatsApp ou e-mail. Os dados ficam só com ele.</label>
-      <button type="submit">Quero conversar</button>
-      <p class="status" id="status" hidden></p>
-    </form>
-  </section>
-
-  <footer>Caio Rezende Szpak · <a href="https://thewelfjournal.com.br/">The Welf Journal</a> · <a href="https://thewelfjournal.com.br/privacidade/">privacidade</a></footer>
+  <div class="sobre">
+    <h2>Quem está por trás</h2>
+    <p>Estudo Medicina em Curitiba. Em julho de 2026, nas férias da faculdade, criei o The Welf Journal, porque via muita fake news de saúde sendo levada a sério.</p>
+    <p>O texto é simples para o paciente entender e tem fonte para o médico confiar, repostar e mandar para quem ele atende.</p>
+    <p>Trabalho com marcas de saúde, educação médica e bem-estar. Toda publi é identificada e segue o mesmo padrão de fonte.</p>
+  </div>
+</div></div>
 </main>
+
+<section class="contato" id="conversar"><div class="wrap">
+  <div>
+    <h2 id="p-ftitulo">Vamos conversar?</h2>
+    <p class="sub" id="p-ftexto">Deixa seu contato e o assunto que eu te chamo.</p>
+  </div>
+  <div>
+  <form id="form" novalidate>
+    <div class="par">
+      <div class="campo"><label for="nome">Seu nome</label><input type="text" id="nome" name="nome" autocomplete="name" maxlength="120" aria-describedby="e-nome"><p class="erro" id="e-nome" hidden></p></div>
+      <div class="campo"><label for="empresa">Empresa <i>(opcional)</i></label><input type="text" id="empresa" name="empresa" autocomplete="organization" maxlength="120"></div>
+    </div>
+    <div class="campo"><label for="retorno">WhatsApp com DDD ou e-mail</label><input type="text" id="retorno" name="retorno" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" aria-describedby="e-retorno"><p class="erro" id="e-retorno" hidden></p></div>
+    <fieldset><legend>Assunto <i>(opcional)</i></legend><div class="temas">
+      <label><input type="radio" id="t1" name="tema" value="Parceria com marca"><span>Parceria com marca</span></label>
+      <label><input type="radio" id="t2" name="tema" value="Pauta ou entrevista"><span>Pauta ou entrevista</span></label>
+      <label><input type="radio" id="t3" name="tema" value="Evento"><span>Evento</span></label>
+      <label><input type="radio" id="t4" name="tema" value="Outro assunto"><span>Outro</span></label>
+    </div></fieldset>
+    <div class="campo"><label for="mensagem">Mensagem <i>(opcional)</i></label><textarea id="mensagem" name="mensagem" maxlength="1500"></textarea></div>
+    <input class="hp" type="text" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="campo"><label class="aceite" for="aceite"><input type="checkbox" id="aceite" name="aceite" value="sim" aria-describedby="e-aceite">Autorizo o Caio a me chamar por WhatsApp ou e-mail. Os dados ficam só com ele.</label><p class="erro" id="e-aceite" hidden></p></div>
+    <button class="bt" type="submit">Quero conversar</button>
+    <p class="erro" id="e-envio" role="alert" hidden></p>
+  </form>
+  <div class="pronto" id="pronto" tabindex="-1" hidden><h3 id="pronto-t"></h3><p>Te chamo em breve pelo contato que você deixou.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><div>
+  <a href="https://thewelfjournal.com.br/">The Welf Journal</a>
+  <a href="https://thewelfjournal.com.br/privacidade/">Privacidade</a>
+</div></div></footer>
+
 <script>
 (function () {
+  "use strict";
   var EP = "https://script.google.com/macros/s/AKfycbwcYAdsWR_HD2hcpuhtIzo8Ai5SCq0Csgg44lbRrZWN-kB7Ookh2KABpxJt0OnSeD3wcQ/exec";
+  var KIT = "https://api.thewelfjournal.com.br/kit/numeros";
+  // fora do site do TWJ a página é só prévia: não conta visita, não lê a planilha e não envia o formulário
+  var NO_AR = /(^|\.)thewelfjournal\.com\.br$/.test(location.hostname);
+  function $(id) { return document.getElementById(id); }
+  $("previa").hidden = NO_AR;
+
   function guarda(t, k, v) { try { return v === undefined ? window[t].getItem(k) : window[t].setItem(k, v); } catch (e) { return null; } }
 
   // de onde veio: ?o=cartao (QR do cartão), ?o=instagram (bio) ou utm_source; fica para a sessão inteira
   var q = new URLSearchParams(location.search);
   var origem = (q.get("o") || q.get("utm_source") || guarda("sessionStorage", "twj_o") || (document.referrer.indexOf("instagram") > -1 ? "instagram" : "direto")).toLowerCase().slice(0, 40);
-  guarda("sessionStorage", "twj_o", origem);
-  var vis = guarda("localStorage", "twj_v");
-  if (!vis) { vis = Math.random().toString(36).slice(2, 12); guarda("localStorage", "twj_v", vis); }
-  var ua = navigator.userAgent;
+  var ua = navigator.userAgent, vis = "";
   var aparelho = /iPhone|iPad/.test(ua) ? "iPhone" : /Android/.test(ua) ? "Android" : /Mac/.test(ua) ? "Mac" : /Windows/.test(ua) ? "Windows" : "outro";
   aparelho += /Mobi|iPhone|Android/.test(ua) ? " (celular)" : " (computador)";
-
+  if (NO_AR) {
+    guarda("sessionStorage", "twj_o", origem);
+    vis = guarda("localStorage", "twj_v");
+    if (!vis) { vis = Math.random().toString(36).slice(2, 12); guarda("localStorage", "twj_v", vis); }
+  }
   function evento(ev, alvo) {
+    if (!NO_AR) return;
     var corpo = JSON.stringify({ tipo: "evento", evento: ev, alvo: alvo || "", origem: origem, aparelho: aparelho, visitante: vis, veio_de: document.referrer || "" });
     try { if (navigator.sendBeacon && navigator.sendBeacon(EP, new Blob([corpo], { type: "text/plain;charset=utf-8" }))) return; } catch (e) {}
     fetch(EP, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body: corpo }).catch(function () {});
   }
   evento("visita");
 
-  document.getElementById("salvar").addEventListener("click", function () { evento("salvar_contato", "vCard"); });
-  document.getElementById("links").addEventListener("click", function (e) {
-    var a = e.target.closest("a"); if (a) evento("clique", a.getAttribute("data-t") || a.href);
-  });
+  // ícone e nome na contagem de cliques. Os nomes são os da página antiga, para a aba Resumo continuar somando.
+  var S = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+  var IG = S + '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>';
+  var TWJ = '<img src="marca.svg" alt="">';
+  var TIPOS = [
+    [/instagram\.com\/thewelfjournal/i, IG, "Instagram @thewelfjournal"],
+    [/instagram\.com\/caioszpak/i, IG, "Meu Instagram @caioszpak"],
+    [/instagram\.com/i, IG],
+    [/linkedin\.com/i, S + '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>', "LinkedIn"],
+    [/^mailto:/i, S + '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6 8.5-6"/></svg>', "E-mail"],
+    [/^tel:/i, S + '<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>'],
+    [/tiktok\.com/i, S + '<path d="M14 3v11.5a4 4 0 1 1-4-4"/><path d="M14 3c.4 2.6 2.4 4.6 5 5"/></svg>'],
+    [/youtube\.com|youtu\.be/i, S + '<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg>'],
+    [/thewelfjournal\.com\.br\/caio\/midia-kit/i, TWJ, "Media Kit"],
+    [/thewelfjournal\.com\.br\/newsletter/i, TWJ, "Newsletter The Welf Journal"],
+    [/thewelfjournal\.com\.br\/?(\?|$)/i, TWJ, "Blog The Welf Journal"],
+    [/thewelfjournal\.com\.br/i, TWJ],
+    [/./, S + '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>']
+  ];
+  var SETA = '<svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+  function tipo(h) { return TIPOS.filter(function (t) { return t[0].test(h); })[0]; }
 
-  // links e textos vêm da planilha "TWJ Página de Links (/caio)"; sem resposta, fica o que está no HTML
-  function txt(id, v) { if (v) document.getElementById(id).textContent = v; }
+  function linha(titulo, descricao, link) {
+    var li = document.createElement("li"), a = document.createElement("a"), d = document.createElement("div"), s = document.createElement("strong"), t = tipo(link);
+    a.href = link; a.setAttribute("data-t", t[2] || titulo);
+    s.textContent = titulo; d.appendChild(s);
+    if (descricao) { var m = document.createElement("small"); m.textContent = descricao; d.appendChild(m); }
+    a.innerHTML = t[1] + SETA; a.insertBefore(d, a.lastChild);
+    if (/^https?:/i.test(link)) { a.target = "_blank"; a.rel = "noopener"; }
+    li.appendChild(a); return li;
+  }
+  function zap(h) {
+    $("zap").href = h + (h.indexOf("?") < 0 ? "?" : "&") + "text=" + encodeURIComponent("Oi, Caio. Vim pela sua página. ");
+  }
+  var ul = $("links"), atual = "";
+  function lista(itens) {
+    var bons = itens.filter(function (l) { return l && l.titulo && /^(https?:|mailto:|tel:)/i.test(l.link || ""); });
+    if (!bons.length) return;
+    var chave = JSON.stringify(bons); if (chave === atual) return; atual = chave;
+    ul.textContent = "";
+    bons.forEach(function (l) {
+      if (/wa\.me\//.test(l.link)) { zap(l.link); return; }   // o WhatsApp é o botão do topo
+      ul.appendChild(linha(l.titulo, l.descricao, l.link));
+    });
+  }
+  zap("https://wa.me/5541988909815");
+  lista(Array.prototype.map.call(ul.querySelectorAll("a"), function (a) {
+    return { titulo: a.querySelector("strong").textContent, descricao: a.querySelector("small").textContent, link: a.getAttribute("href") };
+  }));
+
+  // textos e links editáveis na planilha "TWJ Página de Links (/caio)"; sem resposta, fica o que está no HTML
+  function txt(id, v) { if (v && String(v).charAt(0) !== "#") $(id).textContent = v; }   // "#ERROR!" nunca aparece
   function aplicar(d) {
     if (!d || !d.ok) return;
     var p = d.perfil || {};
-    txt("p-nome", p.nome); txt("p-cargo", p.cargo); txt("p-frase", p.frase);
-    txt("p-ftitulo", p.titulo_formulario); txt("p-ftexto", p.texto_formulario);
-    var nums = [p.numero_1, p.numero_2, p.numero_3, p.numero_4].filter(Boolean);
-    if (nums.length) {
-      var box = document.getElementById("p-numeros"); box.textContent = "";
-      nums.forEach(function (n) { var s = document.createElement("span"); s.textContent = n; box.appendChild(s); });
-    }
-    if (d.links && d.links.length) {
-      var ul = document.getElementById("links"); ul.textContent = "";
-      d.links.forEach(function (l) {
-        if (!/^(https?:|mailto:|tel:)/i.test(l.link)) return;
-        var li = document.createElement("li"), a = document.createElement("a"), s = document.createElement("strong");
-        a.href = l.link; a.setAttribute("data-t", l.titulo); s.textContent = l.titulo; a.appendChild(s);
-        if (l.descricao) { var m = document.createElement("small"); m.textContent = l.descricao; a.appendChild(m); }
-        if (/^https?:/i.test(l.link) && l.link.indexOf("thewelfjournal.com.br") < 0) { a.target = "_blank"; a.rel = "noopener"; }
-        li.appendChild(a); ul.appendChild(li);
-      });
-    }
+    txt("p-cargo", p.cargo); txt("p-frase", p.frase); txt("p-ftitulo", p.titulo_formulario); txt("p-ftexto", p.texto_formulario);
+    var total = String(p.numero_2 || "").match(/(\d+(?:[.,]\d+)?)\s*milh/i);
+    if (total) $("n-total").textContent = "+" + total[1] + " mi";
+    if (d.links) lista(d.links);
   }
-  // ícone de cada botão pelo endereço do link (Instagram, WhatsApp, LinkedIn, e-mail, TikTok, YouTube, X, telefone, blog)
-  var S = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
-  var ICONES = {
-    instagram: S + '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
-    whatsapp: S + '<path d="M3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 3.1 3z"/><path d="M9 8.3c0 3.6 3 6.7 6.6 6.7l1-1.4-2-1-1 .7a5 5 0 0 1-2.6-2.6l.7-1-1-2z" fill="currentColor" stroke="none"/></svg>',
-    linkedin: S + '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>',
-    email: S + '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6 8.5-6"/></svg>',
-    tiktok: S + '<path d="M14 3v11.5a4 4 0 1 1-4-4"/><path d="M14 3c.4 2.6 2.4 4.6 5 5"/></svg>',
-    youtube: S + '<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg>',
-    x: S + '<path d="M4 4l16 16M20 4L4 20"/></svg>',
-    telefone: S + '<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>',
-    blog: '<img src="marca.svg" alt="">',
-    link: S + '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'
-  };
-  function tipoLink(h) {
-    h = (h || "").toLowerCase();
-    if (h.indexOf("mailto:") === 0) return "email";
-    if (h.indexOf("tel:") === 0) return "telefone";
-    if (/instagram\.com/.test(h)) return "instagram";
-    if (/wa\.me|whatsapp/.test(h)) return "whatsapp";
-    if (/linkedin\.com/.test(h)) return "linkedin";
-    if (/tiktok\.com/.test(h)) return "tiktok";
-    if (/youtube\.com|youtu\.be/.test(h)) return "youtube";
-    if (/(^|\/\/)(www\.)?(x|twitter)\.com/.test(h)) return "x";
-    if (/thewelfjournal\.com\.br/.test(h)) return "blog";
-    return "link";
+  if (NO_AR) {
+    try { aplicar(JSON.parse(guarda("localStorage", "twj_links2") || "null")); } catch (e) {}
+    fetch(EP + "?p=links").then(function (r) { return r.json(); }).then(function (d) {
+      aplicar(d); if (d && d.ok) guarda("localStorage", "twj_links2", JSON.stringify(d));
+    }).catch(function () {});
+    // seguidores e visualizações do mês: a mesma base do mídia kit
+    fetch(KIT).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var c = d && d.campos; if (!c) return;
+      txt("n-seg", c.seg); txt("n-mes", c.views);
+    }).catch(function () {});
   }
-  function icones() {
-    Array.prototype.forEach.call(document.querySelectorAll("#links a"), function (a) {
-      if (a.querySelector(".ic")) return;
-      var i = document.createElement("span"); i.className = "ic"; i.innerHTML = ICONES[tipoLink(a.getAttribute("href"))];
-      a.insertBefore(i, a.firstChild);
-    });
-  }
-  // WhatsApp já abre com mensagem pronta (uma só, para qualquer origem)
-  function zap() {
-    var msg = "Oi, Caio. Tudo bem? Aqui é o (nome), da (empresa).";
-    Array.prototype.forEach.call(document.querySelectorAll("#links a"), function (a) {
-      var h = a.getAttribute("href") || "";
-      if (/wa\.me\//.test(h) && h.indexOf("text=") < 0) a.setAttribute("href", h + (h.indexOf("?") < 0 ? "?" : "&") + "text=" + encodeURIComponent(msg));
-    });
-  }
-  icones(); zap();
-  var aplicarBase = aplicar; aplicar = function (d) { aplicarBase(d); icones(); zap(); };
 
-  try { aplicar(JSON.parse(guarda("localStorage", "twj_links") || "null")); } catch (e) {}
-  fetch(EP + "?p=links").then(function (r) { return r.json(); }).then(function (d) {
-    aplicar(d); if (d && d.ok) guarda("localStorage", "twj_links", JSON.stringify(d));
-  }).catch(function () {});
+  function dica(t) { $("dica").textContent = t; $("dica").hidden = false; }
+  $("salvar").addEventListener("click", function (e) {
+    evento("salvar_contato", "vCard");
+    if (!NO_AR) { e.preventDefault(); dica("Na prévia o contato não baixa. No site, o botão salva o cartão com foto, telefone e e-mail."); return; }
+    if (/Instagram|FBAN|FBAV/.test(ua)) dica("Não abriu? Toque nos três pontos do Instagram, abra no navegador e tente de novo.");
+  });
+  $("zap").addEventListener("click", function () { evento("clique", "Falar no WhatsApp"); });
+  ul.addEventListener("click", function (e) { var a = e.target.closest("a"); if (a) evento("clique", a.getAttribute("data-t")); });
 
-  // formulário "Vamos conversar?"
-  var f = document.getElementById("form"), st = document.getElementById("status"), btn = f.querySelector("button");
-  function msg(t, ok) { st.textContent = t; st.className = "status " + (ok ? "ok" : "erro"); st.hidden = false; }
+  // formulário: mesmos campos que o Apps Script já recebe
+  var f = $("form"), bt = f.querySelector("button"), CAMPOS = ["nome", "retorno", "aceite"];
+  function erro(c, t) {
+    $("e-" + c).textContent = t || ""; $("e-" + c).hidden = !t;
+    if ($(c)) { if (t) $(c).setAttribute("aria-invalid", "true"); else $(c).removeAttribute("aria-invalid"); }
+  }
+  CAMPOS.forEach(function (c) { $(c).addEventListener("input", function () { erro(c); }); });
+  function retorno(v) {
+    if (/@/.test(v)) return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? { email: v, whatsapp: "" } : null;
+    var n = v.replace(/\D/g, "");
+    return n.length >= 10 && n.length <= 15 && !/[a-z]/i.test(v) ? { email: "", whatsapp: v } : null;
+  }
+  function pronto(nome) {
+    f.reset(); f.hidden = true; $("pronto-t").textContent = "Recebi, " + nome.split(/\s+/)[0] + ". Obrigado!";
+    $("pronto").hidden = false; $("pronto").focus();
+  }
   f.addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (f.site_url.value) { msg("Recebido.", true); return; }
-    var c = { nome: f.nome.value.trim(), empresa: f.empresa.value.trim(), cargo: f.cargo.value.trim(), whatsapp: f.whatsapp.value.trim(), email: f.email.value.trim(), mensagem: f.mensagem.value.trim(), aceite: f.aceite.checked ? "sim" : "" };
-    if (!c.nome) { msg("Coloca seu nome.", false); return; }
-    if (!c.whatsapp && !c.email) { msg("Deixa um WhatsApp ou e-mail para eu te chamar.", false); return; }
-    if (!c.aceite) { msg("Marque a autorização para eu te chamar.", false); return; }
-    btn.disabled = true; msg("Enviando…", true);
-    fetch(EP, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ tipo: "contato_caio", campos: c, origem: origem, aparelho: aparelho }) })
-      .then(function (r) { return r.json(); })
-      .then(function (j) {
-        if (j && j.ok) { f.reset(); msg("Recebi! Te chamo em breve. Obrigado, " + c.nome.split(" ")[0] + ".", true); }
-        else msg((j && j.erro) || "Não deu certo. Tenta de novo em alguns minutos.", false);
-      })
-      .catch(function () { msg("Não deu certo. Tenta de novo ou me chama no WhatsApp.", false); })
-      .then(function () { btn.disabled = false; });
+    e.preventDefault(); erro("envio");
+    var nome = f.nome.value.trim(), r = retorno(f.retorno.value.trim()), tema = f.tema.value, texto = f.mensagem.value.trim();
+    erro("nome", nome ? "" : "Coloca seu nome.");
+    erro("retorno", r ? "" : f.retorno.value.trim() ? "Confere o número com DDD ou o e-mail." : "Deixa um WhatsApp ou e-mail para eu te chamar.");
+    erro("aceite", f.aceite.checked ? "" : "Marca a autorização para eu poder te chamar.");
+    var ruim = f.querySelector("[aria-invalid=true]"); if (ruim) { ruim.focus(); return; }
+    if (f.site_url.value || !NO_AR) { pronto(nome); return; }
+    var campos = { nome: nome, empresa: f.empresa.value.trim(), cargo: "", whatsapp: r.whatsapp, email: r.email, mensagem: [tema, texto].filter(Boolean).join(": "), aceite: "sim" };
+    bt.disabled = true; bt.textContent = "Enviando…";
+    var corta = new AbortController(), relogio = setTimeout(function () { corta.abort(); }, 25000);
+    fetch(EP, { method: "POST", signal: corta.signal, headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ tipo: "contato_caio", campos: campos, origem: origem, aparelho: aparelho }) })
+      .then(function (x) { return x.json(); })
+      .then(function (j) { if (j && j.ok) pronto(nome); else erro("envio", (j && j.erro) || "Não deu certo. O que você escreveu continua aqui: tenta de novo em alguns minutos."); })
+      .catch(function () { erro("envio", "Não consegui confirmar o envio. O que você escreveu continua aqui. Se preferir, me chama no WhatsApp."); })
+      .then(function () { clearTimeout(relogio); bt.disabled = false; bt.textContent = "Quero conversar"; });
   });
 })();
 </script>
