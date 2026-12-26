@@ -2516,5 +2516,17 @@
     "pagina": "https://www.agazeta.com.br/se-cuida/fps-30-50-ou-70-entenda-as-diferencas-entre-os-fatores-de-protecao-solar-1224",
     "tipo": "fonte",
     "imagem_original": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1772791253632_2024_12_16_816x461_protetor_solar_2539983.jpg"
+  },
+  "artigos/praia-propria-para-banho-2026-12-26-fonte.jpg": {
+    "fonte": "Super",
+    "pagina": "https://super.abril.com.br/sociedade/como-descobrir-se-a-praia-que-voce-vai-esta-propria-para-banho/",
+    "tipo": "fonte",
+    "imagem_original": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Praias-sujas_site.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+  },
+  "artigos/8-dias-que-mudaram-a-historia-da-medicina-2026-12-26-fonte.jpg": {
+    "fonte": "OMS",
+    "pagina": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "tipo": "fonte",
+    "imagem_original": "https://www.who.int/images/default-source/departments/department-of-communications/spotlights/history-of-vaccines/history-of-vaccines_web_final_no-text_1.tmb-1200v.jpg?Culture=en&sfvrsn=9a284344_1"
   }
 }
