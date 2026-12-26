@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 128 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 84 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 36 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 37 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 106 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Treino de força entra no cuidado com os ossos das mulheres](https://thewelfjournal.com.br/artigos/ap-musculacao-e-ossos-em-mulheres-2026-12-26/): O treino de força pode ajudar a manter o osso forte nas mulheres. No ensaio LIFTMOR, com 101 mulheres na pós-menopausa e osso fraco, a densidade da lombar subiu 2,9% após 8 meses de peso alto e impacto, com supervisão. No grupo que fez exercício leve em casa, caiu.
 - [Comer acompanhado foi associado a menos sintomas de depressão em idosos](https://thewelfjournal.com.br/artigos/comer-acompanhado-2026-12-25/): Comer acompanhado foi associado a menos sintomas de depressão em idosos da China e do Japão. No estudo japonês, quem morava com a família e comia sozinho tinha 5 vezes mais chance de sintomas, na faixa de 65 a 74 anos. São pesquisas de observação e não provam que a companhia à mesa protege.
 - [Febre até 30 dias após enchente pede atenção para leptospirose](https://thewelfjournal.com.br/artigos/ap-leptospirose-30-dias-depois-da-enchente-2026-12-25/): Depois de contato com água ou lama de enchente, vale vigiar febre e dor muscular por 30 dias. A leptospirose costuma dar sintomas entre 7 e 14 dias, mas o intervalo vai de 1 a 30. Na suspeita, procure um serviço de saúde e conte sobre a exposição.
 - [Confusão mental no calor indica insolação e pede ligação ao 192](https://thewelfjournal.com.br/artigos/ap-exaustao-ou-insolacao-2026-12-25/): Na exaustão pelo calor há suor intenso, tontura e fraqueza, mas a pessoa segue lúcida. Confusão mental levanta a suspeita de insolação, em que a temperatura do corpo costuma passar de 40 °C. Nesse caso, ligue para o 192, resfrie o corpo e não dê água a quem está confuso.
@@ -59,7 +60,6 @@
 - [Tomógrafo de mama dispensa o aperto, mas não substitui a mamografia](https://thewelfjournal.com.br/artigos/mamografia-sem-apertar-2026-12-24/): O tomógrafo de mama examina sem apertar, com a mulher deitada de bruços, em 10 segundos. A FDA, agência que regula aparelhos nos Estados Unidos, aprovou o uso em 2015 só para investigar sintoma ou exame alterado, junto com a mamografia. Ele não foi liberado para rastrear câncer em quem não tem queixa.
 - [Estudo associa turno longo de anestesista a um pouco mais de mortes no hospital](https://thewelfjournal.com.br/artigos/anestesista-ha-16-horas-em-sala-2026-12-24/): Cirurgias com anestesista há 16 horas ou mais em sala foram associadas a 1,3% de mortes no hospital, contra 1,0% nos outros turnos. O estudo observou 1,6 milhão de cirurgias nos Estados Unidos. No resultado principal, que somava morte e complicação grave, a diferença pode ser acaso. Ele não prova causa.
 - [Fevereiro de 2026 trouxe regra sobre inteligência artificial na medicina](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-fevereiro-2026-12-26/): Em fevereiro de 2026, o Conselho Federal de Medicina criou regras para o uso de inteligência artificial por médicos. O mês também teve proteção contra bronquiolite para prematuros no SUS, início da troca de insulina e alerta da Anvisa sobre pancreatite e canetas emagrecedoras. Este é um texto editorial, sem estudo único.
-- [Patente do Ozempic expira no Brasil e abre espaço a concorrentes](https://thewelfjournal.com.br/artigos/ap-retrospectiva-2026-marco-2026-12-27/): A patente da semaglutida, princípio ativo do Ozempic, expirou no Brasil em 20 de março de 2026. Isso abre caminho para versões mais baratas, que só chegam às farmácias após registro na Anvisa. O mês teve ainda alerta sobre cúrcuma concentrada. O texto é editorial, baseado em fontes oficiais e jornalísticas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
