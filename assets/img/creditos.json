@@ -2564,5 +2564,41 @@
     "pagina": "https://www.gavi.org/vaccineswork/john-snow-and-pump-handle-public-health",
     "tipo": "fonte",
     "imagem_original": "https://www.gavi.org/sites/default/files/vaccineswork/2021/Thumb/43730413651_912c9d87f1_o_h2.jpg"
+  },
+  "artigos/ap-5-boatos-sobre-mpox-2026-12-23-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/posso-pegar-mpox-na-academia-e-no-transporte-publico-tire-duvidas-sobre-a-transmissao-da-doenca.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2026/11/13/17946006766af76ee40e07d_1794600676_3x2_lg.jpg"
+  },
+  "artigos/ap-vida-em-24-horas-2026-12-22-fonte.jpg": {
+    "fonte": "IstoÉ Independente",
+    "pagina": "https://istoe.com.br/expectativa-de-vida-brasil-2025-769-anos-ibge",
+    "tipo": "fonte",
+    "imagem_original": "https://istoe.com.br/wp-content/uploads/2026/11/capa_expectativa_vida_ibge_istoe_27_11_2026-1200x630.jpg"
+  },
+  "artigos/ap-mec-renova-atalho-do-prouni-para-medicina-2026-12-22-fonte.jpg": {
+    "fonte": "g1",
+    "pagina": "https://g1.globo.com/educacao/noticia/2026/12/21/mec-renova-atalho-do-prouni-para-faculdades-de-medicina-ampliarem-vagas-em-2027.ghtml",
+    "tipo": "fonte",
+    "imagem_original": "https://s2-g1.glbimg.com/A612J1iDP9E9NhvOSORjYR3O00o=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/b/DYP1SDQ3GtnTsT7m5thg/estudantes-de-medicina-foto-sahil-singh-pexels.jpg"
+  },
+  "artigos/ap-residencia-ses-df-notas-2026-12-23-fonte.jpg": {
+    "fonte": "Estratégia MED",
+    "pagina": "https://med.estrategia.com/portal/noticias/resultado-prova-objetiva-residencia-medica-ses-df-2027/",
+    "tipo": "fonte",
+    "imagem_original": "https://med.estrategia.com/portal/wp-content/uploads/2026/08/CAPA-SES-DF.jpg"
+  },
+  "artigos/ap-o-plantao-medico-em-sp-medido-em-big-mac-2026-12-24-fonte.jpg": {
+    "fonte": "CNN Brasil",
+    "pagina": "https://www.cnnbrasil.com.br/nacional/tarifa-do-trem-e-do-metro-em-sp-sobe-de-r-230-para-r-5-em-17-anos-veja-historico-de-aumentos/",
+    "tipo": "fonte",
+    "imagem_original": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/2705_A4E6D0E188DCA856.jpg?w=1200&h=630&crop=1"
+  },
+  "artigos/ap-maradona-condenacao-2026-12-22-fonte.jpg": {
+    "fonte": "infobae",
+    "pagina": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-y-a-la-psiquiatra-cosachov-por-homicidio-pero-no-iran-presos/",
+    "tipo": "fonte",
+    "imagem_original": "https://www.infobae.com/resizer/v2/25VS7EYUHFBVVERENGLSHC2RVU.png?auth=1744d3df1a47bd5e6babfa2cd2f4762b85d28d8259119a2c7df6bcd6034346f2&smart=true&width=1200&height=630&quality=85"
   }
 }
