@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 56 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 40 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 128 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 84 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 37 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 48 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Guilherme Garlipp criou uma escola para ensinar gestão a médicos](https://thewelfjournal.com.br/artigos/guilherme-garlipp-medicina-executiva/): Guilherme Garlipp é médico, gestor em uma operadora de saúde e fundador da Medicina Executiva, escola de gestão voltada à medicina. Ele acompanha a operação médica da operadora em 8 hospitais da região de Campinas. Antes da medicina, foi fisioterapeuta.
 - [Revisão conclui que agachamento fundo não aumenta risco de lesão](https://thewelfjournal.com.br/artigos/agachamento-e-joelho-2026-12-26/): Uma revisão de mais de 164 estudos concluiu que o agachamento fundo, com técnica aprendida sob supervisão e carga progressiva, não aumenta o risco de lesão nas estruturas do joelho. Pelos cálculos analisados, a maior pressão atrás da patela aparece com o joelho dobrado a 90 graus. O trabalho não sorteou pessoas.
 - [Treino pesado supervisionado aumenta densidade óssea da lombar após a menopausa](https://thewelfjournal.com.br/artigos/ap-musculacao-e-ossos-em-mulheres-2026-12-26/): Um ensaio randomizado, com sorteio de 101 mulheres na pós-menopausa e com baixa massa óssea, mostrou que 8 meses de treino pesado e de impacto, com supervisão, aumentaram em 2,9% a densidade óssea da lombar. No grupo de exercícios leves em casa, ela caiu 1,2%. O estudo não mediu fraturas.
 - [Comer acompanhado foi associado a menos sintomas de depressão em idosos](https://thewelfjournal.com.br/artigos/comer-acompanhado-2026-12-25/): Comer acompanhado foi associado a menos sintomas de depressão em idosos da China e do Japão. No estudo japonês, quem morava com a família e comia sozinho tinha 5 vezes mais chance de sintomas, na faixa de 65 a 74 anos. São pesquisas de observação e não provam que a companhia à mesa protege.
@@ -59,7 +60,6 @@
 - [Estudo associa anestesista há 16 horas em sala a mais mortes](https://thewelfjournal.com.br/artigos/ap-anestesista-ha-16-horas-em-sala-2026-12-24/): Um estudo observacional com 1,6 milhão de cirurgias nos Estados Unidos associou turnos de 16 horas ou mais do anestesista a mortalidade hospitalar de 1,3%, contra 1,0% nos demais. O resultado principal, que juntava morte e complicação grave, ficou praticamente igual: 12,1% contra 12,0%. O desenho não demonstra que o cansaço foi responsável.
 - [Escovar os dentes de pacientes internados reduz pneumonia, mostra revisão](https://thewelfjournal.com.br/artigos/escova-de-dentes-e-pneumonia-2026-12-24/): Escovar os dentes de adultos internados reduz a pneumonia adquirida no hospital em 33%, segundo revisão de 15 ensaios publicada na JAMA Internal Medicine. O ganho ficou claro em quem respirava por aparelho. Na UTI, houve 19% menos mortes. Fora do respirador, o resultado não foi conclusivo.
 - [Tomógrafo de mama dispensa o aperto, mas não substitui a mamografia](https://thewelfjournal.com.br/artigos/mamografia-sem-apertar-2026-12-24/): O tomógrafo de mama examina sem apertar, com a mulher deitada de bruços, em 10 segundos. A FDA, agência que regula aparelhos nos Estados Unidos, aprovou o uso em 2015 só para investigar sintoma ou exame alterado, junto com a mamografia. Ele não foi liberado para rastrear câncer em quem não tem queixa.
-- [Estudo associa turno longo de anestesista a um pouco mais de mortes no hospital](https://thewelfjournal.com.br/artigos/anestesista-ha-16-horas-em-sala-2026-12-24/): Cirurgias com anestesista há 16 horas ou mais em sala foram associadas a 1,3% de mortes no hospital, contra 1,0% nos outros turnos. O estudo observou 1,6 milhão de cirurgias nos Estados Unidos. No resultado principal, que somava morte e complicação grave, a diferença pode ser acaso. Ele não prova causa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
