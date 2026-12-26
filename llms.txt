@@ -8,26 +8,26 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 203 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 205 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 39 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 56 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 41 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 131 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 42 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 130 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 86 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 41 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 40 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 49 artigo(s)
-- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 14 artigo(s)
+- [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 46 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 187 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 188 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 21 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 13 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 11 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 13 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 24 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 12 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 27 artigo(s)
 
 ## Artigos recentes
 - [Tipos de fratura recebem nomes conforme a forma da quebra](https://thewelfjournal.com.br/artigos/ap-reel-onze-jeitos-de-um-osso-quebrar-2026-12-26/): Fraturas são classificadas pelo desenho da quebra, pela posição dos pedaços e pelo estado da pele. Há, por exemplo, fratura transversal, oblíqua, em espiral, em galho verde e exposta. Os nomes podem se combinar. Quem define o tipo é o médico, com exame de imagem, e a suspeita pede atendimento.
