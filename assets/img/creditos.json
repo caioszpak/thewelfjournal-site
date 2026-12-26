@@ -2558,5 +2558,11 @@
     "pagina": "https://www.who.int/about/history",
     "tipo": "fonte",
     "imagem_original": "https://cdn.who.int/media/images/default-source/imported/history-who.tmb-1200v.jpg?sfvrsn=3e52de15_16"
+  },
+  "artigos/8-dias-que-mudaram-a-historia-das-epidemias-2026-12-26-fonte.jpg": {
+    "fonte": "gavi.org",
+    "pagina": "https://www.gavi.org/vaccineswork/john-snow-and-pump-handle-public-health",
+    "tipo": "fonte",
+    "imagem_original": "https://www.gavi.org/sites/default/files/vaccineswork/2021/Thumb/43730413651_912c9d87f1_o_h2.jpg"
   }
 }
