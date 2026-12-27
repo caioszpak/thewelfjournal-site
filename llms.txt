@@ -16,11 +16,11 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 126 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 86 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 42 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 50 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 51 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 48 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 194 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 195 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 11 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Paciente do SUS em Porto Alegre tem exame marcado para 2033](https://thewelfjournal.com.br/artigos/ap-paciente-sus-exame-2033-2026-12-26/): Uma faxineira de 47 anos, de Porto Alegre, recebeu previsão de exames pelo SUS para 20 de junho de 2033, quase sete anos após o pedido. O caso foi divulgado por Zero Hora em novembro de 2026. O Hospital Independência informou que a data não é necessariamente definitiva e pode ser antecipada.
+- [Estudo associa tempo na natureza a queda maior do cortisol](https://thewelfjournal.com.br/artigos/ap-o-novo-luxo-e-desligar-o-alerta-2026-12-26/): Passar um tempo em contato com a natureza foi associado a uma queda do cortisol, o hormônio do estresse, maior que a esperada para o horário. O estudo pequeno acompanhou 36 moradores de cidade por oito semanas. O melhor rendimento por minuto apareceu entre 20 e 30 minutos. Não houve grupo de comparação.
 - [Estudo em camundongos liga neurônios da saciedade à vontade de doce](https://thewelfjournal.com.br/artigos/ap-sempre-sobra-espaco-para-a-sobremesa-2026-12-26/): Em camundongos saciados, os mesmos neurônios que sinalizam que já chega de comida também ligam a vontade de açúcar, ao liberar um opioide do próprio corpo. Quando os cientistas bloquearam essa via, os animais deixaram de comer o açúcar extra. Em voluntários, exames mostraram que a mesma região do cérebro reage ao açúcar.
 - [China confirma três casos do coronavírus Mers em Urumqi, com uma morte](https://thewelfjournal.com.br/artigos/ap-mers-na-china-2026-12-26/): A China notificou três casos confirmados em laboratório de Mers, doença respiratória causada por um coronavírus, na cidade de Urumqi. Uma pessoa morreu. A origem da infecção é desconhecida, nenhum paciente relatou viagem ou contato com camelos, e até agora não foram relatados casos secundários.
 - [Oito datas marcam a história da medicina entre 1796 e 1980](https://thewelfjournal.com.br/artigos/ap-8-dias-que-mudaram-a-historia-da-medicina-2026-12-26/): Oito datas ajudam a contar a história da medicina: a vacina de Jenner (1796), a anestesia com éter (1846), os raios X (1895), a insulina (1922), a penicilina (1941), a estrutura do DNA (1953), o transplante de coração (1967) e a erradicação da varíola (1980).
@@ -58,8 +60,6 @@
 - [Oito datas entre 1959 e 2023 marcam a genética e a reprodução](https://thewelfjournal.com.br/artigos/8-dias-que-mudaram-a-historia-do-nascimento-e-dos-genes-2026-12-26/): Oito marcos contam parte da história dos genes e do nascimento: a causa da síndrome de Down (1959), a pílula (1960), o primeiro bebê de proveta (1978), o primeiro do Brasil (1984), a terapia genética (1990), a ovelha Dolly (1996), o genoma humano (2003) e o primeiro tratamento com Crispr nos Estados Unidos (2023).
 - [Da vacina ao transplante, oito datas marcam a história da medicina](https://thewelfjournal.com.br/artigos/8-dias-que-mudaram-a-historia-da-medicina-2026-12-26/): Oito datas entre 1796 e 1980 marcam a história da medicina: a primeira vacina contra a varíola, a cirurgia com éter, os raios X, a insulina, a penicilina em um paciente, a estrutura do DNA, o transplante de coração e a erradicação da varíola, declarada pela Organização Mundial da Saúde.
 - [Praia própria para banho se confere no boletim ambiental do estado](https://thewelfjournal.com.br/artigos/praia-propria-para-banho-2026-12-26/): Para saber se a praia está própria para banho, consulte o boletim do órgão ambiental do estado e procure o trecho exato onde pretende entrar. A classificação se baseia em bactérias que indicam contaminação por fezes. No Rio, a orientação oficial é não entrar no mar nas 24 horas seguintes a chuvas fortes.
-- [Guilherme Garlipp vê mercado preferir médico que entende cobranças da gestão](https://thewelfjournal.com.br/artigos/ap-guilherme-garlipp-medicina-executiva-2026-12-23/): Para o médico Guilherme Garlipp, o mercado tem preferido o profissional que se esforça para entender de onde vêm as cobranças da gestão. A avaliação foi feita em entrevista ao The Welf Journal em 16 de dezembro de 2026. É a opinião de um profissional, baseada em sua experiência, e não o resultado de uma pesquisa.
-- [FPS 50 bloqueia só um pouco mais de raios que FPS 30](https://thewelfjournal.com.br/artigos/ap-fps-30-ou-fps-50-2026-12-26/): Um protetor com fator de proteção solar (FPS) 30 bloqueia cerca de 97% dos raios ultravioleta B, os que queimam a pele, e um FPS 50, cerca de 98%. A Sociedade Brasileira de Dermatologia recomenda no mínimo FPS 30. Fatores mais altos servem a situações específicas, como pele muito sensível.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
