@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 202 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 204 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 39 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 56 artigo(s)
@@ -27,9 +27,12 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 13 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 24 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 12 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 27 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 28 artigo(s)
 
 ## Artigos recentes
+- [Internação em UTI afasta pacientes da rotina de fim de ano](https://thewelfjournal.com.br/artigos/ap-um-dia-comum-e-um-presente-2026-12-26/): Quem está internado em uma UTI, a unidade de terapia intensiva, fica longe de hábitos simples como dormir na própria cama e jantar com a família. No fim de ano, essa distância pesa também para parentes e profissionais de plantão. Um recado pode ser um gesto de presença.
+- [Testosterona costuma subir quando homens com obesidade perdem peso](https://thewelfjournal.com.br/artigos/ap-reel-testosterona-e-peso-2026-12-26/): Em homens com obesidade, a testosterona total costuma subir com a perda de peso, e a parte livre do hormônio tende a subir menos. Resultados com perda de 10% do peso vêm de dietas, e os de 30%, de cirurgia bariátrica. Nenhum estudo comparou diretamente essas faixas.
+- [Fogos de artifício levaram 4.577 pessoas à internação em nove anos](https://thewelfjournal.com.br/artigos/ap-queimadura-com-fogos-2026-12-26/): Acidentes com fogos de artifício levaram 4.577 pessoas à internação no Brasil entre 2008 e 2016, segundo dados do Ministério da Saúde divulgados pelo Conselho Federal de Medicina. Os ferimentos vão de queimaduras e cortes a amputação, lesão no ouvido e perda da visão.
 - [Tipos de fratura recebem nomes conforme a forma da quebra](https://thewelfjournal.com.br/artigos/ap-reel-onze-jeitos-de-um-osso-quebrar-2026-12-26/): Fraturas são classificadas pelo desenho da quebra, pela posição dos pedaços e pelo estado da pele. Há, por exemplo, fratura transversal, oblíqua, em espiral, em galho verde e exposta. Os nomes podem se combinar. Quem define o tipo é o médico, com exame de imagem, e a suspeita pede atendimento.
 - [Oito datas de 1959 a 2023 marcam a reprodução e a genética](https://thewelfjournal.com.br/artigos/ap-8-dias-que-mudaram-a-historia-do-nascimento-e-dos-genes-2026-12-26/): Oito marcos entre 1959 e 2023 mudaram o que a medicina sabe e faz sobre nascimento e genes. A lista inclui a causa genética da síndrome de Down, a pílula anticoncepcional, os primeiros bebês de proveta, a terapia com genes, a ovelha Dolly, o Projeto Genoma Humano e o primeiro tratamento americano com edição de DNA.
 - [Oito datas de 1864 a 1990 marcam mudanças no cuidado em saúde](https://thewelfjournal.com.br/artigos/ap-8-dias-que-mudaram-a-forma-de-cuidar-das-pessoas-2026-12-26/): Oito datas ajudam a contar como o cuidado em saúde mudou. Elas vão do primeiro tratado de Genebra, em 1864, à lei que organizou o Sistema Único de Saúde (SUS), em 1990. No intervalo estão a marca Aspirina, o registro elétrico do cérebro, o Código de Nuremberg e a primeira tomografia em paciente.
@@ -57,9 +60,6 @@
 - [STF forma maioria contra remédio pelo SUS para criança com nanismo](https://thewelfjournal.com.br/artigos/ap-stf-e-remedio-para-nanismo-2026-12-25/): A Primeira Turma do Supremo Tribunal Federal formou maioria para rejeitar o recurso da família de uma criança de 5 anos que pede pelo SUS a vosoritida, remédio para acondroplasia, causa genética de nanismo. Flávio Dino, Alexandre de Moraes e Cristiano Zanin votaram contra. Falta o voto de Cármen Lúcia.
 - [Tabela americana mostra pepino sem casca com 96,7% de água](https://thewelfjournal.com.br/artigos/ap-alimentos-com-mais-agua-2026-12-25/): O pepino cru e sem casca tem 96,7% de água, segundo a tabela do Departamento de Agricultura dos Estados Unidos. Em uma seleção de saladas e frutas, aparecem depois alface-americana, com 95,6%, rabanete, com 95,3%, e tomate, com 94,5%. Na xícara, o tomate entrega mais água: 170 gramas.
 - [Lei do diabetes tipo 1 passa a valer em 26 de dezembro](https://thewelfjournal.com.br/artigos/ap-lei-do-diabetes-tipo-1-2026-12-25/): A Lei 15.439/2026, sancionada em 26 de junho, entra em vigor em 26 de dezembro. Ela garante a pessoas com diabetes tipo 1 o uso de insulina, bomba e sensor na escola e no trabalho, pausas para medir a glicose e comer, acesso a insumos e laudo com validade indeterminada.
-- [CFM orienta como conferir se o profissional é mesmo médico](https://thewelfjournal.com.br/artigos/ap-como-conferir-se-e-medico-2026-12-25/): Para saber se alguém é médico, procure o nome ou o número de registro na ferramenta gratuita Busca por Médicos, do Conselho Federal de Medicina. Confira se a situação aparece como "ATIVO", compare a fotografia com quem atende e, no caso de especialista, verifique o registro da especialidade.
-- [CFM fixa anuidade médica de 2027 em R$ 989, com descontos](https://thewelfjournal.com.br/artigos/ap-anuidade-do-crm-2027-2026-12-25/): A anuidade do CRM para pessoa física em 2027 é de R$ 989, com vencimento em 31 de março. O Conselho Federal de Medicina prevê pagamento de R$ 939,55 até 31 de janeiro ou R$ 959,33 até 28 de fevereiro. O valor integral também pode ser dividido em até cinco vezes, sem desconto.
-- [Rio atinge Calor 5, nível máximo da escala, pela primeira vez](https://thewelfjournal.com.br/artigos/ap-rio-41-graus-alerta-maximo-2026-12-25/): O Rio de Janeiro entrou no Calor 5 em 23 de dezembro de 2026, pela primeira vez desde a criação da escala, em 2024. A máxima chegou a 41°C. Idosos, crianças, gestantes e pessoas com doenças crônicas precisam de atenção redobrada, e sintomas de insolação exigem atendimento imediato.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
