@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 212 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 214 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 49 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 196 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 197 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 11 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Bebedeira semanal é associada a mais risco de doença no fígado](https://thewelfjournal.com.br/artigos/ap-so-bebo-no-fim-de-semana-2026-12-28/): Tomar 5 doses ou mais em uma ocasião, toda semana, foi associado a um risco 3,45 vezes maior de doença grave do fígado, mesmo considerando a média de álcool consumida. O estudo observacional acompanhou 6.366 finlandeses sem doença hepática no início, com registros de saúde analisados até 2013.
+- [Beber mais água reduz a volta de pedra no rim](https://thewelfjournal.com.br/artigos/ap-quase-nao-bebo-agua-2026-12-28/): Em um ensaio com sorteio, 199 pessoas que tinham tido a primeira pedra de cálcio no rim foram divididas em dois grupos. Em cinco anos, beber mais água reduziu a volta do problema: 12 de 99 pessoas tiveram nova pedra, contra 27 de 100 que ficaram sem tratamento.
+- [Diretriz americana pede exame em 25 minutos no AVC com sangramento](https://thewelfjournal.com.br/artigos/ap-avc-hemorragico-meta-de-25-minutos-2026-12-28/): A nova diretriz da American Stroke Association, publicada em 17 de dezembro de 2026, recomenda que hospitais façam o exame de imagem do cérebro em até 25 minutos após a chegada do paciente com hemorragia cerebral. Remédio para pressão, avaliação do neurocirurgião e, quando necessário, reversão do anticoagulante têm prazo de 1 hora.
 - [Beber mais água reduz a volta de pedra no rim](https://thewelfjournal.com.br/artigos/quase-nao-bebo-agua-2026-12-28/): Em quem teve a primeira pedra de cálcio no rim, beber muita água reduz a volta do problema. Em um ensaio com sorteio e 199 pacientes, acompanhados por 5 anos, a pedra voltou em 12 de 99 pessoas do grupo da água e em 27 de 100 do grupo sem tratamento.
 - [Estudo associa beber muito de uma vez a doença grave do fígado](https://thewelfjournal.com.br/artigos/so-bebo-no-fim-de-semana-2026-12-28/): Beber 5 doses ou mais de uma vez, toda semana, foi associado a 3,45 vezes o risco de doença grave do fígado, em comparação com fazer isso raramente ou nunca. O dado vem de um estudo observacional com 6.366 finlandeses, acompanhados até 2013, e considerou a quantidade média de álcool consumida.
 - [Governo inclui sangue raro no transporte aéreo gratuito de órgãos](https://thewelfjournal.com.br/artigos/ap-sangue-raro-voa-de-graca-2026-12-28/): Os ministérios da Saúde e de Portos e Aeroportos assinaram em 21 de dezembro de 2026 um acordo de dez anos que inclui, pela primeira vez, o envio aéreo gratuito de componentes de sangue raro em todo o Brasil. O termo também mantém o transporte de órgãos e tecidos para transplante.
@@ -57,9 +60,6 @@
 - [Relato propõe não deixar o plantão virar único assunto em casa](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-o-plantao-fica-na-porta-2026-12-29/): Bruno Lagoeiro relata a regra de não deixar o plantão virar o único assunto da casa, sem impedir a conversa sobre um dia pesado. Para encerrar o expediente, o escritor Cal Newport descreve um ritual: revisar tarefas e calendário e dizer uma frase de encerramento. São relatos, sem teste em médicos.
 - [Exercício provavelmente melhora dor e função na artrose do joelho](https://thewelfjournal.com.br/artigos/ap-cartilagem-do-joelho-2026-12-26/): Revisão Cochrane de 2024, que reuniu 139 ensaios por sorteio e 12.468 pessoas, concluiu que o exercício provavelmente melhora dor, função e qualidade de vida na artrose do joelho no curto prazo. Frente a nenhum tratamento ou cuidado habitual, a dor melhorou em média 13,14 pontos, numa escala de 0 a 100.
 - [Revisão aponta que residentes acertam 55,8% das leituras de eletrocardiograma](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-o-app-de-eletro-2027-01-01/): Residentes, médicos em especialização, acertaram 55,8% das leituras de eletrocardiograma, segundo revisão de Cook e colegas publicada em 2020 no JAMA Internal Medicine. O treino melhorou o desempenho, mas o acerto continuou longe do total. Os números vêm de provas aplicadas em estudos e não medem decisões tomadas no atendimento real.
-- [Pesquisa da BCG descreve cansaço mental ligado ao uso de IA](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-demais-2027-01-04/): Pesquisadores chamam de "AI brain fry", algo como cérebro frito de IA, o cansaço relatado por trabalhadores que usam inteligência artificial. A pesquisa, da consultoria BCG e publicada na Harvard Business Review, ouviu respostas em um único momento. Ela registra o que as pessoas sentem, sem provar a origem do problema.
-- [Beber depois do treino atrapalha o músculo? A dose muda a resposta](https://thewelfjournal.com.br/artigos/alcool-depois-do-treino-musculo-2026-12-26/): Em dose alta, sim. Em um estudo com 8 homens, a construção de proteína no músculo ficou 24% menor quando a bebida veio depois do treino, mesmo com proteína. Já em 72 adultos que treinaram por 10 semanas, 1 ou 2 cervejas por dia não mudaram o ganho de massa magra.
-- [Internação em UTI afasta pacientes da rotina de fim de ano](https://thewelfjournal.com.br/artigos/ap-um-dia-comum-e-um-presente-2026-12-26/): Quem está internado em uma UTI, a unidade de terapia intensiva, fica longe de hábitos simples como dormir na própria cama e jantar com a família. No fim de ano, essa distância pesa também para parentes e profissionais de plantão. Um recado pode ser um gesto de presença.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
