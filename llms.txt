@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 210 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 212 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Beber mais água reduz a volta de pedra no rim](https://thewelfjournal.com.br/artigos/quase-nao-bebo-agua-2026-12-28/): Em quem teve a primeira pedra de cálcio no rim, beber muita água reduz a volta do problema. Em um ensaio com sorteio e 199 pacientes, acompanhados por 5 anos, a pedra voltou em 12 de 99 pessoas do grupo da água e em 27 de 100 do grupo sem tratamento.
+- [Estudo associa beber muito de uma vez a doença grave do fígado](https://thewelfjournal.com.br/artigos/so-bebo-no-fim-de-semana-2026-12-28/): Beber 5 doses ou mais de uma vez, toda semana, foi associado a 3,45 vezes o risco de doença grave do fígado, em comparação com fazer isso raramente ou nunca. O dado vem de um estudo observacional com 6.366 finlandeses, acompanhados até 2013, e considerou a quantidade média de álcool consumida.
 - [Governo inclui sangue raro no transporte aéreo gratuito de órgãos](https://thewelfjournal.com.br/artigos/ap-sangue-raro-voa-de-graca-2026-12-28/): Os ministérios da Saúde e de Portos e Aeroportos assinaram em 21 de dezembro de 2026 um acordo de dez anos que inclui, pela primeira vez, o envio aéreo gratuito de componentes de sangue raro em todo o Brasil. O termo também mantém o transporte de órgãos e tecidos para transplante.
 - [Prazo para médico autônomo obter CNPJ passa para março de 2027](https://thewelfjournal.com.br/artigos/ap-cnpj-do-medico-autonomo-2026-12-28/): Médicos que atendem em nome próprio e são contribuintes dos novos impostos sobre bens e serviços deverão ter CNPJ a partir de 1º de março de 2027. O prazo anterior terminava em 31 de dezembro. A inscrição é gratuita, feita pela internet, e não transforma a pessoa física em empresa.
 - [Estudos associam proteína, treino, comida e água à saúde do corpo](https://thewelfjournal.com.br/artigos/ap-proteina-treino-segunda-e-agua-2026-12-28/): Quatro pesquisas ligam hábitos à saúde. Entre pessoas de 70 a 79 anos, comer mais proteína foi associado a perder cerca de 40% menos massa magra em 3 anos. O estudo observou 2066 participantes. Outros trabalhos avaliaram treino de força, alimentos ultraprocessados e consumo de líquidos.
@@ -58,8 +60,6 @@
 - [Pesquisa da BCG descreve cansaço mental ligado ao uso de IA](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-ia-demais-2027-01-04/): Pesquisadores chamam de "AI brain fry", algo como cérebro frito de IA, o cansaço relatado por trabalhadores que usam inteligência artificial. A pesquisa, da consultoria BCG e publicada na Harvard Business Review, ouviu respostas em um único momento. Ela registra o que as pessoas sentem, sem provar a origem do problema.
 - [Beber depois do treino atrapalha o músculo? A dose muda a resposta](https://thewelfjournal.com.br/artigos/alcool-depois-do-treino-musculo-2026-12-26/): Em dose alta, sim. Em um estudo com 8 homens, a construção de proteína no músculo ficou 24% menor quando a bebida veio depois do treino, mesmo com proteína. Já em 72 adultos que treinaram por 10 semanas, 1 ou 2 cervejas por dia não mudaram o ganho de massa magra.
 - [Internação em UTI afasta pacientes da rotina de fim de ano](https://thewelfjournal.com.br/artigos/ap-um-dia-comum-e-um-presente-2026-12-26/): Quem está internado em uma UTI, a unidade de terapia intensiva, fica longe de hábitos simples como dormir na própria cama e jantar com a família. No fim de ano, essa distância pesa também para parentes e profissionais de plantão. Um recado pode ser um gesto de presença.
-- [Testosterona costuma subir quando homens com obesidade perdem peso](https://thewelfjournal.com.br/artigos/ap-reel-testosterona-e-peso-2026-12-26/): Em homens com obesidade, a testosterona total costuma subir com a perda de peso, e a parte livre do hormônio tende a subir menos. Resultados com perda de 10% do peso vêm de dietas, e os de 30%, de cirurgia bariátrica. Nenhum estudo comparou diretamente essas faixas.
-- [Fogos de artifício levaram 4.577 pessoas à internação em nove anos](https://thewelfjournal.com.br/artigos/ap-queimadura-com-fogos-2026-12-26/): Acidentes com fogos de artifício levaram 4.577 pessoas à internação no Brasil entre 2008 e 2016, segundo dados do Ministério da Saúde divulgados pelo Conselho Federal de Medicina. Os ferimentos vão de queimaduras e cortes a amputação, lesão no ouvido e perda da visão.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
