@@ -13,14 +13,14 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 46 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 128 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 86 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 45 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 51 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 49 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 195 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 196 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 11 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Governo inclui sangue raro no transporte aéreo gratuito de órgãos](https://thewelfjournal.com.br/artigos/ap-sangue-raro-voa-de-graca-2026-12-28/): Os ministérios da Saúde e de Portos e Aeroportos assinaram em 21 de dezembro de 2026 um acordo de dez anos que inclui, pela primeira vez, o envio aéreo gratuito de componentes de sangue raro em todo o Brasil. O termo também mantém o transporte de órgãos e tecidos para transplante.
+- [Prazo para médico autônomo obter CNPJ passa para março de 2027](https://thewelfjournal.com.br/artigos/ap-cnpj-do-medico-autonomo-2026-12-28/): Médicos que atendem em nome próprio e são contribuintes dos novos impostos sobre bens e serviços deverão ter CNPJ a partir de 1º de março de 2027. O prazo anterior terminava em 31 de dezembro. A inscrição é gratuita, feita pela internet, e não transforma a pessoa física em empresa.
 - [Estudos associam proteína, treino, comida e água à saúde do corpo](https://thewelfjournal.com.br/artigos/ap-proteina-treino-segunda-e-agua-2026-12-28/): Quatro pesquisas ligam hábitos à saúde. Entre pessoas de 70 a 79 anos, comer mais proteína foi associado a perder cerca de 40% menos massa magra em 3 anos. O estudo observou 2066 participantes. Outros trabalhos avaliaram treino de força, alimentos ultraprocessados e consumo de líquidos.
 - [Nissei desacelera expansão após faturar R$ 3,7 bilhões em 2025](https://thewelfjournal.com.br/artigos/ap-nissei-de-office-boy-a-bilhoes-2026-12-28/): A rede de farmácias Nissei faturou R$ 3,7 bilhões brutos em 2025, alta de 17,11%, segundo reportagem da Exame de 28 de dezembro de 2026. Fundada em Curitiba por Sergio Maeoka, a empresa passou de 450 lojas e decidiu desacelerar as aberturas para amadurecer as unidades novas.
 - [Pediatras criticam metas de venda em consultórios e mentorias para médicos](https://thewelfjournal.com.br/artigos/ap-meta-de-venda-no-consultorio-2026-12-28/): Em artigo de opinião publicado em 2026 no Medicina S/A, os pediatras Marun David Cury e Lúcio Colamarino Cury criticam metas de venda em consultórios e mentorias que prometem altos faturamentos a médicos. Para eles, a indicação de consultas, exames e tratamentos deve seguir critérios clínicos. O texto não traz dados sobre esse mercado.
@@ -58,8 +60,6 @@
 - [Internação em UTI afasta pacientes da rotina de fim de ano](https://thewelfjournal.com.br/artigos/ap-um-dia-comum-e-um-presente-2026-12-26/): Quem está internado em uma UTI, a unidade de terapia intensiva, fica longe de hábitos simples como dormir na própria cama e jantar com a família. No fim de ano, essa distância pesa também para parentes e profissionais de plantão. Um recado pode ser um gesto de presença.
 - [Testosterona costuma subir quando homens com obesidade perdem peso](https://thewelfjournal.com.br/artigos/ap-reel-testosterona-e-peso-2026-12-26/): Em homens com obesidade, a testosterona total costuma subir com a perda de peso, e a parte livre do hormônio tende a subir menos. Resultados com perda de 10% do peso vêm de dietas, e os de 30%, de cirurgia bariátrica. Nenhum estudo comparou diretamente essas faixas.
 - [Fogos de artifício levaram 4.577 pessoas à internação em nove anos](https://thewelfjournal.com.br/artigos/ap-queimadura-com-fogos-2026-12-26/): Acidentes com fogos de artifício levaram 4.577 pessoas à internação no Brasil entre 2008 e 2016, segundo dados do Ministério da Saúde divulgados pelo Conselho Federal de Medicina. Os ferimentos vão de queimaduras e cortes a amputação, lesão no ouvido e perda da visão.
-- [Tipos de fratura recebem nomes conforme a forma da quebra](https://thewelfjournal.com.br/artigos/ap-reel-onze-jeitos-de-um-osso-quebrar-2026-12-26/): Fraturas são classificadas pelo desenho da quebra, pela posição dos pedaços e pelo estado da pele. Há, por exemplo, fratura transversal, oblíqua, em espiral, em galho verde e exposta. Os nomes podem se combinar. Quem define o tipo é o médico, com exame de imagem, e a suspeita pede atendimento.
-- [Oito datas de 1959 a 2023 marcam a reprodução e a genética](https://thewelfjournal.com.br/artigos/ap-8-dias-que-mudaram-a-historia-do-nascimento-e-dos-genes-2026-12-26/): Oito marcos entre 1959 e 2023 mudaram o que a medicina sabe e faz sobre nascimento e genes. A lista inclui a causa genética da síndrome de Down, a pílula anticoncepcional, os primeiros bebês de proveta, a terapia com genes, a ovelha Dolly, o Projeto Genoma Humano e o primeiro tratamento americano com edição de DNA.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
