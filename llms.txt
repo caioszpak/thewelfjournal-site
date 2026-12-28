@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 214 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 216 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Corpo acima de 40 °C com confusão mental é emergência médica](https://thewelfjournal.com.br/artigos/ap-reel-insolacao-acima-de-40-graus-2026-12-29/): A insolação é a forma mais grave de doença ligada ao calor. A temperatura do corpo passa de 40 °C e o cérebro deixa de funcionar direito, com confusão, desmaio ou convulsão. A orientação é chamar o SAMU, pelo telefone 192, e começar a resfriar a pessoa imediatamente.
+- [Método inspirado na Fórmula 1 é associado a menos erros pós-cirurgia](https://thewelfjournal.com.br/artigos/ap-reel-ferrari-na-uti-2026-12-29/): Um protocolo inspirado no pit stop da Fórmula 1 e na aviação foi associado a menos erros na passagem de pacientes da cirurgia para a terapia intensiva. O estudo pequeno observou 50 transferências, antes e depois da mudança. A média de erros técnicos foi de 5,42 para 3,15.
 - [Bebedeira semanal é associada a mais risco de doença no fígado](https://thewelfjournal.com.br/artigos/ap-so-bebo-no-fim-de-semana-2026-12-28/): Tomar 5 doses ou mais em uma ocasião, toda semana, foi associado a um risco 3,45 vezes maior de doença grave do fígado, mesmo considerando a média de álcool consumida. O estudo observacional acompanhou 6.366 finlandeses sem doença hepática no início, com registros de saúde analisados até 2013.
 - [Beber mais água reduz a volta de pedra no rim](https://thewelfjournal.com.br/artigos/ap-quase-nao-bebo-agua-2026-12-28/): Em um ensaio com sorteio, 199 pessoas que tinham tido a primeira pedra de cálcio no rim foram divididas em dois grupos. Em cinco anos, beber mais água reduziu a volta do problema: 12 de 99 pessoas tiveram nova pedra, contra 27 de 100 que ficaram sem tratamento.
 - [Diretriz americana pede exame em 25 minutos no AVC com sangramento](https://thewelfjournal.com.br/artigos/ap-avc-hemorragico-meta-de-25-minutos-2026-12-28/): A nova diretriz da American Stroke Association, publicada em 17 de dezembro de 2026, recomenda que hospitais façam o exame de imagem do cérebro em até 25 minutos após a chegada do paciente com hemorragia cerebral. Remédio para pressão, avaliação do neurocirurgião e, quando necessário, reversão do anticoagulante têm prazo de 1 hora.
@@ -58,8 +60,6 @@
 - [Sociedades médicas reconhecem só uma indicação de testosterona em mulheres](https://thewelfjournal.com.br/artigos/ap-riscos-da-testosterona-em-mulheres-2026-12-26/): Sociedades brasileiras de endocrinologia, ginecologia e cardiologia reconhecem uma única indicação para testosterona em mulheres: o transtorno do desejo sexual hipoativo, falta persistente de desejo que causa sofrimento, depois da menopausa. A nota conjunta, de 2025, alerta que o uso sem indicação pode afetar pele, cabelo, voz, fígado e coração.
 - [Organização Mundial da Saúde recomenda 150 a 300 minutos de atividade semanal](https://thewelfjournal.com.br/artigos/ap-dor-do-treino-2026-12-26/): A Organização Mundial da Saúde recomenda que adultos façam por semana de 150 a 300 minutos de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade vigorosa, ou uma combinação equivalente. A diretriz, publicada em 2020, também orienta fortalecer os músculos com regularidade e reduzir o tempo parado.
 - [Relato propõe não deixar o plantão virar único assunto em casa](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-o-plantao-fica-na-porta-2026-12-29/): Bruno Lagoeiro relata a regra de não deixar o plantão virar o único assunto da casa, sem impedir a conversa sobre um dia pesado. Para encerrar o expediente, o escritor Cal Newport descreve um ritual: revisar tarefas e calendário e dizer uma frase de encerramento. São relatos, sem teste em médicos.
-- [Exercício provavelmente melhora dor e função na artrose do joelho](https://thewelfjournal.com.br/artigos/ap-cartilagem-do-joelho-2026-12-26/): Revisão Cochrane de 2024, que reuniu 139 ensaios por sorteio e 12.468 pessoas, concluiu que o exercício provavelmente melhora dor, função e qualidade de vida na artrose do joelho no curto prazo. Frente a nenhum tratamento ou cuidado habitual, a dor melhorou em média 13,14 pontos, numa escala de 0 a 100.
-- [Revisão aponta que residentes acertam 55,8% das leituras de eletrocardiograma](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-o-app-de-eletro-2027-01-01/): Residentes, médicos em especialização, acertaram 55,8% das leituras de eletrocardiograma, segundo revisão de Cook e colegas publicada em 2020 no JAMA Internal Medicine. O treino melhorou o desempenho, mas o acerto continuou longe do total. Os números vêm de provas aplicadas em estudos e não medem decisões tomadas no atendimento real.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

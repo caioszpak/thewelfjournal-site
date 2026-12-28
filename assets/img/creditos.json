@@ -2708,5 +2708,11 @@
     "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2022-10/dia-mundial-do-avc-campanha-alerta-para-sinais-e-diagnostico-rapido",
     "tipo": "fonte",
     "imagem_original": "https://imagens.ebc.com.br/r_cA811lqs1Uhx9kxlxoh4Uva3E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/cerebro.jpg?itok=G22gRJMp"
+  },
+  "artigos/ap-reel-insolacao-acima-de-40-graus-2026-12-29-fonte.jpg": {
+    "fonte": "OMS",
+    "pagina": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+    "tipo": "fonte",
+    "imagem_original": "https://cdn.who.int/media/images/default-source/health-and-climate-change/heatwave-c-paho.tmb-1200v.jpg?sfvrsn=712570fd_10"
   }
 }

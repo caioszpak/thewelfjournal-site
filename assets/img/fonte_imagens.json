@@ -468,7 +468,7 @@
     "pagina": "https://www.who.int/news/item/03-02-2026-four-in-ten-cancer-cases-could-be-prevented-globally"
   },
   "ca1578116e8c1efad165c323f5851a22": {
-    "slug": "ap-mamografia-sem-apertar-2026-12-24",
+    "slug": "mamografia-sem-apertar-2026-12-24",
     "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-12/lei-garante-mamografia-pelo-sus-para-mulheres-partir-dos-40-anos"
   },
   "8d75278d3f238ba750890718ff9bb2c0": {
@@ -682,5 +682,9 @@
   "bec5f759bcc78b85d31e3414e2a90946": {
     "slug": "ap-avc-hemorragico-meta-de-25-minutos-2026-12-28",
     "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2022-10/dia-mundial-do-avc-campanha-alerta-para-sinais-e-diagnostico-rapido"
+  },
+  "f4ee2f681e950323ab65b15caa1b785c": {
+    "slug": "ap-reel-insolacao-acima-de-40-graus-2026-12-29",
+    "pagina": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health"
   }
 }
