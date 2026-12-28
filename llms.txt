@@ -9,9 +9,9 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 210 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 40 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 56 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 45 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 126 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 86 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Google DeepMind apresenta IA que prevê quais enzimas regulam proteínas](https://thewelfjournal.com.br/artigos/ap-ia-e-os-interruptores-das-proteinas-2026-12-27/): O Google DeepMind apresentou o AlphaFold Kinome, inteligência artificial que prevê qual enzima liga ou desliga cada ponto das proteínas. Entre 372 candidatas humanas, uma correta costuma aparecer nas 12 primeiras, contra 33 na triagem de laboratório. O trabalho é um pré-print, sem revisão por outros cientistas.
+- [Estudo associa GLP-1 a menor risco cardíaco com gordura no fígado](https://thewelfjournal.com.br/artigos/ap-glp-1-gordura-no-figado-e-coracao-2026-12-27/): Em estudo observacional com 442.738 adultos com gordura no fígado e excesso de peso, começar um remédio da classe GLP-1 foi associado a risco 28% menor de evento cardiovascular grave em um ano. Internação e morte também foram menos frequentes. O desenho não prova que o remédio seja o responsável.
 - [Estudo associa estatina a menor risco cardiovascular em jovens de alto risco](https://thewelfjournal.com.br/artigos/ap-estatina-antes-dos-40-2026-12-27/): Em adultos de 18 a 39 anos com alto risco cardiovascular, o uso contínuo de estatina foi associado a um risco 26% menor de infarto, derrame ou insuficiência cardíaca em cinco anos: 1,53% contra 2,05% sem o remédio. O estudo observacional usou registros médicos de 19.900 pessoas em Hong Kong.
 - [Força aumenta mais nos exercícios feitos no começo do treino](https://thewelfjournal.com.br/artigos/ap-ordem-dos-exercicios-2026-12-27/): A força aumenta mais nos exercícios feitos no começo do treino, aponta uma meta-análise de 2021 que incluiu 11 estudos. Já o crescimento dos músculos foi semelhante nas duas ordens comparadas: iniciar pelos movimentos que usam várias articulações ou pelos que usam apenas uma.
 - [Estudo associa treino com cônjuge a menor desistência em um ano](https://thewelfjournal.com.br/artigos/ap-casal-treino-desistencia-2026-12-27/): Treinar junto com o cônjuge foi associado a menos desistência em um programa de exercícios: 6,3% abandonaram em 12 meses, contra 43% dos casados que entraram sem o par. O dado vem de um estudo observacional pequeno, publicado em 1995, com 62 adultos casados e sem sorteio.
@@ -58,8 +60,6 @@
 - [Oito datas de 1864 a 1990 marcam mudanças no cuidado em saúde](https://thewelfjournal.com.br/artigos/ap-8-dias-que-mudaram-a-forma-de-cuidar-das-pessoas-2026-12-26/): Oito datas ajudam a contar como o cuidado em saúde mudou. Elas vão do primeiro tratado de Genebra, em 1864, à lei que organizou o Sistema Único de Saúde (SUS), em 1990. No intervalo estão a marca Aspirina, o registro elétrico do cérebro, o Código de Nuremberg e a primeira tomografia em paciente.
 - [OMS afirma que alguma atividade física é melhor que nenhuma](https://thewelfjournal.com.br/artigos/ap-so-45-minutos-2026-12-26/): A Organização Mundial da Saúde afirma que fazer alguma atividade física é melhor que não fazer nenhuma. Para adultos, a diretriz de 2020 recomenda de 150 a 300 minutos por semana em intensidade moderada, ou de 75 a 150 minutos em intensidade vigorosa, além de fortalecimento muscular regular.
 - [Tabela põe aparelho de escada à frente de esteira e bicicleta](https://thewelfjournal.com.br/artigos/ap-qual-aparelho-gasta-mais-calorias-2026-12-26/): Para uma pessoa de 70 kg, 30 minutos no aparelho de escada gastam cerca de 326 quilocalorias, contra 238 na bicicleta ergométrica em ritmo geral e 168 na caminhada plana em esteira. São estimativas calculadas com o Compêndio de Atividades Físicas de 2024, e a intensidade escolhida muda a ordem.
-- [Exercício logo após a refeição reduz mais o açúcar no sangue](https://thewelfjournal.com.br/artigos/ap-caminhar-depois-de-comer-2026-12-26/): Fazer exercício, como caminhar, logo depois de comer reduz mais a alta de açúcar no sangue do que se exercitar antes ou ficar parado. O achado vem de uma meta-análise de 8 ensaios com sorteio, com 116 pessoas, com e sem diabetes tipo 2. Os estudos tinham alto risco de viés.
-- [Treino de força para mulheres vai além da estética](https://thewelfjournal.com.br/artigos/ap-musculacao-e-coisa-de-senhora-2026-12-26/): O treino de força para mulheres é estudado em temas que vão além da aparência, como açúcar no sangue, ossos, ondas de calor, sono e humor. A força das evidências varia. A Organização Mundial da Saúde recomenda exercícios de fortalecimento muscular em pelo menos dois dias por semana.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
