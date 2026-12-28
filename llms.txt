@@ -19,7 +19,7 @@
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 51 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 48 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 49 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 195 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa estatina a menor risco cardiovascular em jovens de alto risco](https://thewelfjournal.com.br/artigos/ap-estatina-antes-dos-40-2026-12-27/): Em adultos de 18 a 39 anos com alto risco cardiovascular, o uso contínuo de estatina foi associado a um risco 26% menor de infarto, derrame ou insuficiência cardíaca em cinco anos: 1,53% contra 2,05% sem o remédio. O estudo observacional usou registros médicos de 19.900 pessoas em Hong Kong.
 - [Força aumenta mais nos exercícios feitos no começo do treino](https://thewelfjournal.com.br/artigos/ap-ordem-dos-exercicios-2026-12-27/): A força aumenta mais nos exercícios feitos no começo do treino, aponta uma meta-análise de 2021 que incluiu 11 estudos. Já o crescimento dos músculos foi semelhante nas duas ordens comparadas: iniciar pelos movimentos que usam várias articulações ou pelos que usam apenas uma.
 - [Estudo associa treino com cônjuge a menor desistência em um ano](https://thewelfjournal.com.br/artigos/ap-casal-treino-desistencia-2026-12-27/): Treinar junto com o cônjuge foi associado a menos desistência em um programa de exercícios: 6,3% abandonaram em 12 meses, contra 43% dos casados que entraram sem o par. O dado vem de um estudo observacional pequeno, publicado em 1995, com 62 adultos casados e sem sorteio.
 - [Médico nuclear usa substâncias radioativas para diagnosticar e tratar doenças](https://thewelfjournal.com.br/artigos/ap-o-que-faz-o-medico-nuclear-2026-12-27/): O médico nuclear usa pequenas quantidades de substâncias radioativas, chamadas radiofármacos, para ver como órgãos e tecidos funcionam e para tratar doenças, segundo a Sociedade Brasileira de Medicina Nuclear e Imagem Molecular. A cintilografia é o exame mais comum. O Brasil tem 701 especialistas, 65% deles nas capitais.
@@ -59,7 +60,6 @@
 - [Tabela põe aparelho de escada à frente de esteira e bicicleta](https://thewelfjournal.com.br/artigos/ap-qual-aparelho-gasta-mais-calorias-2026-12-26/): Para uma pessoa de 70 kg, 30 minutos no aparelho de escada gastam cerca de 326 quilocalorias, contra 238 na bicicleta ergométrica em ritmo geral e 168 na caminhada plana em esteira. São estimativas calculadas com o Compêndio de Atividades Físicas de 2024, e a intensidade escolhida muda a ordem.
 - [Exercício logo após a refeição reduz mais o açúcar no sangue](https://thewelfjournal.com.br/artigos/ap-caminhar-depois-de-comer-2026-12-26/): Fazer exercício, como caminhar, logo depois de comer reduz mais a alta de açúcar no sangue do que se exercitar antes ou ficar parado. O achado vem de uma meta-análise de 8 ensaios com sorteio, com 116 pessoas, com e sem diabetes tipo 2. Os estudos tinham alto risco de viés.
 - [Treino de força para mulheres vai além da estética](https://thewelfjournal.com.br/artigos/ap-musculacao-e-coisa-de-senhora-2026-12-26/): O treino de força para mulheres é estudado em temas que vão além da aparência, como açúcar no sangue, ossos, ondas de calor, sono e humor. A força das evidências varia. A Organização Mundial da Saúde recomenda exercícios de fortalecimento muscular em pelo menos dois dias por semana.
-- [Ingredientes e coluna de 100 g ajudam a comparar rótulos](https://thewelfjournal.com.br/artigos/ap-como-ler-o-rotulo-em-30-segundos-2026-12-26/): Para comparar alimentos, comece pela lista de ingredientes, organizada da maior para a menor quantidade. Depois, veja açúcar, gordura saturada e sódio na coluna de 100 g. O serviço de saúde britânico considera altos, em sólidos, mais de 22,5 g de açúcares ou 5 g de gordura saturada.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
