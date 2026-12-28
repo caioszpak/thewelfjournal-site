@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 128 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 90 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 46 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 51 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 52 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 49 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [NHS orienta revisar pensamentos negativos para lidar com estresse e ansiedade](https://thewelfjournal.com.br/artigos/ap-dia-ruim-6-jeitos-2026-12-28/): O serviço público de saúde do Reino Unido (NHS) orienta identificar, conferir e trocar pensamentos negativos para lidar com estresse e ansiedade. Também recomenda convívio, atividade física, aprendizado, ajuda ao próximo e atenção ao presente. Em um ensaio com sorteio, 5 minutos diários de respiração melhoraram o humor mais que meditação.
 - [Fígado e gergelim se destacam em ferro na tabela americana](https://thewelfjournal.com.br/artigos/ap-os-reis-do-ferro-2026-12-28/): Na base do Departamento de Agricultura dos Estados Unidos, o fígado de porco tem 17,9 miligramas de ferro por 100 gramas, o gergelim com casca, 14,6, e o fígado de galinha, 11,6. O ferro dos vegetais é mais difícil de absorver, e alimentos com vitamina C melhoram o aproveitamento.
 - [Teste registra menor absorção de ferro com café na refeição](https://thewelfjournal.com.br/artigos/ap-cafe-depois-do-almoco-2026-12-28/): Em teste publicado em 1983, a absorção do ferro de um hambúrguer foi 39% menor com uma xícara de café. Tomado 1 hora depois da refeição, o café teve o mesmo efeito. Uma hora antes, não houve queda. O resumo não informa o número de participantes.
 - [Dados dos Estados Unidos mostram alimentos comuns ricos em oito nutrientes](https://thewelfjournal.com.br/artigos/ap-8-nutrientes-e-onde-achar-2026-12-28/): Na tabela do Departamento de Agricultura dos Estados Unidos, por 100 gramas, semente de abóbora torrada se destaca em magnésio (550 mg), chia em fibra (34,4 g), fígado de boi cozido em vitamina A e parmesão em proteína (35,8 g). A seleção compara alimentos comuns e não considera o tamanho da porção.
@@ -59,7 +60,6 @@
 - [Lesão no joelho é associada a mais risco de artrose](https://thewelfjournal.com.br/artigos/ap-joelho-aos-30-e-aos-60-2026-12-26/): Lesões no joelho foram associadas a mais artrose numa revisão de 53 estudos publicada em 2019 no British Journal of Sports Medicine. A chance foi cerca de 4 vezes maior após romper o ligamento cruzado anterior e 6 vezes maior após lesão de menisco, em comparação com joelhos sem essas lesões.
 - [Paciente do SUS em Porto Alegre tem exame marcado para 2033](https://thewelfjournal.com.br/artigos/ap-paciente-sus-exame-2033-2026-12-26/): Uma faxineira de 47 anos, de Porto Alegre, recebeu previsão de exames pelo SUS para 20 de junho de 2033, quase sete anos após o pedido. O caso foi divulgado por Zero Hora em novembro de 2026. O Hospital Independência informou que a data não é necessariamente definitiva e pode ser antecipada.
 - [Estudo associa tempo na natureza a queda maior do cortisol](https://thewelfjournal.com.br/artigos/ap-o-novo-luxo-e-desligar-o-alerta-2026-12-26/): Passar um tempo em contato com a natureza foi associado a uma queda do cortisol, o hormônio do estresse, maior que a esperada para o horário. O estudo pequeno acompanhou 36 moradores de cidade por oito semanas. O melhor rendimento por minuto apareceu entre 20 e 30 minutos. Não houve grupo de comparação.
-- [Estudo em camundongos liga neurônios da saciedade à vontade de doce](https://thewelfjournal.com.br/artigos/ap-sempre-sobra-espaco-para-a-sobremesa-2026-12-26/): Em camundongos saciados, os mesmos neurônios que sinalizam que já chega de comida também ligam a vontade de açúcar, ao liberar um opioide do próprio corpo. Quando os cientistas bloquearam essa via, os animais deixaram de comer o açúcar extra. Em voluntários, exames mostraram que a mesma região do cérebro reage ao açúcar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
