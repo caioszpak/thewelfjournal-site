@@ -14,7 +14,7 @@
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 46 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 128 artigo(s)
-- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 86 artigo(s)
+- [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 87 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 46 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 51 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Acerola tem 30 vezes a vitamina C da laranja, mostra tabela](https://thewelfjournal.com.br/artigos/ap-ranking-da-vitamina-c-2026-12-28/): A acerola crua tem 1.678 mg de vitamina C em 100 g, cerca de 30 vezes os 53 mg da laranja, segundo a tabela de alimentos do Departamento de Agricultura dos Estados Unidos. Na tabela brasileira TACO, da Unicamp, a diferença é menor: 941 mg contra 54 mg, mais de 17 vezes.
 - [Corpo acima de 40 °C com confusão mental é emergência médica](https://thewelfjournal.com.br/artigos/ap-reel-insolacao-acima-de-40-graus-2026-12-29/): A insolação é a forma mais grave de doença ligada ao calor. A temperatura do corpo passa de 40 °C e o cérebro deixa de funcionar direito, com confusão, desmaio ou convulsão. A orientação é chamar o SAMU, pelo telefone 192, e começar a resfriar a pessoa imediatamente.
 - [Método inspirado na Fórmula 1 é associado a menos erros pós-cirurgia](https://thewelfjournal.com.br/artigos/ap-reel-ferrari-na-uti-2026-12-29/): Um protocolo inspirado no pit stop da Fórmula 1 e na aviação foi associado a menos erros na passagem de pacientes da cirurgia para a terapia intensiva. O estudo pequeno observou 50 transferências, antes e depois da mudança. A média de erros técnicos foi de 5,42 para 3,15.
 - [Bebedeira semanal é associada a mais risco de doença no fígado](https://thewelfjournal.com.br/artigos/ap-so-bebo-no-fim-de-semana-2026-12-28/): Tomar 5 doses ou mais em uma ocasião, toda semana, foi associado a um risco 3,45 vezes maior de doença grave do fígado, mesmo considerando a média de álcool consumida. O estudo observacional acompanhou 6.366 finlandeses sem doença hepática no início, com registros de saúde analisados até 2013.
@@ -59,7 +60,6 @@
 - [Oito datas marcam a história da medicina entre 1796 e 1980](https://thewelfjournal.com.br/artigos/ap-8-dias-que-mudaram-a-historia-da-medicina-2026-12-26/): Oito datas ajudam a contar a história da medicina: a vacina de Jenner (1796), a anestesia com éter (1846), os raios X (1895), a insulina (1922), a penicilina (1941), a estrutura do DNA (1953), o transplante de coração (1967) e a erradicação da varíola (1980).
 - [Sociedades médicas reconhecem só uma indicação de testosterona em mulheres](https://thewelfjournal.com.br/artigos/ap-riscos-da-testosterona-em-mulheres-2026-12-26/): Sociedades brasileiras de endocrinologia, ginecologia e cardiologia reconhecem uma única indicação para testosterona em mulheres: o transtorno do desejo sexual hipoativo, falta persistente de desejo que causa sofrimento, depois da menopausa. A nota conjunta, de 2025, alerta que o uso sem indicação pode afetar pele, cabelo, voz, fígado e coração.
 - [Organização Mundial da Saúde recomenda 150 a 300 minutos de atividade semanal](https://thewelfjournal.com.br/artigos/ap-dor-do-treino-2026-12-26/): A Organização Mundial da Saúde recomenda que adultos façam por semana de 150 a 300 minutos de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade vigorosa, ou uma combinação equivalente. A diretriz, publicada em 2020, também orienta fortalecer os músculos com regularidade e reduzir o tempo parado.
-- [Relato propõe não deixar o plantão virar único assunto em casa](https://thewelfjournal.com.br/artigos/ap-bruno-lagoeiro-o-plantao-fica-na-porta-2026-12-29/): Bruno Lagoeiro relata a regra de não deixar o plantão virar o único assunto da casa, sem impedir a conversa sobre um dia pesado. Para encerrar o expediente, o escritor Cal Newport descreve um ritual: revisar tarefas e calendário e dizer uma frase de encerramento. São relatos, sem teste em médicos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
