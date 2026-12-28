@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 49 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 200 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 201 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [UFRJ lidera proporção de formandos proficientes em Medicina no Rio](https://thewelfjournal.com.br/artigos/enamed-medicina-rio-de-janeiro-2026-12-28/): A UFRJ, no campus do Rio de Janeiro, teve a maior proporção de formandos proficientes entre os 22 cursos de Medicina do estado com conceito no Enamed 2026: 90,2%, ou 83 de 92. A UFF, com 89,4%, e a UERJ, com 85,3%, vêm em seguida. A ordem é um cálculo sobre dados oficiais.
 - [Einstein lidera medicinas de São Paulo em proficiência no Enamed 2026](https://thewelfjournal.com.br/artigos/enamed-medicina-sao-paulo-2026-12-28/): O curso de Medicina do Einstein, na capital, teve o maior percentual de formandos proficientes entre os 66 de São Paulo com conceito no Enamed 2026: 55 de 56, ou 98,2%. A ordem é um cálculo do The Welf Journal sobre a planilha do Inep e não constitui ranking oficial.
 - [Unicentro lidera medicinas do Paraná em proficiência no Enamed 2026](https://thewelfjournal.com.br/artigos/enamed-medicina-parana-2026-12-28/): A Unicentro, de Guarapuava, teve o maior percentual de formandos proficientes entre as 21 medicinas do Paraná com conceito no Enamed 2026: 35 de 36, ou 97,2%. A ordem é um cálculo do The Welf Journal sobre a planilha do Inep e não constitui ranking oficial.
 - [NHS orienta revisar pensamentos negativos para lidar com estresse e ansiedade](https://thewelfjournal.com.br/artigos/ap-dia-ruim-6-jeitos-2026-12-28/): O serviço público de saúde do Reino Unido (NHS) orienta identificar, conferir e trocar pensamentos negativos para lidar com estresse e ansiedade. Também recomenda convívio, atividade física, aprendizado, ajuda ao próximo e atenção ao presente. Em um ensaio com sorteio, 5 minutos diários de respiração melhoraram o humor mais que meditação.
@@ -59,7 +60,6 @@
 - [Geneticista avalia e trata condições de origem genética em famílias](https://thewelfjournal.com.br/artigos/ap-o-que-faz-o-geneticista-2026-12-27/): O geneticista é o médico que faz avaliação clínica, diagnóstico, tratamento e aconselhamento genético de pessoas e famílias. Segundo a Sociedade Brasileira de Genética Médica, ele atua em infertilidade, pré-natal, triagem de recém-nascidos, problemas neurológicos e câncer. A formação inclui residência médica de três anos, depois da graduação em medicina.
 - [Revisão não encontra base para temer agachamento profundo pelo joelho](https://thewelfjournal.com.br/artigos/ap-agachamento-e-joelho-2026-12-26/): Uma revisão de mais de 164 artigos, publicada em 2013 na revista Sports Medicine, concluiu que não há base para o temor de que o agachamento profundo aumente o risco de lesão no joelho. A conclusão se apoia em cálculos e medidas em joelhos de cadáveres e vale para técnica bem aprendida, com supervisão e carga gradual.
 - [Estudo associa disfunção erétil a mais risco de doença do coração](https://thewelfjournal.com.br/artigos/ap-erecao-e-aviso-do-coracao-2026-12-26/): A disfunção erétil, dificuldade de ter ou manter uma ereção, foi associada a risco 43% maior de doença cardiovascular e 59% maior de doença coronária, que afeta as artérias do coração. Os números vêm de uma meta-análise, soma estatística de pesquisas, com 25 estudos e 154.794 pessoas.
-- [Lesão no joelho é associada a mais risco de artrose](https://thewelfjournal.com.br/artigos/ap-joelho-aos-30-e-aos-60-2026-12-26/): Lesões no joelho foram associadas a mais artrose numa revisão de 53 estudos publicada em 2019 no British Journal of Sports Medicine. A chance foi cerca de 4 vezes maior após romper o ligamento cruzado anterior e 6 vezes maior após lesão de menisco, em comparação com joelhos sem essas lesões.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
