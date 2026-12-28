@@ -19,7 +19,7 @@
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 52 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 49 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 50 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 204 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa cachorro em casa a menos antibiótico em bebês](https://thewelfjournal.com.br/artigos/ap-bebe-cachorro-antibiotico-2026-12-28/): Em um estudo observacional na Finlândia com 368 crianças, ter cachorro em casa foi associado a menos uso de antibiótico no primeiro ano de vida. Três grupos de bactérias encontrados na poeira explicaram, juntos, 25% dessa associação. O trabalho não prova que o cachorro ou esses micróbios sejam a causa.
 - [Einstein lidera medicina em São Paulo em cálculo com dados do Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-medicina-sao-paulo-2026-12-30/): O curso de medicina do Einstein, na capital, aparece no topo entre as 66 medicinas de São Paulo com Conceito Enamed 2026: 55 dos 56 formandos avaliados foram proficientes. A ordem usa o percentual de proficientes e é um cálculo do The Welf Journal sobre a planilha do Inep, não um ranking oficial.
 - [UFRJ lidera medicina no Rio em cálculo com dados do Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-medicina-rio-de-janeiro-2026-12-31/): A UFRJ, no campus da capital, aparece no topo entre as 22 medicinas do Rio de Janeiro com Conceito Enamed 2026: 83 dos 92 formandos avaliados foram proficientes. A posição vem de um cálculo do The Welf Journal com a planilha do Inep, pelo percentual de proficientes, e não é ranking oficial.
 - [UNICENTRO lidera medicina no Paraná em cálculo com dados do Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-medicina-parana-2026-12-29/): A UNICENTRO, de Guarapuava, aparece no topo entre as 21 medicinas do Paraná com Conceito Enamed 2026: 35 dos 36 formandos avaliados foram proficientes. A ordem considera o percentual de concluintes nesse nível. É um cálculo do The Welf Journal sobre a planilha do Inep, sem caráter de ranking oficial.
@@ -59,7 +60,6 @@
 - [Estudo associa estatina a menor risco cardiovascular em jovens de alto risco](https://thewelfjournal.com.br/artigos/ap-estatina-antes-dos-40-2026-12-27/): Em adultos de 18 a 39 anos com alto risco cardiovascular, o uso contínuo de estatina foi associado a um risco 26% menor de infarto, derrame ou insuficiência cardíaca em cinco anos: 1,53% contra 2,05% sem o remédio. O estudo observacional usou registros médicos de 19.900 pessoas em Hong Kong.
 - [Força aumenta mais nos exercícios feitos no começo do treino](https://thewelfjournal.com.br/artigos/ap-ordem-dos-exercicios-2026-12-27/): A força aumenta mais nos exercícios feitos no começo do treino, aponta uma meta-análise de 2021 que incluiu 11 estudos. Já o crescimento dos músculos foi semelhante nas duas ordens comparadas: iniciar pelos movimentos que usam várias articulações ou pelos que usam apenas uma.
 - [Estudo associa treino com cônjuge a menor desistência em um ano](https://thewelfjournal.com.br/artigos/ap-casal-treino-desistencia-2026-12-27/): Treinar junto com o cônjuge foi associado a menos desistência em um programa de exercícios: 6,3% abandonaram em 12 meses, contra 43% dos casados que entraram sem o par. O dado vem de um estudo observacional pequeno, publicado em 1995, com 62 adultos casados e sem sorteio.
-- [Médico nuclear usa substâncias radioativas para diagnosticar e tratar doenças](https://thewelfjournal.com.br/artigos/ap-o-que-faz-o-medico-nuclear-2026-12-27/): O médico nuclear usa pequenas quantidades de substâncias radioativas, chamadas radiofármacos, para ver como órgãos e tecidos funcionam e para tratar doenças, segundo a Sociedade Brasileira de Medicina Nuclear e Imagem Molecular. A cintilografia é o exame mais comum. O Brasil tem 701 especialistas, 65% deles nas capitais.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
