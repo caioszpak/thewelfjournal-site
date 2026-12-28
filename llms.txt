@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 45 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 126 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 86 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 44 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 45 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 51 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Força aumenta mais nos exercícios feitos no começo do treino](https://thewelfjournal.com.br/artigos/ap-ordem-dos-exercicios-2026-12-27/): A força aumenta mais nos exercícios feitos no começo do treino, aponta uma meta-análise de 2021 que incluiu 11 estudos. Já o crescimento dos músculos foi semelhante nas duas ordens comparadas: iniciar pelos movimentos que usam várias articulações ou pelos que usam apenas uma.
 - [Estudo associa treino com cônjuge a menor desistência em um ano](https://thewelfjournal.com.br/artigos/ap-casal-treino-desistencia-2026-12-27/): Treinar junto com o cônjuge foi associado a menos desistência em um programa de exercícios: 6,3% abandonaram em 12 meses, contra 43% dos casados que entraram sem o par. O dado vem de um estudo observacional pequeno, publicado em 1995, com 62 adultos casados e sem sorteio.
 - [Médico nuclear usa substâncias radioativas para diagnosticar e tratar doenças](https://thewelfjournal.com.br/artigos/ap-o-que-faz-o-medico-nuclear-2026-12-27/): O médico nuclear usa pequenas quantidades de substâncias radioativas, chamadas radiofármacos, para ver como órgãos e tecidos funcionam e para tratar doenças, segundo a Sociedade Brasileira de Medicina Nuclear e Imagem Molecular. A cintilografia é o exame mais comum. O Brasil tem 701 especialistas, 65% deles nas capitais.
 - [Geneticista avalia e trata condições de origem genética em famílias](https://thewelfjournal.com.br/artigos/ap-o-que-faz-o-geneticista-2026-12-27/): O geneticista é o médico que faz avaliação clínica, diagnóstico, tratamento e aconselhamento genético de pessoas e famílias. Segundo a Sociedade Brasileira de Genética Médica, ele atua em infertilidade, pré-natal, triagem de recém-nascidos, problemas neurológicos e câncer. A formação inclui residência médica de três anos, depois da graduação em medicina.
@@ -59,7 +60,6 @@
 - [Exercício logo após a refeição reduz mais o açúcar no sangue](https://thewelfjournal.com.br/artigos/ap-caminhar-depois-de-comer-2026-12-26/): Fazer exercício, como caminhar, logo depois de comer reduz mais a alta de açúcar no sangue do que se exercitar antes ou ficar parado. O achado vem de uma meta-análise de 8 ensaios com sorteio, com 116 pessoas, com e sem diabetes tipo 2. Os estudos tinham alto risco de viés.
 - [Treino de força para mulheres vai além da estética](https://thewelfjournal.com.br/artigos/ap-musculacao-e-coisa-de-senhora-2026-12-26/): O treino de força para mulheres é estudado em temas que vão além da aparência, como açúcar no sangue, ossos, ondas de calor, sono e humor. A força das evidências varia. A Organização Mundial da Saúde recomenda exercícios de fortalecimento muscular em pelo menos dois dias por semana.
 - [Ingredientes e coluna de 100 g ajudam a comparar rótulos](https://thewelfjournal.com.br/artigos/ap-como-ler-o-rotulo-em-30-segundos-2026-12-26/): Para comparar alimentos, comece pela lista de ingredientes, organizada da maior para a menor quantidade. Depois, veja açúcar, gordura saturada e sódio na coluna de 100 g. O serviço de saúde britânico considera altos, em sólidos, mais de 22,5 g de açúcares ou 5 g de gordura saturada.
-- [Oito datas marcam avanços da cirurgia entre 1865 e 2005](https://thewelfjournal.com.br/artigos/ap-8-dias-que-mudaram-a-historia-da-cirurgia-2026-12-26/): Oito datas resumem avanços da cirurgia: o curativo antisséptico de Joseph Lister (1865), a operação do “bebê azul” (1944), a máquina de coração e pulmão (1953), o transplante de rim (1954), o marca-passo (1958), a angioplastia (1977), a cirurgia a distância (2001) e o transplante parcial de face (2005).
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
