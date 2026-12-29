@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 46 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 128 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 92 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 46 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Sindicato aponta defasagem no plantão extra de médicos estaduais paulistas](https://thewelfjournal.com.br/artigos/ap-plantao-de-r-800-2026-12-29/): O Sindicato dos Médicos de São Paulo informou em março de 2026 que o plantão extra dos médicos servidores do Estado teve correção de 26,71% entre 2013 e 2025, abaixo da inflação de 105,12%. Segundo a entidade, recompor essa perda exigiria reajustar o valor em 61,79%.
 - [Fluoxetina fica mais tempo no corpo que outros quatro antidepressivos](https://thewelfjournal.com.br/artigos/ap-reel-antidepressivos-no-corpo-2026-12-29/): Entre cinco antidepressivos comparados a partir das bulas americanas, a fluoxetina é o que demora mais a sair do corpo. O organismo a transforma em norfluoxetina, substância também ativa e ainda mais duradoura. Por isso, segundo a bula, mudanças de dose e a retirada levam várias semanas para aparecer por inteiro no sangue.
 - [Fruta seca concentra 100 calorias em porção bem menor que fresca](https://thewelfjournal.com.br/artigos/ap-mesma-fruta-100-calorias-2026-12-28/): Cem calorias cabem em cerca de 145 g de uva ou 33 g de uva-passa, segundo dados do Departamento de Agricultura dos Estados Unidos. A diferença acompanha a água retirada na secagem. No suco de maçã, quase toda a fibra fica de fora: são 0,4 g, ante 4,6 g na fruta.
 - [Mesmas 100 calorias vão de 11 a 333 gramas de comida](https://thewelfjournal.com.br/artigos/ap-100-calorias-lado-a-lado-2026-12-28/): Cem calorias correspondem a cerca de 333 gramas de melancia ou a 11 gramas de azeite, segundo contas feitas com a base de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A diferença está na densidade de energia, as calorias de cada grama. Água ocupa espaço sem somar calorias.
@@ -59,7 +60,6 @@
 - [Nissei desacelera expansão após faturar R$ 3,7 bilhões em 2025](https://thewelfjournal.com.br/artigos/ap-nissei-de-office-boy-a-bilhoes-2026-12-28/): A rede de farmácias Nissei faturou R$ 3,7 bilhões brutos em 2025, alta de 17,11%, segundo reportagem da Exame de 28 de dezembro de 2026. Fundada em Curitiba por Sergio Maeoka, a empresa passou de 450 lojas e decidiu desacelerar as aberturas para amadurecer as unidades novas.
 - [Pediatras criticam metas de venda em consultórios e mentorias para médicos](https://thewelfjournal.com.br/artigos/ap-meta-de-venda-no-consultorio-2026-12-28/): Em artigo de opinião publicado em 2026 no Medicina S/A, os pediatras Marun David Cury e Lúcio Colamarino Cury criticam metas de venda em consultórios e mentorias que prometem altos faturamentos a médicos. Para eles, a indicação de consultas, exames e tratamentos deve seguir critérios clínicos. O texto não traz dados sobre esse mercado.
 - [Google DeepMind apresenta IA que prevê quais enzimas regulam proteínas](https://thewelfjournal.com.br/artigos/ap-ia-e-os-interruptores-das-proteinas-2026-12-27/): O Google DeepMind apresentou o AlphaFold Kinome, inteligência artificial que prevê qual enzima liga ou desliga cada ponto das proteínas. Entre 372 candidatas humanas, uma correta costuma aparecer nas 12 primeiras, contra 33 na triagem de laboratório. O trabalho é um pré-print, sem revisão por outros cientistas.
-- [Estudo associa GLP-1 a menor risco cardíaco com gordura no fígado](https://thewelfjournal.com.br/artigos/ap-glp-1-gordura-no-figado-e-coracao-2026-12-27/): Em estudo observacional com 442.738 adultos com gordura no fígado e excesso de peso, começar um remédio da classe GLP-1 foi associado a risco 28% menor de evento cardiovascular grave em um ano. Internação e morte também foram menos frequentes. O desenho não prova que o remédio seja o responsável.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
