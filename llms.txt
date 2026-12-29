@@ -8,9 +8,9 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 225 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 226 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 45 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 46 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 48 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 108 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 109 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 208 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Cintura, pele e exames dão pistas de resistência à insulina](https://thewelfjournal.com.br/artigos/ap-resistencia-a-insulina-em-duas-pizzas-2026-12-29/): Resistência à insulina é quando as células respondem mal ao hormônio que ajuda o açúcar a entrar nelas. O açúcar no sangue pode continuar normal por um tempo. Cintura, pele, fígado e exames podem dar pistas, mas nenhuma delas fecha o diagnóstico sozinha. A avaliação é feita em consulta.
+- [Instituto liga inflamação crônica a mais da metade das mortes](https://thewelfjournal.com.br/artigos/ap-inflamacao-e-alarme-de-incendio-2026-12-29/): A inflamação é uma defesa normal contra lesões e infecções. Quando não se resolve e se torna crônica, pode durar meses ou anos e contribuir para doenças. Segundo o Instituto Nacional de Ciências de Saúde Ambiental dos Estados Unidos, ela é um fator envolvido em mais da metade das mortes no mundo.
+- [Estudo associa cochilo à tarde a cérebro mais pronto para aprender](https://thewelfjournal.com.br/artigos/ap-cochilo-e-cerebro-2026-12-29/): Um estudo pequeno, com 20 adultos jovens e saudáveis, observou que um cochilo de 45 minutos, em média, foi seguido por sinais de ligações entre neurônios menos saturadas e mais capazes de se reforçar, em comparação com ficar acordado. Os pesquisadores mediram a atividade cerebral de forma indireta, em laboratório do sono.
 - [Pressão baixa no calor exige pausa, e desmaio pede Samu](https://thewelfjournal.com.br/artigos/ap-pressao-baixa-no-calor-2026-12-29/): A pressão é considerada baixa quando chega a 9 por 6 ou menos, e o calor pode provocar essa queda. Diante de tontura ou fraqueza, a orientação é parar, procurar um lugar fresco, deitar e elevar as pernas. Desmaio, dor no peito, fala enrolada ou falta de ar pedem o Samu, pelo 192.
 - [Homem é preso suspeito de importunar três profissionais de saúde no Amazonas](https://thewelfjournal.com.br/artigos/ap-importunacao-no-plantao-de-natal-2026-12-29/): A Polícia Civil do Amazonas autuou em flagrante um homem de 66 anos, suspeito de importunar sexualmente três profissionais de saúde em um hospital de Itapiranga no dia 25 de dezembro de 2026. Ele estava em atendimento. No depoimento, admitiu ter abraçado e beijado uma delas e negou os demais toques.
 - [CDC estima coração mais velho que a idade nos EUA](https://thewelfjournal.com.br/artigos/ap-idade-do-coracao-2026-12-29/): Um relatório do CDC, o centro de controle de doenças dos Estados Unidos, estimou em 2015 que 3 em cada 4 adultos do país tinham o coração mais velho que a idade. Em média, eram 8 anos a mais nos homens e 5 nas mulheres, em cálculo feito com fatores de risco.
@@ -57,9 +60,6 @@
 - [Sindicato aponta defasagem no plantão extra de médicos estaduais paulistas](https://thewelfjournal.com.br/artigos/ap-plantao-de-r-800-2026-12-29/): O Sindicato dos Médicos de São Paulo informou em março de 2026 que o plantão extra dos médicos servidores do Estado teve correção de 26,71% entre 2013 e 2025, abaixo da inflação de 105,12%. Segundo a entidade, recompor essa perda exigiria reajustar o valor em 61,79%.
 - [Fluoxetina fica mais tempo no corpo que outros quatro antidepressivos](https://thewelfjournal.com.br/artigos/ap-reel-antidepressivos-no-corpo-2026-12-29/): Entre cinco antidepressivos comparados a partir das bulas americanas, a fluoxetina é o que demora mais a sair do corpo. O organismo a transforma em norfluoxetina, substância também ativa e ainda mais duradoura. Por isso, segundo a bula, mudanças de dose e a retirada levam várias semanas para aparecer por inteiro no sangue.
 - [Fruta seca concentra 100 calorias em porção bem menor que fresca](https://thewelfjournal.com.br/artigos/ap-mesma-fruta-100-calorias-2026-12-28/): Cem calorias cabem em cerca de 145 g de uva ou 33 g de uva-passa, segundo dados do Departamento de Agricultura dos Estados Unidos. A diferença acompanha a água retirada na secagem. No suco de maçã, quase toda a fibra fica de fora: são 0,4 g, ante 4,6 g na fruta.
-- [Mesmas 100 calorias vão de 11 a 333 gramas de comida](https://thewelfjournal.com.br/artigos/ap-100-calorias-lado-a-lado-2026-12-28/): Cem calorias correspondem a cerca de 333 gramas de melancia ou a 11 gramas de azeite, segundo contas feitas com a base de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A diferença está na densidade de energia, as calorias de cada grama. Água ocupa espaço sem somar calorias.
-- [Estudo associa cachorro em casa a menos antibiótico em bebês](https://thewelfjournal.com.br/artigos/ap-bebe-cachorro-antibiotico-2026-12-28/): Em um estudo observacional na Finlândia com 368 crianças, ter cachorro em casa foi associado a menos uso de antibiótico no primeiro ano de vida. Três grupos de bactérias encontrados na poeira explicaram, juntos, 25% dessa associação. O trabalho não prova que o cachorro ou esses micróbios sejam a causa.
-- [Einstein lidera medicina em São Paulo em cálculo com dados do Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-medicina-sao-paulo-2026-12-30/): O curso de medicina do Einstein, na capital, aparece no topo entre as 66 medicinas de São Paulo com Conceito Enamed 2026: 55 dos 56 formandos avaliados foram proficientes. A ordem usa o percentual de proficientes e é um cálculo do The Welf Journal sobre a planilha do Inep, não um ranking oficial.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
