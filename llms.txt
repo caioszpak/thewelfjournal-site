@@ -8,17 +8,17 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 216 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 217 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 46 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 95 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 46 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 108 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 50 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 205 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Eletrocardiograma pode mudar com potássio fora da faixa normal](https://thewelfjournal.com.br/artigos/ap-reel-potassio-no-ecg-2026-12-28/): O eletrocardiograma pode mudar quando o potássio no sangue está baixo ou alto, segundo o Manual MSD. Na falta, a onda T achata e pode surgir a onda U. No excesso, a onda T fica alta e pontuda. Um traçado quase normal não descarta alteração importante, e quem confirma é o exame de sangue.
+- [Violência e acidentes somam 65% das mortes de jovens no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-do-que-se-morre-em-cada-idade-2026-12-28/): No Brasil, em 2025, 65 em cada 100 mortes de pessoas de 15 a 29 anos foram por causas externas, como acidentes e violência, segundo o Ministério da Saúde. Dos 40 anos em diante, as doenças do coração e da circulação ficaram em primeiro lugar, com 28%, seguidas de câncer e tumores.
+- [Bebês somam 2 em cada 100 mortes registradas no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-com-que-idade-se-morre-no-brasil-2026-12-28/): Em 2025, bebês com menos de 1 ano foram 2 em cada 100 mortes registradas no Brasil. Em 1979, eram mais de 1 em cada 4, segundo o Ministério da Saúde. Metade das mulheres que morreram em 2025 tinha passado dos 76 anos. Entre os homens, a marca foi de 69.
 - [Castanha-do-pará tem 12 vezes o selênio da ostra cozida](https://thewelfjournal.com.br/artigos/nutrientes-por-100-g-2026-12-28/): A castanha-do-pará tem 1.917 microgramas de selênio por 100 g, cerca de 12 vezes o valor da ostra cozida, segundo a tabela do Departamento de Agricultura dos Estados Unidos. Cerca de 13 g da castanha já alcançam o limite diário de 255 microgramas definido para adultos pela autoridade europeia de alimentos.
 - [Alface rende 588 g em 100 calorias e azeite, 11 g](https://thewelfjournal.com.br/artigos/100-calorias-no-prato-2026-12-28/): Com 100 calorias é possível comer 588 g de alface romana ou 11 g de azeite, segundo cálculo sobre a tabela do Departamento de Agricultura dos Estados Unidos. A diferença está na densidade energética, as calorias por grama. A conta mostra o tamanho da porção, sem dizer se um alimento é melhor que outro.
 - [Suplemento de proteína aumenta pouco a massa magra, indica análise](https://thewelfjournal.com.br/artigos/comida-antes-do-pote-2026-12-28/): Suplementar proteína durante semanas de musculação aumenta um pouco a força e a massa magra de adultos saudáveis, segundo meta-análise de 49 estudos com 1.863 participantes. O ganho extra médio de massa magra foi de 0,30 kg. Acima de cerca de 1,6 g de proteína por quilo de peso ao dia, não houve ganho adicional.
@@ -57,9 +60,6 @@
 - [Beber mais água reduz a volta de pedra no rim](https://thewelfjournal.com.br/artigos/ap-quase-nao-bebo-agua-2026-12-28/): Em um ensaio com sorteio, 199 pessoas que tinham tido a primeira pedra de cálcio no rim foram divididas em dois grupos. Em cinco anos, beber mais água reduziu a volta do problema: 12 de 99 pessoas tiveram nova pedra, contra 27 de 100 que ficaram sem tratamento.
 - [Diretriz americana pede exame em 25 minutos no AVC com sangramento](https://thewelfjournal.com.br/artigos/ap-avc-hemorragico-meta-de-25-minutos-2026-12-28/): A nova diretriz da American Stroke Association, publicada em 17 de dezembro de 2026, recomenda que hospitais façam o exame de imagem do cérebro em até 25 minutos após a chegada do paciente com hemorragia cerebral. Remédio para pressão, avaliação do neurocirurgião e, quando necessário, reversão do anticoagulante têm prazo de 1 hora.
 - [Beber mais água reduz a volta de pedra no rim](https://thewelfjournal.com.br/artigos/quase-nao-bebo-agua-2026-12-28/): Em quem teve a primeira pedra de cálcio no rim, beber muita água reduz a volta do problema. Em um ensaio com sorteio e 199 pacientes, acompanhados por 5 anos, a pedra voltou em 12 de 99 pessoas do grupo da água e em 27 de 100 do grupo sem tratamento.
-- [Estudo associa beber muito de uma vez a doença grave do fígado](https://thewelfjournal.com.br/artigos/so-bebo-no-fim-de-semana-2026-12-28/): Beber 5 doses ou mais de uma vez, toda semana, foi associado a 3,45 vezes o risco de doença grave do fígado, em comparação com fazer isso raramente ou nunca. O dado vem de um estudo observacional com 6.366 finlandeses, acompanhados até 2013, e considerou a quantidade média de álcool consumida.
-- [Governo inclui sangue raro no transporte aéreo gratuito de órgãos](https://thewelfjournal.com.br/artigos/ap-sangue-raro-voa-de-graca-2026-12-28/): Os ministérios da Saúde e de Portos e Aeroportos assinaram em 21 de dezembro de 2026 um acordo de dez anos que inclui, pela primeira vez, o envio aéreo gratuito de componentes de sangue raro em todo o Brasil. O termo também mantém o transporte de órgãos e tecidos para transplante.
-- [Prazo para médico autônomo obter CNPJ passa para março de 2027](https://thewelfjournal.com.br/artigos/ap-cnpj-do-medico-autonomo-2026-12-28/): Médicos que atendem em nome próprio e são contribuintes dos novos impostos sobre bens e serviços deverão ter CNPJ a partir de 1º de março de 2027. O prazo anterior terminava em 31 de dezembro. A inscrição é gratuita, feita pela internet, e não transforma a pessoa física em empresa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
