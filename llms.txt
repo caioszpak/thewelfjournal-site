@@ -8,9 +8,9 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 226 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 227 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 47 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 131 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 48 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 111 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 112 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 208 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 30 artigo(s)
 
 ## Artigos recentes
+- [Alergia e autoimunidade são falhas diferentes do sistema imunológico](https://thewelfjournal.com.br/artigos/ap-sistema-imune-e-seguranca-de-festa-2026-12-29/): Na alergia, o sistema imunológico reage a algo que não incomoda a maioria das pessoas. Na doença autoimune, ataca por engano células saudáveis do próprio corpo. Já na imunodeficiência, a defesa não funciona direito e as infecções ficam mais frequentes. A explicação é da MedlinePlus, serviço de informação em saúde do governo dos Estados Unidos.
+- [Doença renal crônica pode avançar sem sintomas, alerta instituto americano](https://thewelfjournal.com.br/artigos/ap-rim-filtro-da-piscina-2026-12-29/): A doença renal crônica costuma não dar sintomas no começo, informa o NIDDK, instituto de saúde dos Estados Unidos. Para muitas pessoas, exames de sangue e urina são a única forma de descobrir o problema. O órgão estima que mais de 1 em cada 7 adultos americanos tenha a doença.
+- [Cafeína 6 horas antes de deitar ainda atrapalha o sono](https://thewelfjournal.com.br/artigos/ap-cafe-das-18h-e-o-sono-2026-12-29/): Em um experimento com 12 adultos, 400 miligramas de cafeína tomados 6 horas antes de deitar ainda perturbaram o sono em comparação com placebo. O resultado vem de um grupo pequeno e de uma dose alta. Os autores recomendam evitar consumo substancial de cafeína nas 6 horas anteriores ao horário habitual de dormir.
 - [Cafeína, álcool, nicotina e melatonina deixam o sangue em ritmos diferentes](https://thewelfjournal.com.br/artigos/ap-reel-depois-das-18h-2026-12-28/): A cafeína tem meia-vida média de 4 horas, a nicotina de cerca de 2 horas e a melatonina em comprimido comum de uns 45 minutos. Meia-vida é o tempo para o nível cair pela metade. O álcool sai em ritmo quase fixo: duas doses levam umas 4 horas num homem de 70 quilos.
 - [Hormônio FSH muda antes do estrogênio na transição para a menopausa](https://thewelfjournal.com.br/artigos/ap-reel-ciclo-e-perimenopausa-2026-12-28/): Na transição para a menopausa, o FSH, sinal do cérebro para o ovário, começa a subir cerca de 6 anos antes da última menstruação. O estrogênio médio só começa a cair uns 2 anos antes dela. Os dados são de um estudo com 1.215 mulheres, publicado em 2011.
 - [Diabetes tipo 2 envolve resistência à insulina ou produção insuficiente](https://thewelfjournal.com.br/artigos/ap-diabetes-e-fechadura-emperrada-2026-12-29/): Na diabetes tipo 2, o corpo não produz insulina suficiente ou não a utiliza bem, e o açúcar sobra no sangue, segundo o instituto de diabetes dos Estados Unidos. Em quem tem fatores de risco e excesso de peso, perder de 5% a 7% do peso pode impedir ou adiar a doença.
@@ -57,9 +60,6 @@
 - [Noites mal dormidas aumentam consumo em 385 calorias, indica meta-análise](https://thewelfjournal.com.br/artigos/ap-dormir-pouco-e-o-quanto-voce-come-2026-12-29/): Dormir menos que o normal aumenta em média 385 calorias o consumo de alimentos, sem mudança significativa no gasto de energia. O resultado vem de uma meta-análise de 11 estudos, com 172 pessoas, publicada em 2017 no European Journal of Clinical Nutrition. O trabalho não mediu ganho de peso.
 - [Remédios e suplementos podem mudar o resultado de exames de sangue](https://thewelfjournal.com.br/artigos/ap-7-remedios-e-suplementos-que-alteram-exame-2026-12-29/): Biotina, dipirona, creatina, sulfametoxazol com trimetoprima, metformina, amiodarona e omeprazol podem alterar exames. Alguns interferem na medição feita pelo laboratório, outros mudam de fato o que é medido. As informações vêm de alertas e bulas da FDA, agência reguladora dos Estados Unidos, e de estudos publicados.
 - [Coleta, proteína e músculo podem confundir a leitura de cinco exames](https://thewelfjournal.com.br/artigos/ap-5-exames-de-laboratorio-faceis-de-errar-2026-12-29/): Potássio, sódio, cálcio, troponina e creatinina podem ser lidos de forma errada quando vistos isolados. Coleta do sangue, glicose alta, pouca albumina, outras doenças do coração e massa muscular interferem na interpretação, segundo o Manual MSD, a National Kidney Foundation e uma revisão publicada na revista Circulation.
-- [Estudos associam mais força muscular a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-musculo-nao-e-estetica-e-orgao-2026-12-29/): Uma meta-análise de 38 estudos, com 1.907.580 adultos aparentemente saudáveis, associou maior força no aperto de mão a um risco de morte 31% menor em comparação com menor força. Na força de extensão do joelho, a diferença foi de 14%. Os estudos observaram pessoas ao longo do tempo.
-- [Estudo vê bactérias do intestino ausentes seis meses após antibióticos](https://thewelfjournal.com.br/artigos/ap-antibiotico-no-jardim-do-intestino-2026-12-29/): Em um estudo pequeno, 12 homens saudáveis tomaram três antibióticos juntos por quatro dias. A composição das bactérias intestinais voltou a ficar próxima da inicial em um mês e meio, mas 9 espécies comuns continuavam indetectáveis na maioria deles após 180 dias.
-- [Revisão aponta que poucos sinais de alerta ajudam na dor lombar](https://thewelfjournal.com.br/artigos/ap-7-sinais-de-alerta-na-dor-lombar-2026-12-29/): Uma revisão de 14 estudos avaliou 53 sinais de alerta na dor lombar e concluiu que poucos têm evidência de utilidade. Histórico de câncer elevou a chance de tumor na coluna a 33%. Para fratura, pesaram idade avançada, uso prolongado de corticoide, trauma grave e contusão.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

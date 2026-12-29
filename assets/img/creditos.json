@@ -2804,5 +2804,23 @@
     "pagina": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
     "tipo": "fonte",
     "imagem_original": "https://www.niddk.nih.gov/-/media/Images/Health-Information/Diabetes/iStock-647090578_1200x800.jpg"
+  },
+  "artigos/ap-cafe-das-18h-e-o-sono-2026-12-29-fonte.jpg": {
+    "fonte": "FDA",
+    "pagina": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+    "tipo": "fonte",
+    "imagem_original": "https://www.fda.gov/files/spilling_the_beans_how_much_caffeine_is_too_much_1600x900_0.png"
+  },
+  "artigos/ap-rim-filtro-da-piscina-2026-12-29-fonte.jpg": {
+    "fonte": "NIH",
+    "pagina": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis",
+    "tipo": "fonte",
+    "imagem_original": "https://www.niddk.nih.gov/-/media/Images/Health-Information/Kidney/TW_AUG20_KidneyDisease_TwitterCard_TestingforKidneyDisease.png"
+  },
+  "artigos/ap-sistema-imune-e-seguranca-de-festa-2026-12-29-fonte.jpg": {
+    "fonte": "medlineplus.gov",
+    "pagina": "https://medlineplus.gov/immunesystemanddisorders.html",
+    "tipo": "fonte",
+    "imagem_original": "https://medlineplus.gov/images/ImmuneSystemandDisorders_share.jpg"
   }
 }
