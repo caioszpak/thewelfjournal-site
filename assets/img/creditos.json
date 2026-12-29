@@ -2744,5 +2744,29 @@
     "pagina": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
     "tipo": "fonte",
     "imagem_original": "https://cdn.who.int/media/images/default-source/mca/adolescent-health/aa-ha!-initiative/promoting-physical-activity-teenagers.tmb-1200v.png?sfvrsn=644089c5_6"
+  },
+  "artigos/seu-ecg-pode-estar-normal-2026-12-29-fonte.jpg": {
+    "fonte": "NIH",
+    "pagina": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/diagnosis",
+    "tipo": "fonte",
+    "imagem_original": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png"
+  },
+  "artigos/pressao-alta-e-cano-forcado-2026-12-29-fonte.jpg": {
+    "fonte": "OMS",
+    "pagina": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "tipo": "fonte",
+    "imagem_original": "https://www.who.int/images/default-source/wpro/health-topic/hypertension/f11-28102015-ph-03458.tmb-1200v.jpg?Culture=en&sfvrsn=3c269ae0_10"
+  },
+  "artigos/comeco-da-vida-do-medico-2026-12-29-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/educacao/2026/12/entre-plantoes-a-residencia-e-o-enamed-entenda-como-comeca-a-vida-profissional-do-medico.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2025/08/28/175641072568b0b36519852_1756410725_3x2_rt.jpg"
+  },
+  "artigos/surto-em-predio-de-sao-paulo-2026-12-29-fonte.jpg": {
+    "fonte": "Folha de S.Paulo",
+    "pagina": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/prefeitura-investiga-surto-de-diarreia-e-vomito-em-moradores-de-predio-na-zona-oeste-de-sao-paulo.shtml",
+    "tipo": "fonte",
+    "imagem_original": "https://f.i.uol.com.br/fotografia/2023/06/26/16878032346499d562b8c14_1687803234_3x2_rt.jpg"
   }
 }
