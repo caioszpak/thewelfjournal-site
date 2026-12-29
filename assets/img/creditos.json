@@ -2798,5 +2798,11 @@
     "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
     "tipo": "fonte",
     "imagem_original": "https://imagens.ebc.com.br/TPYtKvH5fWbE20Kq6X3SD2aXesw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11-11-2020_sede_anvisa_0.jpg?itok=N0j1uwFg"
+  },
+  "artigos/ap-diabetes-e-fechadura-emperrada-2026-12-29-fonte.jpg": {
+    "fonte": "NIH",
+    "pagina": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
+    "tipo": "fonte",
+    "imagem_original": "https://www.niddk.nih.gov/-/media/Images/Health-Information/Diabetes/iStock-647090578_1200x800.jpg"
   }
 }

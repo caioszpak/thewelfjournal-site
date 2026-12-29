@@ -10,7 +10,7 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 226 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 46 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 47 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 131 artigo(s)
@@ -18,11 +18,11 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 48 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 110 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 111 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 208 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 28 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 30 artigo(s)
 
 ## Artigos recentes
+- [Cafeína, álcool, nicotina e melatonina deixam o sangue em ritmos diferentes](https://thewelfjournal.com.br/artigos/ap-reel-depois-das-18h-2026-12-28/): A cafeína tem meia-vida média de 4 horas, a nicotina de cerca de 2 horas e a melatonina em comprimido comum de uns 45 minutos. Meia-vida é o tempo para o nível cair pela metade. O álcool sai em ritmo quase fixo: duas doses levam umas 4 horas num homem de 70 quilos.
+- [Hormônio FSH muda antes do estrogênio na transição para a menopausa](https://thewelfjournal.com.br/artigos/ap-reel-ciclo-e-perimenopausa-2026-12-28/): Na transição para a menopausa, o FSH, sinal do cérebro para o ovário, começa a subir cerca de 6 anos antes da última menstruação. O estrogênio médio só começa a cair uns 2 anos antes dela. Os dados são de um estudo com 1.215 mulheres, publicado em 2011.
+- [Diabetes tipo 2 envolve resistência à insulina ou produção insuficiente](https://thewelfjournal.com.br/artigos/ap-diabetes-e-fechadura-emperrada-2026-12-29/): Na diabetes tipo 2, o corpo não produz insulina suficiente ou não a utiliza bem, e o açúcar sobra no sangue, segundo o instituto de diabetes dos Estados Unidos. Em quem tem fatores de risco e excesso de peso, perder de 5% a 7% do peso pode impedir ou adiar a doença.
 - [Proteína da carne tem efeito parecido com whey na composição corporal](https://thewelfjournal.com.br/artigos/ap-whey-ou-proteina-da-carne-2026-12-29/): Uma meta-análise de 7 estudos, com 270 participantes, não encontrou diferença entre proteína da carne e whey, a proteína do soro do leite, em massa magra ou gordura corporal. A comparação direta apareceu em 4 estudos pequenos. Contra nenhum suplemento, a proteína da carne aumentou um pouco a massa magra.
 - [Sepse pode começar com sinais fáceis de confundir com outra doença](https://thewelfjournal.com.br/artigos/ap-sepse-6-sinais-precoces-2026-12-29/): Sepse é uma reação extrema do corpo a uma infecção, que passa a prejudicar os próprios órgãos. Entre os sinais de alerta estão respiração e coração acelerados, febre ou temperatura baixa, confusão, pouca urina e pele úmida. Diante da suspeita, a orientação da Organização Mundial da Saúde é procurar atendimento imediatamente.
 - [Anvisa aprova Onswick, insulina semanal para adultos com diabetes tipo 2](https://thewelfjournal.com.br/artigos/ap-insulina-semanal-ou-diaria-2026-12-29/): A Anvisa aprovou o registro do Onswick, insulina aplicada sob a pele uma vez por semana em adultos com diabetes tipo 2. A decisão saiu no Diário Oficial da União em 28 de dezembro de 2026. No Brasil, outra insulina semanal, a Awiqli, já tinha sido aprovada em 2025.
@@ -57,9 +60,6 @@
 - [Estudos associam mais força muscular a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-musculo-nao-e-estetica-e-orgao-2026-12-29/): Uma meta-análise de 38 estudos, com 1.907.580 adultos aparentemente saudáveis, associou maior força no aperto de mão a um risco de morte 31% menor em comparação com menor força. Na força de extensão do joelho, a diferença foi de 14%. Os estudos observaram pessoas ao longo do tempo.
 - [Estudo vê bactérias do intestino ausentes seis meses após antibióticos](https://thewelfjournal.com.br/artigos/ap-antibiotico-no-jardim-do-intestino-2026-12-29/): Em um estudo pequeno, 12 homens saudáveis tomaram três antibióticos juntos por quatro dias. A composição das bactérias intestinais voltou a ficar próxima da inicial em um mês e meio, mas 9 espécies comuns continuavam indetectáveis na maioria deles após 180 dias.
 - [Revisão aponta que poucos sinais de alerta ajudam na dor lombar](https://thewelfjournal.com.br/artigos/ap-7-sinais-de-alerta-na-dor-lombar-2026-12-29/): Uma revisão de 14 estudos avaliou 53 sinais de alerta na dor lombar e concluiu que poucos têm evidência de utilidade. Histórico de câncer elevou a chance de tumor na coluna a 33%. Para fratura, pesaram idade avançada, uso prolongado de corticoide, trauma grave e contusão.
-- [Eletrocardiograma pode mudar com potássio fora da faixa normal](https://thewelfjournal.com.br/artigos/ap-reel-potassio-no-ecg-2026-12-28/): O eletrocardiograma pode mudar quando o potássio no sangue está baixo ou alto, segundo o Manual MSD. Na falta, a onda T achata e pode surgir a onda U. No excesso, a onda T fica alta e pontuda. Um traçado quase normal não descarta alteração importante, e quem confirma é o exame de sangue.
-- [Violência e acidentes somam 65% das mortes de jovens no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-do-que-se-morre-em-cada-idade-2026-12-28/): No Brasil, em 2025, 65 em cada 100 mortes de pessoas de 15 a 29 anos foram por causas externas, como acidentes e violência, segundo o Ministério da Saúde. Dos 40 anos em diante, as doenças do coração e da circulação ficaram em primeiro lugar, com 28%, seguidas de câncer e tumores.
-- [Bebês somam 2 em cada 100 mortes registradas no Brasil](https://thewelfjournal.com.br/artigos/ap-reel-com-que-idade-se-morre-no-brasil-2026-12-28/): Em 2025, bebês com menos de 1 ano foram 2 em cada 100 mortes registradas no Brasil. Em 1979, eram mais de 1 em cada 4, segundo o Ministério da Saúde. Metade das mulheres que morreram em 2025 tinha passado dos 76 anos. Entre os homens, a marca foi de 69.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
