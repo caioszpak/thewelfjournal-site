@@ -16,7 +16,7 @@
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 128 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 92 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 46 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 52 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 107 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 50 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Fluoxetina fica mais tempo no corpo que outros quatro antidepressivos](https://thewelfjournal.com.br/artigos/ap-reel-antidepressivos-no-corpo-2026-12-29/): Entre cinco antidepressivos comparados a partir das bulas americanas, a fluoxetina é o que demora mais a sair do corpo. O organismo a transforma em norfluoxetina, substância também ativa e ainda mais duradoura. Por isso, segundo a bula, mudanças de dose e a retirada levam várias semanas para aparecer por inteiro no sangue.
 - [Fruta seca concentra 100 calorias em porção bem menor que fresca](https://thewelfjournal.com.br/artigos/ap-mesma-fruta-100-calorias-2026-12-28/): Cem calorias cabem em cerca de 145 g de uva ou 33 g de uva-passa, segundo dados do Departamento de Agricultura dos Estados Unidos. A diferença acompanha a água retirada na secagem. No suco de maçã, quase toda a fibra fica de fora: são 0,4 g, ante 4,6 g na fruta.
 - [Mesmas 100 calorias vão de 11 a 333 gramas de comida](https://thewelfjournal.com.br/artigos/ap-100-calorias-lado-a-lado-2026-12-28/): Cem calorias correspondem a cerca de 333 gramas de melancia ou a 11 gramas de azeite, segundo contas feitas com a base de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A diferença está na densidade de energia, as calorias de cada grama. Água ocupa espaço sem somar calorias.
 - [Estudo associa cachorro em casa a menos antibiótico em bebês](https://thewelfjournal.com.br/artigos/ap-bebe-cachorro-antibiotico-2026-12-28/): Em um estudo observacional na Finlândia com 368 crianças, ter cachorro em casa foi associado a menos uso de antibiótico no primeiro ano de vida. Três grupos de bactérias encontrados na poeira explicaram, juntos, 25% dessa associação. O trabalho não prova que o cachorro ou esses micróbios sejam a causa.
@@ -59,7 +60,6 @@
 - [Pediatras criticam metas de venda em consultórios e mentorias para médicos](https://thewelfjournal.com.br/artigos/ap-meta-de-venda-no-consultorio-2026-12-28/): Em artigo de opinião publicado em 2026 no Medicina S/A, os pediatras Marun David Cury e Lúcio Colamarino Cury criticam metas de venda em consultórios e mentorias que prometem altos faturamentos a médicos. Para eles, a indicação de consultas, exames e tratamentos deve seguir critérios clínicos. O texto não traz dados sobre esse mercado.
 - [Google DeepMind apresenta IA que prevê quais enzimas regulam proteínas](https://thewelfjournal.com.br/artigos/ap-ia-e-os-interruptores-das-proteinas-2026-12-27/): O Google DeepMind apresentou o AlphaFold Kinome, inteligência artificial que prevê qual enzima liga ou desliga cada ponto das proteínas. Entre 372 candidatas humanas, uma correta costuma aparecer nas 12 primeiras, contra 33 na triagem de laboratório. O trabalho é um pré-print, sem revisão por outros cientistas.
 - [Estudo associa GLP-1 a menor risco cardíaco com gordura no fígado](https://thewelfjournal.com.br/artigos/ap-glp-1-gordura-no-figado-e-coracao-2026-12-27/): Em estudo observacional com 442.738 adultos com gordura no fígado e excesso de peso, começar um remédio da classe GLP-1 foi associado a risco 28% menor de evento cardiovascular grave em um ano. Internação e morte também foram menos frequentes. O desenho não prova que o remédio seja o responsável.
-- [Estudo associa estatina a menor risco cardiovascular em jovens de alto risco](https://thewelfjournal.com.br/artigos/ap-estatina-antes-dos-40-2026-12-27/): Em adultos de 18 a 39 anos com alto risco cardiovascular, o uso contínuo de estatina foi associado a um risco 26% menor de infarto, derrame ou insuficiência cardíaca em cinco anos: 1,53% contra 2,05% sem o remédio. O estudo observacional usou registros médicos de 19.900 pessoas em Hong Kong.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
