@@ -11,14 +11,14 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 226 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 46 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 130 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 95 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 48 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 109 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 110 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 208 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -27,9 +27,12 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 27 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 13 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 30 artigo(s)
 
 ## Artigos recentes
+- [Médico Victor Cunha conta que estudou finanças por conta própria](https://thewelfjournal.com.br/artigos/ap-victor-cunha-arko-2026-12-29/): Victor Cunha afirma que dinheiro não aparecia nas aulas da faculdade de medicina. Em entrevista ao The Welf Journal, em 29 de dezembro de 2026, ele contou que estudou o assunto por conta própria, gravou vídeos para amigos e passou quase sete anos falando de finanças com médicos na internet.
+- [Estudo associa Ozempic e similares a menor gasto com comida](https://thewelfjournal.com.br/artigos/ap-ozempic-e-a-economia-2026-12-29/): O uso de remédios como o Ozempic foi associado a um gasto 5,3% menor no supermercado nos primeiros seis meses, segundo estudo da Universidade Cornell. A pesquisa observacional acompanhou compras de famílias americanas ao longo do tempo e comparou usuários com domicílios parecidos sem o medicamento. Em fast food e cafeterias, a queda ficou perto de 8%.
+- [Problema hormonal pode estar no nível ou na resposta do corpo](https://thewelfjournal.com.br/artigos/ap-hormonio-e-mensagem-de-whatsapp-2026-12-29/): Hormônios são mensageiros químicos que viajam pelo sangue até tecidos e órgãos. Segundo o MedlinePlus, portal de saúde do governo dos Estados Unidos, um distúrbio pode surgir quando há hormônio demais ou de menos, ou quando o corpo não responde a ele como deveria. Exames de sangue, urina ou saliva medem esses níveis.
 - [Rafael Lobo foi chamado para a residência em 5 hospitais e escolheu a gestão](https://thewelfjournal.com.br/artigos/rafael-lobo-topmed-2026-12-23/): Rafael Lobo é médico formado em Santa Catarina. Em 2024, foi convocado para a residência em cinco hospitais, serviu na Marinha e desistiu da ortopedia. Hoje lidera a área de inovação da TopMed, empresa de telemedicina onde começou como médico plantonista.
 - [Cintura, pele e exames dão pistas de resistência à insulina](https://thewelfjournal.com.br/artigos/ap-resistencia-a-insulina-em-duas-pizzas-2026-12-29/): Resistência à insulina é quando as células respondem mal ao hormônio que ajuda o açúcar a entrar nelas. O açúcar no sangue pode continuar normal por um tempo. Cintura, pele, fígado e exames podem dar pistas, mas nenhuma delas fecha o diagnóstico sozinha. A avaliação é feita em consulta.
 - [Instituto liga inflamação crônica a mais da metade das mortes](https://thewelfjournal.com.br/artigos/ap-inflamacao-e-alarme-de-incendio-2026-12-29/): A inflamação é uma defesa normal contra lesões e infecções. Quando não se resolve e se torna crônica, pode durar meses ou anos e contribuir para doenças. Segundo o Instituto Nacional de Ciências de Saúde Ambiental dos Estados Unidos, ela é um fator envolvido em mais da metade das mortes no mundo.
@@ -57,9 +60,6 @@
 - [Castanha-do-pará tem 12 vezes o selênio da ostra cozida](https://thewelfjournal.com.br/artigos/nutrientes-por-100-g-2026-12-28/): A castanha-do-pará tem 1.917 microgramas de selênio por 100 g, cerca de 12 vezes o valor da ostra cozida, segundo a tabela do Departamento de Agricultura dos Estados Unidos. Cerca de 13 g da castanha já alcançam o limite diário de 255 microgramas definido para adultos pela autoridade europeia de alimentos.
 - [Alface rende 588 g em 100 calorias e azeite, 11 g](https://thewelfjournal.com.br/artigos/100-calorias-no-prato-2026-12-28/): Com 100 calorias é possível comer 588 g de alface romana ou 11 g de azeite, segundo cálculo sobre a tabela do Departamento de Agricultura dos Estados Unidos. A diferença está na densidade energética, as calorias por grama. A conta mostra o tamanho da porção, sem dizer se um alimento é melhor que outro.
 - [Suplemento de proteína aumenta pouco a massa magra, indica análise](https://thewelfjournal.com.br/artigos/comida-antes-do-pote-2026-12-28/): Suplementar proteína durante semanas de musculação aumenta um pouco a força e a massa magra de adultos saudáveis, segundo meta-análise de 49 estudos com 1.863 participantes. O ganho extra médio de massa magra foi de 0,30 kg. Acima de cerca de 1,6 g de proteína por quilo de peso ao dia, não houve ganho adicional.
-- [Ministério da Saúde prevê 953 municípios em alerta de calor](https://thewelfjournal.com.br/artigos/ap-calor-forte-e-idosos-2026-12-29/): O Ministério da Saúde informou em 28 de dezembro de 2026 que 953 municípios devem estar em alerta de calor até o dia 31. Idosos exigem atenção redobrada. Confusão mental, sonolência intensa, convulsão ou desmaio podem indicar golpe de calor, uma emergência: ligue 192, do SAMU, e comece a resfriar a pessoa.
-- [Sindicato aponta defasagem no plantão extra de médicos estaduais paulistas](https://thewelfjournal.com.br/artigos/ap-plantao-de-r-800-2026-12-29/): O Sindicato dos Médicos de São Paulo informou em março de 2026 que o plantão extra dos médicos servidores do Estado teve correção de 26,71% entre 2013 e 2025, abaixo da inflação de 105,12%. Segundo a entidade, recompor essa perda exigiria reajustar o valor em 61,79%.
-- [Fluoxetina fica mais tempo no corpo que outros quatro antidepressivos](https://thewelfjournal.com.br/artigos/ap-reel-antidepressivos-no-corpo-2026-12-29/): Entre cinco antidepressivos comparados a partir das bulas americanas, a fluoxetina é o que demora mais a sair do corpo. O organismo a transforma em norfluoxetina, substância também ativa e ainda mais duradoura. Por isso, segundo a bula, mudanças de dose e a retirada levam várias semanas para aparecer por inteiro no sangue.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
