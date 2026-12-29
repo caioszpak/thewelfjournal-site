@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 46 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 130 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 95 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 48 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Rafael Lobo foi chamado para a residência em 5 hospitais e escolheu a gestão](https://thewelfjournal.com.br/artigos/rafael-lobo-topmed-2026-12-23/): Rafael Lobo é médico formado em Santa Catarina. Em 2024, foi convocado para a residência em cinco hospitais, serviu na Marinha e desistiu da ortopedia. Hoje lidera a área de inovação da TopMed, empresa de telemedicina onde começou como médico plantonista.
 - [Cintura, pele e exames dão pistas de resistência à insulina](https://thewelfjournal.com.br/artigos/ap-resistencia-a-insulina-em-duas-pizzas-2026-12-29/): Resistência à insulina é quando as células respondem mal ao hormônio que ajuda o açúcar a entrar nelas. O açúcar no sangue pode continuar normal por um tempo. Cintura, pele, fígado e exames podem dar pistas, mas nenhuma delas fecha o diagnóstico sozinha. A avaliação é feita em consulta.
 - [Instituto liga inflamação crônica a mais da metade das mortes](https://thewelfjournal.com.br/artigos/ap-inflamacao-e-alarme-de-incendio-2026-12-29/): A inflamação é uma defesa normal contra lesões e infecções. Quando não se resolve e se torna crônica, pode durar meses ou anos e contribuir para doenças. Segundo o Instituto Nacional de Ciências de Saúde Ambiental dos Estados Unidos, ela é um fator envolvido em mais da metade das mortes no mundo.
 - [Estudo associa cochilo à tarde a cérebro mais pronto para aprender](https://thewelfjournal.com.br/artigos/ap-cochilo-e-cerebro-2026-12-29/): Um estudo pequeno, com 20 adultos jovens e saudáveis, observou que um cochilo de 45 minutos, em média, foi seguido por sinais de ligações entre neurônios menos saturadas e mais capazes de se reforçar, em comparação com ficar acordado. Os pesquisadores mediram a atividade cerebral de forma indireta, em laboratório do sono.
@@ -59,7 +60,6 @@
 - [Ministério da Saúde prevê 953 municípios em alerta de calor](https://thewelfjournal.com.br/artigos/ap-calor-forte-e-idosos-2026-12-29/): O Ministério da Saúde informou em 28 de dezembro de 2026 que 953 municípios devem estar em alerta de calor até o dia 31. Idosos exigem atenção redobrada. Confusão mental, sonolência intensa, convulsão ou desmaio podem indicar golpe de calor, uma emergência: ligue 192, do SAMU, e comece a resfriar a pessoa.
 - [Sindicato aponta defasagem no plantão extra de médicos estaduais paulistas](https://thewelfjournal.com.br/artigos/ap-plantao-de-r-800-2026-12-29/): O Sindicato dos Médicos de São Paulo informou em março de 2026 que o plantão extra dos médicos servidores do Estado teve correção de 26,71% entre 2013 e 2025, abaixo da inflação de 105,12%. Segundo a entidade, recompor essa perda exigiria reajustar o valor em 61,79%.
 - [Fluoxetina fica mais tempo no corpo que outros quatro antidepressivos](https://thewelfjournal.com.br/artigos/ap-reel-antidepressivos-no-corpo-2026-12-29/): Entre cinco antidepressivos comparados a partir das bulas americanas, a fluoxetina é o que demora mais a sair do corpo. O organismo a transforma em norfluoxetina, substância também ativa e ainda mais duradoura. Por isso, segundo a bula, mudanças de dose e a retirada levam várias semanas para aparecer por inteiro no sangue.
-- [Fruta seca concentra 100 calorias em porção bem menor que fresca](https://thewelfjournal.com.br/artigos/ap-mesma-fruta-100-calorias-2026-12-28/): Cem calorias cabem em cerca de 145 g de uva ou 33 g de uva-passa, segundo dados do Departamento de Agricultura dos Estados Unidos. A diferença acompanha a água retirada na secagem. No suco de maçã, quase toda a fibra fica de fora: são 0,4 g, ante 4,6 g na fruta.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
