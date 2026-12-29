@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 224 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 225 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 45 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
@@ -20,16 +20,19 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 108 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 207 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 208 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 9 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 26 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 27 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 13 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Pressão baixa no calor exige pausa, e desmaio pede Samu](https://thewelfjournal.com.br/artigos/ap-pressao-baixa-no-calor-2026-12-29/): A pressão é considerada baixa quando chega a 9 por 6 ou menos, e o calor pode provocar essa queda. Diante de tontura ou fraqueza, a orientação é parar, procurar um lugar fresco, deitar e elevar as pernas. Desmaio, dor no peito, fala enrolada ou falta de ar pedem o Samu, pelo 192.
+- [Homem é preso suspeito de importunar três profissionais de saúde no Amazonas](https://thewelfjournal.com.br/artigos/ap-importunacao-no-plantao-de-natal-2026-12-29/): A Polícia Civil do Amazonas autuou em flagrante um homem de 66 anos, suspeito de importunar sexualmente três profissionais de saúde em um hospital de Itapiranga no dia 25 de dezembro de 2026. Ele estava em atendimento. No depoimento, admitiu ter abraçado e beijado uma delas e negou os demais toques.
+- [CDC estima coração mais velho que a idade nos EUA](https://thewelfjournal.com.br/artigos/ap-idade-do-coracao-2026-12-29/): Um relatório do CDC, o centro de controle de doenças dos Estados Unidos, estimou em 2015 que 3 em cada 4 adultos do país tinham o coração mais velho que a idade. Em média, eram 8 anos a mais nos homens e 5 nas mulheres, em cálculo feito com fatores de risco.
 - [Prefeitura de São Paulo investiga possível surto em prédio da Pompeia](https://thewelfjournal.com.br/artigos/surto-em-predio-de-sao-paulo-2026-12-29/): A Prefeitura de São Paulo investiga um possível surto de doença gastrointestinal em um prédio residencial da avenida Pompeia, na zona oeste. Segundo levantamento de uma moradora, 34 pessoas tiveram sintomas desde 22 de dezembro. A água é a principal suspeita, mas a causa ainda não foi confirmada.
 - [Treino de força supervisionado melhora ossos de mulheres após a menopausa](https://thewelfjournal.com.br/artigos/depois-das-festas-eu-comeco-2026-12-29/): Em ensaio com sorteio e 101 mulheres após a menopausa e com baixa massa óssea, oito meses de força e impacto, duas vezes por semana e com supervisão, aumentaram em 2,9% a densidade do osso na coluna lombar. No grupo de exercícios leves em casa, houve queda de 1,2%.
 - [Lei condiciona registro de novos médicos a aprovação no Enamed](https://thewelfjournal.com.br/artigos/comeco-da-vida-do-medico-2026-12-29/): A Lei nº 15.527, de 6 de novembro de 2026, exige nível proficiente no Exame Nacional de Avaliação da Formação Médica (Enamed) para o exercício da medicina. A regra alcança quem ingressou no curso a partir de 19 de junho de 2026. O exame tem três etapas durante a graduação.
@@ -57,9 +60,6 @@
 - [Mesmas 100 calorias vão de 11 a 333 gramas de comida](https://thewelfjournal.com.br/artigos/ap-100-calorias-lado-a-lado-2026-12-28/): Cem calorias correspondem a cerca de 333 gramas de melancia ou a 11 gramas de azeite, segundo contas feitas com a base de composição de alimentos do Departamento de Agricultura dos Estados Unidos. A diferença está na densidade de energia, as calorias de cada grama. Água ocupa espaço sem somar calorias.
 - [Estudo associa cachorro em casa a menos antibiótico em bebês](https://thewelfjournal.com.br/artigos/ap-bebe-cachorro-antibiotico-2026-12-28/): Em um estudo observacional na Finlândia com 368 crianças, ter cachorro em casa foi associado a menos uso de antibiótico no primeiro ano de vida. Três grupos de bactérias encontrados na poeira explicaram, juntos, 25% dessa associação. O trabalho não prova que o cachorro ou esses micróbios sejam a causa.
 - [Einstein lidera medicina em São Paulo em cálculo com dados do Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-medicina-sao-paulo-2026-12-30/): O curso de medicina do Einstein, na capital, aparece no topo entre as 66 medicinas de São Paulo com Conceito Enamed 2026: 55 dos 56 formandos avaliados foram proficientes. A ordem usa o percentual de proficientes e é um cálculo do The Welf Journal sobre a planilha do Inep, não um ranking oficial.
-- [UFRJ lidera medicina no Rio em cálculo com dados do Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-medicina-rio-de-janeiro-2026-12-31/): A UFRJ, no campus da capital, aparece no topo entre as 22 medicinas do Rio de Janeiro com Conceito Enamed 2026: 83 dos 92 formandos avaliados foram proficientes. A posição vem de um cálculo do The Welf Journal com a planilha do Inep, pelo percentual de proficientes, e não é ranking oficial.
-- [UNICENTRO lidera medicina no Paraná em cálculo com dados do Enamed](https://thewelfjournal.com.br/artigos/ap-enamed-medicina-parana-2026-12-29/): A UNICENTRO, de Guarapuava, aparece no topo entre as 21 medicinas do Paraná com Conceito Enamed 2026: 35 dos 36 formandos avaliados foram proficientes. A ordem considera o percentual de concluintes nesse nível. É um cálculo do The Welf Journal sobre a planilha do Inep, sem caráter de ranking oficial.
-- [UFRJ lidera proporção de formandos proficientes em Medicina no Rio](https://thewelfjournal.com.br/artigos/enamed-medicina-rio-de-janeiro-2026-12-28/): A UFRJ, no campus do Rio de Janeiro, teve a maior proporção de formandos proficientes entre os 22 cursos de Medicina do estado com conceito no Enamed 2026: 90,2%, ou 83 de 92. A UFF, com 89,4%, e a UERJ, com 85,3%, vêm em seguida. A ordem é um cálculo sobre dados oficiais.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
