@@ -2732,5 +2732,17 @@
     "pagina": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
     "tipo": "fonte",
     "imagem_original": "https://www.niddk.nih.gov/-/media/Images/Health-Information/Kidney/71417876-5.jpg"
+  },
+  "artigos/ap-antibiotico-no-jardim-do-intestino-2026-12-29-fonte.jpg": {
+    "fonte": "medlineplus.gov",
+    "pagina": "https://medlineplus.gov/antibiotics.html",
+    "tipo": "fonte",
+    "imagem_original": "https://medlineplus.gov/images/AntibioticsAndAbscess_share.jpg"
+  },
+  "artigos/ap-musculo-nao-e-estetica-e-orgao-2026-12-29-fonte.jpg": {
+    "fonte": "OMS",
+    "pagina": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "tipo": "fonte",
+    "imagem_original": "https://cdn.who.int/media/images/default-source/mca/adolescent-health/aa-ha!-initiative/promoting-physical-activity-teenagers.tmb-1200v.png?sfvrsn=644089c5_6"
   }
 }
