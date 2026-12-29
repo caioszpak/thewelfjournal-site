@@ -8,9 +8,9 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 217 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 219 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 44 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 45 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 57 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 129 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 29 artigo(s)
 
 ## Artigos recentes
+- [Noites mal dormidas aumentam consumo em 385 calorias, indica meta-análise](https://thewelfjournal.com.br/artigos/ap-dormir-pouco-e-o-quanto-voce-come-2026-12-29/): Dormir menos que o normal aumenta em média 385 calorias o consumo de alimentos, sem mudança significativa no gasto de energia. O resultado vem de uma meta-análise de 11 estudos, com 172 pessoas, publicada em 2017 no European Journal of Clinical Nutrition. O trabalho não mediu ganho de peso.
+- [Remédios e suplementos podem mudar o resultado de exames de sangue](https://thewelfjournal.com.br/artigos/ap-7-remedios-e-suplementos-que-alteram-exame-2026-12-29/): Biotina, dipirona, creatina, sulfametoxazol com trimetoprima, metformina, amiodarona e omeprazol podem alterar exames. Alguns interferem na medição feita pelo laboratório, outros mudam de fato o que é medido. As informações vêm de alertas e bulas da FDA, agência reguladora dos Estados Unidos, e de estudos publicados.
+- [Coleta, proteína e músculo podem confundir a leitura de cinco exames](https://thewelfjournal.com.br/artigos/ap-5-exames-de-laboratorio-faceis-de-errar-2026-12-29/): Potássio, sódio, cálcio, troponina e creatinina podem ser lidos de forma errada quando vistos isolados. Coleta do sangue, glicose alta, pouca albumina, outras doenças do coração e massa muscular interferem na interpretação, segundo o Manual MSD, a National Kidney Foundation e uma revisão publicada na revista Circulation.
 - [Estudos associam mais força muscular a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-musculo-nao-e-estetica-e-orgao-2026-12-29/): Uma meta-análise de 38 estudos, com 1.907.580 adultos aparentemente saudáveis, associou maior força no aperto de mão a um risco de morte 31% menor em comparação com menor força. Na força de extensão do joelho, a diferença foi de 14%. Os estudos observaram pessoas ao longo do tempo.
 - [Estudo vê bactérias do intestino ausentes seis meses após antibióticos](https://thewelfjournal.com.br/artigos/ap-antibiotico-no-jardim-do-intestino-2026-12-29/): Em um estudo pequeno, 12 homens saudáveis tomaram três antibióticos juntos por quatro dias. A composição das bactérias intestinais voltou a ficar próxima da inicial em um mês e meio, mas 9 espécies comuns continuavam indetectáveis na maioria deles após 180 dias.
 - [Revisão aponta que poucos sinais de alerta ajudam na dor lombar](https://thewelfjournal.com.br/artigos/ap-7-sinais-de-alerta-na-dor-lombar-2026-12-29/): Uma revisão de 14 estudos avaliou 53 sinais de alerta na dor lombar e concluiu que poucos têm evidência de utilidade. Histórico de câncer elevou a chance de tumor na coluna a 33%. Para fratura, pesaram idade avançada, uso prolongado de corticoide, trauma grave e contusão.
@@ -57,9 +60,6 @@
 - [Dados dos Estados Unidos mostram alimentos comuns ricos em oito nutrientes](https://thewelfjournal.com.br/artigos/ap-8-nutrientes-e-onde-achar-2026-12-28/): Na tabela do Departamento de Agricultura dos Estados Unidos, por 100 gramas, semente de abóbora torrada se destaca em magnésio (550 mg), chia em fibra (34,4 g), fígado de boi cozido em vitamina A e parmesão em proteína (35,8 g). A seleção compara alimentos comuns e não considera o tamanho da porção.
 - [Queixas sobre cirurgia plástica caem 61% em São Paulo, aponta Anadem](https://thewelfjournal.com.br/artigos/queixas-de-cirurgia-plastica-em-sp-2026-12-28/): A média mensal de reclamações públicas sobre supostos erros em cirurgias plásticas caiu 61,1% em São Paulo, segundo levantamento da Anadem. Passou de três por mês, entre junho de 2025 e maio de 2026, para 1,17 entre junho e novembro de 2026. A queda veio após nova regra do Cremesp, sem causa comprovada.
 - [Acerola tem 30 vezes a vitamina C da laranja, mostra tabela](https://thewelfjournal.com.br/artigos/ap-ranking-da-vitamina-c-2026-12-28/): A acerola crua tem 1.678 mg de vitamina C em 100 g, cerca de 30 vezes os 53 mg da laranja, segundo a tabela de alimentos do Departamento de Agricultura dos Estados Unidos. Na tabela brasileira TACO, da Unicamp, a diferença é menor: 941 mg contra 54 mg, mais de 17 vezes.
-- [Corpo acima de 40 °C com confusão mental é emergência médica](https://thewelfjournal.com.br/artigos/ap-reel-insolacao-acima-de-40-graus-2026-12-29/): A insolação é a forma mais grave de doença ligada ao calor. A temperatura do corpo passa de 40 °C e o cérebro deixa de funcionar direito, com confusão, desmaio ou convulsão. A orientação é chamar o SAMU, pelo telefone 192, e começar a resfriar a pessoa imediatamente.
-- [Método inspirado na Fórmula 1 é associado a menos erros pós-cirurgia](https://thewelfjournal.com.br/artigos/ap-reel-ferrari-na-uti-2026-12-29/): Um protocolo inspirado no pit stop da Fórmula 1 e na aviação foi associado a menos erros na passagem de pacientes da cirurgia para a terapia intensiva. O estudo pequeno observou 50 transferências, antes e depois da mudança. A média de erros técnicos foi de 5,42 para 3,15.
-- [Bebedeira semanal é associada a mais risco de doença no fígado](https://thewelfjournal.com.br/artigos/ap-so-bebo-no-fim-de-semana-2026-12-28/): Tomar 5 doses ou mais em uma ocasião, toda semana, foi associado a um risco 3,45 vezes maior de doença grave do fígado, mesmo considerando a média de álcool consumida. O estudo observacional acompanhou 6.366 finlandeses sem doença hepática no início, com registros de saúde analisados até 2013.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
