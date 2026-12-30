@@ -8,11 +8,11 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 228 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 229 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 48 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 131 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 96 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 49 artigo(s)
@@ -25,11 +25,14 @@
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 29 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 30 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 13 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 30 artigo(s)
 
 ## Artigos recentes
+- [Portal do governo dos EUA trata esquecimento ocasional como normal](https://thewelfjournal.com.br/artigos/ap-memoria-e-biblioteca-2026-12-29/): Esquecer algo de vez em quando é normal, segundo o MedlinePlus, portal de saúde do governo dos Estados Unidos. Com a idade, lembrar pode demorar mais. Já esquecer como usar o telefone ou não achar o caminho de casa pode ser sinal de um problema mais sério, que precisa de avaliação médica.
+- [Diretriz americana recomenda eletrocardiograma em até 10 minutos na dor no peito](https://thewelfjournal.com.br/artigos/ap-dor-no-peito-9-causas-2026-12-29/): A diretriz de 2021 da American Heart Association e do American College of Cardiology recomenda eletrocardiograma em até 10 minutos da chegada de quem tem dor no peito. A prioridade inicial é descartar quadros que ameaçam a vida, como infarto, dissecção da aorta e embolia pulmonar, cuja gravidade muitas vezes não aparece na intensidade da dor.
+- [OMS aponta uso de antibióticos de primeira escolha abaixo da meta](https://thewelfjournal.com.br/artigos/ap-5-perguntas-antes-do-antibiotico-2026-12-29/): A Organização Mundial da Saúde informa que os antibióticos de primeira escolha, chamados de grupo Acesso, representaram 53% do uso humano no mundo em 2022. A meta é chegar a pelo menos 70% até 2030. O uso indevido e excessivo está entre os principais motores da resistência das bactérias aos remédios.
 - [Santos registra 25 mortes de idosos em fim de semana de calor](https://thewelfjournal.com.br/artigos/ap-santos-mortes-no-calor-2026-12-29/): Santos (SP) registrou 25 mortes de pessoas com 60 anos ou mais no fim de semana de 26 e 27 de dezembro de 2026, durante calor extremo. Dez ocorreram em instituições para idosos. Os chamados ao Samu dobraram em relação à média diária. A causa dos óbitos ainda está em apuração.
 - [Estudos ligam pé à frente do quadril a mais freio na corrida](https://thewelfjournal.com.br/artigos/ap-forma-de-correr-2026-12-29/): Na corrida, tocar o chão com o pé muito à frente do quadril está ligado a maior força de frenagem. Pisar primeiro com o calcanhar não é, por si só, um erro. Em laboratório, correr sem balançar os braços gastou de 3% a 13% mais energia.
 - [Exame feito cedo demais pode dar normal em HIV, infarto e gravidez](https://thewelfjournal.com.br/artigos/ap-exame-feito-cedo-demais-2026-12-29/): Um exame pode dar normal se a coleta vier antes de o sinal aparecer. No HIV, a espera se conta em semanas e pode chegar a 90 dias. No infarto, a proteína troponina costuma subir após 2 a 3 horas. Na gravidez, o teste de urina é mais preciso depois do atraso menstrual.
@@ -57,9 +60,6 @@
 - [CDC estima coração mais velho que a idade nos EUA](https://thewelfjournal.com.br/artigos/ap-idade-do-coracao-2026-12-29/): Um relatório do CDC, o centro de controle de doenças dos Estados Unidos, estimou em 2015 que 3 em cada 4 adultos do país tinham o coração mais velho que a idade. Em média, eram 8 anos a mais nos homens e 5 nas mulheres, em cálculo feito com fatores de risco.
 - [Prefeitura de São Paulo investiga possível surto em prédio da Pompeia](https://thewelfjournal.com.br/artigos/surto-em-predio-de-sao-paulo-2026-12-29/): A Prefeitura de São Paulo investiga um possível surto de doença gastrointestinal em um prédio residencial da avenida Pompeia, na zona oeste. Segundo levantamento de uma moradora, 34 pessoas tiveram sintomas desde 22 de dezembro. A água é a principal suspeita, mas a causa ainda não foi confirmada.
 - [Treino de força supervisionado melhora ossos de mulheres após a menopausa](https://thewelfjournal.com.br/artigos/depois-das-festas-eu-comeco-2026-12-29/): Em ensaio com sorteio e 101 mulheres após a menopausa e com baixa massa óssea, oito meses de força e impacto, duas vezes por semana e com supervisão, aumentaram em 2,9% a densidade do osso na coluna lombar. No grupo de exercícios leves em casa, houve queda de 1,2%.
-- [Lei condiciona registro de novos médicos a aprovação no Enamed](https://thewelfjournal.com.br/artigos/comeco-da-vida-do-medico-2026-12-29/): A Lei nº 15.527, de 6 de novembro de 2026, exige nível proficiente no Exame Nacional de Avaliação da Formação Médica (Enamed) para o exercício da medicina. A regra alcança quem ingressou no curso a partir de 19 de junho de 2026. O exame tem três etapas durante a graduação.
-- [Pressão alta atinge 1,4 bilhão de adultos, estima a OMS](https://thewelfjournal.com.br/artigos/pressao-alta-e-cano-forcado-2026-12-29/): A Organização Mundial da Saúde estima que 1,4 bilhão de adultos de 30 a 79 anos tinham pressão alta em 2024, o equivalente a 33% dessa faixa etária. Cerca de 600 milhões, ou 44%, não sabiam disso, e só 23% estavam com a pressão controlada.
-- [Ministério da Saúde orienta ligar ao SAMU diante de sinais de AVC](https://thewelfjournal.com.br/artigos/7-sinais-de-avc-2026-12-29/): Os sinais de alerta de AVC, o derrame, incluem confusão mental, dificuldade para falar ou entender, alteração na visão, dor de cabeça súbita e intensa, perda de equilíbrio e fraqueza ou formigamento em um lado do corpo. O Ministério da Saúde orienta ligar para o SAMU no 192.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

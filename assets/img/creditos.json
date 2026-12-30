@@ -2840,5 +2840,11 @@
     "pagina": "https://www.metropoles.com/sao-paulo/cidade-de-santos-tem-25-mortes-de-idosos-em-fim-de-semana-de-calor-extremo",
     "tipo": "fonte",
     "imagem_original": "https://i.metroimg.com/V8A0ciybAsEKNzY3KDbKL4bZF2h2ZSCbLkQzZeV6L2I/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/Ambulancia-Samu.jpg"
+  },
+  "artigos/ap-memoria-e-biblioteca-2026-12-29-fonte.jpg": {
+    "fonte": "NIH",
+    "pagina": "https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging",
+    "tipo": "fonte",
+    "imagem_original": "https://www.nia.nih.gov/sites/default/files/2025-08/aging-memory-forgetfulness-meta.jpg"
   }
 }
