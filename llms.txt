@@ -21,7 +21,7 @@
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 210 artigo(s)
-- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
+- [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 23 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 11 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 31 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa metas de começar algo a mais sucesso no ano-novo](https://thewelfjournal.com.br/artigos/ap-meta-de-ano-novo-comecar-ou-parar-2026-12-30/): Em um estudo sueco que acompanhou pessoas por um ano, metas de começar a fazer algo foram associadas a mais sucesso declarado do que metas de deixar algo: 58,9% contra 47,1%. A comparação incluiu 730 participantes, que avaliaram o próprio resultado. A diferença foi considerada pequena.
 - [Drinques de festa vão de 75 a 568 calorias por copo](https://thewelfjournal.com.br/artigos/ap-bebidas-da-virada-2026-12-30/): Tabela da MedlinePlus, enciclopédia médica do governo dos Estados Unidos, mostra bebidas alcoólicas entre 75 e 568 calorias por porção. A mimosa de 120 ml fica na ponta mais baixa e o white russian de 240 ml, na mais alta. A piña colada de 210 ml tem 380 e a cerveja comum de 360 ml, 153.
 - [Médicos relatam atrasos de pagamento em São Paulo, Canoas e Maranguape](https://thewelfjournal.com.br/artigos/ap-medicos-cobram-pagamento-em-3-cidades-2026-12-30/): Médicos de três cidades enfrentam atrasos no pagamento de serviços de novembro, segundo o g1 e dois sindicatos médicos, em 29 de dezembro de 2026. Na capital paulista, a empresa prevê repasses até 15 de janeiro. Em Canoas, a previsão é 12 de janeiro. Em Maranguape, não havia previsão até 21 de dezembro.
 - [Só cerca de 1,2 mg de um comprimido de raloxifeno circula](https://thewelfjournal.com.br/artigos/ap-reel-raloxifeno-quanto-chega-ao-sangue-2026-12-30/): De um comprimido de 60 mg de raloxifeno, usado na osteoporose depois da menopausa, apenas cerca de 1,2 mg chega à circulação, segundo a bula do Evista. Perto de 24 mg nem são absorvidos pelo organismo. Quase todo o restante é transformado antes de circular pelo corpo.
@@ -59,7 +60,6 @@
 - [Hospitais e ambulatórios concentram 70% do gasto em saúde de Curitiba](https://thewelfjournal.com.br/artigos/ap-reel-saude-curitiba-em-que-foi-gasta-2026-12-30/): Curitiba teve R$ 3,2 bilhões em despesas liquidadas na saúde em 2025. Hospitais e ambulatórios ficaram com R$ 2,3 bilhões, ou 70%, e a atenção básica recebeu R$ 936 milhões, ou 29%. Os dados do Tesouro Nacional incluem dinheiro vindo de outros governos.
 - [Rio de Janeiro paga 93% do orçamento final da saúde](https://thewelfjournal.com.br/artigos/ap-reel-orcamento-do-rio-na-saude-foi-pago-2026-12-30/): Em 2025, a Prefeitura do Rio de Janeiro pagou R$ 7,4 bilhões em saúde, o equivalente a 93% do orçamento final de R$ 8,0 bilhões. A previsão inicial era de R$ 7,4 bilhões. Os números são do Tesouro Nacional e excluem pagamentos entre órgãos da própria prefeitura.
 - [São Paulo paga 94% do orçamento final da saúde em 2025](https://thewelfjournal.com.br/artigos/ap-reel-orcamento-de-sao-paulo-na-saude-foi-pago-2026-12-30/): A Prefeitura de São Paulo pagou em 2025 R$ 23,3 bilhões em saúde, ou 94% do orçamento final de R$ 24,9 bilhões. No início do ano, a previsão era de R$ 22,1 bilhões. Os dados do Tesouro Nacional deixam de fora pagamentos entre órgãos da própria prefeitura.
-- [Curitiba paga 92% do orçamento final da saúde em 2025](https://thewelfjournal.com.br/artigos/ap-reel-orcamento-de-curitiba-na-saude-foi-pago-2026-12-30/): A Prefeitura de Curitiba pagou em 2025 R$ 3,2 bilhões em saúde, o equivalente a 92% do orçamento final de R$ 3,5 bilhões. A previsão no começo do ano era de R$ 2,9 bilhões. Os dados do Tesouro Nacional não incluem pagamentos entre órgãos da própria prefeitura.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
