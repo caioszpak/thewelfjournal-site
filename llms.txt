@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 231 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 232 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
@@ -18,7 +18,7 @@
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 50 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 117 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 119 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 209 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 30 artigo(s)
 
 ## Artigos recentes
+- [Tempo para sair do sangue varia conforme a substância](https://thewelfjournal.com.br/artigos/ap-reel-quanto-fica-no-sangue-2026-12-28/): O prazo depende da substância. O THC da maconha fumada deixa o plasma em poucas horas, e duas doses de álcool saem em cerca de 4 horas em um homem de 70 kg. A nicotina cai pela metade a cada 2 horas. Cafeína e dipirona levam de 12 a 14 horas para cair a um décimo.
+- [Cérebro adulto mantém capacidade de modificar conexões entre neurônios](https://thewelfjournal.com.br/artigos/ap-reel-cerebro-e-conexoes-2026-12-28/): O cérebro adulto não funciona como uma fiação pronta. Com a experiência, conexões entre neurônios, chamadas sinapses, podem ficar mais fortes ou mais fracas, e algumas podem surgir ou desaparecer. Essa capacidade é chamada de plasticidade. Ela não garante mudança nem representa promessa de cura, e parte das evidências vem de animais.
+- [Diretriz brasileira passa a classificar pressão 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/ap-12-por-8-nem-sempre-e-pressao-boa-2026-12-29/): A Diretriz Brasileira de Hipertensão Arterial 2025 classifica como pré-hipertensão a pressão entre 120 e 139 por 80 e 89 milímetros de mercúrio, ou seja, a partir de 12 por 8. Normal passa a ser abaixo desse valor. O diagnóstico de hipertensão continua sendo feito a partir de 14 por 9 no consultório.
 - [Estudo associa treino de força a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-efeitos-de-ganhar-musculo-2026-12-30/): Atividades de fortalecimento muscular foram associadas a risco 10% a 17% menor de morte, doença cardiovascular, câncer e diabetes, independentemente do exercício aeróbico. O resultado vem de uma meta-análise de 16 estudos observacionais, que acompanharam adultos ao longo do tempo. Esse desenho não prova que o treino seja a causa.
 - [OMS estima que 600 milhões não sabem ter pressão alta](https://thewelfjournal.com.br/artigos/ap-pressao-alta-e-cano-forcado-2026-12-29/): A Organização Mundial da Saúde estima que 1,4 bilhão de adultos de 30 a 79 anos tinham pressão alta em 2024. Cerca de 600 milhões, ou 44%, não sabiam, e apenas 23% estavam com a pressão controlada. Como a maioria não sente nada, medir é o caminho para descobrir.
 - [Resolução do CFM define o que todo prontuário médico deve registrar](https://thewelfjournal.com.br/artigos/ap-8-coisas-que-um-bom-prontuario-sempre-tem-2026-12-29/): A Resolução 1.638/2002 do Conselho Federal de Medicina exige no prontuário a identificação do paciente, anamnese, exame físico, exames com resultados, hipóteses, diagnóstico definitivo, tratamento, evolução diária com data e hora e identificação dos profissionais. No papel, a letra deve ser legível, com assinatura e número de registro médico.
@@ -57,9 +60,6 @@
 - [Diretriz americana recomenda eletrocardiograma em até 10 minutos na dor no peito](https://thewelfjournal.com.br/artigos/ap-dor-no-peito-9-causas-2026-12-29/): A diretriz de 2021 da American Heart Association e do American College of Cardiology recomenda eletrocardiograma em até 10 minutos da chegada de quem tem dor no peito. A prioridade inicial é descartar quadros que ameaçam a vida, como infarto, dissecção da aorta e embolia pulmonar, cuja gravidade muitas vezes não aparece na intensidade da dor.
 - [OMS aponta uso de antibióticos de primeira escolha abaixo da meta](https://thewelfjournal.com.br/artigos/ap-5-perguntas-antes-do-antibiotico-2026-12-29/): A Organização Mundial da Saúde informa que os antibióticos de primeira escolha, chamados de grupo Acesso, representaram 53% do uso humano no mundo em 2022. A meta é chegar a pelo menos 70% até 2030. O uso indevido e excessivo está entre os principais motores da resistência das bactérias aos remédios.
 - [Santos registra 25 mortes de idosos em fim de semana de calor](https://thewelfjournal.com.br/artigos/ap-santos-mortes-no-calor-2026-12-29/): Santos (SP) registrou 25 mortes de pessoas com 60 anos ou mais no fim de semana de 26 e 27 de dezembro de 2026, durante calor extremo. Dez ocorreram em instituições para idosos. Os chamados ao Samu dobraram em relação à média diária. A causa dos óbitos ainda está em apuração.
-- [Estudos ligam pé à frente do quadril a mais freio na corrida](https://thewelfjournal.com.br/artigos/ap-forma-de-correr-2026-12-29/): Na corrida, tocar o chão com o pé muito à frente do quadril está ligado a maior força de frenagem. Pisar primeiro com o calcanhar não é, por si só, um erro. Em laboratório, correr sem balançar os braços gastou de 3% a 13% mais energia.
-- [Exame feito cedo demais pode dar normal em HIV, infarto e gravidez](https://thewelfjournal.com.br/artigos/ap-exame-feito-cedo-demais-2026-12-29/): Um exame pode dar normal se a coleta vier antes de o sinal aparecer. No HIV, a espera se conta em semanas e pode chegar a 90 dias. No infarto, a proteína troponina costuma subir após 2 a 3 horas. Na gravidez, o teste de urina é mais preciso depois do atraso menstrual.
-- [Coágulo em veia da perna pode viajar e entupir artéria do pulmão](https://thewelfjournal.com.br/artigos/ap-trombo-e-engarrafamento-2026-12-29/): A trombose venosa profunda é um coágulo em uma veia funda, geralmente na perna ou na coxa. Ele pode se soltar e bloquear uma artéria do pulmão, a chamada embolia pulmonar, que pode matar. A informação é do MedlinePlus, portal de saúde do governo dos Estados Unidos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
