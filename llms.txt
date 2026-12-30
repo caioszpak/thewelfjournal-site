@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 48 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 149 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 150 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 51 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 56 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 31 artigo(s)
 
 ## Artigos recentes
+- [Conselho de Medicina permite selfie e proíbe médico de prometer resultado](https://thewelfjournal.com.br/artigos/ap-coluna-elizabeth-medico-nao-precisa-dancar-2027-01-26/): O Conselho Federal de Medicina permite que médicos façam publicidade em redes próprias, inclusive com selfies, para formar ou ampliar clientela. A Resolução 2.336/2023 proíbe garantir, prometer ou insinuar bons resultados, agir com sensacionalismo ou autopromoção e divulgar conteúdo falso. O perfil deve mostrar nome, registro profissional e a palavra médico.
 - [Para o CFM, LinkedIn e WhatsApp também são redes sociais do médico](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-seu-nome-no-google-2026-12-26/): O Conselho Federal de Medicina considera redes sociais próprias do médico não só o Instagram, mas também sites, blogs, LinkedIn, YouTube, WhatsApp e Telegram. A definição está na Resolução 2.336/2023. Para quem ainda estuda, o Código de Ética do Estudante de Medicina exige respeito à privacidade do paciente e proíbe conteúdo falso.
 - [Código de ética impõe limites ao que o estudante de Medicina divulga](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-reputacao-antes-do-crm-2026-12-26/): O Código de Ética do Estudante de Medicina, do Conselho Federal de Medicina, proíbe o aluno de se identificar como médico e de divulgar assunto médico de forma sensacionalista, promocional ou falsa. A redação não encontrou no texto uma proibição de publicar antes do registro profissional, nem uma autorização expressa.
 - [Médico pode divulgar o trabalho nas redes sem virar influenciador](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-medico-nao-precisa-ser-influenciador-2026-12-26/): O médico pode usar as próprias redes sociais para informar o público e buscar pacientes, segundo a Resolução 2.336/2023 do Conselho Federal de Medicina. Não pode garantir resultado, fazer sensacionalismo nem publicar conteúdo falso. Nome, número de registro no conselho regional e a palavra médico precisam aparecer na página principal do perfil.
@@ -59,7 +60,6 @@
 - [Cérebro adulto mantém capacidade de modificar conexões entre neurônios](https://thewelfjournal.com.br/artigos/ap-reel-cerebro-e-conexoes-2026-12-28/): O cérebro adulto não funciona como uma fiação pronta. Com a experiência, conexões entre neurônios, chamadas sinapses, podem ficar mais fortes ou mais fracas, e algumas podem surgir ou desaparecer. Essa capacidade é chamada de plasticidade. Ela não garante mudança nem representa promessa de cura, e parte das evidências vem de animais.
 - [Diretriz brasileira passa a classificar pressão 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/ap-12-por-8-nem-sempre-e-pressao-boa-2026-12-29/): A Diretriz Brasileira de Hipertensão Arterial 2025 classifica como pré-hipertensão a pressão entre 120 e 139 por 80 e 89 milímetros de mercúrio, ou seja, a partir de 12 por 8. Normal passa a ser abaixo desse valor. O diagnóstico de hipertensão continua sendo feito a partir de 14 por 9 no consultório.
 - [Estudo associa treino de força a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-efeitos-de-ganhar-musculo-2026-12-30/): Atividades de fortalecimento muscular foram associadas a risco 10% a 17% menor de morte, doença cardiovascular, câncer e diabetes, independentemente do exercício aeróbico. O resultado vem de uma meta-análise de 16 estudos observacionais, que acompanharam adultos ao longo do tempo. Esse desenho não prova que o treino seja a causa.
-- [OMS estima que 600 milhões não sabem ter pressão alta](https://thewelfjournal.com.br/artigos/ap-pressao-alta-e-cano-forcado-2026-12-29/): A Organização Mundial da Saúde estima que 1,4 bilhão de adultos de 30 a 79 anos tinham pressão alta em 2024. Cerca de 600 milhões, ou 44%, não sabiam, e apenas 23% estavam com a pressão controlada. Como a maioria não sente nada, medir é o caminho para descobrir.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
