@@ -8,28 +8,34 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 227 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 228 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 47 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 131 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 96 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 48 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 49 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
-- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 112 artigo(s)
+- [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 113 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 208 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 209 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 22 artigo(s)
-- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 10 artigo(s)
+- [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 10 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 28 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 29 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 13 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 30 artigo(s)
 
 ## Artigos recentes
+- [Santos registra 25 mortes de idosos em fim de semana de calor](https://thewelfjournal.com.br/artigos/ap-santos-mortes-no-calor-2026-12-29/): Santos (SP) registrou 25 mortes de pessoas com 60 anos ou mais no fim de semana de 26 e 27 de dezembro de 2026, durante calor extremo. Dez ocorreram em instituições para idosos. Os chamados ao Samu dobraram em relação à média diária. A causa dos óbitos ainda está em apuração.
+- [Estudos ligam pé à frente do quadril a mais freio na corrida](https://thewelfjournal.com.br/artigos/ap-forma-de-correr-2026-12-29/): Na corrida, tocar o chão com o pé muito à frente do quadril está ligado a maior força de frenagem. Pisar primeiro com o calcanhar não é, por si só, um erro. Em laboratório, correr sem balançar os braços gastou de 3% a 13% mais energia.
+- [Exame feito cedo demais pode dar normal em HIV, infarto e gravidez](https://thewelfjournal.com.br/artigos/ap-exame-feito-cedo-demais-2026-12-29/): Um exame pode dar normal se a coleta vier antes de o sinal aparecer. No HIV, a espera se conta em semanas e pode chegar a 90 dias. No infarto, a proteína troponina costuma subir após 2 a 3 horas. Na gravidez, o teste de urina é mais preciso depois do atraso menstrual.
+- [Coágulo em veia da perna pode viajar e entupir artéria do pulmão](https://thewelfjournal.com.br/artigos/ap-trombo-e-engarrafamento-2026-12-29/): A trombose venosa profunda é um coágulo em uma veia funda, geralmente na perna ou na coxa. Ele pode se soltar e bloquear uma artéria do pulmão, a chamada embolia pulmonar, que pode matar. A informação é do MedlinePlus, portal de saúde do governo dos Estados Unidos.
+- [Osteoporose costuma avançar sem sintomas até o primeiro osso quebrado](https://thewelfjournal.com.br/artigos/ap-osso-e-poupanca-2026-12-29/): A osteoporose deixa os ossos fracos e sujeitos a fratura, em geral sem sintomas. Ela surge quando o corpo desmancha mais osso do que repõe. É mais comum depois dos 50 anos e em mulheres após a menopausa. O diagnóstico costuma ser feito em exames de rotina, com medição da densidade óssea.
+- [Dor no peito súbita, com aperto ou peso, pede socorro imediato](https://thewelfjournal.com.br/artigos/ap-dor-no-peito-nem-sempre-e-coracao-2026-12-29/): Dor no peito pode vir do coração, do pulmão, do sistema digestivo, dos músculos ou dos nervos. Aperto ou pressão que começa de repente, principalmente com suor frio, falta de ar ou desmaio, é motivo para ligar 192. Idosos e pessoas com diabetes podem ter infarto sem os sinais típicos.
 - [Alergia e autoimunidade são falhas diferentes do sistema imunológico](https://thewelfjournal.com.br/artigos/ap-sistema-imune-e-seguranca-de-festa-2026-12-29/): Na alergia, o sistema imunológico reage a algo que não incomoda a maioria das pessoas. Na doença autoimune, ataca por engano células saudáveis do próprio corpo. Já na imunodeficiência, a defesa não funciona direito e as infecções ficam mais frequentes. A explicação é da MedlinePlus, serviço de informação em saúde do governo dos Estados Unidos.
 - [Doença renal crônica pode avançar sem sintomas, alerta instituto americano](https://thewelfjournal.com.br/artigos/ap-rim-filtro-da-piscina-2026-12-29/): A doença renal crônica costuma não dar sintomas no começo, informa o NIDDK, instituto de saúde dos Estados Unidos. Para muitas pessoas, exames de sangue e urina são a única forma de descobrir o problema. O órgão estima que mais de 1 em cada 7 adultos americanos tenha a doença.
 - [Cafeína 6 horas antes de deitar ainda atrapalha o sono](https://thewelfjournal.com.br/artigos/ap-cafe-das-18h-e-o-sono-2026-12-29/): Em um experimento com 12 adultos, 400 miligramas de cafeína tomados 6 horas antes de deitar ainda perturbaram o sono em comparação com placebo. O resultado vem de um grupo pequeno e de uma dose alta. Os autores recomendam evitar consumo substancial de cafeína nas 6 horas anteriores ao horário habitual de dormir.
@@ -54,12 +60,6 @@
 - [Lei condiciona registro de novos médicos a aprovação no Enamed](https://thewelfjournal.com.br/artigos/comeco-da-vida-do-medico-2026-12-29/): A Lei nº 15.527, de 6 de novembro de 2026, exige nível proficiente no Exame Nacional de Avaliação da Formação Médica (Enamed) para o exercício da medicina. A regra alcança quem ingressou no curso a partir de 19 de junho de 2026. O exame tem três etapas durante a graduação.
 - [Pressão alta atinge 1,4 bilhão de adultos, estima a OMS](https://thewelfjournal.com.br/artigos/pressao-alta-e-cano-forcado-2026-12-29/): A Organização Mundial da Saúde estima que 1,4 bilhão de adultos de 30 a 79 anos tinham pressão alta em 2024, o equivalente a 33% dessa faixa etária. Cerca de 600 milhões, ou 44%, não sabiam disso, e só 23% estavam com a pressão controlada.
 - [Ministério da Saúde orienta ligar ao SAMU diante de sinais de AVC](https://thewelfjournal.com.br/artigos/7-sinais-de-avc-2026-12-29/): Os sinais de alerta de AVC, o derrame, incluem confusão mental, dificuldade para falar ou entender, alteração na visão, dor de cabeça súbita e intensa, perda de equilíbrio e fraqueza ou formigamento em um lado do corpo. O Ministério da Saúde orienta ligar para o SAMU no 192.
-- [Braço sem apoio aumenta a leitura da pressão, mostra ensaio](https://thewelfjournal.com.br/artigos/5-erros-na-afericao-da-pressao-2026-12-29/): A posição do braço altera a medida da pressão. Em um ensaio com sorteio e 133 adultos, o braço solto ao lado do corpo aumentou a máxima em 6,5 milímetros de mercúrio, em média, na comparação com o apoio na mesa. No colo, o acréscimo foi de 3,9.
-- [Diretriz brasileira classifica pressão 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/12-por-8-nem-sempre-e-pressao-boa-2026-12-29/): Pela Diretriz Brasileira de Hipertensão de 2025, pressão 12 por 8 já é pré-hipertensão. A faixa vai de 120 a 139 na máxima e de 80 a 89 na mínima. Normal passou a ser abaixo de 120 por 80. O diagnóstico de hipertensão continua em 14 por 9, confirmado em momentos diferentes.
-- [Diretriz orienta repetir eletrocardiograma normal quando a suspeita de infarto persiste](https://thewelfjournal.com.br/artigos/seu-ecg-pode-estar-normal-2026-12-29/): Um eletrocardiograma normal não descarta problema no coração. Segundo resumo da diretriz americana de dor no peito, publicado em 2023, até 6% dos pacientes com falta de sangue no coração recebem alta do pronto-socorro após um único exame normal. Com suspeita alta, os médicos devem considerar repetir o teste.
-- [Noites mal dormidas aumentam consumo em 385 calorias, indica meta-análise](https://thewelfjournal.com.br/artigos/ap-dormir-pouco-e-o-quanto-voce-come-2026-12-29/): Dormir menos que o normal aumenta em média 385 calorias o consumo de alimentos, sem mudança significativa no gasto de energia. O resultado vem de uma meta-análise de 11 estudos, com 172 pessoas, publicada em 2017 no European Journal of Clinical Nutrition. O trabalho não mediu ganho de peso.
-- [Remédios e suplementos podem mudar o resultado de exames de sangue](https://thewelfjournal.com.br/artigos/ap-7-remedios-e-suplementos-que-alteram-exame-2026-12-29/): Biotina, dipirona, creatina, sulfametoxazol com trimetoprima, metformina, amiodarona e omeprazol podem alterar exames. Alguns interferem na medição feita pelo laboratório, outros mudam de fato o que é medido. As informações vêm de alertas e bulas da FDA, agência reguladora dos Estados Unidos, e de estudos publicados.
-- [Coleta, proteína e músculo podem confundir a leitura de cinco exames](https://thewelfjournal.com.br/artigos/ap-5-exames-de-laboratorio-faceis-de-errar-2026-12-29/): Potássio, sódio, cálcio, troponina e creatinina podem ser lidos de forma errada quando vistos isolados. Coleta do sangue, glicose alta, pouca albumina, outras doenças do coração e massa muscular interferem na interpretação, segundo o Manual MSD, a National Kidney Foundation e uma revisão publicada na revista Circulation.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)

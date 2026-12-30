@@ -2822,5 +2822,23 @@
     "pagina": "https://medlineplus.gov/immunesystemanddisorders.html",
     "tipo": "fonte",
     "imagem_original": "https://medlineplus.gov/images/ImmuneSystemandDisorders_share.jpg"
+  },
+  "artigos/ap-osso-e-poupanca-2026-12-29-fonte.jpg": {
+    "fonte": "medlineplus.gov",
+    "pagina": "https://medlineplus.gov/osteoporosis.html",
+    "tipo": "fonte",
+    "imagem_original": "https://medlineplus.gov/images/Osteoporosis2_share.jpg"
+  },
+  "artigos/ap-trombo-e-engarrafamento-2026-12-29-fonte.jpg": {
+    "fonte": "medlineplus.gov",
+    "pagina": "https://medlineplus.gov/pulmonaryembolism.html",
+    "tipo": "fonte",
+    "imagem_original": "https://medlineplus.gov/images/PulmonaryEmbolism_share.jpg"
+  },
+  "artigos/ap-santos-mortes-no-calor-2026-12-29-fonte.jpg": {
+    "fonte": "Metrópoles",
+    "pagina": "https://www.metropoles.com/sao-paulo/cidade-de-santos-tem-25-mortes-de-idosos-em-fim-de-semana-de-calor-extremo",
+    "tipo": "fonte",
+    "imagem_original": "https://i.metroimg.com/V8A0ciybAsEKNzY3KDbKL4bZF2h2ZSCbLkQzZeV6L2I/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/Ambulancia-Samu.jpg"
   }
 }
