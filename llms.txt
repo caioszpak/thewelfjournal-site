@@ -8,14 +8,14 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 229 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 231 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 48 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 144 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 96 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 49 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 50 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 53 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 117 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 30 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa treino de força a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-efeitos-de-ganhar-musculo-2026-12-30/): Atividades de fortalecimento muscular foram associadas a risco 10% a 17% menor de morte, doença cardiovascular, câncer e diabetes, independentemente do exercício aeróbico. O resultado vem de uma meta-análise de 16 estudos observacionais, que acompanharam adultos ao longo do tempo. Esse desenho não prova que o treino seja a causa.
+- [OMS estima que 600 milhões não sabem ter pressão alta](https://thewelfjournal.com.br/artigos/ap-pressao-alta-e-cano-forcado-2026-12-29/): A Organização Mundial da Saúde estima que 1,4 bilhão de adultos de 30 a 79 anos tinham pressão alta em 2024. Cerca de 600 milhões, ou 44%, não sabiam, e apenas 23% estavam com a pressão controlada. Como a maioria não sente nada, medir é o caminho para descobrir.
+- [Resolução do CFM define o que todo prontuário médico deve registrar](https://thewelfjournal.com.br/artigos/ap-8-coisas-que-um-bom-prontuario-sempre-tem-2026-12-29/): A Resolução 1.638/2002 do Conselho Federal de Medicina exige no prontuário a identificação do paciente, anamnese, exame físico, exames com resultados, hipóteses, diagnóstico definitivo, tratamento, evolução diária com data e hora e identificação dos profissionais. No papel, a letra deve ser legível, com assinatura e número de registro médico.
 - [Hospitais e ambulatórios concentram 70% do gasto em saúde de Curitiba](https://thewelfjournal.com.br/artigos/ap-reel-saude-curitiba-em-que-foi-gasta-2026-12-30/): Curitiba teve R$ 3,2 bilhões em despesas liquidadas na saúde em 2025. Hospitais e ambulatórios ficaram com R$ 2,3 bilhões, ou 70%, e a atenção básica recebeu R$ 936 milhões, ou 29%. Os dados do Tesouro Nacional incluem dinheiro vindo de outros governos.
 - [Rio de Janeiro paga 93% do orçamento final da saúde](https://thewelfjournal.com.br/artigos/ap-reel-orcamento-do-rio-na-saude-foi-pago-2026-12-30/): Em 2025, a Prefeitura do Rio de Janeiro pagou R$ 7,4 bilhões em saúde, o equivalente a 93% do orçamento final de R$ 8,0 bilhões. A previsão inicial era de R$ 7,4 bilhões. Os números são do Tesouro Nacional e excluem pagamentos entre órgãos da própria prefeitura.
 - [São Paulo paga 94% do orçamento final da saúde em 2025](https://thewelfjournal.com.br/artigos/ap-reel-orcamento-de-sao-paulo-na-saude-foi-pago-2026-12-30/): A Prefeitura de São Paulo pagou em 2025 R$ 23,3 bilhões em saúde, ou 94% do orçamento final de R$ 24,9 bilhões. No início do ano, a previsão era de R$ 22,1 bilhões. Os dados do Tesouro Nacional deixam de fora pagamentos entre órgãos da própria prefeitura.
@@ -57,9 +60,6 @@
 - [Estudos ligam pé à frente do quadril a mais freio na corrida](https://thewelfjournal.com.br/artigos/ap-forma-de-correr-2026-12-29/): Na corrida, tocar o chão com o pé muito à frente do quadril está ligado a maior força de frenagem. Pisar primeiro com o calcanhar não é, por si só, um erro. Em laboratório, correr sem balançar os braços gastou de 3% a 13% mais energia.
 - [Exame feito cedo demais pode dar normal em HIV, infarto e gravidez](https://thewelfjournal.com.br/artigos/ap-exame-feito-cedo-demais-2026-12-29/): Um exame pode dar normal se a coleta vier antes de o sinal aparecer. No HIV, a espera se conta em semanas e pode chegar a 90 dias. No infarto, a proteína troponina costuma subir após 2 a 3 horas. Na gravidez, o teste de urina é mais preciso depois do atraso menstrual.
 - [Coágulo em veia da perna pode viajar e entupir artéria do pulmão](https://thewelfjournal.com.br/artigos/ap-trombo-e-engarrafamento-2026-12-29/): A trombose venosa profunda é um coágulo em uma veia funda, geralmente na perna ou na coxa. Ele pode se soltar e bloquear uma artéria do pulmão, a chamada embolia pulmonar, que pode matar. A informação é do MedlinePlus, portal de saúde do governo dos Estados Unidos.
-- [Osteoporose costuma avançar sem sintomas até o primeiro osso quebrado](https://thewelfjournal.com.br/artigos/ap-osso-e-poupanca-2026-12-29/): A osteoporose deixa os ossos fracos e sujeitos a fratura, em geral sem sintomas. Ela surge quando o corpo desmancha mais osso do que repõe. É mais comum depois dos 50 anos e em mulheres após a menopausa. O diagnóstico costuma ser feito em exames de rotina, com medição da densidade óssea.
-- [Dor no peito súbita, com aperto ou peso, pede socorro imediato](https://thewelfjournal.com.br/artigos/ap-dor-no-peito-nem-sempre-e-coracao-2026-12-29/): Dor no peito pode vir do coração, do pulmão, do sistema digestivo, dos músculos ou dos nervos. Aperto ou pressão que começa de repente, principalmente com suor frio, falta de ar ou desmaio, é motivo para ligar 192. Idosos e pessoas com diabetes podem ter infarto sem os sinais típicos.
-- [Alergia e autoimunidade são falhas diferentes do sistema imunológico](https://thewelfjournal.com.br/artigos/ap-sistema-imune-e-seguranca-de-festa-2026-12-29/): Na alergia, o sistema imunológico reage a algo que não incomoda a maioria das pessoas. Na doença autoimune, ataca por engano células saudáveis do próprio corpo. Já na imunodeficiência, a defesa não funciona direito e as infecções ficam mais frequentes. A explicação é da MedlinePlus, serviço de informação em saúde do governo dos Estados Unidos.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
