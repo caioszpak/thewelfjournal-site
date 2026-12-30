@@ -9,17 +9,17 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 237 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 41 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 42 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 48 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 150 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 51 artigo(s)
-- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 56 artigo(s)
+- [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
-- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 51 artigo(s)
+- [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 52 artigo(s)
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 210 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 23 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 31 artigo(s)
 
 ## Artigos recentes
+- [Pesquisa associa vigiar ferramentas de inteligência artificial a cansaço mental](https://thewelfjournal.com.br/artigos/bruno-memoria-cheia/): Uma pesquisa da consultoria BCG com 1.488 trabalhadores dos Estados Unidos associou a alta supervisão de ferramentas de inteligência artificial a 12% mais fadiga mental e 19% mais sobrecarga de informação. O levantamento é observacional e se baseia em respostas dos próprios participantes, sem demonstrar que a tecnologia seja a responsável.
+- [Médicos erram parte das leituras de eletrocardiograma em testes, aponta revisão](https://thewelfjournal.com.br/artigos/bruno-app-de-eletro/): Médicos e estudantes erraram uma parte considerável das leituras de eletrocardiograma em testes. Numa meta-análise de 78 estudos, publicada em 2020 na JAMA Internal Medicine, o acerto antes de treinamento foi de 55,8% entre residentes, 68,5% entre médicos em atividade e 74,9% entre cardiologistas. Os números vêm de provas, não do atendimento.
+- [Revisão associa desligar-se do trabalho a menos exaustão e melhor sono](https://thewelfjournal.com.br/artigos/bruno-plantao-fica-na-porta/): Conseguir se desligar do trabalho nas horas livres foi associado a menos exaustão, melhor sono e mais satisfação com a vida. O resultado vem de uma meta-análise de 91 estudos independentes, com 38.124 trabalhadores, publicada em 2016 na Frontiers in Psychology. Os efeitos foram pequenos a médios, e a associação não prova causa.
 - [Conselho de Medicina permite selfie e proíbe médico de prometer resultado](https://thewelfjournal.com.br/artigos/ap-coluna-elizabeth-medico-nao-precisa-dancar-2027-01-26/): O Conselho Federal de Medicina permite que médicos façam publicidade em redes próprias, inclusive com selfies, para formar ou ampliar clientela. A Resolução 2.336/2023 proíbe garantir, prometer ou insinuar bons resultados, agir com sensacionalismo ou autopromoção e divulgar conteúdo falso. O perfil deve mostrar nome, registro profissional e a palavra médico.
 - [Para o CFM, LinkedIn e WhatsApp também são redes sociais do médico](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-seu-nome-no-google-2026-12-26/): O Conselho Federal de Medicina considera redes sociais próprias do médico não só o Instagram, mas também sites, blogs, LinkedIn, YouTube, WhatsApp e Telegram. A definição está na Resolução 2.336/2023. Para quem ainda estuda, o Código de Ética do Estudante de Medicina exige respeito à privacidade do paciente e proíbe conteúdo falso.
 - [Código de ética impõe limites ao que o estudante de Medicina divulga](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-reputacao-antes-do-crm-2026-12-26/): O Código de Ética do Estudante de Medicina, do Conselho Federal de Medicina, proíbe o aluno de se identificar como médico e de divulgar assunto médico de forma sensacionalista, promocional ou falsa. A redação não encontrou no texto uma proibição de publicar antes do registro profissional, nem uma autorização expressa.
@@ -57,9 +60,6 @@
 - [Manual MSD orienta checar estabilidade antes de tratar coração acelerado](https://thewelfjournal.com.br/artigos/ap-reel-quiz-de-ritmos-ecg-2026-12-28/): Diante de um coração acelerado, a primeira pergunta da equipe é se o paciente está estável, segundo o Manual MSD para profissionais. Queda de pressão, alteração da consciência ou suspeita de falta de sangue no coração indicam instabilidade e pedem choque elétrico, na maioria das vezes sincronizado com o batimento.
 - [Treino de força e impacto supervisionado melhora ossos após a menopausa](https://thewelfjournal.com.br/artigos/ap-depois-das-festas-eu-comeco-2026-12-29/): Em um ensaio com sorteio de 101 mulheres após a menopausa e com baixa massa óssea, 8 meses de treino de força e impacto, sob supervisão, aumentaram em 2,9% a densidade do osso na região lombar. No grupo que fez exercícios leves em casa, houve queda de 1,2%.
 - [Tempo para sair do sangue varia conforme a substância](https://thewelfjournal.com.br/artigos/ap-reel-quanto-fica-no-sangue-2026-12-28/): O prazo depende da substância. O THC da maconha fumada deixa o plasma em poucas horas, e duas doses de álcool saem em cerca de 4 horas em um homem de 70 kg. A nicotina cai pela metade a cada 2 horas. Cafeína e dipirona levam de 12 a 14 horas para cair a um décimo.
-- [Cérebro adulto mantém capacidade de modificar conexões entre neurônios](https://thewelfjournal.com.br/artigos/ap-reel-cerebro-e-conexoes-2026-12-28/): O cérebro adulto não funciona como uma fiação pronta. Com a experiência, conexões entre neurônios, chamadas sinapses, podem ficar mais fortes ou mais fracas, e algumas podem surgir ou desaparecer. Essa capacidade é chamada de plasticidade. Ela não garante mudança nem representa promessa de cura, e parte das evidências vem de animais.
-- [Diretriz brasileira passa a classificar pressão 12 por 8 como pré-hipertensão](https://thewelfjournal.com.br/artigos/ap-12-por-8-nem-sempre-e-pressao-boa-2026-12-29/): A Diretriz Brasileira de Hipertensão Arterial 2025 classifica como pré-hipertensão a pressão entre 120 e 139 por 80 e 89 milímetros de mercúrio, ou seja, a partir de 12 por 8. Normal passa a ser abaixo desse valor. O diagnóstico de hipertensão continua sendo feito a partir de 14 por 9 no consultório.
-- [Estudo associa treino de força a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-efeitos-de-ganhar-musculo-2026-12-30/): Atividades de fortalecimento muscular foram associadas a risco 10% a 17% menor de morte, doença cardiovascular, câncer e diabetes, independentemente do exercício aeróbico. O resultado vem de uma meta-análise de 16 estudos observacionais, que acompanharam adultos ao longo do tempo. Esse desenho não prova que o treino seja a causa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
