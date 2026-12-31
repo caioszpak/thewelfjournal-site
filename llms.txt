@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 51 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 52 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 32 artigo(s)
 
 ## Artigos recentes
+- [Sociedade de Pediatria afirma que musculação não limita o crescimento infantil](https://thewelfjournal.com.br/artigos/ap-musculacao-nao-trava-o-crescimento-2026-12-31/): A Sociedade Brasileira de Pediatria afirma que o treino de força não limita o crescimento em altura de crianças e adolescentes. O documento científico, divulgado em 2025, cita uma revisão sistemática com crianças de 7 a 12 anos e recomenda programas graduais a partir dos 8 anos, com supervisão individual.
 - [Inep prevê duas provas do Enamed em 2027, em maio e setembro](https://thewelfjournal.com.br/artigos/ap-enamed-2027-duas-datas-2026-12-31/): O Inep publicou em 30 de dezembro de 2026 o edital com diretrizes para as instituições de ensino sobre o Enamed 2027. O exame de formação médica passa a ser semestral. A primeira prova será em 16 de maio. A segunda está prevista para 12 de setembro, conforme cronograma preliminar.
 - [Estudo associa passatempos estimulantes a menor risco de demência](https://thewelfjournal.com.br/artigos/ap-8-hobbies-para-o-cerebro-2026-12-31/): Um estudo observacional com 33.263 pessoas de 50 anos ou mais, da Finlândia e da Suécia, mostrou que a participação ativa em passatempos estimulantes foi associada a menor risco de demência em menos de 10 anos de acompanhamento. Em períodos de 10 anos ou mais, a ligação enfraqueceu até quase desaparecer.
 - [CFM diz que soro na veia exige indicação médica precisa](https://thewelfjournal.com.br/artigos/ap-soro-na-veia-na-festa-2026-12-31/): O Conselho Federal de Medicina afirma que a infusão na veia só deve ser feita com indicação médica precisa. A Anvisa cita como exemplos de uso pessoas desidratadas, internadas ou que não conseguem receber nutrientes pela alimentação. Contra a ressaca, revisão no BMJ aconselha não beber ou beber com moderação.
@@ -59,7 +60,6 @@
 - [Bolsa de residência médica deixa R$ 3.654,42 líquidos na regra geral](https://thewelfjournal.com.br/artigos/ap-reel-bolsa-de-residencia-quanto-cai-na-conta-2026-12-30/): A bolsa mínima de residência médica é de R$ 4.106,09 brutos por mês desde janeiro de 2022. Na regra geral, o desconto de 11% para a previdência retira R$ 451,67 e deixa R$ 3.654,42. A lei isenta a bolsa de Imposto de Renda. Em entidades filantrópicas isentas, o desconto previdenciário pode ser maior.
 - [Bula da atomoxetina mostra diferença genética na quantidade que chega ao sangue](https://thewelfjournal.com.br/artigos/ap-reel-atomoxetina-para-tdah-quanto-chega-ao-sangue-2026-12-30/): Segundo a bula do Strattera, cerca de 25 mg de uma cápsula de atomoxetina de 40 mg chegam à circulação na maioria das pessoas. Em quem tem, por genética, uma versão mais lenta da enzima que transforma o remédio, a parcela fica perto de 94%. Ajustes cabem ao médico.
 - [Só parte do estrogênio da pílula anticoncepcional chega à circulação](https://thewelfjournal.com.br/artigos/ap-reel-anticoncepcional-quanto-chega-ao-sangue-2026-12-30/): De 30 microgramas de etinilestradiol, estrogênio presente em muitas pílulas, cerca de 12,6 chegam à circulação. A perda acontece na parede do intestino e no fígado. As fontes são trabalhos pequenos e antigos, e o valor varia entre pessoas. Isso não quer dizer que o anticoncepcional falha.
-- [Instituto dos EUA alerta que som alto pode danificar a audição](https://thewelfjournal.com.br/artigos/ap-so-ouco-no-maximo-2026-12-30/): O instituto de saúde dos Estados Unidos dedicado à surdez informa que a exposição longa ou repetida a sons a partir de 85 decibéis pode levar à perda de audição. Quanto mais alto o som, menor o tempo necessário. As células auditivas humanas destruídas não voltam a crescer.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
