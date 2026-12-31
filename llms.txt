@@ -12,7 +12,7 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 42 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 48 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 51 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 32 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa passatempos estimulantes a menor risco de demência](https://thewelfjournal.com.br/artigos/ap-8-hobbies-para-o-cerebro-2026-12-31/): Um estudo observacional com 33.263 pessoas de 50 anos ou mais, da Finlândia e da Suécia, mostrou que a participação ativa em passatempos estimulantes foi associada a menor risco de demência em menos de 10 anos de acompanhamento. Em períodos de 10 anos ou mais, a ligação enfraqueceu até quase desaparecer.
 - [CFM diz que soro na veia exige indicação médica precisa](https://thewelfjournal.com.br/artigos/ap-soro-na-veia-na-festa-2026-12-31/): O Conselho Federal de Medicina afirma que a infusão na veia só deve ser feita com indicação médica precisa. A Anvisa cita como exemplos de uso pessoas desidratadas, internadas ou que não conseguem receber nutrientes pela alimentação. Contra a ressaca, revisão no BMJ aconselha não beber ou beber com moderação.
 - [Diretriz recomenda beber de 2,5 a 3 litros contra pedra no rim](https://thewelfjournal.com.br/artigos/ap-pedra-no-rim-no-verao-2026-12-31/): A diretriz da Associação Europeia de Urologia orienta quem forma pedra no rim a beber de 2,5 a 3 litros de líquido por dia, de preferência água, para urinar de 2 a 2,5 litros. Pessoas com doença no coração ou nos rins precisam confirmar a quantidade com o médico.
 - [Salário-maternidade de médica PJ depende das contribuições dos últimos meses](https://thewelfjournal.com.br/artigos/ap-medica-pj-licenca-maternidade-2026-12-31/): A médica PJ que recolhe INSS como contribuinte individual tem direito a 120 dias de salário-maternidade no parto. O valor mensal é a soma dos 12 últimos salários de contribuição, apurados em até 15 meses, dividida por 12. Em 2027, o piso será de R$ 1.743 por mês.
@@ -59,7 +60,6 @@
 - [Só parte do estrogênio da pílula anticoncepcional chega à circulação](https://thewelfjournal.com.br/artigos/ap-reel-anticoncepcional-quanto-chega-ao-sangue-2026-12-30/): De 30 microgramas de etinilestradiol, estrogênio presente em muitas pílulas, cerca de 12,6 chegam à circulação. A perda acontece na parede do intestino e no fígado. As fontes são trabalhos pequenos e antigos, e o valor varia entre pessoas. Isso não quer dizer que o anticoncepcional falha.
 - [Instituto dos EUA alerta que som alto pode danificar a audição](https://thewelfjournal.com.br/artigos/ap-so-ouco-no-maximo-2026-12-30/): O instituto de saúde dos Estados Unidos dedicado à surdez informa que a exposição longa ou repetida a sons a partir de 85 decibéis pode levar à perda de audição. Quanto mais alto o som, menor o tempo necessário. As células auditivas humanas destruídas não voltam a crescer.
 - [Lei condiciona registro de novos estudantes de medicina ao Enamed](https://thewelfjournal.com.br/artigos/ap-comeco-da-vida-do-medico-2026-12-29/): A Lei nº 15.527, de 6 de novembro de 2026, exige nível proficiente no Enamed, o exame nacional de formação médica, para exercer a profissão. A regra vale para quem entrou no curso a partir de 19 de junho de 2026. A prova tem três etapas, e a última tem maior peso.
-- [Alimento e suplemento entregam nutrientes em composições diferentes](https://thewelfjournal.com.br/artigos/ap-antes-do-pote-olhe-o-prato-2026-12-28/): Alimentos e suplementos podem oferecer o mesmo nutriente com acompanhantes diferentes. A fruta traz vitamina junto de água e fibra, e a carne traz proteína com minerais. Antes de comprar um pote, vale somar o que já entra em um dia comum de alimentação e levar essa conta ao nutricionista ou médico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
