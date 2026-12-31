@@ -13,7 +13,7 @@
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 48 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 150 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 51 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
@@ -23,13 +23,16 @@
 - [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 210 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 23 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
-- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 11 artigo(s)
+- [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 12 artigo(s)
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
-- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 32 artigo(s)
+- [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 33 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 14 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 32 artigo(s)
 
 ## Artigos recentes
+- [CFM diz que soro na veia exige indicação médica precisa](https://thewelfjournal.com.br/artigos/ap-soro-na-veia-na-festa-2026-12-31/): O Conselho Federal de Medicina afirma que a infusão na veia só deve ser feita com indicação médica precisa. A Anvisa cita como exemplos de uso pessoas desidratadas, internadas ou que não conseguem receber nutrientes pela alimentação. Contra a ressaca, revisão no BMJ aconselha não beber ou beber com moderação.
+- [Diretriz recomenda beber de 2,5 a 3 litros contra pedra no rim](https://thewelfjournal.com.br/artigos/ap-pedra-no-rim-no-verao-2026-12-31/): A diretriz da Associação Europeia de Urologia orienta quem forma pedra no rim a beber de 2,5 a 3 litros de líquido por dia, de preferência água, para urinar de 2 a 2,5 litros. Pessoas com doença no coração ou nos rins precisam confirmar a quantidade com o médico.
+- [Salário-maternidade de médica PJ depende das contribuições dos últimos meses](https://thewelfjournal.com.br/artigos/ap-medica-pj-licenca-maternidade-2026-12-31/): A médica PJ que recolhe INSS como contribuinte individual tem direito a 120 dias de salário-maternidade no parto. O valor mensal é a soma dos 12 últimos salários de contribuição, apurados em até 15 meses, dividida por 12. Em 2027, o piso será de R$ 1.743 por mês.
 - [Estudos associam sono e proteção solar a menos envelhecimento da pele](https://thewelfjournal.com.br/artigos/ap-6-habitos-para-ficar-mais-bonito-2026-12-31/): Dois estudos observacionais associam sono ruim e exposição ao sol a mais sinais de envelhecimento da pele. Em um deles, com 298 mulheres brancas, a radiação ultravioleta pareceu responder por cerca de 80% dos sinais visíveis no rosto. O outro comparou 60 mulheres. Já o colágeno não mostrou efeito nos ensaios de melhor qualidade.
 - [Conselho de Medicina tem regras para redes de médicos e estudantes](https://thewelfjournal.com.br/artigos/ap-coluna-elizabeth-seu-nome-no-google-2027-02-02/): O Conselho Federal de Medicina considera redes próprias do médico canais como sites, Instagram, LinkedIn e até WhatsApp, segundo a Resolução 2.336/2023. Estudantes têm um código de ética separado, que proíbe se identificar como médico e divulgar informação médica sensacionalista, promocional ou falsa.
 - [Pesquisa associa vigiar ferramentas de inteligência artificial a cansaço mental](https://thewelfjournal.com.br/artigos/bruno-memoria-cheia/): Uma pesquisa da consultoria BCG com 1.488 trabalhadores dos Estados Unidos associou a alta supervisão de ferramentas de inteligência artificial a 12% mais fadiga mental e 19% mais sobrecarga de informação. O levantamento é observacional e se baseia em respostas dos próprios participantes, sem demonstrar que a tecnologia seja a responsável.
@@ -57,9 +60,6 @@
 - [Instituto dos EUA alerta que som alto pode danificar a audição](https://thewelfjournal.com.br/artigos/ap-so-ouco-no-maximo-2026-12-30/): O instituto de saúde dos Estados Unidos dedicado à surdez informa que a exposição longa ou repetida a sons a partir de 85 decibéis pode levar à perda de audição. Quanto mais alto o som, menor o tempo necessário. As células auditivas humanas destruídas não voltam a crescer.
 - [Lei condiciona registro de novos estudantes de medicina ao Enamed](https://thewelfjournal.com.br/artigos/ap-comeco-da-vida-do-medico-2026-12-29/): A Lei nº 15.527, de 6 de novembro de 2026, exige nível proficiente no Enamed, o exame nacional de formação médica, para exercer a profissão. A regra vale para quem entrou no curso a partir de 19 de junho de 2026. A prova tem três etapas, e a última tem maior peso.
 - [Alimento e suplemento entregam nutrientes em composições diferentes](https://thewelfjournal.com.br/artigos/ap-antes-do-pote-olhe-o-prato-2026-12-28/): Alimentos e suplementos podem oferecer o mesmo nutriente com acompanhantes diferentes. A fruta traz vitamina junto de água e fibra, e a carne traz proteína com minerais. Antes de comprar um pote, vale somar o que já entra em um dia comum de alimentação e levar essa conta ao nutricionista ou médico.
-- [Alface e azeite ficam em pontas opostas na conta de calorias](https://thewelfjournal.com.br/artigos/ap-100-calorias-no-prato-2026-12-28/): Alface e azeite ocupam extremos porque a primeira tem muita água e o segundo é gordura. Grama por grama, a gordura tem mais que o dobro das calorias da proteína e do carboidrato. A água não tem nenhuma. Uma revisão de Barbara Rolls liga alimentos ricos em água a maior saciedade.
-- [Ausculta levanta suspeita no coração e ecocardiograma confirma o diagnóstico](https://thewelfjournal.com.br/artigos/ap-reel-sons-do-coracao-2026-12-28/): Sopro no coração é o ruído do sangue que passa de forma agitada e nem sempre indica doença, segundo o Manual MSD para profissionais. A ausculta com estetoscópio levanta a suspeita, e o ecocardiograma, o ultrassom do coração, confirma. A falta de sopro também não descarta um problema.
-- [Manual MSD orienta checar estabilidade antes de tratar coração acelerado](https://thewelfjournal.com.br/artigos/ap-reel-quiz-de-ritmos-ecg-2026-12-28/): Diante de um coração acelerado, a primeira pergunta da equipe é se o paciente está estável, segundo o Manual MSD para profissionais. Queda de pressão, alteração da consciência ou suspeita de falta de sangue no coração indicam instabilidade e pedem choque elétrico, na maioria das vezes sincronizado com o batimento.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
