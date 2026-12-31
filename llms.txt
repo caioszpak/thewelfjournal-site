@@ -10,12 +10,12 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 238 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 43 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 49 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 50 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 52 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 53 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 33 artigo(s)
 
 ## Artigos recentes
+- [Lemborexante chega ao Brasil para insônia com ação diferente do zolpidem](https://thewelfjournal.com.br/artigos/ap-lemborexante-ou-zolpidem-2026-12-31/): O lemborexante, remédio para insônia aprovado pela Anvisa para adultos, começou a ser vendido a distribuidores e farmácias em 26 de novembro. Ele bloqueia a orexina, substância que mantém o cérebro desperto, enquanto o zolpidem seda o cérebro. O principal cuidado é a sonolência no dia seguinte.
+- [Álcool em dose alta depois do treino reduz construção muscular](https://thewelfjournal.com.br/artigos/ap-alcool-depois-do-treino-2026-12-31/): Beber muito depois do treino reduz a produção de proteína no músculo. Em um ensaio com ordem sorteada e 8 homens ativos, a queda foi de 24% com álcool e whey e de 37% com álcool e carboidrato, em comparação com whey sozinho. A dose rondava 12 drinques.
 - [Cuidados com sono, água e comida continuam valendo nas férias](https://thewelfjournal.com.br/artigos/ap-seu-corpo-nao-entra-de-ferias-2026-12-31/): Fome, sede e sono continuam presentes nas férias e nas festas de fim de ano. Manter o básico não exige dieta nem recusar a ceia: vale beber água ao longo do dia, dormir bem quando for possível, comer com calma e encontrar algum jeito de se mexer. Trata-se de orientação geral, sem estudo novo.
 - [Faculdades de medicina dos EUA definem competências em inteligência artificial](https://thewelfjournal.com.br/artigos/ap-ia-no-curriculo-de-medicina-2026-12-31/): A associação das faculdades de medicina dos Estados Unidos (AAMC) publicou em 2026 uma lista de 26 competências em inteligência artificial para médicos, divididas em seis áreas. O documento serve de referência para o ensino em todas as etapas da carreira e inclui avaliar criticamente as respostas da IA e proteger dados de pacientes.
 - [Inep condiciona formatura em Medicina à nota no Enamed em 2027](https://thewelfjournal.com.br/artigos/ap-enamed-2027-edital-2026-12-31/): O Edital nº 191 do Inep, publicado em 30 de dezembro de 2026, determina que estudantes de Medicina só concluam o curso com nota do Enamed registrada, mesmo que seja zero. A próxima prova será em 16 de maio de 2027, para alunos do 8º e do 12º semestres.
@@ -58,8 +60,6 @@
 - [Só cerca de 1,2 mg de um comprimido de raloxifeno circula](https://thewelfjournal.com.br/artigos/ap-reel-raloxifeno-quanto-chega-ao-sangue-2026-12-30/): De um comprimido de 60 mg de raloxifeno, usado na osteoporose depois da menopausa, apenas cerca de 1,2 mg chega à circulação, segundo a bula do Evista. Perto de 24 mg nem são absorvidos pelo organismo. Quase todo o restante é transformado antes de circular pelo corpo.
 - [Intestino absorve só uma pequena parte do ferro da dieta](https://thewelfjournal.com.br/artigos/ap-reel-ferro-do-prato-quanto-entra-no-corpo-2026-12-30/): A dieta traz de 10 a 20 mg de ferro por dia, mas o intestino absorve de 1 a 2 mg, segundo revisão de Chatzikalil e colegas publicada em 2026. A fatia muda conforme a reserva do corpo e o tipo de alimentação. Suspeita de falta de ferro se confirma com exame.
 - [Só 7,9% dos projetos de remédio chegam à aprovação nos EUA](https://thewelfjournal.com.br/artigos/ap-reel-de-mil-remedios-testados-quantos-sao-aprovados-2026-12-30/): Um remédio que começa a ser testado em pessoas tem caminho longo até a farmácia. Relatório da BIO, Informa Pharma Intelligence e QLS Advisors, com 9.704 projetos de 2011 a 2020 nos Estados Unidos, calcula que 7,9% chegam à aprovação. Outro estudo, com dados até 2015, encontrou 13,8%.
-- [Suor elimina só uma fração mínima do álcool ingerido](https://thewelfjournal.com.br/artigos/ap-reel-alcool-quanto-o-corpo-tem-que-quebrar-2026-12-30/): Suar quase não serve para tirar álcool do corpo. Uma revisão sobre o destino da bebida aponta que 0,1% sai sem mudança pelo suor, 0,7% pela respiração e 0,3% pela urina. A imensa maioria precisa ser transformada pelo organismo, principalmente no fígado, antes de deixar o corpo.
-- [Menos de 5% da agomelatina tomada chega à circulação](https://thewelfjournal.com.br/artigos/ap-reel-agomelatina-quanto-chega-ao-sangue-2026-12-30/): Segundo a bula europeia do Valdoxan, menos de 5% da agomelatina engolida chega à circulação, apesar de pelo menos 80% da dose ser absorvida. Num comprimido de 25 mg, isso significa no máximo perto de 1,2 mg. A maior perda ocorre na transformação pelo organismo, principalmente no fígado.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
