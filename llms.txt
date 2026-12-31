@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 52 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 211 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 212 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 23 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 12 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 32 artigo(s)
 
 ## Artigos recentes
+- [Justiça proíbe UPAs estaduais do Rio de dispensar pacientes sem avaliação](https://thewelfjournal.com.br/artigos/ap-greve-nas-upas-do-rio-e-a-justica-2026-12-31/): O Tribunal Regional do Trabalho do Rio determinou, em 30 de dezembro de 2026, que pacientes das 27 UPAs estaduais não sejam dispensados sem avaliação médica durante a greve, inclusive os casos de menor gravidade. Cada sindicato está sujeito a multa diária de R$ 50 mil se descumprir. A greve não foi declarada abusiva.
 - [O que mais mata no Brasil raramente vira manchete no g1](https://thewelfjournal.com.br/artigos/ap-reel-o-que-nos-mata-2026-12-31/): Causas de morte lentas, acompanhadas em consultório, raramente rendem manchete, enquanto episódios súbitos e violentos costumam virar notícia. A conclusão vem de uma apuração da redação do The Welf Journal, que comparou dados de 2024 do Ministério da Saúde com 207 mil títulos do g1 publicados no mesmo ano, em busca de 14 causas.
 - [Sociedade de Pediatria afirma que musculação não limita o crescimento infantil](https://thewelfjournal.com.br/artigos/ap-musculacao-nao-trava-o-crescimento-2026-12-31/): A Sociedade Brasileira de Pediatria afirma que o treino de força não limita o crescimento em altura de crianças e adolescentes. O documento científico, divulgado em 2025, cita uma revisão sistemática com crianças de 7 a 12 anos e recomenda programas graduais a partir dos 8 anos, com supervisão individual.
 - [Inep prevê duas provas do Enamed em 2027, em maio e setembro](https://thewelfjournal.com.br/artigos/ap-enamed-2027-duas-datas-2026-12-31/): O Inep publicou em 30 de dezembro de 2026 o edital com diretrizes para as instituições de ensino sobre o Enamed 2027. O exame de formação médica passa a ser semestral. A primeira prova será em 16 de maio. A segunda está prevista para 12 de setembro, conforme cronograma preliminar.
@@ -59,7 +60,6 @@
 - [Brasil registra 4.335 doadores de órgãos entre 15.940 potenciais em 2025](https://thewelfjournal.com.br/artigos/ap-reel-doacao-de-orgaos-quantos-viram-doadores-2026-12-30/): O país teve 15.940 potenciais doadores de órgãos avisados em 2025, dos quais 4.335 viraram doadores, segundo a Associação Brasileira de Transplante de Órgãos. A falta de autorização da família barrou 26% do total, e a contraindicação médica, 19%. Entre as famílias entrevistadas, a recusa foi de 45%.
 - [Didrogesterona chega em parte à circulação na forma original, indica bula](https://thewelfjournal.com.br/artigos/ap-reel-didrogesterona-quanto-chega-ao-sangue-2026-12-30/): De um comprimido de 10 mg de didrogesterona, hormônio parecido com a progesterona, cerca de 2,8 mg chegam à circulação na forma original, segundo a bula europeia. Boa parte do que é transformado antes vira uma substância que também age no corpo. Os valores são médias e variam entre pessoas.
 - [Bolsa de residência médica deixa R$ 3.654,42 líquidos na regra geral](https://thewelfjournal.com.br/artigos/ap-reel-bolsa-de-residencia-quanto-cai-na-conta-2026-12-30/): A bolsa mínima de residência médica é de R$ 4.106,09 brutos por mês desde janeiro de 2022. Na regra geral, o desconto de 11% para a previdência retira R$ 451,67 e deixa R$ 3.654,42. A lei isenta a bolsa de Imposto de Renda. Em entidades filantrópicas isentas, o desconto previdenciário pode ser maior.
-- [Bula da atomoxetina mostra diferença genética na quantidade que chega ao sangue](https://thewelfjournal.com.br/artigos/ap-reel-atomoxetina-para-tdah-quanto-chega-ao-sangue-2026-12-30/): Segundo a bula do Strattera, cerca de 25 mg de uma cápsula de atomoxetina de 40 mg chegam à circulação na maioria das pessoas. Em quem tem, por genética, uma versão mais lenta da enzima que transforma o remédio, a parcela fica perto de 94%. Ajustes cabem ao médico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
