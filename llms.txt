@@ -10,7 +10,7 @@
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 238 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 42 artigo(s)
-- [Sono](https://thewelfjournal.com.br/editoria/sono/): 48 artigo(s)
+- [Sono](https://thewelfjournal.com.br/editoria/sono/): 49 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 32 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa sono curto ou longo a órgãos biologicamente mais velhos](https://thewelfjournal.com.br/artigos/ap-sono-e-idade-dos-orgaos-2026-12-31/): Um estudo observacional publicado na Nature associou sono curto ou longo a órgãos com idade biológica maior. A análise, com cerca de 500 mil pessoas, encontrou os menores valores entre 6,4 e 7,8 horas de sono. Dormir menos de 6 ou mais de 8 horas foi associado a mais doenças e mortes.
 - [Justiça proíbe UPAs estaduais do Rio de dispensar pacientes sem avaliação](https://thewelfjournal.com.br/artigos/ap-greve-nas-upas-do-rio-e-a-justica-2026-12-31/): O Tribunal Regional do Trabalho do Rio determinou, em 30 de dezembro de 2026, que pacientes das 27 UPAs estaduais não sejam dispensados sem avaliação médica durante a greve, inclusive os casos de menor gravidade. Cada sindicato está sujeito a multa diária de R$ 50 mil se descumprir. A greve não foi declarada abusiva.
 - [Homicídios e acidentes dominam manchetes do g1, mas câncer mata mais](https://thewelfjournal.com.br/artigos/ap-reel-o-que-nos-mata-2026-12-31/): Entre 14 causas comparadas, o câncer respondeu por 25% das mortes no Brasil em 2024 e por 2,8% das menções em manchetes do g1. Homicídios foram 3,8% das mortes e 46% das menções. Os óbitos são dados do Ministério da Saúde. A contagem das manchetes é do The Welf Journal.
 - [Sociedade de Pediatria afirma que musculação não limita o crescimento infantil](https://thewelfjournal.com.br/artigos/ap-musculacao-nao-trava-o-crescimento-2026-12-31/): A Sociedade Brasileira de Pediatria afirma que o treino de força não limita o crescimento em altura de crianças e adolescentes. O documento científico, divulgado em 2025, cita uma revisão sistemática com crianças de 7 a 12 anos e recomenda programas graduais a partir dos 8 anos, com supervisão individual.
@@ -59,7 +60,6 @@
 - [Venlafaxina chega em parte ao sangue na forma original, indica bula](https://thewelfjournal.com.br/artigos/ap-reel-venlafaxina-quanto-chega-ao-sangue-2026-12-30/): De um comprimido ou cápsula de 75 mg de venlafaxina, cerca de 34 mg chegam à circulação na forma original, segundo a bula do Effexor XR. Parte do que é transformado antes vira outra substância que também age no corpo. Os valores são médias e variam de pessoa para pessoa.
 - [Brasil registra 4.335 doadores de órgãos entre 15.940 potenciais em 2025](https://thewelfjournal.com.br/artigos/ap-reel-doacao-de-orgaos-quantos-viram-doadores-2026-12-30/): O país teve 15.940 potenciais doadores de órgãos avisados em 2025, dos quais 4.335 viraram doadores, segundo a Associação Brasileira de Transplante de Órgãos. A falta de autorização da família barrou 26% do total, e a contraindicação médica, 19%. Entre as famílias entrevistadas, a recusa foi de 45%.
 - [Didrogesterona chega em parte à circulação na forma original, indica bula](https://thewelfjournal.com.br/artigos/ap-reel-didrogesterona-quanto-chega-ao-sangue-2026-12-30/): De um comprimido de 10 mg de didrogesterona, hormônio parecido com a progesterona, cerca de 2,8 mg chegam à circulação na forma original, segundo a bula europeia. Boa parte do que é transformado antes vira uma substância que também age no corpo. Os valores são médias e variam entre pessoas.
-- [Bolsa de residência médica deixa R$ 3.654,42 líquidos na regra geral](https://thewelfjournal.com.br/artigos/ap-reel-bolsa-de-residencia-quanto-cai-na-conta-2026-12-30/): A bolsa mínima de residência médica é de R$ 4.106,09 brutos por mês desde janeiro de 2022. Na regra geral, o desconto de 11% para a previdência retira R$ 451,67 e deixa R$ 3.654,42. A lei isenta a bolsa de Imposto de Renda. Em entidades filantrópicas isentas, o desconto previdenciário pode ser maior.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
