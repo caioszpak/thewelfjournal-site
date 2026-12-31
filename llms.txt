@@ -9,7 +9,7 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 238 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 42 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 43 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 49 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
@@ -20,7 +20,7 @@
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 52 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 212 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 213 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 23 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 12 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 32 artigo(s)
 
 ## Artigos recentes
+- [Faculdades de medicina dos EUA definem competências em inteligência artificial](https://thewelfjournal.com.br/artigos/ap-ia-no-curriculo-de-medicina-2026-12-31/): A associação das faculdades de medicina dos Estados Unidos (AAMC) publicou em 2026 uma lista de 26 competências em inteligência artificial para médicos, divididas em seis áreas. O documento serve de referência para o ensino em todas as etapas da carreira e inclui avaliar criticamente as respostas da IA e proteger dados de pacientes.
+- [Inep condiciona formatura em Medicina à nota no Enamed em 2027](https://thewelfjournal.com.br/artigos/ap-enamed-2027-edital-2026-12-31/): O Edital nº 191 do Inep, publicado em 30 de dezembro de 2026, determina que estudantes de Medicina só concluam o curso com nota do Enamed registrada, mesmo que seja zero. A próxima prova será em 16 de maio de 2027, para alunos do 8º e do 12º semestres.
 - [Estudo associa sono curto ou longo a órgãos biologicamente mais velhos](https://thewelfjournal.com.br/artigos/ap-sono-e-idade-dos-orgaos-2026-12-31/): Um estudo observacional publicado na Nature associou sono curto ou longo a órgãos com idade biológica maior. A análise, com cerca de 500 mil pessoas, encontrou os menores valores entre 6,4 e 7,8 horas de sono. Dormir menos de 6 ou mais de 8 horas foi associado a mais doenças e mortes.
 - [Justiça proíbe UPAs estaduais do Rio de dispensar pacientes sem avaliação](https://thewelfjournal.com.br/artigos/ap-greve-nas-upas-do-rio-e-a-justica-2026-12-31/): O Tribunal Regional do Trabalho do Rio determinou, em 30 de dezembro de 2026, que pacientes das 27 UPAs estaduais não sejam dispensados sem avaliação médica durante a greve, inclusive os casos de menor gravidade. Cada sindicato está sujeito a multa diária de R$ 50 mil se descumprir. A greve não foi declarada abusiva.
 - [Homicídios e acidentes dominam manchetes do g1, mas câncer mata mais](https://thewelfjournal.com.br/artigos/ap-reel-o-que-nos-mata-2026-12-31/): Entre 14 causas comparadas, o câncer respondeu por 25% das mortes no Brasil em 2024 e por 2,8% das menções em manchetes do g1. Homicídios foram 3,8% das mortes e 46% das menções. Os óbitos são dados do Ministério da Saúde. A contagem das manchetes é do The Welf Journal.
@@ -58,8 +60,6 @@
 - [Suor elimina só uma fração mínima do álcool ingerido](https://thewelfjournal.com.br/artigos/ap-reel-alcool-quanto-o-corpo-tem-que-quebrar-2026-12-30/): Suar quase não serve para tirar álcool do corpo. Uma revisão sobre o destino da bebida aponta que 0,1% sai sem mudança pelo suor, 0,7% pela respiração e 0,3% pela urina. A imensa maioria precisa ser transformada pelo organismo, principalmente no fígado, antes de deixar o corpo.
 - [Menos de 5% da agomelatina tomada chega à circulação](https://thewelfjournal.com.br/artigos/ap-reel-agomelatina-quanto-chega-ao-sangue-2026-12-30/): Segundo a bula europeia do Valdoxan, menos de 5% da agomelatina engolida chega à circulação, apesar de pelo menos 80% da dose ser absorvida. Num comprimido de 25 mg, isso significa no máximo perto de 1,2 mg. A maior perda ocorre na transformação pelo organismo, principalmente no fígado.
 - [Venlafaxina chega em parte ao sangue na forma original, indica bula](https://thewelfjournal.com.br/artigos/ap-reel-venlafaxina-quanto-chega-ao-sangue-2026-12-30/): De um comprimido ou cápsula de 75 mg de venlafaxina, cerca de 34 mg chegam à circulação na forma original, segundo a bula do Effexor XR. Parte do que é transformado antes vira outra substância que também age no corpo. Os valores são médias e variam de pessoa para pessoa.
-- [Brasil registra 4.335 doadores de órgãos entre 15.940 potenciais em 2025](https://thewelfjournal.com.br/artigos/ap-reel-doacao-de-orgaos-quantos-viram-doadores-2026-12-30/): O país teve 15.940 potenciais doadores de órgãos avisados em 2025, dos quais 4.335 viraram doadores, segundo a Associação Brasileira de Transplante de Órgãos. A falta de autorização da família barrou 26% do total, e a contraindicação médica, 19%. Entre as famílias entrevistadas, a recusa foi de 45%.
-- [Didrogesterona chega em parte à circulação na forma original, indica bula](https://thewelfjournal.com.br/artigos/ap-reel-didrogesterona-quanto-chega-ao-sangue-2026-12-30/): De um comprimido de 10 mg de didrogesterona, hormônio parecido com a progesterona, cerca de 2,8 mg chegam à circulação na forma original, segundo a bula europeia. Boa parte do que é transformado antes vira uma substância que também age no corpo. Os valores são médias e variam entre pessoas.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
