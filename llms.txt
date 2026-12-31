@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 53 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 54 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 33 artigo(s)
 
 ## Artigos recentes
+- [Sete pessoas ganham em média 29% de carga no supino em treino diário](https://thewelfjournal.com.br/artigos/ap-reel-supino-34-dias-2026-12-31/): Sete pessoas que testaram a carga máxima do supino quase todos os dias, por 34 dias, passaram a levantar em média 18,5 kg a mais, um ganho de 29%. O estudo é pequeno e não teve grupo de comparação. Por isso, não prova que o ganho venha do treino diário.
 - [Lemborexante chega ao Brasil para insônia com ação diferente do zolpidem](https://thewelfjournal.com.br/artigos/ap-lemborexante-ou-zolpidem-2026-12-31/): O lemborexante, remédio para insônia aprovado pela Anvisa para adultos, começou a ser vendido a distribuidores e farmácias em 26 de novembro. Ele bloqueia a orexina, substância que mantém o cérebro desperto, enquanto o zolpidem seda o cérebro. O principal cuidado é a sonolência no dia seguinte.
 - [Álcool em dose alta depois do treino reduz construção muscular](https://thewelfjournal.com.br/artigos/ap-alcool-depois-do-treino-2026-12-31/): Beber muito depois do treino reduz a produção de proteína no músculo. Em um ensaio com ordem sorteada e 8 homens ativos, a queda foi de 24% com álcool e whey e de 37% com álcool e carboidrato, em comparação com whey sozinho. A dose rondava 12 drinques.
 - [Cuidados com sono, água e comida continuam valendo nas férias](https://thewelfjournal.com.br/artigos/ap-seu-corpo-nao-entra-de-ferias-2026-12-31/): Fome, sede e sono continuam presentes nas férias e nas festas de fim de ano. Manter o básico não exige dieta nem recusar a ceia: vale beber água ao longo do dia, dormir bem quando for possível, comer com calma e encontrar algum jeito de se mexer. Trata-se de orientação geral, sem estudo novo.
@@ -59,7 +60,6 @@
 - [Médicos relatam atrasos de pagamento em São Paulo, Canoas e Maranguape](https://thewelfjournal.com.br/artigos/ap-medicos-cobram-pagamento-em-3-cidades-2026-12-30/): Médicos de três cidades enfrentam atrasos no pagamento de serviços de novembro, segundo o g1 e dois sindicatos médicos, em 29 de dezembro de 2026. Na capital paulista, a empresa prevê repasses até 15 de janeiro. Em Canoas, a previsão é 12 de janeiro. Em Maranguape, não havia previsão até 21 de dezembro.
 - [Só cerca de 1,2 mg de um comprimido de raloxifeno circula](https://thewelfjournal.com.br/artigos/ap-reel-raloxifeno-quanto-chega-ao-sangue-2026-12-30/): De um comprimido de 60 mg de raloxifeno, usado na osteoporose depois da menopausa, apenas cerca de 1,2 mg chega à circulação, segundo a bula do Evista. Perto de 24 mg nem são absorvidos pelo organismo. Quase todo o restante é transformado antes de circular pelo corpo.
 - [Intestino absorve só uma pequena parte do ferro da dieta](https://thewelfjournal.com.br/artigos/ap-reel-ferro-do-prato-quanto-entra-no-corpo-2026-12-30/): A dieta traz de 10 a 20 mg de ferro por dia, mas o intestino absorve de 1 a 2 mg, segundo revisão de Chatzikalil e colegas publicada em 2026. A fatia muda conforme a reserva do corpo e o tipo de alimentação. Suspeita de falta de ferro se confirma com exame.
-- [Só 7,9% dos projetos de remédio chegam à aprovação nos EUA](https://thewelfjournal.com.br/artigos/ap-reel-de-mil-remedios-testados-quantos-sao-aprovados-2026-12-30/): Um remédio que começa a ser testado em pessoas tem caminho longo até a farmácia. Relatório da BIO, Informa Pharma Intelligence e QLS Advisors, com 9.704 projetos de 2011 a 2020 nos Estados Unidos, calcula que 7,9% chegam à aprovação. Outro estudo, com dados até 2015, encontrou 13,8%.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
