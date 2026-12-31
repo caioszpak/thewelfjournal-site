@@ -8,19 +8,19 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 238 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 239 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 43 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 50 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 100 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 54 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 55 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
 - [Pesquisa](https://thewelfjournal.com.br/editoria/pesquisa/): 52 artigo(s)
-- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 213 artigo(s)
+- [Notícias](https://thewelfjournal.com.br/editoria/noticias/): 214 artigo(s)
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 23 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 11 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 12 artigo(s)
@@ -30,6 +30,9 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 33 artigo(s)
 
 ## Artigos recentes
+- [Estudo associa um mês sem álcool a pressão e peso menores](https://thewelfjournal.com.br/artigos/ap-um-mes-sem-alcool-2026-12-31/): Um mês sem álcool foi associado a pressão, peso e resistência à insulina menores em estudo observacional publicado no BMJ Open em 2018. Entre 94 adultos que pararam, o peso ficou 1,5% menor e a pressão máxima, 6,6% menor. Não houve sorteio, e o trabalho não mostra quanto tempo a diferença dura.
+- [Formada pela UFG tira nota 100 no Enamed 2026](https://thewelfjournal.com.br/artigos/ap-nota-maxima-no-enamed-2026-12-31/): Lorrane de Oliveira Braga Rangel, formada em Medicina pela Universidade Federal de Goiás (UFG), tirou 100 no Enamed 2026, prova do Ministério da Educação que avalia a formação médica. Segundo o Mais Goiás, ela está entre os 11 concluintes do país com nota máxima. A prova foi aplicada em setembro.
+- [Técnico de Michael Phelps detalha treino que ele fazia aos 17](https://thewelfjournal.com.br/artigos/ap-phelps-treino-adolescente-2026-12-31/): Segundo o técnico Bob Bowman, Michael Phelps começou a temporada de outono, aos 17 anos, nadando de 70 mil a 80 mil por semana, somando jardas e metros. Havia ainda 30 a 45 minutos de preparo fora da água, seis dias por semana. É o relato de um atleta excepcional, sem valor de receita.
 - [Sete pessoas ganham em média 29% de carga no supino em treino diário](https://thewelfjournal.com.br/artigos/ap-reel-supino-34-dias-2026-12-31/): Sete pessoas que testaram a carga máxima do supino quase todos os dias, por 34 dias, passaram a levantar em média 18,5 kg a mais, um ganho de 29%. O estudo é pequeno e não teve grupo de comparação. Por isso, não prova que o ganho venha do treino diário.
 - [Lemborexante chega ao Brasil para insônia com ação diferente do zolpidem](https://thewelfjournal.com.br/artigos/ap-lemborexante-ou-zolpidem-2026-12-31/): O lemborexante, remédio para insônia aprovado pela Anvisa para adultos, começou a ser vendido a distribuidores e farmácias em 26 de novembro. Ele bloqueia a orexina, substância que mantém o cérebro desperto, enquanto o zolpidem seda o cérebro. O principal cuidado é a sonolência no dia seguinte.
 - [Álcool em dose alta depois do treino reduz construção muscular](https://thewelfjournal.com.br/artigos/ap-alcool-depois-do-treino-2026-12-31/): Beber muito depois do treino reduz a produção de proteína no músculo. Em um ensaio com ordem sorteada e 8 homens ativos, a queda foi de 24% com álcool e whey e de 37% com álcool e carboidrato, em comparação com whey sozinho. A dose rondava 12 drinques.
@@ -57,9 +60,6 @@
 - [Instituto dos EUA lista sinais de que bebedeira virou emergência](https://thewelfjournal.com.br/artigos/ap-virada-5-sinais-de-emergencia-2026-12-30/): O instituto de álcool dos Estados Unidos orienta chamar socorro imediatamente diante de sinais como confusão mental, dificuldade de acordar, convulsão, menos de 8 respirações por minuto ou pele azulada após beber muito. No Brasil, o número do SAMU, o serviço público de urgência, é 192. Não é preciso esperar todos os sinais.
 - [Estudo associa metas de começar algo a mais sucesso no ano-novo](https://thewelfjournal.com.br/artigos/ap-meta-de-ano-novo-comecar-ou-parar-2026-12-30/): Em um estudo sueco que acompanhou pessoas por um ano, metas de começar a fazer algo foram associadas a mais sucesso declarado do que metas de deixar algo: 58,9% contra 47,1%. A comparação incluiu 730 participantes, que avaliaram o próprio resultado. A diferença foi considerada pequena.
 - [Drinques de festa vão de 75 a 568 calorias por copo](https://thewelfjournal.com.br/artigos/ap-bebidas-da-virada-2026-12-30/): Tabela da MedlinePlus, enciclopédia médica do governo dos Estados Unidos, mostra bebidas alcoólicas entre 75 e 568 calorias por porção. A mimosa de 120 ml fica na ponta mais baixa e o white russian de 240 ml, na mais alta. A piña colada de 210 ml tem 380 e a cerveja comum de 360 ml, 153.
-- [Médicos relatam atrasos de pagamento em São Paulo, Canoas e Maranguape](https://thewelfjournal.com.br/artigos/ap-medicos-cobram-pagamento-em-3-cidades-2026-12-30/): Médicos de três cidades enfrentam atrasos no pagamento de serviços de novembro, segundo o g1 e dois sindicatos médicos, em 29 de dezembro de 2026. Na capital paulista, a empresa prevê repasses até 15 de janeiro. Em Canoas, a previsão é 12 de janeiro. Em Maranguape, não havia previsão até 21 de dezembro.
-- [Só cerca de 1,2 mg de um comprimido de raloxifeno circula](https://thewelfjournal.com.br/artigos/ap-reel-raloxifeno-quanto-chega-ao-sangue-2026-12-30/): De um comprimido de 60 mg de raloxifeno, usado na osteoporose depois da menopausa, apenas cerca de 1,2 mg chega à circulação, segundo a bula do Evista. Perto de 24 mg nem são absorvidos pelo organismo. Quase todo o restante é transformado antes de circular pelo corpo.
-- [Intestino absorve só uma pequena parte do ferro da dieta](https://thewelfjournal.com.br/artigos/ap-reel-ferro-do-prato-quanto-entra-no-corpo-2026-12-30/): A dieta traz de 10 a 20 mg de ferro por dia, mas o intestino absorve de 1 a 2 mg, segundo revisão de Chatzikalil e colegas publicada em 2026. A fatia muda conforme a reserva do corpo e o tipo de alimentação. Suspeita de falta de ferro se confirma com exame.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
