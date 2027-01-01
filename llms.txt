@@ -9,7 +9,7 @@
 
 ## Por editoria
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 239 artigo(s)
-- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 44 artigo(s)
+- [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 45 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 50 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 33 artigo(s)
 
 ## Artigos recentes
+- [Chat de IA comum reduz nota de alunos em prova posterior](https://thewelfjournal.com.br/artigos/crianca-que-cresce-com-ia-2027-01-01/): Em um ensaio com sorteio e quase mil alunos do ensino médio, um chat de inteligência artificial comum aumentou em 48% as notas nos exercícios de matemática. Depois, sem a ferramenta, o desempenho foi 17% pior que o de quem nunca teve acesso. Uma versão com proteções ao aprendizado evitou grande parte dessa queda.
 - [Universidade chinesa testa hospital virtual onde médicos e pacientes são IA](https://thewelfjournal.com.br/artigos/ap-hospital-de-ia-da-china-2027-01-01/): Pesquisadores da Universidade Tsinghua, na China, criaram uma simulação de hospital em que médicos, enfermeiros e pacientes são programas de inteligência artificial. Na primeira versão do estudo, ainda sem revisão por outros cientistas, o médico virtual acertou 93,06% das questões escritas sobre grandes doenças respiratórias após tratar cerca de 10 mil pacientes simulados.
 - [Isotônico sem indicação pode trazer riscos à saúde no calor](https://thewelfjournal.com.br/artigos/ap-isotonico-no-lugar-de-agua-2026-12-31/): Isotônicos não são necessários para todo mundo, e o consumo sem indicação pode trazer prejuízos à saúde, informa a Folha de S.Paulo. A bebida pode ser útil em exercícios longos e intensos, com muito suor. Para quem não perde líquidos e sais minerais em quantidade significativa, a água costuma ser suficiente.
 - [Estudo associa um mês sem álcool a pressão e peso menores](https://thewelfjournal.com.br/artigos/ap-um-mes-sem-alcool-2026-12-31/): Um mês sem álcool foi associado a pressão, peso e resistência à insulina menores em estudo observacional publicado no BMJ Open em 2018. Entre 94 adultos que pararam, o peso ficou 1,5% menor e a pressão máxima, 6,6% menor. Não houve sorteio, e o trabalho não mostra quanto tempo a diferença dura.
@@ -59,7 +60,6 @@
 - [Para o CFM, LinkedIn e WhatsApp também são redes sociais do médico](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-seu-nome-no-google-2026-12-26/): O Conselho Federal de Medicina considera redes sociais próprias do médico não só o Instagram, mas também sites, blogs, LinkedIn, YouTube, WhatsApp e Telegram. A definição está na Resolução 2.336/2023. Para quem ainda estuda, o Código de Ética do Estudante de Medicina exige respeito à privacidade do paciente e proíbe conteúdo falso.
 - [Código de ética impõe limites ao que o estudante de Medicina divulga](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-reputacao-antes-do-crm-2026-12-26/): O Código de Ética do Estudante de Medicina, do Conselho Federal de Medicina, proíbe o aluno de se identificar como médico e de divulgar assunto médico de forma sensacionalista, promocional ou falsa. A redação não encontrou no texto uma proibição de publicar antes do registro profissional, nem uma autorização expressa.
 - [Médico pode divulgar o trabalho nas redes sem virar influenciador](https://thewelfjournal.com.br/artigos/ap-reel-elizabeth-medico-nao-precisa-ser-influenciador-2026-12-26/): O médico pode usar as próprias redes sociais para informar o público e buscar pacientes, segundo a Resolução 2.336/2023 do Conselho Federal de Medicina. Não pode garantir resultado, fazer sensacionalismo nem publicar conteúdo falso. Nome, número de registro no conselho regional e a palavra médico precisam aparecer na página principal do perfil.
-- [Instituto dos EUA lista sinais de que bebedeira virou emergência](https://thewelfjournal.com.br/artigos/ap-virada-5-sinais-de-emergencia-2026-12-30/): O instituto de álcool dos Estados Unidos orienta chamar socorro imediatamente diante de sinais como confusão mental, dificuldade de acordar, convulsão, menos de 8 respirações por minuto ou pele azulada após beber muito. No Brasil, o número do SAMU, o serviço público de urgência, é 192. Não é preciso esperar todos os sinais.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
