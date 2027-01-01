@@ -12,10 +12,10 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 45 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 50 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 50 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 51 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 101 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 55 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 56 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
@@ -30,6 +30,8 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 34 artigo(s)
 
 ## Artigos recentes
+- [Estudos associam panturrilha fraca a risco maior de morte](https://thewelfjournal.com.br/artigos/panturrilha-segundo-coracao-sobrevivencia-2027-01-01/): A panturrilha empurra o sangue das pernas de volta ao coração. Em 2.728 pacientes da Clínica Mayo, quem tinha essa bomba fraca morreu mais em 15 anos: 22,8%, contra 8,3% de quem tinha a função normal. Os estudos mostram associação. Não provam que fortalecer a panturrilha prolongue a vida.
+- [Tiro de 30 segundos eleva hormônio do crescimento por até duas horas](https://thewelfjournal.com.br/artigos/tiro-de-30-segundos-hormonio-do-crescimento-2027-01-01/): Em um estudo com nove homens, um tiro máximo de 30 segundos na bicicleta gerou um pico de hormônio do crescimento mais de quatro vezes maior que o de um tiro de 6 segundos. O nível ficou alto por 90 a 120 minutos. Isso não prova ganho de músculo.
 - [Fumante em forma ou não fumante parado: o que dizem os estudos](https://thewelfjournal.com.br/artigos/fumante-que-treina-ou-nao-fumante-parado-2027-01-01/): Depende do que se mede. Em um estudo com 32 mil pessoas, quem estava em forma e fumava teve taxa de morte menor que a de sedentários sem esse risco, em poucos anos de acompanhamento. Ao longo da vida, porém, fumantes perdem pelo menos dez anos, e o exercício foi ligado à recuperação de só uma parte.
 - [Treino de força quase triplica a força da perna aos 90 anos](https://thewelfjournal.com.br/artigos/musculacao-aos-90-anos-forca-2027-01-01/): Sim, a musculação funciona aos 90 anos. Em um estudo com dez moradores frágeis de casa de repouso, a força da perna subiu 174% em oito semanas. Em um ensaio com sorteio e 100 idosos de 87 anos em média, a força subiu 113% com treino e 3% sem treino.
 - [Diretrizes fixam metas de açúcar, atividade física e sono para adultos](https://thewelfjournal.com.br/artigos/ap-tres-habitos-para-comecar-2027-2027-01-01/): A Organização Mundial da Saúde recomenda manter o açúcar livre abaixo de 10% das calorias diárias e, para adultos, de 150 a 300 minutos semanais de atividade moderada. Um consenso de duas entidades americanas indica 7 horas ou mais de sono por noite. São recomendações, e não resultados de um estudo novo.
@@ -58,8 +60,6 @@
 - [Estudos associam sono e proteção solar a menos envelhecimento da pele](https://thewelfjournal.com.br/artigos/ap-6-habitos-para-ficar-mais-bonito-2026-12-31/): Dois estudos observacionais associam sono ruim e exposição ao sol a mais sinais de envelhecimento da pele. Em um deles, com 298 mulheres brancas, a radiação ultravioleta pareceu responder por cerca de 80% dos sinais visíveis no rosto. O outro comparou 60 mulheres. Já o colágeno não mostrou efeito nos ensaios de melhor qualidade.
 - [Conselho de Medicina tem regras para redes de médicos e estudantes](https://thewelfjournal.com.br/artigos/ap-coluna-elizabeth-seu-nome-no-google-2027-02-02/): O Conselho Federal de Medicina considera redes próprias do médico canais como sites, Instagram, LinkedIn e até WhatsApp, segundo a Resolução 2.336/2023. Estudantes têm um código de ética separado, que proíbe se identificar como médico e divulgar informação médica sensacionalista, promocional ou falsa.
 - [Pesquisa associa vigiar ferramentas de inteligência artificial a cansaço mental](https://thewelfjournal.com.br/artigos/bruno-memoria-cheia/): Uma pesquisa da consultoria BCG com 1.488 trabalhadores dos Estados Unidos associou a alta supervisão de ferramentas de inteligência artificial a 12% mais fadiga mental e 19% mais sobrecarga de informação. O levantamento é observacional e se baseia em respostas dos próprios participantes, sem demonstrar que a tecnologia seja a responsável.
-- [Médicos erram parte das leituras de eletrocardiograma em testes, aponta revisão](https://thewelfjournal.com.br/artigos/bruno-app-de-eletro/): Médicos e estudantes erraram uma parte considerável das leituras de eletrocardiograma em testes. Numa meta-análise de 78 estudos, publicada em 2020 na JAMA Internal Medicine, o acerto antes de treinamento foi de 55,8% entre residentes, 68,5% entre médicos em atividade e 74,9% entre cardiologistas. Os números vêm de provas, não do atendimento.
-- [Revisão associa desligar-se do trabalho a menos exaustão e melhor sono](https://thewelfjournal.com.br/artigos/bruno-plantao-fica-na-porta/): Conseguir se desligar do trabalho nas horas livres foi associado a menos exaustão, melhor sono e mais satisfação com a vida. O resultado vem de uma meta-análise de 91 estudos independentes, com 38.124 trabalhadores, publicada em 2016 na Frontiers in Psychology. Os efeitos foram pequenos a médios, e a associação não prova causa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
