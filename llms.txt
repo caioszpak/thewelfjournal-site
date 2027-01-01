@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 51 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 101 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 56 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 57 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 35 artigo(s)
 
 ## Artigos recentes
+- [Reclinar na cadeira extensora fez um músculo da coxa crescer mais](https://thewelfjournal.com.br/artigos/cadeira-extensora-reclinada-reto-femoral-2027-01-01/): Em um estudo com 22 homens sem treino, a perna que usou a cadeira extensora com o tronco reclinado ganhou mais reto femoral, músculo do meio da coxa, do que a perna treinada com o tronco reto. O músculo de fora cresceu de forma parecida nas duas posições, em 10 semanas.
 - [Estudo associa mais passos por dia a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-o-basico-chato-2027-01-01/): Dar mais passos por dia foi associado a menor risco de morte em uma meta-análise de 15 estudos com 47.471 adultos. O risco caía progressivamente até 6 mil a 8 mil passos em pessoas com 60 anos ou mais, e até 8 mil a 10 mil nas mais jovens.
 - [Estudos associam panturrilha fraca a risco maior de morte](https://thewelfjournal.com.br/artigos/panturrilha-segundo-coracao-sobrevivencia-2027-01-01/): A panturrilha empurra o sangue das pernas de volta ao coração. Em 2.728 pacientes da Clínica Mayo, quem tinha essa bomba fraca morreu mais em 15 anos: 22,8%, contra 8,3% de quem tinha a função normal. Os estudos mostram associação. Não provam que fortalecer a panturrilha prolongue a vida.
 - [Tiro de 30 segundos eleva hormônio do crescimento por até duas horas](https://thewelfjournal.com.br/artigos/tiro-de-30-segundos-hormonio-do-crescimento-2027-01-01/): Em um estudo com nove homens, um tiro máximo de 30 segundos na bicicleta gerou um pico de hormônio do crescimento mais de quatro vezes maior que o de um tiro de 6 segundos. O nível ficou alto por 90 a 120 minutos. Isso não prova ganho de músculo.
@@ -59,7 +60,6 @@
 - [Diretriz recomenda beber de 2,5 a 3 litros contra pedra no rim](https://thewelfjournal.com.br/artigos/ap-pedra-no-rim-no-verao-2026-12-31/): A diretriz da Associação Europeia de Urologia orienta quem forma pedra no rim a beber de 2,5 a 3 litros de líquido por dia, de preferência água, para urinar de 2 a 2,5 litros. Pessoas com doença no coração ou nos rins precisam confirmar a quantidade com o médico.
 - [Salário-maternidade de médica PJ depende das contribuições dos últimos meses](https://thewelfjournal.com.br/artigos/ap-medica-pj-licenca-maternidade-2026-12-31/): A médica PJ que recolhe INSS como contribuinte individual tem direito a 120 dias de salário-maternidade no parto. O valor mensal é a soma dos 12 últimos salários de contribuição, apurados em até 15 meses, dividida por 12. Em 2027, o piso será de R$ 1.743 por mês.
 - [Estudos associam sono e proteção solar a menos envelhecimento da pele](https://thewelfjournal.com.br/artigos/ap-6-habitos-para-ficar-mais-bonito-2026-12-31/): Dois estudos observacionais associam sono ruim e exposição ao sol a mais sinais de envelhecimento da pele. Em um deles, com 298 mulheres brancas, a radiação ultravioleta pareceu responder por cerca de 80% dos sinais visíveis no rosto. O outro comparou 60 mulheres. Já o colágeno não mostrou efeito nos ensaios de melhor qualidade.
-- [Conselho de Medicina tem regras para redes de médicos e estudantes](https://thewelfjournal.com.br/artigos/ap-coluna-elizabeth-seu-nome-no-google-2027-02-02/): O Conselho Federal de Medicina considera redes próprias do médico canais como sites, Instagram, LinkedIn e até WhatsApp, segundo a Resolução 2.336/2023. Estudantes têm um código de ética separado, que proíbe se identificar como médico e divulgar informação médica sensacionalista, promocional ou falsa.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
