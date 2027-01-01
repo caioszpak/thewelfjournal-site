@@ -11,7 +11,7 @@
 - [Saúde](https://thewelfjournal.com.br/editoria/saude/): 239 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 45 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 50 artigo(s)
-- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
+- [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 59 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 51 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 101 artigo(s)
@@ -27,9 +27,11 @@
 - [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 33 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 14 artigo(s)
-- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 35 artigo(s)
+- [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 36 artigo(s)
 
 ## Artigos recentes
+- [Ensaio mostra volta do peso após suspensão da tirzepatida](https://thewelfjournal.com.br/artigos/ap-caneta-e-habitos-2027-01-01/): Trocar a tirzepatida por placebo aumenta o peso recuperado, segundo ensaio com sorteio de 670 adultos com obesidade ou sobrepeso, publicado no JAMA em 2024. Em 52 semanas, o grupo placebo ganhou em média 14,0% de peso, enquanto quem continuou o tratamento ainda perdeu 5,5%.
+- [Estudo associa trabalho menos ativo ao ganho de peso nos EUA](https://thewelfjournal.com.br/artigos/ap-a-academia-do-cerebro-2027-01-02/): A queda do esforço físico no trabalho foi associada ao ganho de peso nos Estados Unidos. Um estudo observacional com dados nacionais desde 1960, publicado na PLoS ONE em 2011, estima que o gasto diário de energia no emprego caiu mais de 100 calorias em homens e mulheres.
 - [Reclinar na cadeira extensora fez um músculo da coxa crescer mais](https://thewelfjournal.com.br/artigos/cadeira-extensora-reclinada-reto-femoral-2027-01-01/): Em um estudo com 22 homens sem treino, a perna que usou a cadeira extensora com o tronco reclinado ganhou mais reto femoral, músculo do meio da coxa, do que a perna treinada com o tronco reto. O músculo de fora cresceu de forma parecida nas duas posições, em 10 semanas.
 - [Estudo associa mais passos por dia a menor risco de morte](https://thewelfjournal.com.br/artigos/ap-o-basico-chato-2027-01-01/): Dar mais passos por dia foi associado a menor risco de morte em uma meta-análise de 15 estudos com 47.471 adultos. O risco caía progressivamente até 6 mil a 8 mil passos em pessoas com 60 anos ou mais, e até 8 mil a 10 mil nas mais jovens.
 - [Estudos associam panturrilha fraca a risco maior de morte](https://thewelfjournal.com.br/artigos/panturrilha-segundo-coracao-sobrevivencia-2027-01-01/): A panturrilha empurra o sangue das pernas de volta ao coração. Em 2.728 pacientes da Clínica Mayo, quem tinha essa bomba fraca morreu mais em 15 anos: 22,8%, contra 8,3% de quem tinha a função normal. Os estudos mostram associação. Não provam que fortalecer a panturrilha prolongue a vida.
@@ -58,8 +60,6 @@
 - [Estudo associa passatempos estimulantes a menor risco de demência](https://thewelfjournal.com.br/artigos/ap-8-hobbies-para-o-cerebro-2026-12-31/): Um estudo observacional com 33.263 pessoas de 50 anos ou mais, da Finlândia e da Suécia, mostrou que a participação ativa em passatempos estimulantes foi associada a menor risco de demência em menos de 10 anos de acompanhamento. Em períodos de 10 anos ou mais, a ligação enfraqueceu até quase desaparecer.
 - [CFM diz que soro na veia exige indicação médica precisa](https://thewelfjournal.com.br/artigos/ap-soro-na-veia-na-festa-2026-12-31/): O Conselho Federal de Medicina afirma que a infusão na veia só deve ser feita com indicação médica precisa. A Anvisa cita como exemplos de uso pessoas desidratadas, internadas ou que não conseguem receber nutrientes pela alimentação. Contra a ressaca, revisão no BMJ aconselha não beber ou beber com moderação.
 - [Diretriz recomenda beber de 2,5 a 3 litros contra pedra no rim](https://thewelfjournal.com.br/artigos/ap-pedra-no-rim-no-verao-2026-12-31/): A diretriz da Associação Europeia de Urologia orienta quem forma pedra no rim a beber de 2,5 a 3 litros de líquido por dia, de preferência água, para urinar de 2 a 2,5 litros. Pessoas com doença no coração ou nos rins precisam confirmar a quantidade com o médico.
-- [Salário-maternidade de médica PJ depende das contribuições dos últimos meses](https://thewelfjournal.com.br/artigos/ap-medica-pj-licenca-maternidade-2026-12-31/): A médica PJ que recolhe INSS como contribuinte individual tem direito a 120 dias de salário-maternidade no parto. O valor mensal é a soma dos 12 últimos salários de contribuição, apurados em até 15 meses, dividida por 12. Em 2027, o piso será de R$ 1.743 por mês.
-- [Estudos associam sono e proteção solar a menos envelhecimento da pele](https://thewelfjournal.com.br/artigos/ap-6-habitos-para-ficar-mais-bonito-2026-12-31/): Dois estudos observacionais associam sono ruim e exposição ao sol a mais sinais de envelhecimento da pele. Em um deles, com 298 mulheres brancas, a radiação ultravioleta pareceu responder por cerca de 80% dos sinais visíveis no rosto. O outro comparou 60 mulheres. Já o colágeno não mostrou efeito nos ensaios de melhor qualidade.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
