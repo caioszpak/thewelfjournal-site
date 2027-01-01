@@ -15,7 +15,7 @@
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 51 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 101 artigo(s)
-- [Performance](https://thewelfjournal.com.br/editoria/performance/): 57 artigo(s)
+- [Performance](https://thewelfjournal.com.br/editoria/performance/): 58 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
 - [Curiosidades Médicas](https://thewelfjournal.com.br/editoria/curiosidades-medicas/): 13 artigo(s)
 - [Como Funciona](https://thewelfjournal.com.br/editoria/como-funciona/): 123 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 36 artigo(s)
 
 ## Artigos recentes
+- [OMS recomenda ao menos 150 minutos de exercício por semana](https://thewelfjournal.com.br/artigos/nao-cabe-treino-na-agenda/): A Organização Mundial da Saúde (OMS) recomenda que adultos façam de 150 a 300 minutos semanais de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade intensa, além de fortalecer os músculos regularmente. A diretriz, publicada em 2020, afirma que alguma atividade é melhor que nenhuma.
 - [Ensaio mostra volta do peso após suspensão da tirzepatida](https://thewelfjournal.com.br/artigos/ap-caneta-e-habitos-2027-01-01/): Trocar a tirzepatida por placebo aumenta o peso recuperado, segundo ensaio com sorteio de 670 adultos com obesidade ou sobrepeso, publicado no JAMA em 2024. Em 52 semanas, o grupo placebo ganhou em média 14,0% de peso, enquanto quem continuou o tratamento ainda perdeu 5,5%.
 - [Estudo associa trabalho menos ativo ao ganho de peso nos EUA](https://thewelfjournal.com.br/artigos/ap-a-academia-do-cerebro-2027-01-02/): A queda do esforço físico no trabalho foi associada ao ganho de peso nos Estados Unidos. Um estudo observacional com dados nacionais desde 1960, publicado na PLoS ONE em 2011, estima que o gasto diário de energia no emprego caiu mais de 100 calorias em homens e mulheres.
 - [Reclinar na cadeira extensora fez um músculo da coxa crescer mais](https://thewelfjournal.com.br/artigos/cadeira-extensora-reclinada-reto-femoral-2027-01-01/): Em um estudo com 22 homens sem treino, a perna que usou a cadeira extensora com o tronco reclinado ganhou mais reto femoral, músculo do meio da coxa, do que a perna treinada com o tronco reto. O músculo de fora cresceu de forma parecida nas duas posições, em 10 semanas.
@@ -59,7 +60,6 @@
 - [Inep prevê duas provas do Enamed em 2027, em maio e setembro](https://thewelfjournal.com.br/artigos/ap-enamed-2027-duas-datas-2026-12-31/): O Inep publicou em 30 de dezembro de 2026 o edital com diretrizes para as instituições de ensino sobre o Enamed 2027. O exame de formação médica passa a ser semestral. A primeira prova será em 16 de maio. A segunda está prevista para 12 de setembro, conforme cronograma preliminar.
 - [Estudo associa passatempos estimulantes a menor risco de demência](https://thewelfjournal.com.br/artigos/ap-8-hobbies-para-o-cerebro-2026-12-31/): Um estudo observacional com 33.263 pessoas de 50 anos ou mais, da Finlândia e da Suécia, mostrou que a participação ativa em passatempos estimulantes foi associada a menor risco de demência em menos de 10 anos de acompanhamento. Em períodos de 10 anos ou mais, a ligação enfraqueceu até quase desaparecer.
 - [CFM diz que soro na veia exige indicação médica precisa](https://thewelfjournal.com.br/artigos/ap-soro-na-veia-na-festa-2026-12-31/): O Conselho Federal de Medicina afirma que a infusão na veia só deve ser feita com indicação médica precisa. A Anvisa cita como exemplos de uso pessoas desidratadas, internadas ou que não conseguem receber nutrientes pela alimentação. Contra a ressaca, revisão no BMJ aconselha não beber ou beber com moderação.
-- [Diretriz recomenda beber de 2,5 a 3 litros contra pedra no rim](https://thewelfjournal.com.br/artigos/ap-pedra-no-rim-no-verao-2026-12-31/): A diretriz da Associação Europeia de Urologia orienta quem forma pedra no rim a beber de 2,5 a 3 litros de líquido por dia, de preferência água, para urinar de 2 a 2,5 litros. Pessoas com doença no coração ou nos rins precisam confirmar a quantidade com o médico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
