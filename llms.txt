@@ -12,7 +12,7 @@
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 45 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 50 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 58 artigo(s)
-- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 49 artigo(s)
+- [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 50 artigo(s)
 - [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 101 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 55 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 34 artigo(s)
 
 ## Artigos recentes
+- [Exercício compensa só parte dos anos de vida perdidos com o cigarro](https://thewelfjournal.com.br/artigos/fumante-que-treina-ou-nao-fumante-parado-2027-01-01/): O treino não cobre a perda do cigarro. Fumantes perdem pelo menos dez anos de expectativa de vida em relação a quem nunca fumou. Em outro estudo, com 434 mil pessoas, os fumantes ativos tinham 3,7 anos a mais de vida. Quem parou de fumar e se manteve ativo ganhou 5,6 anos.
 - [Treino de força quase triplica a força da perna aos 90 anos](https://thewelfjournal.com.br/artigos/musculacao-aos-90-anos-forca-2027-01-01/): Sim, a musculação funciona aos 90 anos. Em um estudo com dez moradores frágeis de casa de repouso, a força da perna subiu 174% em oito semanas. Em um ensaio com sorteio e 100 idosos de 87 anos em média, a força subiu 113% com treino e 3% sem treino.
 - [Diretrizes fixam metas de açúcar, atividade física e sono para adultos](https://thewelfjournal.com.br/artigos/ap-tres-habitos-para-comecar-2027-2027-01-01/): A Organização Mundial da Saúde recomenda manter o açúcar livre abaixo de 10% das calorias diárias e, para adultos, de 150 a 300 minutos semanais de atividade moderada. Um consenso de duas entidades americanas indica 7 horas ou mais de sono por noite. São recomendações, e não resultados de um estudo novo.
 - [Anvisa afirma que soro na veia não tem benefício comprovado](https://thewelfjournal.com.br/artigos/soro-virginia-festa/): A Anvisa afirmou em 14 de julho de 2026 que não há comprovação científica de que a soroterapia, aplicação de vitaminas e outras substâncias na veia, traga mais energia, imunidade, rejuvenescimento ou desintoxicação a pessoas saudáveis. Segundo a agência, o procedimento pode causar infecções, reações alérgicas e outros problemas.
@@ -59,7 +60,6 @@
 - [Pesquisa associa vigiar ferramentas de inteligência artificial a cansaço mental](https://thewelfjournal.com.br/artigos/bruno-memoria-cheia/): Uma pesquisa da consultoria BCG com 1.488 trabalhadores dos Estados Unidos associou a alta supervisão de ferramentas de inteligência artificial a 12% mais fadiga mental e 19% mais sobrecarga de informação. O levantamento é observacional e se baseia em respostas dos próprios participantes, sem demonstrar que a tecnologia seja a responsável.
 - [Médicos erram parte das leituras de eletrocardiograma em testes, aponta revisão](https://thewelfjournal.com.br/artigos/bruno-app-de-eletro/): Médicos e estudantes erraram uma parte considerável das leituras de eletrocardiograma em testes. Numa meta-análise de 78 estudos, publicada em 2020 na JAMA Internal Medicine, o acerto antes de treinamento foi de 55,8% entre residentes, 68,5% entre médicos em atividade e 74,9% entre cardiologistas. Os números vêm de provas, não do atendimento.
 - [Revisão associa desligar-se do trabalho a menos exaustão e melhor sono](https://thewelfjournal.com.br/artigos/bruno-plantao-fica-na-porta/): Conseguir se desligar do trabalho nas horas livres foi associado a menos exaustão, melhor sono e mais satisfação com a vida. O resultado vem de uma meta-análise de 91 estudos independentes, com 38.124 trabalhadores, publicada em 2016 na Frontiers in Psychology. Os efeitos foram pequenos a médios, e a associação não prova causa.
-- [Conselho de Medicina permite selfie e proíbe médico de prometer resultado](https://thewelfjournal.com.br/artigos/ap-coluna-elizabeth-medico-nao-precisa-dancar-2027-01-26/): O Conselho Federal de Medicina permite que médicos façam publicidade em redes próprias, inclusive com selfies, para formar ou ampliar clientela. A Resolução 2.336/2023 proíbe garantir, prometer ou insinuar bons resultados, agir com sensacionalismo ou autopromoção e divulgar conteúdo falso. O perfil deve mostrar nome, registro profissional e a palavra médico.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
