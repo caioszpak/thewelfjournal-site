@@ -8,7 +8,7 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 239 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 240 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 45 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 50 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 59 artigo(s)
@@ -30,6 +30,7 @@
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 36 artigo(s)
 
 ## Artigos recentes
+- [SUS completa 20 anos de homeopatia sem avaliar custo-benefício](https://thewelfjournal.com.br/artigos/ap-homeopatia-20-anos-no-sus-2027-01-01/): A homeopatia entrou no SUS em maio de 2006, mas o país ainda não tem dados nacionais consolidados sobre gastos nem sobre resultados nos pacientes. Em 2025, a rede pública registrou 32,1 mil procedimentos. As evidências disponíveis não demonstram, de forma robusta e consistente, efeito superior ao do placebo, segundo reportagem da Folha de S.Paulo.
 - [Meia hora em cinco dias alcança o mínimo de exercício da OMS](https://thewelfjournal.com.br/artigos/ap-nao-cabe-treino-na-agenda-2027-02-14/): Meia hora de atividade por dia, cinco vezes na semana, já chega ao mínimo que a Organização Mundial da Saúde recomenda para adultos. Caminhada rápida conta, e exercícios de força também entram na rotina. A atividade física aparece ligada a benefícios para costas, ossos, coração e equilíbrio.
 - [Lei prevê cinco penas que o CRM pode aplicar a médicos](https://thewelfjournal.com.br/artigos/ap-5-penas-do-crm-2027-01-01/): A Lei 3.268, de 1957, prevê cinco penas para médicos julgados pelos Conselhos Regionais de Medicina: advertência confidencial, censura confidencial, censura pública, suspensão do exercício profissional por até 30 dias e cassação, que depende de confirmação do Conselho Federal. O processo ético garante defesa e recurso.
 - [OMS recomenda ao menos 150 minutos de exercício por semana](https://thewelfjournal.com.br/artigos/nao-cabe-treino-na-agenda/): A Organização Mundial da Saúde (OMS) recomenda que adultos façam de 150 a 300 minutos semanais de atividade aeróbica moderada, ou de 75 a 150 minutos de atividade intensa, além de fortalecer os músculos regularmente. A diretriz, publicada em 2020, afirma que alguma atividade é melhor que nenhuma.
@@ -59,7 +60,6 @@
 - [Justiça proíbe UPAs estaduais do Rio de dispensar pacientes sem avaliação](https://thewelfjournal.com.br/artigos/ap-greve-nas-upas-do-rio-e-a-justica-2026-12-31/): O Tribunal Regional do Trabalho do Rio determinou, em 30 de dezembro de 2026, que pacientes das 27 UPAs estaduais não sejam dispensados sem avaliação médica durante a greve, inclusive os casos de menor gravidade. Cada sindicato está sujeito a multa diária de R$ 50 mil se descumprir. A greve não foi declarada abusiva.
 - [Homicídios e acidentes dominam manchetes do g1, mas câncer mata mais](https://thewelfjournal.com.br/artigos/ap-reel-o-que-nos-mata-2026-12-31/): Entre 14 causas comparadas, o câncer respondeu por 25% das mortes no Brasil em 2024 e por 2,8% das menções em manchetes do g1. Homicídios foram 3,8% das mortes e 46% das menções. Os óbitos são dados do Ministério da Saúde. A contagem das manchetes é do The Welf Journal.
 - [Sociedade de Pediatria afirma que musculação não limita o crescimento infantil](https://thewelfjournal.com.br/artigos/ap-musculacao-nao-trava-o-crescimento-2026-12-31/): A Sociedade Brasileira de Pediatria afirma que o treino de força não limita o crescimento em altura de crianças e adolescentes. O documento científico, divulgado em 2025, cita uma revisão sistemática com crianças de 7 a 12 anos e recomenda programas graduais a partir dos 8 anos, com supervisão individual.
-- [Inep prevê duas provas do Enamed em 2027, em maio e setembro](https://thewelfjournal.com.br/artigos/ap-enamed-2027-duas-datas-2026-12-31/): O Inep publicou em 30 de dezembro de 2026 o edital com diretrizes para as instituições de ensino sobre o Enamed 2027. O exame de formação médica passa a ser semestral. A primeira prova será em 16 de maio. A segunda está prevista para 12 de setembro, conforme cronograma preliminar.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
