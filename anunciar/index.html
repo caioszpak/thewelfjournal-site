@@ -58,8 +58,7 @@
 .pp-envio,.anuncie .form-twj,.anuncie .form-twj fieldset,.anuncie .form-twj label,.an-detalhe{grid-template-columns:minmax(0,1fr)}
 .anuncie .form-twj *{min-width:0}
 .anuncie .form-twj .check{grid-template-columns:none}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "NewsMediaOrganization", "@id": "https://thewelfjournal.com.br/#org", "name": "The Welf Journal", "alternateName": "TWJ", "url": "https://thewelfjournal.com.br/", "logo": {"@type": "ImageObject", "url": "https://thewelfjournal.com.br/assets/twj_marca_avatar_creme.png", "width": 1080, "height": 1080}, "description": "Saúde baseada em evidência, em português claro. A gente lê o estudo inteiro e conta o que importa.", "slogan": "Ciência da saúde em linguagem de gente", "founder": {"@type": "Person", "name": "Caio Rezende Szpak"}, "sameAs": ["https://www.instagram.com/thewelfjournal/"]}]}</script></head>
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "NewsMediaOrganization", "@id": "https://thewelfjournal.com.br/#org", "name": "The Welf Journal", "alternateName": "TWJ", "url": "https://thewelfjournal.com.br/", "logo": {"@type": "ImageObject", "url": "https://thewelfjournal.com.br/assets/twj_marca_avatar_creme.png", "width": 1080, "height": 1080}, "description": "Saúde baseada em evidência, em português claro. A gente lê o estudo inteiro e conta o que importa.", "slogan": "Ciência da saúde em linguagem de gente", "founder": {"@type": "Person", "name": "Caio Rezende Szpak"}, "sameAs": ["https://www.instagram.com/thewelfjournal/"]}]}</script></head>
 <body>
 <header class="topo">
   <div class="topo-in">
@@ -74,7 +73,7 @@
         <div>
           <h3>Corpo e saúde</h3>
           <ul>
-            <li><a href="/editoria/saude/">Saúde<small>239</small></a></li>
+            <li><a href="/editoria/saude/">Saúde<small>240</small></a></li>
             <li><a href="/editoria/dor-e-sintomas/">Dor e sintomas<small>33</small></a></li>
             <li><a href="/editoria/sono/">Sono<small>50</small></a></li>
             <li><a href="/editoria/nutricao/">Nutrição<small>101</small></a></li>
@@ -144,6 +143,7 @@
 <main>
 <div class="wrap estreito">
 <article class="cartao artigo tem-abre anuncie">
+  
   <header class="pp-abre">
   <img class="pp-w" src="/assets/twj_marca_branco.svg" alt="The Welf Journal" width="46" height="46">
   <p class="pp-olho">Participe · Publicidade</p>
@@ -155,17 +155,17 @@
 
 <h2 class="pp-sec">O tamanho do TWJ</h2>
 <div class="pp-numeros an-quatro">
-  <div><b data-k="seg">44.666</b>seguidores no Instagram</div>
-  <div><b data-k="views">8,9 mi</b>visualizações em 30 dias</div>
+  <div><b data-k="seg">44.778</b>seguidores no Instagram</div>
+  <div><b data-k="views">9,0 mi</b>visualizações em 30 dias</div>
   <div><b data-k="alcance">3,2 mi</b>contas alcançadas em 30 dias</div>
-  <div><b data-k="comp">162,3 mil</b>compartilhamentos em 30 dias</div>
+  <div><b data-k="comp">163,2 mil</b>compartilhamentos em 30 dias</div>
 </div>
 <p class="pp-nota">Dados do Instagram, de <span data-k="janela">03/12/2026 a 02/01/2027</span>.</p>
 
 <h2 class="pp-sec">Quem lê</h2>
 <ul class="an-quem">
   <li><b>1 em cada 3</b><span>curtidas é de médico ou estudante de Medicina. <small>Amostra de 150 curtidas em 3 posts, dezembro de 2026.</small></span></li>
-  <li><b>55%</b><span>de quem assina a newsletter e informou a profissão é médico ou estudante de Medicina. Outros 31% são da saúde.</span></li>
+  <li><b>50%</b><span>de quem assina a newsletter e informou a profissão é médico ou estudante de Medicina. Outros 30% são da saúde.</span></li>
   <li><b>57%</b><span>do público tem de 25 a 44 anos, com 49% de mulheres e 51% de homens.</span></li>
 </ul>
 
@@ -255,7 +255,7 @@
   function ver() { d.hidden = a.value !== "Sim"; }
   a.addEventListener("change", ver); a.form.addEventListener("reset", function () { setTimeout(ver, 0); }); ver();
   // mesmos números do mídia kit, sempre os mais novos; sem resposta, fica como está
-  var meu = "2027-01-02T17:15:27Z";
+  var meu = "2027-01-02T19:05:17Z";
   fetch("https://api.thewelfjournal.com.br/kit/numeros").then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (!j || !j.campos || !(j.gerado_em > meu)) return;
     document.querySelectorAll("[data-k]").forEach(function (el) { var v = j.campos[el.getAttribute("data-k")]; if (typeof v === "string" && v) el.textContent = v; });
