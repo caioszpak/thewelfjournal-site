@@ -8,12 +8,12 @@
 - [Sobre](https://thewelfjournal.com.br/sobre/): quem faz o The Welf Journal
 
 ## Por editoria
-- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 240 artigo(s)
+- [Saúde](https://thewelfjournal.com.br/editoria/saude/): 241 artigo(s)
 - [Saúde + Tech](https://thewelfjournal.com.br/editoria/saude-tech/): 45 artigo(s)
 - [Sono](https://thewelfjournal.com.br/editoria/sono/): 51 artigo(s)
 - [Canetas emagrecedoras](https://thewelfjournal.com.br/editoria/canetas-emagrecedoras/): 59 artigo(s)
 - [Longevidade](https://thewelfjournal.com.br/editoria/longevidade/): 51 artigo(s)
-- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 151 artigo(s)
+- [Mercado de saúde](https://thewelfjournal.com.br/editoria/mercado-de-saude/): 152 artigo(s)
 - [Nutrição](https://thewelfjournal.com.br/editoria/nutricao/): 101 artigo(s)
 - [Performance](https://thewelfjournal.com.br/editoria/performance/): 59 artigo(s)
 - [Saúde mental](https://thewelfjournal.com.br/editoria/saude-mental/): 57 artigo(s)
@@ -24,12 +24,15 @@
 - [Cérebro & Comportamento](https://thewelfjournal.com.br/editoria/cerebro-comportamento/): 23 artigo(s)
 - [Envelhecimento](https://thewelfjournal.com.br/editoria/envelhecimento/): 12 artigo(s)
 - [Mitos e Verdades](https://thewelfjournal.com.br/editoria/mitos-e-verdades/): 13 artigo(s)
-- [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 14 artigo(s)
+- [História da Medicina](https://thewelfjournal.com.br/editoria/historia-da-medicina/): 15 artigo(s)
 - [Dor e sintomas](https://thewelfjournal.com.br/editoria/dor-e-sintomas/): 33 artigo(s)
 - [Estética](https://thewelfjournal.com.br/editoria/estetica/): 14 artigo(s)
 - [Estilo de vida](https://thewelfjournal.com.br/editoria/estilo-de-vida/): 36 artigo(s)
 
 ## Artigos recentes
+- [Conselho de Medicina exige anestesiologista exclusivo para sedação a partir de março](https://thewelfjournal.com.br/artigos/ap-sedacao-e-receita-eletronica-em-marco-2027-01-02/): A partir de meados de março de 2027, procedimentos ambulatoriais com sedação precisarão de um anestesiologista dedicado só a ela, diferente do médico que faz o exame. A regra é do Conselho Federal de Medicina. Já a Anvisa exigirá, desde 4 de março, numeração nacional nas receitas eletrônicas controladas ou retidas.
+- [Cardiologista Saulo Emanuel ajuda a comandar centro médico de Interlagos](https://thewelfjournal.com.br/artigos/ap-saulo-emanuel-formula-1-2026-12-23/): O cardiologista e gestor em saúde Saulo Emanuel atua como diretor médico e auxilia na gestão do Centro Médico de Interlagos, ligado ao GP São Paulo de Fórmula 1. Em entrevista ao The Welf Journal, em dezembro de 2026, ele contou que falar duas línguas era pré-requisito para entrar na equipe.
+- [Médico alemão levou um cateter ao próprio coração em 1929](https://thewelfjournal.com.br/artigos/ap-cateter-no-proprio-coracao-2027-01-02/): Em 1929, o médico alemão Werner Forssmann introduziu um cateter numa veia do próprio braço, levou o tubo até o lado direito do coração e registrou a posição em raio X. Em 1956, ele dividiu o Nobel de Medicina com André Cournand e Dickinson Richards, que desenvolveram a técnica.
 - [Estudo associa dormir 6 horas ou menos a risco de demência](https://thewelfjournal.com.br/artigos/ap-dormir-e-perda-de-tempo-2027-01-02/): Dormir 6 horas ou menos aos 50 e aos 60 anos foi associado a maior risco de demência, em comparação com dormir 7 horas. O estudo observacional acompanhou 7.959 pessoas por 25 anos. Quem manteve o sono curto aos 50, 60 e 70 anos teve risco 30% maior.
 - [SUS completa 20 anos de homeopatia sem avaliar custo-benefício](https://thewelfjournal.com.br/artigos/ap-homeopatia-20-anos-no-sus-2027-01-01/): A homeopatia entrou no SUS em maio de 2006, mas o país ainda não tem dados nacionais consolidados sobre gastos nem sobre resultados nos pacientes. Em 2025, a rede pública registrou 32,1 mil procedimentos. As evidências disponíveis não demonstram, de forma robusta e consistente, efeito superior ao do placebo, segundo reportagem da Folha de S.Paulo.
 - [Meia hora em cinco dias alcança o mínimo de exercício da OMS](https://thewelfjournal.com.br/artigos/ap-nao-cabe-treino-na-agenda-2027-02-14/): Meia hora de atividade por dia, cinco vezes na semana, já chega ao mínimo que a Organização Mundial da Saúde recomenda para adultos. Caminhada rápida conta, e exercícios de força também entram na rotina. A atividade física aparece ligada a benefícios para costas, ossos, coração e equilíbrio.
@@ -57,9 +60,6 @@
 - [Cuidados com sono, água e comida continuam valendo nas férias](https://thewelfjournal.com.br/artigos/ap-seu-corpo-nao-entra-de-ferias-2026-12-31/): Fome, sede e sono continuam presentes nas férias e nas festas de fim de ano. Manter o básico não exige dieta nem recusar a ceia: vale beber água ao longo do dia, dormir bem quando for possível, comer com calma e encontrar algum jeito de se mexer. Trata-se de orientação geral, sem estudo novo.
 - [Faculdades de medicina dos EUA definem competências em inteligência artificial](https://thewelfjournal.com.br/artigos/ap-ia-no-curriculo-de-medicina-2026-12-31/): A associação das faculdades de medicina dos Estados Unidos (AAMC) publicou em 2026 uma lista de 26 competências em inteligência artificial para médicos, divididas em seis áreas. O documento serve de referência para o ensino em todas as etapas da carreira e inclui avaliar criticamente as respostas da IA e proteger dados de pacientes.
 - [Inep condiciona formatura em Medicina à nota no Enamed em 2027](https://thewelfjournal.com.br/artigos/ap-enamed-2027-edital-2026-12-31/): O Edital nº 191 do Inep, publicado em 30 de dezembro de 2026, determina que estudantes de Medicina só concluam o curso com nota do Enamed registrada, mesmo que seja zero. A próxima prova será em 16 de maio de 2027, para alunos do 8º e do 12º semestres.
-- [Estudo associa sono curto ou longo a órgãos biologicamente mais velhos](https://thewelfjournal.com.br/artigos/ap-sono-e-idade-dos-orgaos-2026-12-31/): Um estudo observacional publicado na Nature associou sono curto ou longo a órgãos com idade biológica maior. A análise, com cerca de 500 mil pessoas, encontrou os menores valores entre 6,4 e 7,8 horas de sono. Dormir menos de 6 ou mais de 8 horas foi associado a mais doenças e mortes.
-- [Justiça proíbe UPAs estaduais do Rio de dispensar pacientes sem avaliação](https://thewelfjournal.com.br/artigos/ap-greve-nas-upas-do-rio-e-a-justica-2026-12-31/): O Tribunal Regional do Trabalho do Rio determinou, em 30 de dezembro de 2026, que pacientes das 27 UPAs estaduais não sejam dispensados sem avaliação médica durante a greve, inclusive os casos de menor gravidade. Cada sindicato está sujeito a multa diária de R$ 50 mil se descumprir. A greve não foi declarada abusiva.
-- [Homicídios e acidentes dominam manchetes do g1, mas câncer mata mais](https://thewelfjournal.com.br/artigos/ap-reel-o-que-nos-mata-2026-12-31/): Entre 14 causas comparadas, o câncer respondeu por 25% das mortes no Brasil em 2024 e por 2,8% das menções em manchetes do g1. Homicídios foram 3,8% das mortes e 46% das menções. Os óbitos são dados do Ministério da Saúde. A contagem das manchetes é do The Welf Journal.
 
 ## Contato e redes
 - [Instagram](https://www.instagram.com/thewelfjournal/)
