@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anuncie no The Welf Journal | The Welf Journal</title>
-<meta name="description" content="Apresente sua empresa ou produto ao público do The Welf Journal.">
+<meta name="description" content="Sua marca em notícia de saúde que médico lê, com fonte e identificada como publi. Veja os números, os formatos e envie sua proposta.">
 <link rel="canonical" href="https://thewelfjournal.com.br/anunciar/">
 <meta property="og:site_name" content="The Welf Journal">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Anuncie no The Welf Journal | The Welf Journal">
-<meta property="og:description" content="Apresente sua empresa ou produto ao público do The Welf Journal.">
+<meta property="og:description" content="Sua marca em notícia de saúde que médico lê, com fonte e identificada como publi. Veja os números, os formatos e envie sua proposta.">
 <meta property="og:url" content="https://thewelfjournal.com.br/anunciar/">
 <meta property="og:image" content="https://thewelfjournal.com.br/assets/og.png">
 <meta property="og:image:secure_url" content="https://thewelfjournal.com.br/assets/og.png">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Anuncie no The Welf Journal | The Welf Journal">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Anuncie no The Welf Journal | The Welf Journal">
-<meta name="twitter:description" content="Apresente sua empresa ou produto ao público do The Welf Journal.">
+<meta name="twitter:description" content="Sua marca em notícia de saúde que médico lê, com fonte e identificada como publi. Veja os números, os formatos e envie sua proposta.">
 <meta name="twitter:image" content="https://thewelfjournal.com.br/assets/og.png">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="alternate" type="application/rss+xml" title="The Welf Journal" href="/feed.xml">
@@ -31,6 +31,34 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<style>
+.an-acoes{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;position:relative;z-index:1}
+.an-acoes .botao{margin:0;min-height:48px;display:inline-flex;align-items:center}
+.pp-abre .an-claro{background:var(--grafite);color:var(--branco);border:1px solid var(--grafite)}
+.pp-abre .an-claro:hover{background:var(--cor);color:var(--branco)}
+.pp-abre .an-vazado{background:transparent;color:var(--grafite);border:1px solid var(--grafite)}
+.pp-abre .an-vazado:hover{background:var(--grafite);color:var(--branco)}
+.an-quatro{grid-template-columns:1fr 1fr}
+.an-quatro b{white-space:nowrap}
+.an-quem{list-style:none;margin:0;padding:0}
+.an-quem li{display:grid;grid-template-columns:220px minmax(0,1fr);gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--linha);margin:0;font-size:17px;line-height:1.5}
+.an-quem b{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1;white-space:nowrap}
+.an-quem small{display:block;font-size:14px;color:#6E655D}
+.an-formatos{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.an-formatos div{padding:14px 0;border-bottom:1px solid var(--linha)}
+.an-formatos h3{margin:0 0 4px;font-size:25px;line-height:1.1}
+.an-formatos p{margin:0;font-size:16px;line-height:1.5}
+.anuncie .pp-nota{color:#6E655D}
+.an-detalhe{display:grid;gap:16px}.an-detalhe[hidden]{display:none}
+.an-mais{border-top:1px solid var(--linha);padding-top:8px}
+.an-mais summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;font-size:16px;text-decoration:underline;text-underline-offset:4px}
+.an-mais label{margin-top:12px}
+#proposta{scroll-margin-top:90px}
+@media (max-width:720px){.an-formatos{grid-template-columns:1fr}.an-quem li{grid-template-columns:1fr;gap:4px}.an-acoes .botao{flex:1 1 auto;justify-content:center}.an-quatro{gap:8px}.pp-numeros.an-quatro div{padding:14px 0}.an-quatro b{font-size:32px}}
+.pp-envio,.anuncie .form-twj,.anuncie .form-twj fieldset,.anuncie .form-twj label,.an-detalhe{grid-template-columns:minmax(0,1fr)}
+.anuncie .form-twj *{min-width:0}
+.anuncie .form-twj .check{grid-template-columns:none}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "NewsMediaOrganization", "@id": "https://thewelfjournal.com.br/#org", "name": "The Welf Journal", "alternateName": "TWJ", "url": "https://thewelfjournal.com.br/", "logo": {"@type": "ImageObject", "url": "https://thewelfjournal.com.br/assets/twj_marca_avatar_creme.png", "width": 1080, "height": 1080}, "description": "Saúde baseada em evidência, em português claro. A gente lê o estudo inteiro e conta o que importa.", "slogan": "Ciência da saúde em linguagem de gente", "founder": {"@type": "Person", "name": "Caio Rezende Szpak"}, "sameAs": ["https://www.instagram.com/thewelfjournal/"]}]}</script></head>
 <body>
 <header class="topo">
@@ -115,25 +143,49 @@
 </header>
 <main>
 <div class="wrap estreito">
-<article class="cartao artigo tem-abre">
+<article class="cartao artigo tem-abre anuncie">
   <header class="pp-abre">
   <img class="pp-w" src="/assets/twj_marca_branco.svg" alt="The Welf Journal" width="46" height="46">
   <p class="pp-olho">Participe · Publicidade</p>
   <h1>Anuncie no The Welf Journal</h1>
-  <p class="pp-lead">Quer apresentar sua empresa ou produto a quem lê o The Welf Journal? Conte o que você faz. A gente avalia caso a caso e responde se houver encaixe.</p>
-  <ul class="pp-fatos">
-    <li>Selo <b>"publi"</b> em todo conteúdo pago</li>
-    <li>Resposta por e-mail</li>
-    <li>A decisão editorial é <b>da redação</b></li>
-  </ul>
+  <p class="pp-lead">Sua marca em notícia de saúde que médico lê, com fonte e identificada como publi. Conte o que você faz e a gente responde com uma ideia de pauta, se houver encaixe.</p>
+  <p class="an-acoes"><a class="botao an-claro" href="#proposta">Enviar proposta</a><a class="botao an-vazado" href="/caio/midia-kit/">Ver o mídia kit</a></p>
 </header>
 <div class="pp-corpo">
 
+<h2 class="pp-sec">O tamanho do TWJ</h2>
+<div class="pp-numeros an-quatro">
+  <div><b data-k="seg">44.666</b>seguidores no Instagram</div>
+  <div><b data-k="views">8,9 mi</b>visualizações em 30 dias</div>
+  <div><b data-k="alcance">3,2 mi</b>contas alcançadas em 30 dias</div>
+  <div><b data-k="comp">162,3 mil</b>compartilhamentos em 30 dias</div>
+</div>
+<p class="pp-nota">Dados do Instagram, de <span data-k="janela">03/12/2026 a 02/01/2027</span>.</p>
+
 <h2 class="pp-sec">Quem lê</h2>
-<div class="pp-numeros">
-<div><b>42 mil</b>seguidores no Instagram em 01/01/2027</div><div><b>57,0%</b>têm de 25 a 44 anos</div>
-  <div><b>48,9%</b>são mulheres e 51,1% são homens</div></div>
-<p class="pp-nota">A maior parte do público é de médicos e profissionais da saúde. Idade e gênero: dados do Instagram, dezembro de 2026; o gênero é calculado entre quem informa. A marca pode aparecer no Instagram (carrossel e Reels) e no blog; a newsletter está em formação.</p>
+<ul class="an-quem">
+  <li><b>1 em cada 3</b><span>curtidas é de médico ou estudante de Medicina. <small>Amostra de 150 curtidas em 3 posts, dezembro de 2026.</small></span></li>
+  <li><b>55%</b><span>de quem assina a newsletter e informou a profissão é médico ou estudante de Medicina. Outros 31% são da saúde.</span></li>
+  <li><b>57%</b><span>do público tem de 25 a 44 anos, com 49% de mulheres e 51% de homens.</span></li>
+</ul>
+
+<h2 class="pp-sec">O que dá para fazer</h2>
+<div class="an-formatos">
+  <div><h3>Carrossel em collab</h3><p>Ranking, comparação, checklist ou notícia, no nosso perfil e no da marca.</p></div>
+  <div><h3>Reel em collab</h3><p>Gráfico animado ou explicador narrado, com trilha original.</p></div>
+  <div><h3>Stories</h3><p>Sequência de 3 stories com link para a marca.</p></div>
+  <div><h3>Pacote do mês</h3><p>1 Reel, 2 carrosséis e 1 sequência de stories, planejados juntos.</p></div>
+  <div><h3>Série</h3><p>Vários posts sobre o mesmo assunto, ao longo de semanas.</p></div>
+  <div><h3>Conteúdo para o perfil da marca</h3><p>Pauta, checagem, texto e arte nossos, publicados no canal da marca.</p></div>
+</div>
+<p class="pp-nota">Também dá para falar de artigo no blog e de patrocínio da newsletter, que estreia em 2027. Valores sob consulta.</p>
+
+<h2 class="pp-sec">Como funciona</h2>
+<ol class="pp-passos">
+  <li><b>Você envia a proposta</b>A redação lê todas. Se houver encaixe, a gente responde por e-mail.</li>
+  <li><b>A gente monta a pauta</b>Cada afirmação é conferida na fonte. Você recebe texto e prévia para aprovar.</li>
+  <li><b>O post vai ao ar</b>Sai identificado como publi, no melhor horário do perfil.</li>
+</ol>
 
 <h2 class="pp-sec">Regras do jogo</h2>
 <ul class="pp-regras">
@@ -143,65 +195,73 @@
   <li>A redação pode recusar qualquer proposta, e a decisão editorial é sempre nossa.</li>
 </ul>
 
-<h2 class="pp-sec">Fale com a gente</h2>
+<h2 class="pp-sec" id="proposta">Envie sua proposta</h2>
 <div class="pp-form">
 <form class="form-twj" data-form="anunciar" data-endpoint="https://script.google.com/macros/s/AKfycbwcYAdsWR_HD2hcpuhtIzo8Ai5SCq0Csgg44lbRrZWN-kB7Ookh2KABpxJt0OnSeD3wcQ/exec" novalidate>
   <fieldset>
-    <legend><span>01</span>A empresa</legend>
+    <legend><span>01</span>Quem é você</legend>
     <div class="pp-duas">
-      <label>Empresa ou marca *<input name="empresa" required maxlength="140"></label>
-      <label>Nome do responsável *<input name="responsavel" required maxlength="120" autocomplete="name"></label>
+      <label>Empresa ou marca *<input id="an-empresa" name="empresa" required maxlength="140" autocomplete="organization"></label>
+      <label>Seu nome *<input id="an-nome" name="responsavel" required maxlength="120" autocomplete="name"></label>
     </div>
     <div class="pp-duas">
-      <label>E-mail *<input type="email" name="email" required maxlength="160" autocomplete="email"></label>
-      <label>Telefone ou WhatsApp<input type="tel" name="telefone" maxlength="40" autocomplete="tel"></label>
+      <label>E-mail *<input id="an-email" type="email" name="email" required maxlength="160" autocomplete="email"></label>
+      <label>WhatsApp<input id="an-tel" type="tel" name="telefone" maxlength="40" autocomplete="tel"></label>
     </div>
-    <label>Site ou Instagram *<input name="site" required maxlength="200"></label>
+    <label>Site ou Instagram da marca *<input id="an-site" name="site" required maxlength="200"></label>
   </fieldset>
 
   <fieldset>
     <legend><span>02</span>O que você quer divulgar</legend>
-    <label>Produto ou serviço *<span class="dica">O que é, para quem é e quanto custa, em poucas linhas.</span><textarea name="produto" required rows="4" maxlength="2000"></textarea></label>
+    <label>Produto ou serviço *<span class="dica">O que é e para quem é, em poucas linhas.</span><textarea id="an-produto" name="produto" required rows="4" maxlength="2000"></textarea></label>
     <div class="pp-duas">
-      <label>Objetivo
-        <select name="objetivo"><option value="">Escolha</option><option>Divulgar a marca</option><option>Lançar produto</option><option>Gerar vendas</option><option>Captar leads</option><option>Parceria de conteúdo</option><option>Outro</option></select>
+      <label>Formato
+        <select id="an-formato" name="formato"><option value="">Ainda não sei</option><option>Carrossel em collab</option><option>Reel em collab</option><option>Stories</option><option>Pacote do mês</option><option>Série</option><option>Conteúdo para o perfil da marca</option><option>Artigo no blog</option><option>Newsletter</option></select>
       </label>
-      <label>Formato de interesse
-        <select name="formato"><option value="">Escolha</option><option>Post patrocinado no Instagram</option><option>Reels</option><option>Artigo no blog</option><option>Newsletter</option><option>Pacote combinado</option><option>Ainda não sei</option></select>
+      <label>Objetivo
+        <select id="an-objetivo" name="objetivo"><option value="">Escolha</option><option>Divulgar a marca</option><option>Lançar produto</option><option>Gerar vendas</option><option>Captar leads</option><option>Parceria de conteúdo</option><option>Outro</option></select>
       </label>
     </div>
-    <label>Faixa de investimento
-      <select name="orcamento"><option value="">Prefiro conversar</option><option>Até R$ 1.000</option><option>R$ 1.000 a R$ 5.000</option><option>R$ 5.000 a R$ 15.000</option><option>Acima de R$ 15.000</option></select>
-    </label>
-  </fieldset>
-
-  <fieldset>
-    <legend><span>03</span>Saúde e regulação</legend>
     <label>O produto faz alguma alegação de saúde? *
-      <select name="alegacao_saude" required><option value="">Escolha</option><option>Não</option><option>Sim</option></select>
+      <select id="an-alegacao" name="alegacao_saude" required><option value="">Escolha</option><option>Não</option><option>Sim</option></select>
     </label>
-    <label>Se sim, qual alegação e qual a base?<span class="dica">Estudo, registro na Anvisa ou outro órgão, bula, laudo.</span><textarea name="alegacao_detalhe" rows="3" maxlength="2000"></textarea></label>
-    <label>Registros regulatórios<span class="dica">Ex.: Anvisa, MAPA, CNPJ.</span><input name="registros" maxlength="200"></label>
+    <div id="an-detalhe" class="an-detalhe">
+      <label>Qual alegação e qual a base?<span class="dica">Estudo, bula, laudo ou aprovação de órgão oficial.</span><textarea id="an-base" name="alegacao_detalhe" rows="3" maxlength="2000"></textarea></label>
+      <label>Registro, se houver<span class="dica">Ex.: Anvisa ou MAPA.</span><input id="an-registro" name="registros" maxlength="200"></label>
+    </div>
   </fieldset>
 
-  <fieldset>
-    <legend><span>04</span>Para fechar <em>opcional</em></legend>
-    <label>Mensagem<textarea name="mensagem" rows="3" maxlength="2000"></textarea></label>
-    <label>Anexos <span class="dica">Mídia kit, estudo ou laudo. PDF ou imagem, até 3 arquivos de 5 MB.</span><input type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple></label>
-  </fieldset>
+  <details class="an-mais"><summary>Acrescentar mensagem ou anexo (opcional)</summary>
+    <label>Mensagem<textarea id="an-msg" name="mensagem" rows="3" maxlength="2000"></textarea></label>
+    <label>Anexos <span class="dica">Estudo, laudo ou apresentação. PDF ou imagem, até 3 arquivos de 5 MB.</span><input id="an-anexo" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple></label>
+  </details>
 
   <input class="armadilha" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
   <div class="pp-envio">
-    <label class="check"><input type="checkbox" name="aceite" value="sim" required> Autorizo o The Welf Journal a usar esses dados só para avaliar a proposta e responder a mim. *</label>
+    <label class="check"><input id="an-aceite" type="checkbox" name="aceite" value="sim" required> Autorizo o The Welf Journal a usar esses dados só para avaliar a proposta e responder a mim. *</label>
     <button class="botao" type="submit">Enviar proposta</button>
     <p class="form-status" role="status" aria-live="polite" hidden></p>
   </div>
 </form>
 </div>
-<p class="pp-depois"><b>O que acontece depois</b>A redação lê toda proposta. Quando há encaixe com o jornal e com as regras acima, a gente escreve para o e-mail informado para conversar.</p>
+<p class="pp-depois"><b>Prefere conversar antes?</b>Escreva para <a href="mailto:caio@thewelfjournal.com.br?subject=Parceria%20The%20Welf%20Journal">caio@thewelfjournal.com.br</a> ou chame no <a href="https://wa.me/5541984499947?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20de%20an%C3%BAncio%20do%20The%20Welf%20Journal" target="_blank" rel="noopener">WhatsApp (41) 98449-9947</a>.</p>
 
 </div>
 <script src="/assets/forms.js" defer></script>
+<script>
+(function () {
+  // pergunta sobre a alegação só aparece para quem respondeu "Sim"
+  var a = document.getElementById("an-alegacao"), d = document.getElementById("an-detalhe");
+  function ver() { d.hidden = a.value !== "Sim"; }
+  a.addEventListener("change", ver); a.form.addEventListener("reset", function () { setTimeout(ver, 0); }); ver();
+  // mesmos números do mídia kit, sempre os mais novos; sem resposta, fica como está
+  var meu = "2027-01-02T17:15:27Z";
+  fetch("https://api.thewelfjournal.com.br/kit/numeros").then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+    if (!j || !j.campos || !(j.gerado_em > meu)) return;
+    document.querySelectorAll("[data-k]").forEach(function (el) { var v = j.campos[el.getAttribute("data-k")]; if (typeof v === "string" && v) el.textContent = v; });
+  }).catch(function () {});
+})();
+</script>
 </article>
 </div>
 </main>
@@ -238,18 +298,6 @@
   try { if (navigator.sendBeacon && navigator.sendBeacon(EP, new Blob([corpo], { type: "text/plain;charset=utf-8" }))) return; } catch (e) {}
   fetch(EP, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body: corpo }).catch(function () {});
 })();
-</script><aside id="banner-news" class="banner-news" role="dialog" aria-label="Newsletter do The Welf Journal" hidden>
-  <button class="banner-fechar" type="button" aria-label="Fechar">&times;</button>
-  <p class="banner-titulo">Gostou da leitura? Receba a próxima por e-mail.</p>
-  <p class="banner-texto">Uma vez por semana, os estudos que importam, em português claro.</p>
-  <form class="form-twj form-news" data-news="site_banner" data-api="https://api.thewelfjournal.com.br" novalidate>
-    <label><span class="so-leitor">Seu e-mail</span><input type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="voce@email.com"></label>
-    <input class="armadilha" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="botao" type="submit">Quero receber</button>
-    <p class="news-aceite">Ao enviar, você aceita receber a newsletter do The Welf Journal por e-mail. Dá para sair quando quiser. <a href="/privacidade/">Privacidade</a></p>
-    <p class="form-status" role="status" aria-live="polite" hidden></p>
-  </form>
-</aside>
-<script src="/assets/newsletter.js" defer></script><script>(function(){var d=document.querySelector(".menu-ed");if(!d)return;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})();</script>
+</script><script>(function(){var d=document.querySelector(".menu-ed");if(!d)return;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})();</script>
 </body>
 </html>
